@@ -1,0 +1,69 @@
+"""Validate canonical JSON and refresh the embedded, offline-readable catalogues."""
+import json, hashlib, sys, re, collections, datetime, subprocess
+from pathlib import Path
+
+def encode(x):
+    return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
+
+def fingerprint(x):
+    return hashlib.sha256(encode(x).encode()).hexdigest()
+
+def write(path,s):
+    p=Path(path)
+    if '--check' in sys.argv:
+        assert p.read_text()==s,path
+    else:
+        p.write_text(s)
+
+def archive(path,x):
+    write(path,json.dumps(x,ensure_ascii=False,indent=2)+'\n')
+
+def validate(r):
+    for field in ['source_url','second_url']:
+        if field in r: assert re.fullmatch(r'https://[^\s"<>]+',r[field])
+    status=r['audit_status']
+    assert status in ['pending','partial_pending','scope_verified','us_scope','spec','stale','conflict','verified']
+    if status in ['scope_verified','us_scope','spec','verified']:
+        assert r['source_url'] and datetime.date.fromisoformat(r['verified_on'])<=datetime.date.today()
+        assert r.get('markers') or r.get('audit_scope')
+    if status=='us_scope':
+        x=r['us_record']
+        assert x['RLD']=='Yes' and x['Trade_Name']==r['origin_brand_en'].upper()
+        assert x['DF;Route'].split(';')[0] in r['forms']
+        assert all(x[f].lower() in r['note'].lower() for f in ['Ingredient','Strength','Appl_No'])
+    if 'item' in r:assert r['verdict'] in ['depends','import','domestic_ok'] and r['bar']
+    else:assert r['forms'] and r['generic']
+    assert isinstance(r['aliases'],list) and isinstance(r['domestic_examples'],list)
+
+home=Path('index.html').read_text()
+pending={}
+for page,key,title in [('drug','drugs','generic'),('tools','items','item')]:
+    d=json.load(open('data/'+page+'.json'))
+    rows=d[key]
+    assert d['meta']['count']==len(rows)
+    for field in ['id',title]:
+        assert len({r[field].strip().casefold() for r in rows if r[field].strip()})==len(rows),field
+    evidence=json.load(open('audit/'+page+'.json'))
+    assert set(evidence)=={r['id'] for r in rows}
+    for r in rows:
+        validate(r)
+        e=evidence[r['id']]
+        assert e['sha256']==fingerprint(r) and e['status']==r['audit_status'],r['id']
+        if r['audit_status'] in ('verified','spec','us_scope'):
+            assert e['summary'] and e['urls'] and e['fields'] and e['date']
+    pending[page]=[r['id'] for r in rows if r['audit_status'] not in ('verified','spec','us_scope','scope_verified')]
+    cats=collections.Counter(r['category'] for r in rows)
+    assert all(cats) and sum(cats.values())==len(rows)
+    print(page,len(rows),collections.Counter(r['audit_status'] for r in rows))
+    path=page+'.html'
+    html=Path(path).read_text()
+    head,tail=html.split('application/json">')
+    tail=tail.split('</script>',1)[1]
+    html=head+'application/json">'+encode(d).replace('<','\\u003c')+'</script>'+tail
+    subprocess.run(['node','--check'],input=html.split('<script>')[-1].split('</script>')[0],text=True,check=True)
+    write(path,html)
+    home=re.sub('(<a class="item" href="'+page+r'\.html">[\s\S]*?<span class="val"><b>)\d+',lambda m:m[1]+str(len(rows)),home)
+    label='药品' if page=='drug' else '工具'
+    home=re.sub(label+r' \d{4}-\d\d-\d\d',label+' '+d['meta']['updated'],home)
+archive('audit/pending.json',pending)
+write('index.html',home)

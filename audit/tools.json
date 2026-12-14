@@ -1,0 +1,4423 @@
+{
+  "super_glue_502": {
+    "status": "stale",
+    "sha256": "504dd44fb769c9ef9784d5513ac1319149edea7aa73ed0fac92f33bae4168039",
+    "fields": [],
+    "urls": [
+      "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-401/BP000000153529.html"
+    ],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "stale"
+    }
+  },
+  "anaerobic_flange_sealant": {
+    "status": "pending",
+    "sha256": "53874ce91d2b7ec8f8bdbca9eaead0ec73cea4a6df253c10ac6df9a3418d2375",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "removable_hook_strip": {
+    "status": "stale",
+    "sha256": "3cc20c3ddff8d74b8cf7c98d4856d4bf06f5df4ce7fc06dada54bffbb2b2eb4e",
+    "fields": [],
+    "urls": [
+      "https://www.3m.com/3M/en_US/p/d/b5005604163/"
+    ],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "stale"
+    }
+  },
+  "curtain_wall_sealant": {
+    "status": "pending",
+    "sha256": "98b6ca7d38cdd76dd650eec17814fe2be96685fdbc1fe3e11bfe0a063b772239",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "self_amalgamating_tape": {
+    "status": "pending",
+    "sha256": "31e7b504c6402a8f48aee792a7ee6e4b0e8302dedcec5e82934098ef037bee01",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "nano_tape": {
+    "status": "pending",
+    "sha256": "7132c1bd1c5dfc1792c2e4a8ca13fabae44d59faf70b8111f67b58e517a49c70",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ms_pu_structural": {
+    "status": "pending",
+    "sha256": "3777d245a47bd73c6ff1d1f9841aae75540a61552fc75313525b20b0f4aca269",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "epoxy_ab_glue": {
+    "status": "pending",
+    "sha256": "530085c011fdf6588a7f26ace956a7dee69f20d9cdddeff30bc827298961175c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ptfe_tape": {
+    "status": "pending",
+    "sha256": "862691832d62c19eb0a674c59d2739790ecee3a49bc81c7b1bd37a1efda366d4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "butyl_waterproof_tape": {
+    "status": "pending",
+    "sha256": "af3c03389a8ca8ffedb2b77672d9ac42cb66babf61bc3d9551db7798ba3c986a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "label_sticker": {
+    "status": "pending",
+    "sha256": "2c0d50e3b2890e9089cd6c8c33b9328b5feed0d3c9425e60c874ad9f2a3a4061",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "neutral_silicone": {
+    "status": "pending",
+    "sha256": "84f2b08ff985667ea0e4fe2e039da1e174f8a2a695989530169f33fdcd6919f3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tarp_repair_tape": {
+    "status": "pending",
+    "sha256": "e3305e3c196e2931f69e4846ce317972285af013603d720e9057ea526d434c94",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "nail_free_adhesive": {
+    "status": "pending",
+    "sha256": "b2f97ca193d692b144d284aaf74d61dadc5571caaa99aea6199cbdbba0e1b207",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pu_foam_sealant": {
+    "status": "pending",
+    "sha256": "32fc08617a7d363acd2b25c3e63710756bf6893142d817b2af0558b73ab99bbc",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "floor_marking_tape": {
+    "status": "pending",
+    "sha256": "2da311a424247b325e8d3f6c5232f200f1fcf05c7a7b747836d298c28c3799f8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "seal_strip": {
+    "status": "pending",
+    "sha256": "53008bc80616dedd40a92022bdeeb8e941285bdf6745a0a8a3177c30e72a1d6a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "duct_tape": {
+    "status": "pending",
+    "sha256": "9e3482c96c340f15b324c150ab56696c99aafa9cf5aa3db02e8c43f9c39a42cb",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "double_sided_tape": {
+    "status": "pending",
+    "sha256": "b98fcee55fce8ce7a14b551a1b99727a92dfbf57c7f0d456b7feda51f6710259",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "foam_tape": {
+    "status": "pending",
+    "sha256": "a30f00d06c65358469310569b75fcfa392245e8c95573feba3a23628c1666fa2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hot_melt_glue": {
+    "status": "pending",
+    "sha256": "4c3a3248fb98676480e529548f74a123336d2bea0fcaff06f949e16b54b6caea",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "silicone_sealant": {
+    "status": "pending",
+    "sha256": "e021acc6667b799656dfe97b5d6b87e24950056057a7ee2486bb2036bbff0681",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tile_adhesive": {
+    "status": "pending",
+    "sha256": "c0a66c5851cbc3950d0261ebd19a88f3e3ed209ffa7fc3404d8bc3931689ad3c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "electrical_tape_pvc": {
+    "status": "pending",
+    "sha256": "21ffa6e8c4f026aa9df19793a26f308bb0a2de304678b35d41668ae8ed0f7c81",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pipe_wrap_tape": {
+    "status": "pending",
+    "sha256": "ed13b651aca1acdbb70509cbfbf3cebae972113c08f03fc2d20f37349ff72f3e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tile_seam_filler": {
+    "status": "pending",
+    "sha256": "45ecf28669fef348355fa76b001667621c86377af718279abbe9a2055adccbcf",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "threadlocker": {
+    "status": "pending",
+    "sha256": "7b7e61930a39b3d71b91662f5528941522418f71cd038f395ef0e1cb5af4f451",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "metal_repair_epoxy": {
+    "status": "pending",
+    "sha256": "760ad0da9f66abf2abe03d9dcd940e7498f27dabf73b1e82c9bdd37e3a786c0c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "aluminum_foil_tape": {
+    "status": "pending",
+    "sha256": "5568b7a664e579147d701684d13c676d7da88c9c3207a8e7e786c3b9c30e5f46",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "waterproof_coating": {
+    "status": "pending",
+    "sha256": "fd4bf2c1495e7b12ea1a93c9b7e2bac030cb86fdcfb10fa73889d91e5f544701",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hook_loop_fastener": {
+    "status": "pending",
+    "sha256": "b33729922c420c426a7f7d6890aa0fbc0e0ca4f2e42e9d9aff96eb353f238062",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "uv_curing_adhesive": {
+    "status": "pending",
+    "sha256": "f7067533e2db359c864d8a2f5d1c65f5bea6f027e5762b56662cd2e6bc370cc5",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "bopp_packing_tape": {
+    "status": "pending",
+    "sha256": "786cbdffcaa941e8495bd2a13fc49b55b3d49f8c744c29e2f98866e287437684",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "foam_gasket": {
+    "status": "pending",
+    "sha256": "ba6974a0aa4237aa8fb2c5dc370759e3d3d2ad55fb5d825d30666a7f8e02eff7",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "kraft_paper_tape": {
+    "status": "pending",
+    "sha256": "5da01176b8869a812d411f2d320c48600871f8e9d8136d77db3ff41895452b52",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "masking_tape": {
+    "status": "pending",
+    "sha256": "95e960b1be8cbead553019e5786a7fda33875ac9f6af37fcce15899715a5a8f4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "warning_tape": {
+    "status": "pending",
+    "sha256": "f81fd8989108bddaa9a885bba319d9591ead5aef68f1c741c4f722e31a52b13a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "micrometer": {
+    "status": "pending",
+    "sha256": "8fe2b186136bd25a85fac40dcb2b7fdc31db94954d9e206b7d028bbd5016e887",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "laser_level": {
+    "status": "pending",
+    "sha256": "8bc9c3b44e14361e968acb11d5c9c8fa10ddf9746b2d5269a694bb053b2b1d5c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tap_die": {
+    "status": "pending",
+    "sha256": "ff3b26e1e9514259de68153473a4863f6051f17b1f78e445fead02763d103a77",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hex_key": {
+    "status": "pending",
+    "sha256": "8b842cd009007c08f53fa474c0f618cea470560e3db9aae0c8d2f6e382656407",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "circlip_plier": {
+    "status": "pending",
+    "sha256": "074208d30eb11df74a3d167642fa05a3de31a19c7a2e2d733c853267e4a4c62f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "crimping_tool": {
+    "status": "pending",
+    "sha256": "a414f8be8d589000b37cf9cfabd2fda60ee64bf89ff06ebde46253699180248a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "socket_set": {
+    "status": "pending",
+    "sha256": "9981cba3e042adcd08183528b470a4ef58bd908444a290fa4282a80b9a801736",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "needle_nose_pliers": {
+    "status": "pending",
+    "sha256": "3827476fe7a9fde92abedfa31fda8d43f8046abebcff55f5247ea5f82ac4eadf",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hand_plane": {
+    "status": "pending",
+    "sha256": "7606aca0e0d82815a8bdc9f20669372323526a0961aefb5ba9e2cc11da0f1069",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hand_saw_blade": {
+    "status": "pending",
+    "sha256": "e1c77006cc028f57f9dfbdc256f1a84db68be308eff4001fe577c705f034ccca",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "torque_wrench": {
+    "status": "pending",
+    "sha256": "b713d19fa07cdb9a83be7c05720bd4f350aa34c3c65345699aff4614af0fa170",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "diagonal_cutter": {
+    "status": "pending",
+    "sha256": "81e26ed5ef0121cb9490b601555b887ceab5c5d1a458bc390e431373397abd21",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wood_chisel": {
+    "status": "pending",
+    "sha256": "dde2e35efb35b9301f76e88e795b42b8634b886a1a69281caced505c1d120b71",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ratchet_wrench": {
+    "status": "pending",
+    "sha256": "ff7a6b33933c513a2b949a49bf994191d32a0c6033bf3e3e5af42b0f69fffa25",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "adjustable_wrench": {
+    "status": "pending",
+    "sha256": "cff39985335605c6d4b4cbb44e5a64be572f856f3abf966ccc667ccc1ecccd8c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "vernier_caliper": {
+    "status": "pending",
+    "sha256": "19461e509c1b48eb3aca77ea58c0575d0602772ae08d0fa051e31c38f5f2036b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "glass_cutter": {
+    "status": "pending",
+    "sha256": "915b8ac188c038d011f97f4dd70cf6dd61092188c23ef9c4a95f27af862fcfbd",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "glass_suction_cup": {
+    "status": "pending",
+    "sha256": "d67f00100cb6aa38ef68bd20d07444a3c089117fd27297f202ed3de92340170c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "cable_cutter": {
+    "status": "pending",
+    "sha256": "9093a1b7546e7820c1c8724c566aaf4c473b3eeb5abc9cbe42eddf31ee98c14c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sandpaper": {
+    "status": "pending",
+    "sha256": "0738ef1090a12919e906a16f78fab74ceeb6a5904c3ee13a775db3252f95cf33",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "precision_screwdriver": {
+    "status": "pending",
+    "sha256": "60e10e9e07a01b5ba9aaa0de3b762494eaddff7df8ed8a6d0c5c8472d63222e6",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "utility_knife": {
+    "status": "pending",
+    "sha256": "fb3f52aee5323490d5617049c6d77919c70fcaf00ba66602f3a0cbd7bb38a3bb",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "anchor_bolt": {
+    "status": "pending",
+    "sha256": "87cb4ba69321d50f8534ebe6486fa6935bf6ea67249a675291eb1081f3d752b2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "self_tapping_screw": {
+    "status": "pending",
+    "sha256": "d342e3baaeaa0ce1103d33a14c8ecde1236c464608480567d370df1423312092",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "square_and_level": {
+    "status": "pending",
+    "sha256": "792aa8fdfcb37d2950672e2897a922f3c3106ba06a2eb248120559d7212e13c2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "combination_pliers": {
+    "status": "pending",
+    "sha256": "77f17576ede498cf8e060cb745b350c24b73403200e00fbd9e76d1c22f5624ab",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "file": {
+    "status": "pending",
+    "sha256": "1e9af516ffc21d1e3bd834c0849a429f8c9feb327fb1a8b5869ae93d8e487a8c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "voltage_tester_pen": {
+    "status": "stale",
+    "sha256": "6d06c250edee13d3c50a1648e9e910a4e4091086098492a02c84021c3f45b071",
+    "fields": [],
+    "urls": [
+      "https://www.fluke.com/en-gb/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing"
+    ],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "stale"
+    }
+  },
+  "hss_drill_bit": {
+    "status": "pending",
+    "sha256": "df0ecb364bfb8a7bb91466ff7cb736c802674cfe2103e49dc8a06b7a726a4cbc",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "c_clamp": {
+    "status": "pending",
+    "sha256": "2c97fe50ee44cddefff402f1c935f527802b416827e3e89d18c1749f942e145b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "stainless_hose_clamp": {
+    "status": "pending",
+    "sha256": "3f7ca4c1d8e4b8ab1d5a7660631c206f53468eab851bbea2aac22edba8e24720",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "punch_chisel": {
+    "status": "pending",
+    "sha256": "3ecb371bff8a0780c87db382948c34501b95fb76530f57e3e6c87da09004c462",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wire_stripper": {
+    "status": "pending",
+    "sha256": "a13969c60f6acf51f1f9c640c0bd11668a2d092995b2f2edb53389db55ddc44c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "screwdriver_phillips_slotted": {
+    "status": "pending",
+    "sha256": "6651be6cb3e426bddf2dd5b8990c1b9addaaea4843f90ccc5a5ef18b81f12c15",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "locking_pliers": {
+    "status": "pending",
+    "sha256": "984cf807ed5be437b15b27e369f7455f50807957702882e0cb70379c016514c1",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tool_box": {
+    "status": "pending",
+    "sha256": "fd2a1478d41ad114ab2178801072f7b3645b1fb8cff22dfd36dca931fbcfc1b0",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "rivet_tool": {
+    "status": "pending",
+    "sha256": "312677854e2c8932b7086ad8afd231dc5c0a5c50549b8aa7142997aeb7f89663",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pry_bar": {
+    "status": "pending",
+    "sha256": "fa106447d3a9b5a12b156d6d059733e41504bbde7000f1fbfc837437f8639161",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pipe_wrench": {
+    "status": "pending",
+    "sha256": "6fdd2a57f8e3346ac8f1b61566467fd5647667ed1ecc8fc2794ea9ba05aa121b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tape_measure": {
+    "status": "pending",
+    "sha256": "b06f16562b0d0a2d427c6a8a71ca5e85a36793cc06a5e81d73fe24150429a07d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "claw_hammer": {
+    "status": "pending",
+    "sha256": "91573fcac07cd5d6a6205839c4d23ddacb4c6ac01a48b6244cf1f4575b489484",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "inox_cutoff_disc": {
+    "status": "pending",
+    "sha256": "ddeccd913719de189c6cf71e4caf59cf4a22e89843b9d5fb6a6beba8ee5ca884",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "grinding_wheel": {
+    "status": "pending",
+    "sha256": "34bd71effb6273a70ef582476ae2cea13b3807f0590024ac69ba480f7736a005",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "angle_grinder_disc": {
+    "status": "pending",
+    "sha256": "424b479d10b2c983dfb354f43d45aa375b2c9ea6ef8bba64ca1b4f688ce82b09",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ph2_bit": {
+    "status": "pending",
+    "sha256": "a8766d4de6136702847e812118962beaf54face67ae9d1e74ae126c256eff186",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sds_max_bit": {
+    "status": "pending",
+    "sha256": "d3da018008c77e46b3bd4066680bc206106a4ae8952cb80d1f53a54bba9ac29b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sds_plus_bit": {
+    "status": "pending",
+    "sha256": "9971350457150e96b901d8272e07311f28517947e3cd792e73846d233412e8f6",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hole_saw_carbide": {
+    "status": "pending",
+    "sha256": "1f294a5b88771a04829314fb6231b4589c5cfdb47257cf7634ecc71b255ecefa",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "recip_saw_blade_wood": {
+    "status": "pending",
+    "sha256": "ba788affeb5b60e694ea04f945da43ee691cca1ef3604b35eea32d6714e565f1",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "jigsaw_blade": {
+    "status": "pending",
+    "sha256": "1b01b9a3868536d843d90cc70a08bef9766200a05b6809aaa4bf4946863d2407",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wood_circular_blade": {
+    "status": "pending",
+    "sha256": "1b68195192b6a42040b882a70131f744a96d947ea75df087cad05f471d01ba8a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "router_bit": {
+    "status": "pending",
+    "sha256": "ca8268e9e66eeb22e353a6c9b0a1f55ca44fb6aae5b8c5993c660eaaef515274",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tool_charger": {
+    "status": "pending",
+    "sha256": "0bcf5a3e516310d83139bb7d641413a5405454fcfab3841b85dbddde5f770dd2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tool_battery_pack": {
+    "status": "pending",
+    "sha256": "60f23ef079214478b85d44c6be797dfde23832caa897bf8ecee37756a18e1f82",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "drill_chuck": {
+    "status": "pending",
+    "sha256": "afe179b8bd07bea04d5f3edb227cec21aa656b4447978e1b91befe79a3d4d0ce",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "carbon_brush": {
+    "status": "pending",
+    "sha256": "ea154dbd6f21332a6445ab45653f655f25d4f62c0b2ffa0c3f80dc6e70a2af42",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "demo_chisel": {
+    "status": "pending",
+    "sha256": "c38efe081435de41fefa9ebb4aa2a58c8890477ae324020f7145f1b8dd523aa4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "flap_disc": {
+    "status": "pending",
+    "sha256": "0c29faac8b06fdee146b56fcb5163eeca0143b4b282980c1951f96a3849828de",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sanding_belt": {
+    "status": "pending",
+    "sha256": "5c029be181a69d4f9bea06db0e7b6b05c0230f65e50d68664ce75a105c18f136",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sanding_disc": {
+    "status": "pending",
+    "sha256": "9a155f04bd0a33ce1ab7d982e29e385fdaa18ded44a193dec464f4a496d050d2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wire_brush_wheel": {
+    "status": "pending",
+    "sha256": "047245e0149df95146d71ecb070ead162b9c1cd78c101ecdc267c40f0bdadf31",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "diamond_blade": {
+    "status": "pending",
+    "sha256": "5fefaee729d7ef4c0cdabfc3cbcbdee58a6ecc2f2c1f85fb09b03c840a26d6a8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sabre_saw_blade": {
+    "status": "pending",
+    "sha256": "7624076f763cc31df6494cdd9a4a5e174ef268e9be55633e63a3ce842c567bbc",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "bit_extension": {
+    "status": "pending",
+    "sha256": "57c89c62ef8fd33375bf74841ef855e2fa59bb62ddd13af99e92b5a2fb03854d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "polishing_wheel": {
+    "status": "pending",
+    "sha256": "09e2b8148ce54c5a7a527c46c44a7f3890cb1f8a5a982d140aaa2e4fcac3d549",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "air_nail_strip": {
+    "status": "pending",
+    "sha256": "9e7b695987a07719d60de28a90c76fa290fece905148fe1bd0979502d6162553",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "heat_gun_nozzle": {
+    "status": "pending",
+    "sha256": "ad3c4880fb313cd868f2a1439582b377436c8bd85ee354d5928e6614ece653c8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "dust_extraction": {
+    "status": "pending",
+    "sha256": "946a74d0632bd0b0ec63d33f92ea848d1ee89b8d8cdc869589e5e5f207571819",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "flash_tf_card": {
+    "status": "pending",
+    "sha256": "169317d7d1c1c0a412c0d191b8fa0c4cfdace5461b25fb4cb3627b51bcc49840",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "optical_audio_cable": {
+    "status": "pending",
+    "sha256": "cf31b8255e529269b4460def9e7a70ce025777e34bfa1582d3e0de1120d72aa0",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wago_terminal": {
+    "status": "pending",
+    "sha256": "44b7c958064c5e008dc390c7a06c13866e35da0b488e9abc68a02da6a5498fe4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "rcd_breaker": {
+    "status": "pending",
+    "sha256": "0bfb8dbd624279ecec9fa0f72bba629b4d01a32cc5c21b7356f9d49e78082cd9",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "solder_paste": {
+    "status": "pending",
+    "sha256": "23d514a24fc1b92aaa7e7fe018227b0e6f8281b78f88de0910b3097ad739ac93",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "coin_cell_cr2032": {
+    "status": "pending",
+    "sha256": "534444bd4a7bbe74e19a66b9f5c31b8bff023a680974348924d7bf364ad27ce3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "li_ion_cell": {
+    "status": "pending",
+    "sha256": "806f9d121b9b6abd970510299624471687c36dc1cf80af32c091958b14f34813",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "alkaline_battery": {
+    "status": "pending",
+    "sha256": "1a7589fa5f99f2e9ee1ccb5d46957eb5a0a9c36e81d53614cd8c445767d3718e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hdmi_cable": {
+    "status": "pending",
+    "sha256": "03145cceb57baeac18554b9dfa0d6421bda78efa6509c8a3627fb8e219452630",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "lightning_cable": {
+    "status": "pending",
+    "sha256": "395fc1039b9d5ba6be37f49cc09cb60ccbeff22a098aa850f03ca5b5b3a9c77b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "type_c_adapter": {
+    "status": "pending",
+    "sha256": "c059bca091e7b6a9503f12475449ffbac6b1fdfcc506fe54524c63b7765deacb",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "usbc_cable": {
+    "status": "pending",
+    "sha256": "6439b55f302881dd79bcc0fa75b557af4599a9365a94ecbb788194d4c88870c3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "usb_extension": {
+    "status": "pending",
+    "sha256": "3ec5ae7a0c1a1d1d8f29a98995da4739145cd16a2640b27d29658d68a45c7cbb",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "multimeter": {
+    "status": "pending",
+    "sha256": "034bd07b24457371592a1a60f2f6a70c721fb73c8ab89c25347cb89ad118c430",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "power_bank": {
+    "status": "pending",
+    "sha256": "22a8c7d2469099a52742c91b493a778ce4f4f03f94d87fcad331b03bf35e1728",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "crimp_terminal": {
+    "status": "pending",
+    "sha256": "3b30a8e22943a7f43987c92ab8f8b91db097fec4a041c8fa2adbe8ee3c7af2fa",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "flux_and_desoldering_wick": {
+    "status": "pending",
+    "sha256": "a7d962e23cbd842b8ab9d8c82975aad4982399d1f57c2eb0c5ab08ca3691505c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "cable_tie": {
+    "status": "pending",
+    "sha256": "f57cd10e6020d1d65a81706e0d085014f4bbc63c8ad5b417a19c42d704c0eeb3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "solder_wire": {
+    "status": "pending",
+    "sha256": "3f2eb9b3d6696c12b8cc4ebe0d7576359368f1b09bb0a1406581caf5d9362453",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "soldering_iron_tip": {
+    "status": "pending",
+    "sha256": "d59c9594626437ed95e79d29c8dfae865ae9b1ade24db4a9c8ab717217bd9923",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wire_bv_bvr": {
+    "status": "pending",
+    "sha256": "436e62e5f37e346a8bee5b20b002f1ffcc4d1c21cd646125b0c43594c8e6c4fe",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "mcb_breaker": {
+    "status": "pending",
+    "sha256": "dd8fb005f05298ff796c896f34894f924c5b1a97c4b4e1c68e4a8b65d841cbd9",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "insulating_mat": {
+    "status": "pending",
+    "sha256": "4f75320b54faf47c0258ed19a034aea49fcfdf192e3c15b6b51e834e79670a79",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ethernet_cable": {
+    "status": "pending",
+    "sha256": "5c96fec8e259b5dda2ed7013bcbf746196ef29fd219f966757835c759445912a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "rj45_plug": {
+    "status": "pending",
+    "sha256": "d425d70934746f2c4ecd90fa2340e7a57cb527f69043cdcf68893cf910124f79",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "clamp_meter": {
+    "status": "pending",
+    "sha256": "c381255483f04b72ed4afa47d1a271404c811978d4cd9b9b57e8b799415b8e9f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "audio_cable": {
+    "status": "pending",
+    "sha256": "4788b1040888fe212f7f5f057bdc5834ffd48372dfc0b8b5b8175bbc5c951507",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "otg_adapter": {
+    "status": "pending",
+    "sha256": "316ee96723b401c86b4014126d31164c561598d296e9ed3866b38b446ad6601d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pd_gan_charger": {
+    "status": "pending",
+    "sha256": "166ebb3c4187b3768d8663d4f862caea6fa436a2577d9bc2ce970a7d0dd7fa37",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "junction_box": {
+    "status": "pending",
+    "sha256": "7b9df20e81995054ac4e06a1754274c0167bb9b946dd75c9917a2ce89c326fec",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "socket_panel": {
+    "status": "pending",
+    "sha256": "dbde06a0fa084acae5d81926294d8ad4c03764e6d5c5417d065067a17d2f417a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "power_strip": {
+    "status": "pending",
+    "sha256": "1b3702865ac18844563ecf3a0486b1df29765d775038848671bb884b7b84514f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "heat_shrink_tube": {
+    "status": "pending",
+    "sha256": "5ce0672d05a8ae9f9db60abd2cb53a90c715a98e9e66ff821fd9ccd8bd67ef0e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hdd_enclosure": {
+    "status": "pending",
+    "sha256": "d4865248ff83cb6d5713c3b5e9e91b30c39f2796489f2fb0fc3204c52d2d6a19",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "conduit_pipe": {
+    "status": "pending",
+    "sha256": "811b0ac14dac1fc82647a3e0cc4c900443985c95d2a93ac14663459243713da1",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "rj45_crimper": {
+    "status": "pending",
+    "sha256": "2656bf1344a5c8a79a7dc68a0f3922666273c000a45d57ffcb49b6af2c17fc81",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "distribution_box": {
+    "status": "pending",
+    "sha256": "3833a539cef16794641b27b505dc326308787a954e167d4f021e22174d738da7",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "door_closer": {
+    "status": "pending",
+    "sha256": "46fb1699939dc857583793ccbe8cf6f663a33674ae709586e03cfc10265b764b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pert_heating_pipe": {
+    "status": "pending",
+    "sha256": "3c87e155042ac06c9cfd9e914a2b9d770c827078f9faa88fb65aaff676c87450",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "corrugated_gas_hose": {
+    "status": "pending",
+    "sha256": "a741175cd8d955a3361e9a8eb8f86cfa53ac363802a4304f939ff83420bdbfae",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "basin_faucet": {
+    "status": "pending",
+    "sha256": "2d59705359a6aefa73a19526f0f711b5c3d51c61e97505f6d822e685a342478e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "floor_drain": {
+    "status": "pending",
+    "sha256": "8f83b899fd745aaa500a6b88deddab3f248d3f5810cae66274e8757fbeef339b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "interior_door_lock": {
+    "status": "pending",
+    "sha256": "6265ebbbcfd0600f6e3b9272f1a8d2a199a8731a5ebb183a213163008396b326",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "drawer_slide_ball": {
+    "status": "pending",
+    "sha256": "98bfff95c22f420ce27e18d12a71bd4c2bbb3993f08381bfcf31cfdced93da33",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "drying_rack": {
+    "status": "pending",
+    "sha256": "371029492e4d09cc613d4886b20280bf754885861f0c92622807e9a5f603cd34",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "kitchen_sink": {
+    "status": "pending",
+    "sha256": "29df2e2d6ad581f3bf2584d313c65f0cde21ff8acf53ee1a283c606512d16840",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "glass_door_hinge": {
+    "status": "pending",
+    "sha256": "e4104ed9c602e63447b27eb8d768a3261acb3123998be2f3ca2e9ead2fa2f8ba",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sliding_door_roller": {
+    "status": "pending",
+    "sha256": "e9f5f429a630e94bd6fd3a99c9813f51838055f8ffbe488a004292e77671c263",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "shower_head": {
+    "status": "pending",
+    "sha256": "35b322bd3e6960885e9de9f935eab614b5176281c9125c650d58139cc74d9aab",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "damper_hinge": {
+    "status": "pending",
+    "sha256": "33d9b7303a17ff2da3b6eb66e66f42be4c8eecf6e45ed79943d83b42b242ad55",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "toilet_tank_fill_valve": {
+    "status": "pending",
+    "sha256": "6fc2efd2de7a1251f15bce40a018e49565eefca43b8651eeaff15eb565dabc29",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "toilet_seat_soft_close": {
+    "status": "pending",
+    "sha256": "b6aa43ea009c15f395bdd0f3931e09d9f59f1874aeae2e9f88ba289a39dab3ad",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ppr_water_pipe": {
+    "status": "pending",
+    "sha256": "f47aea8df45d6a3263c519fa4effc1ae2a235f194ca8f988ca05799231a88e58",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pvc_drain_pipe": {
+    "status": "pending",
+    "sha256": "ad040474b617f5e96e6c614b1fd9533950912e80354bf47ea3e706a474d6ed36",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "basin_drain_pipe": {
+    "status": "pending",
+    "sha256": "8beadeb35417aa6d523672d54e2a29df0c8c281eb1797536117dc9dbbc9ce703",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "junction_box_183": {
+    "status": "pending",
+    "sha256": "0c1409e4a6a3157b9230a04fe52c276c7d7f4284c20a371833e077dcd23d6f60",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "cabinet_handle": {
+    "status": "pending",
+    "sha256": "af0a11508d4ffaa74e2b66dc3063693384bebfc4150d22d5a2c9ba25539cce7e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "kitchen_pullout_basket": {
+    "status": "pending",
+    "sha256": "f5a76b35539fc87c49ad09a1fc66d904588fbc421b5709b7929cf30f2f107879",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "towel_rack": {
+    "status": "pending",
+    "sha256": "f473c73b2b480ea5ad62971b8c5e91763afbecd21f396602ec992033d388dee6",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "conduit_pipe_pvc": {
+    "status": "pending",
+    "sha256": "044801bcc76988a0a9c871e2557785382d228cf5d047d551fc52bae444702c1f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "expansion_anchor": {
+    "status": "pending",
+    "sha256": "90651d31ee568ab33ebdfa99b5d87b4a318e0ad18cd0c687e8b7b6e9b546ae9d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "shower_hose": {
+    "status": "pending",
+    "sha256": "a59c7e2df13076ad204340e0d6b780cc209ba8901b749b9e5f3421d99373f88a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "angle_valve": {
+    "status": "pending",
+    "sha256": "87f01d8db12dc061044ed97e9fa8d5e5d63bb5b46f551362c9cd5c8c4a0b7508",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "door_stopper": {
+    "status": "pending",
+    "sha256": "1cdc8f0badac7e81cbc58abb9dce88df438c9e8e0965089646af7c35858eb46f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "toilet_wax_ring": {
+    "status": "pending",
+    "sha256": "ea5d5a96f5f2ac0b6c7e307b9a1832a4f0f2b2439e1f4b178bf83e3707fcc68a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "nonstick_coating": {
+    "status": "pending",
+    "sha256": "74b0c2391f7808decac74f2505c8f4d11f70f3809ec66c77bb3807ad5bd70b7c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "clad_stainless_pot": {
+    "status": "pending",
+    "sha256": "e2e4fb0eb08f89d8478cd0a14a47de519dec6b06d85a4904a782099ba795f7a3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "stainless_cutlery": {
+    "status": "pending",
+    "sha256": "97103d989999442d86e8c39bf23beb80800d82f5aaaba41e868a9a16ca559c27",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "vacuum_bottle": {
+    "status": "pending",
+    "sha256": "2a4c61bff35c75f98d32de01b871987b119185ecf6f087e17159509d225bd783",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "kitchen_scissors": {
+    "status": "pending",
+    "sha256": "241542047a9f50fa7f7e5fcbfa30a26f68cbb93b87c55cced06a53d40c4c6537",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "cutting_board": {
+    "status": "pending",
+    "sha256": "6748414d57b7a001c76ed554076d78a6d57b6d21e2594b1d67ac1961d6729145",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "knife_sharpener": {
+    "status": "pending",
+    "sha256": "2cc66f4bb86b8a541fa5bbb88b5f3ff387918fcf8705b9916323623f3af50f67",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "chinese_chef_knife": {
+    "status": "pending",
+    "sha256": "7548c79101ebc3a75dc3db6dfddbc490ad76bee74a61c72c128aaef094ac8ae8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ceramic_tableware": {
+    "status": "pending",
+    "sha256": "a368e17c70b1bb697d1c414e79ffc833faed22afceb40ff291707e51063d565c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "cling_film": {
+    "status": "pending",
+    "sha256": "6f8b99431dae9505f46dd6ed2f174c8c911853397e27b519bf878fe4eb909f8a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "peeler": {
+    "status": "pending",
+    "sha256": "8677fac6ce1b5bf2fd86d948f605f52d6a47ebddc04c516934aa6d6daea1e169",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "food_container": {
+    "status": "pending",
+    "sha256": "23b2afbc95dcd1de8b9b9a88402da4cee86d37ef6352713777e2f504a4197e0d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "drain_basket": {
+    "status": "pending",
+    "sha256": "7aa73ffbc8c9f76199102bd06e18806e38256c712aa0e1ee8f624e429bc3cbc4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "dish_cloth": {
+    "status": "pending",
+    "sha256": "94daac86d002db98429eea30e0f93d079654b7cb3ef3ed46918a053408836d0c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "baking_parchment": {
+    "status": "pending",
+    "sha256": "8e5f7048b63a43c502891a8786b01ceac5cd537f4ad9ec1d4575e3f0f27fe738",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "electric_kettle": {
+    "status": "pending",
+    "sha256": "db11379ffde17256ffbd6945ec0073b50cb8e0e7f31a92f92f21c75b76c190a9",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "silicone_spatula": {
+    "status": "pending",
+    "sha256": "89174939c25be0211061c70b34aa379ab5a000031ceb8ca2d9f4eae8bfcfca31",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ziplock_bag": {
+    "status": "pending",
+    "sha256": "6fdd3b4e5a8e94a0391734a5add595c54265a8131d8babbdc4c035823dd0867f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "measuring_cups": {
+    "status": "pending",
+    "sha256": "939dce79f65c5cb95ef47c321a764ac026ef1f6e757d41717fb2293b84d97e57",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "aluminum_foil": {
+    "status": "pending",
+    "sha256": "f1aa71197442d04da11177d93a112d2c5987122ea2f78ed102b51e031f9b86b2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pressure_cooker": {
+    "status": "pending",
+    "sha256": "842a0541d218fc2c370f11f049cb34f31eaf733cb8f058747f854a406be1b64b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "flat_mop_foam_mop": {
+    "status": "pending",
+    "sha256": "a8c1ec3a193b17824e2cbf6c6883e9898f2746c0810c0aec3824878e886a2067",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "laundry_pods": {
+    "status": "pending",
+    "sha256": "eeb97ffe9344b87f9c019fb2d77f5ad255036559ed694cbecf473464f5bdb652",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "microfiber_cloth": {
+    "status": "pending",
+    "sha256": "fa031cfa0cc9d30ce15f89ec2eb48dd4e4d47731e448021ad86fab763bb46ec4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "bleach_84": {
+    "status": "pending",
+    "sha256": "aa5c7129503d89a9c3599afdd5fefe094dc89aabb031d75c800b45d240a2cf1a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "disposable_gloves": {
+    "status": "pending",
+    "sha256": "8173c0c1341f38246c8574cc2e8185740880af645a3abf02edcab11ed35ef171",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "floor_cleaner_sheet": {
+    "status": "pending",
+    "sha256": "e5f4a622f354d8c12ee7546694aa0f117b26d7d301c00ce97cc6ec5730daba9e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "trash_bag": {
+    "status": "pending",
+    "sha256": "ce0e4eaefd26bcf4bec675ee0018723ca95efb692597942683067052ed29a3fe",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "mop_head": {
+    "status": "pending",
+    "sha256": "294f35bb56b2aa392b5b8e6807be33ffabe87bc34d29bbc2b548d0c3ca147aa7",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "kitchen_degreaser": {
+    "status": "pending",
+    "sha256": "b9fee55eb9d45b117d5eee5d045ef1a6138f698ab40c6ddc4761087778f472e0",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "toilet_block": {
+    "status": "pending",
+    "sha256": "b34649fe31edea338de88e92eb2260e53433cefb9582fb0a548a864ae6b36ad8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "washer_drum_cleaner": {
+    "status": "pending",
+    "sha256": "354d41a36bdc0ee81863da79fb14e8daeb30e282b6b6b12867eeed6a39d01875",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "laundry_detergent": {
+    "status": "pending",
+    "sha256": "81f9dc1ab906be73cc487a7639b620b208c49f808ac4172430a5d1b6ebd72915",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "laundry_bag": {
+    "status": "pending",
+    "sha256": "985448b463f7f8ad85edf836214595689a19cf51032cc08a211c5287731433d1",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "bathroom_descaler": {
+    "status": "pending",
+    "sha256": "065d1eda34e71b6ea2c432f7aa754f442829bf1933cd4ccf319e540c5e85a09a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "glass_cleaner": {
+    "status": "pending",
+    "sha256": "ea893872e2ca56ae94b3a3577d85ca0314261ed37a320af83f2ea182bbe37f92",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "scouring_pad": {
+    "status": "pending",
+    "sha256": "59cf8ff0a41d16a9b8f51f4bcda4b09b2fb0f12f664a3d0be3de87dc11a75e47",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "steel_wool": {
+    "status": "pending",
+    "sha256": "7486becda2ea13c14a39f519580be5e09a233fbe6c2e4be52c28c349a0a4ce3f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "duster": {
+    "status": "pending",
+    "sha256": "341078b4164c39e851da04947c0b6163bc12df4876360e0b6c6c1c81ac2830cf",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "mold_remover": {
+    "status": "pending",
+    "sha256": "972f1d79c1a4538c259bb6e9356c055d871f526d8199443f48aa01c62c617faa",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "toilet_brush": {
+    "status": "pending",
+    "sha256": "1ad0a2e4db429ab3a55198a50e57d61632ac0f1f633fbbd94b7b3e99e3c4f467",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "correction_tape": {
+    "status": "pending",
+    "sha256": "2c0010535f604c4cbe03b144c2727bea642b0c0ee04f3023b5fdb3e13860c8b9",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "retractable_gel_pen": {
+    "status": "pending",
+    "sha256": "8a277625b56cf0902919369f3d8fd5fdeb4badd155aeda617c480c7c97380be3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "label_printer": {
+    "status": "pending",
+    "sha256": "086890467fdce04f8699a108bde036a4b92cd19b097a1411dbb3d5c775ee3ffb",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "toner_cartridge": {
+    "status": "pending",
+    "sha256": "a7f161f6e7ae974f59a9abf9fe28eaccffa550c118ddf6c984204b9fa5214e4f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "notebook_paper": {
+    "status": "pending",
+    "sha256": "894d88b3ce3df81dfd45c7c3ad6580b68d522a8896ee6403be267ff93eac17dc",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "utility_blade_heavy": {
+    "status": "pending",
+    "sha256": "6e676250759fc015172848dd41ed3f6ef3e08a41d47a82aa97a451368195b7ac",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "glue_stick": {
+    "status": "pending",
+    "sha256": "897c1765057b797e4bce36d0c0dbfe5b48c69517aee9b1657613e2ab5ea715aa",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "calculator": {
+    "status": "pending",
+    "sha256": "553e192bbccb1c8d27eb17c7a238066b92e8aa0e6dbfabfaf566a0b8fd49580e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "stapler_staples": {
+    "status": "pending",
+    "sha256": "eb95793e2cab1ca4626aba023e2c9216eff19bf30b01cf1691093aa128eb7e79",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "a4_paper": {
+    "status": "pending",
+    "sha256": "2b0384b63534284e5e5195cb46ce48d8db89d46a92fc081a7e645676fc4e38bd",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sticky_note": {
+    "status": "pending",
+    "sha256": "fa7e5749ef33e9919e040c3fa337ac4b8dbe89390e5862d5ac3673e17d01db97",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "office_scissors": {
+    "status": "pending",
+    "sha256": "3f99ea1df96cf658d02880977798e5237eead49c483c10b8f4af22f9628a16d2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "paper_clip": {
+    "status": "pending",
+    "sha256": "b340577efb6fcb85e43b45c6c4d73241b666195ce34bb29c2fc733a7df18be1a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "gel_pen_ballpoint": {
+    "status": "pending",
+    "sha256": "542de19d79d81e93ee5649bf79ec2dbd5bad7963fdf208f8e67b21454af20f4a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hole_punch": {
+    "status": "pending",
+    "sha256": "f2652fd8158df07f384afacda34debf7a9c6870f35548854c20dbe673c3d6bf8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "document_folder": {
+    "status": "pending",
+    "sha256": "5b9319db3b475cfdd62a5c07c209d332a8ce48ecf6ecea6846ddf5bd8c21d9ac",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "eraser": {
+    "status": "pending",
+    "sha256": "684ee6964d4cecc95672296abe3a04cf92b2a09eb247cfd6a85c0a845744e661",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "whiteboard_marker": {
+    "status": "pending",
+    "sha256": "872f58c1d7539fb97805353a6598738ae013e6351b62b1aaafb48891176e92df",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "highlighter": {
+    "status": "pending",
+    "sha256": "bbd1c0e3f41a8546650508c5dc7e132f055efe452ff936ed8fa1e2261bb7f2c9",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "permanent_marker": {
+    "status": "pending",
+    "sha256": "3d30dc60f3cef1a0b3bd6b2ccfd62cfbeaf6adb3229393b2bff74956ca0a102f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pencil": {
+    "status": "pending",
+    "sha256": "85b30928988e062dc130efe48e58ed81fa0201e8becd7e32811c50e6e9fa7fdb",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "brake_fluid": {
+    "status": "pending",
+    "sha256": "043064e49d6b9944263b6b514dcc5a19b51b9857903413c76610c2a2846b3a23",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "brake_pad": {
+    "status": "pending",
+    "sha256": "90c9c7c72e45c27ba02a6a877bb15f68672a8869c829c51c01fc231dda99fa32",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "dashcam_sd_card": {
+    "status": "pending",
+    "sha256": "ddd933a573d18cbb40870301cf3c77e016339af5bb89d8bd0f53f495deda3697",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "full_synthetic_oil": {
+    "status": "pending",
+    "sha256": "d2b5da658fd1fbc08d91a02bf53d9b97070f3e5529378f72740a90e43fbf6f5c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "jump_starter": {
+    "status": "pending",
+    "sha256": "b35d8204cd292cb30751845b52ebe227fcef696e315eaa3d342b3fb65f0c14af",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "oil_filter": {
+    "status": "pending",
+    "sha256": "8445f4b127c6da943055ad3f7afc8e1a78febf0be3dd21fd20b3d0e71a602a34",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "car_wash_towel": {
+    "status": "pending",
+    "sha256": "c3ee042c66945669fbcdb946f23ea7a49e590b4e5b8e976bc78ac5c64647b75d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "pressure_washer": {
+    "status": "pending",
+    "sha256": "cc907ab60455ec149ed16e05d88f5e3d95e622555d76524265c0d57f389f3d60",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "spark_plug": {
+    "status": "pending",
+    "sha256": "28cf77ca5ad39926182d31843bfe13307b91774ce80f03bb6e4dd0f820388c63",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "air_filter": {
+    "status": "pending",
+    "sha256": "3219379e688f66314cf97748dd24c42597d351e3c16bbbc593c26a76f563b50b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tire_plug_kit": {
+    "status": "pending",
+    "sha256": "05c9e2ac3d5c929858f068c1fd3f31dce725f34f6f8c90b903d4d7608371345d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tire": {
+    "status": "pending",
+    "sha256": "76fdde1ff482e1710c88413b2bea69bb6c7ee9a198f6676eacd1d14fb8bf0d59",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "ceramic_coating": {
+    "status": "pending",
+    "sha256": "a1f8af910b96e52efe6f7d2a210ca9a932bd91be94f0a159c19e105494e934f6",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "coolant": {
+    "status": "pending",
+    "sha256": "8de6b2a0d2ab5a797d31878b82c275719d6e3c4dcb4a435f723f2eff7973a8df",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wiper_blade": {
+    "status": "pending",
+    "sha256": "e749a87abeadcffb53a76710cb94f0f0af6a3f8cdbb5e5fe2c7ae769552a333d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "rain_repellent": {
+    "status": "pending",
+    "sha256": "52904641cd6bec7568d9fb742f42bfdbc35d4ad291c37443f93f4013b6d834f5",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "car_floor_mat": {
+    "status": "pending",
+    "sha256": "f88cc73158f573578738f0dfe8c496875e9a471b76d801f18d22dfb3d2138ec5",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "car_sunshade": {
+    "status": "pending",
+    "sha256": "8f82111e77008c98050f74f0cc5d1209030f80366234ef8afb759119a7b92847",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "washer_fluid": {
+    "status": "pending",
+    "sha256": "c9e3a1727db61c3ccfba9ab1dd065ea665e0182fffd29f31982acef6defc7618",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "cabin_filter": {
+    "status": "pending",
+    "sha256": "0191453b58804d740c6aa776a52f268232f1b9c4cab625ddede4911543edd346",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "car_wax": {
+    "status": "pending",
+    "sha256": "c771c302e8736cdc40931e9c9262cbed84f0f5f925022fcc0529352ee7b6dab8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "car_charger": {
+    "status": "pending",
+    "sha256": "7ec90dc0f105ea1c61c10bc3b6d37abd217bd6158b1c7e73f8a83d56e4bd09ba",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "car_vacuum": {
+    "status": "pending",
+    "sha256": "e83d610258c470994debad720a3fdef1a86011f62142999f0be1e9a54e508bd4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "wheel_cleaner": {
+    "status": "pending",
+    "sha256": "e02d40ff3f15d1318d3a75cbdc6d430613040f90a76a4a895a1a126895ba339f",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "tire_inflator": {
+    "status": "pending",
+    "sha256": "516fee1263eab9655e340b1a3f46b1099ee9d4751d656f2758638370e4fce3d3",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "portable_stove": {
+    "status": "pending",
+    "sha256": "02d179d6d809c60346be464a235d6a606dc2ff3f0b10e9e280bd69b21ca3104d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "shell_jacket": {
+    "status": "pending",
+    "sha256": "657b6a2189ff359c36ea1d9d496e56883131f760954aadaeec77188bd7a0c23a",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "headlamp": {
+    "status": "pending",
+    "sha256": "01e238fd9ce2f8f0f4e7e444bb748bf2fa6945c8f614058080efd699705e84a6",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "camping_tent": {
+    "status": "pending",
+    "sha256": "cfd9aacc73efb404436b3482d8cc4f75b3a8df1326bca7dfd4778747a033f8a2",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hiking_boot": {
+    "status": "pending",
+    "sha256": "8b47c7944567c2c0ba0710d2c116b8ba5609f8e91f2ffa3e1ec57ee36382b28e",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "outdoor_knife": {
+    "status": "pending",
+    "sha256": "1abe479b3c5db67a7c864b1fa9dec5837598d6c94a07d1ee269d29f4717d6af9",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "webbing_sling": {
+    "status": "pending",
+    "sha256": "3cdd1325fa7aa55d3346a55861e3c8fcd66074c2b9b70fbcdf4cea1afad67e07",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "flashlight_strong": {
+    "status": "pending",
+    "sha256": "512baa8053451aeb7ec0c672bb8f4141360356e4a1c89bba2dcfd8c9aa7f1e43",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "carabiner": {
+    "status": "pending",
+    "sha256": "b30fe15694281f9dcb3b3432a6339cbadd9a6a4eb229343f6bc834bb3fc4bf91",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "trekking_pole": {
+    "status": "pending",
+    "sha256": "e67f8924b881d135c521b1cadba6d47f192aa2357a9bcd07bfe4a43c92b3a40b",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sleeping_bag": {
+    "status": "pending",
+    "sha256": "c48f93726fc3bc245e7982014e768d7f3c4b00313d62c1dd42ca184134ef074d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "hydration_bladder": {
+    "status": "pending",
+    "sha256": "967bbbb43a1ba51643109e274b688badd586ed0724fb826e787d289f7a376a37",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "sleeping_pad": {
+    "status": "pending",
+    "sha256": "ae81b4908a3750778c537be6303bdb5b0a979a2d4877e4576b02f966428864ef",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "raincoat": {
+    "status": "pending",
+    "sha256": "df6f4088959d848f52cd45bda26616fba2fc0eb60de3308067191db928b5d6e4",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "camping_lantern": {
+    "status": "pending",
+    "sha256": "245059474c5a2f2fafa35d781739132d31aa8cee0080cdfe4a34bcf5bb338f77",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "vacuum_flask": {
+    "status": "pending",
+    "sha256": "3637b31d202c46352c5ae081a42e81de5b8572cff9d56ec1eca86c5378d1d35d",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "folding_table": {
+    "status": "pending",
+    "sha256": "abef3df8efd6f955f52a6b8267cad60b1cb0ab369f7a1fd76b10af811ecdea67",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "folding_camp_chair": {
+    "status": "pending",
+    "sha256": "85d95f8adc2e12f20e31990cf5d90b1ebfc5504b318d42defb222a77c6d5f67c",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "camping_wagon": {
+    "status": "pending",
+    "sha256": "bc80f5a6401c47e7846e109879938a063930ac9cf168b7a3ff3736d0d5733a28",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "quick_dry_shirt": {
+    "status": "pending",
+    "sha256": "6deaeadb369dc6a803d2196369a6438dd840a2610c777b4514074975a81bb6d8",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "dry_bag": {
+    "status": "pending",
+    "sha256": "df4ad5b9bd81c3123110c11172f527ad9301b02458ef5cebae86cc471ec9c623",
+    "fields": [],
+    "urls": [],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "pending"
+    }
+  },
+  "laser_distance_meter": {
+    "status": "partial_pending",
+    "sha256": "5c968a7b43e16dd486f6d054bc583c74a291d1c6770ce4a6793354137cb6b2a5",
+    "fields": [],
+    "urls": [
+      "https://www.bosch-professional.com/gb/en/service/downloads/user-manuals/200572998/en-GB/19662489099.html"
+    ],
+    "date": null,
+    "summary": "沿用历史记录，本轮未重新核实内容",
+    "source": "历史资料",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "audit_status": "partial_pending"
+    }
+  },
+  "ax_router": {
+    "status": "spec",
+    "sha256": "bd7c2c6bd5ce7427193aaf26801f48fe2fe85bcaf8986b90f0ec66cc091f2d5c",
+    "fields": [
+      "型号与所列规格"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "https://www.mi.com/global/product/xiaomi-router-ax3000t/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/": [
+        "Archer AX55",
+        "2402",
+        "574"
+      ],
+      "https://www.mi.com/global/product/xiaomi-router-ax3000t/specs/": [
+        "AX3000T",
+        "2402",
+        "574"
+      ]
+    },
+    "source": "厂商规格页",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "id": "ax_router",
+      "item": "双频 Wi-Fi 6 路由器",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link Archer AX55"
+      ],
+      "origin_company": "",
+      "origin_traits": "5 GHz 标称 2402 Mbps，2.4 GHz 标称 574 Mbps。",
+      "domestic_traits": "Xiaomi Router AX3000T 同频段理论最高速率分别为 2402 和 574 Mbps，不代表实际吞吐量。",
+      "domestic_examples": [
+        "小米 Xiaomi Router AX3000T"
+      ],
+      "verdict": "depends",
+      "gap": "仅对照公开规格，未进行同条件测试。",
+      "verify": "核对具体版本和适用条件，品牌所属地不能证明制造地。",
+      "aliases": [
+        "router",
+        "无线路由器"
+      ],
+      "source_url": "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/",
+      "verified_on": "2026-12-14",
+      "audit_status": "spec",
+      "markers": {
+        "https://www.tp-link.com/us/home-networking/wifi-router/archer-ax55/": [
+          "Archer AX55",
+          "2402",
+          "574"
+        ],
+        "https://www.mi.com/global/product/xiaomi-router-ax3000t/specs/": [
+          "AX3000T",
+          "2402",
+          "574"
+        ]
+      },
+      "second_url": "https://www.mi.com/global/product/xiaomi-router-ax3000t/specs/",
+      "audit_scope": [
+        "型号与所列规格"
+      ]
+    }
+  },
+  "mesh_pair": {
+    "status": "spec",
+    "sha256": "a2820837c454bceb3b5b414809e9fb1a457ff39724a4c34e24b1fd5b25091130",
+    "fields": [
+      "型号与所列规格"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-mesh-system-ax3000/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "https://www.mi.com/global/product/xiaomi-mesh-system-ax3000/specs/": [
+        "AX3000",
+        "2402",
+        "222mm"
+      ]
+    },
+    "source": "厂商规格页",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "id": "mesh_pair",
+      "item": "Mesh 组网套装",
+      "category": "网络设备",
+      "bar": [
+        "Xiaomi Mesh System AX3000（2-Pack）"
+      ],
+      "origin_company": "",
+      "origin_traits": "双包装，5 GHz 理论最高 2402 Mbps，单机尺寸 97 × 97 × 222 mm。",
+      "domestic_traits": "其他型号待核。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "gap": "仅对照公开规格，未进行同条件测试。",
+      "verify": "核对具体版本和适用条件，品牌所属地不能证明制造地。",
+      "aliases": [
+        "mesh wifi",
+        "小米"
+      ],
+      "source_url": "https://www.mi.com/global/product/xiaomi-mesh-system-ax3000/specs/",
+      "verified_on": "2026-12-14",
+      "audit_status": "spec",
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-mesh-system-ax3000/specs/": [
+          "AX3000",
+          "2402",
+          "222mm"
+        ]
+      },
+      "audit_scope": [
+        "型号与所列规格"
+      ]
+    }
+  },
+  "fitness_band": {
+    "status": "spec",
+    "sha256": "ee2e16ae82aeb108d574678c523fc4ce3d2407af329ff73788ccb589b822d980",
+    "fields": [
+      "型号与所列规格"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/": [
+        "Smart Band 9",
+        "1.62",
+        "490"
+      ]
+    },
+    "source": "厂商规格页",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "id": "fitness_band",
+      "item": "运动手环",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Smart Band 9"
+      ],
+      "origin_company": "",
+      "origin_traits": "1.62 英寸 AMOLED 触控屏，分辨率 192 × 490。",
+      "domestic_traits": "其他型号待核。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "gap": "仅对照公开规格，未进行同条件测试。",
+      "verify": "核对具体版本和适用条件，品牌所属地不能证明制造地。",
+      "aliases": [
+        "小米手环",
+        "fitness tracker"
+      ],
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/",
+      "verified_on": "2026-12-14",
+      "audit_status": "spec",
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/": [
+          "Smart Band 9",
+          "1.62",
+          "490"
+        ]
+      },
+      "audit_scope": [
+        "型号与所列规格"
+      ]
+    }
+  },
+  "side_shields": {
+    "status": "spec",
+    "sha256": "e11c26b17d53283ff2627037fad0dcb3628aa917f4ec3d38b4e8b607e2f89dd8",
+    "fields": [
+      "侧护要求"
+    ],
+    "urls": [
+      "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.133"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.133": [
+        "side protection",
+        "flying objects"
+      ]
+    },
+    "source": "OSHA",
+    "pending": "产地与实测差异待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {},
+    "after": {
+      "id": "side_shields",
+      "item": "带侧护的防护眼镜",
+      "category": "劳保与安全防护",
+      "bar": [
+        "美国 OSHA 1910.133(a)(2)"
+      ],
+      "origin_company": "",
+      "origin_traits": "存在飞物风险时需要侧向防护。",
+      "domestic_traits": "具体型号待核。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "gap": "仅对照公开规格，未进行同条件测试。",
+      "verify": "核对具体版本和适用条件，品牌所属地不能证明制造地。",
+      "aliases": [
+        "safety glasses",
+        "护目镜"
+      ],
+      "source_url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.133",
+      "verified_on": "2026-12-14",
+      "audit_status": "spec",
+      "markers": {
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.133": [
+          "side protection",
+          "flying objects"
+        ]
+      },
+      "audit_scope": [
+        "侧护要求"
+      ]
+    }
+  }
+}
