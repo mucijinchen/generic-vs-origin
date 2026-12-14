@@ -1,0 +1,31 @@
+name: Catalog checks
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '10 2 * * *'
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/build.py --check
+      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python scripts/smoke.py
+      - if: github.event_name != 'pull_request'
+        run: python scripts/sources.py
+      - uses: actions/upload-artifact@v4
+        if: github.event_name != 'pull_request'
+        with:
+          name: source-check
+          path: source-check.json
+      - if: github.event_name != 'pull_request'
+        run: python scripts/online.py
