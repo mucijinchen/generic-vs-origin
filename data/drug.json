@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 631,
+    "count": 632,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -12569,6 +12569,36 @@
           "numbers": [],
           "registration": "化药1类",
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ciclo_eye",
+      "generic": "环孢素滴眼液（Ⅲ）",
+      "forms": [
+        "滴眼液"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "环孢素滴眼液（Ⅲ）",
+          "brand": "",
+          "holder": "Santen Oy",
+          "numbers": [
+            "HJ20220043"
+          ],
+          "registration": "化学药品5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf"
         }
       ],
       "cn_checked": "2026-12-14"

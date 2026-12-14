@@ -14322,5 +14322,120 @@
     },
     "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
     "summary": "见 field_evidence，按企业申报基本信息逐项核对"
+  },
+  "cn_ciclo_eye": {
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf"
+    ],
+    "fields": [
+      "YPSW202600046.name",
+      "YPSW202600046.holder",
+      "YPSW202600046.numbers",
+      "YPSW202600046.registration",
+      "YPSW202600046.area",
+      "id",
+      "generic",
+      "forms",
+      "category",
+      "source_url",
+      "verified_on",
+      "audit_status",
+      "cn",
+      "cn_checked"
+    ],
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "YPSW202600046.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+        "excerpt": "环孢素滴眼液（Ⅲ）",
+        "date": "2026-12-14",
+        "sha256": "abdf2234d4c7979d99201b51c133a7cd685ab3aaaf8b62fc0a9b301e8b3c0aee"
+      },
+      "YPSW202600046.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+        "excerpt": "Santen Oy",
+        "date": "2026-12-14",
+        "sha256": "abdf2234d4c7979d99201b51c133a7cd685ab3aaaf8b62fc0a9b301e8b3c0aee"
+      },
+      "YPSW202600046.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+        "excerpt": [
+          "HJ20220043"
+        ],
+        "date": "2026-12-14",
+        "sha256": "abdf2234d4c7979d99201b51c133a7cd685ab3aaaf8b62fc0a9b301e8b3c0aee"
+      },
+      "YPSW202600046.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+        "excerpt": "化学药品5.1类",
+        "date": "2026-12-14",
+        "sha256": "abdf2234d4c7979d99201b51c133a7cd685ab3aaaf8b62fc0a9b301e8b3c0aee"
+      },
+      "YPSW202600046.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+        "excerpt": "春季角结膜炎",
+        "date": "2026-12-14",
+        "sha256": "abdf2234d4c7979d99201b51c133a7cd685ab3aaaf8b62fc0a9b301e8b3c0aee"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "cn_scope",
+    "sha256": "a414fa135fee8eeb1046aaf4b1f4c8ca3a939bfd1033ab3c53d15eb6426401aa",
+    "before": null,
+    "after": {
+      "id": "cn_ciclo_eye",
+      "generic": "环孢素滴眼液（Ⅲ）",
+      "forms": [
+        "滴眼液"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "环孢素滴眼液（Ⅲ）",
+          "brand": "",
+          "holder": "Santen Oy",
+          "numbers": [
+            "HJ20220043"
+          ],
+          "registration": "化学药品5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf": {
+        "sha256": "abdf2234d4c7979d99201b51c133a7cd685ab3aaaf8b62fc0a9b301e8b3c0aee",
+        "excerpt": "环孢素滴眼液（Ⅲ） · Santen Oy · HJ20220043 · 春季角结膜炎",
+        "fields": [
+          "YPSW202600046.name",
+          "YPSW202600046.holder",
+          "YPSW202600046.numbers",
+          "YPSW202600046.registration",
+          "YPSW202600046.area",
+          "id",
+          "generic",
+          "forms",
+          "category",
+          "source_url",
+          "verified_on",
+          "audit_status",
+          "cn",
+          "cn_checked"
+        ]
+      }
+    }
   }
 }
