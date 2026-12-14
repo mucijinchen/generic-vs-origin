@@ -23,6 +23,10 @@
     "hyaluronic_acid_inj",
     "sodium_hyaluronate_eye"
   ],
+  "乙酰半胱氨酸": [
+    "acetylcysteine",
+    "cn_ypsw26_584"
+  ],
   "依巴斯汀": [
     "ebastine",
     "cn_ypsw26_056"
@@ -38,6 +42,10 @@
   "拜新同": [
     "nifedipine",
     "nifedipine_gits"
+  ],
+  "苯磺酸氨氯地平": [
+    "amlodipine",
+    "cn_ypsw26_267"
   ],
   "左氧氟沙星": [
     "levofloxacin",
@@ -71,9 +79,9 @@
     "mupirocin",
     "mupirocin_nasal"
   ],
-  "瑞美隆": [
-    "eletriptan",
-    "mirtazapine"
+  "布瑞哌唑": [
+    "brexpiprazole",
+    "cn_ypsw26_575"
   ],
   "善思达": [
     "risperidone_la",
@@ -157,6 +165,7 @@
   ],
   "洛索洛芬钠": [
     "loxoprofen",
-    "cn_ypsw26_090"
+    "cn_ypsw26_090",
+    "cn_ypsw26_190"
   ]
 }

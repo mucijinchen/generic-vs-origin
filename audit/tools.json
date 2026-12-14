@@ -1746,18 +1746,123 @@
     }
   },
   "usbc_cable": {
-    "status": "pending",
-    "sha256": "6439b55f302881dd79bcc0fa75b557af4599a9365a94ecbb788194d4c88870c3",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
+    "status": "spec",
+    "sha256": "2069dc2cbf041e92e998e500d3b14d2dd2df5b462efd1f833facca068d547740",
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "source": "小米全球规格页",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "before": {
+      "id": "usbc_cable",
+      "item": "USB-C 数据线（快充/传输）",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi 6A Type-A to Type-C Cable"
+      ],
+      "origin_company": "",
+      "origin_traits": "接口 USB-A to Type-C · 长度 1m",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "USB-A to Type-C"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
     "after": {
-      "audit_status": "pending"
+      "id": "usbc_cable",
+      "item": "USB-C 数据线（快充/传输）",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi 6A Type-A to Type-C Cable"
+      ],
+      "origin_company": "",
+      "origin_traits": "接口 USB-A to Type-C · 长度 1m",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "USB-A to Type-C"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi 6A Type-A to Type-C Cable",
+        "sha256": "8d7ffaabdce84ecc7bb63719aa684be30fe9c9d1f2b42a9f9685c9790044958d",
+        "fragment": "ee5c3cb1aad41f8eae24fa0f1615ad9b5a339408577ad785d1be675bfc53b6eb"
+      },
+      "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/.Ports": {
+        "url": "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/",
+        "date": "2026-12-14",
+        "excerpt": "USB-A to Type-C",
+        "sha256": "8d7ffaabdce84ecc7bb63719aa684be30fe9c9d1f2b42a9f9685c9790044958d",
+        "fragment": "bcecf9be86e13009d0ed3aace0b0de763ee7615976788cd4823c25bf3dac33a6"
+      },
+      "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/.Length": {
+        "url": "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1m",
+        "sha256": "8d7ffaabdce84ecc7bb63719aa684be30fe9c9d1f2b42a9f9685c9790044958d",
+        "fragment": "60e78ff05f178d01aadc2a5f73423176a825a06555cf0a05d661542f1dd8a047"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Ports",
+          "Length"
+        ],
+        "values": {
+          "product": "Xiaomi 6A Type-A to Type-C Cable",
+          "Ports": "USB-A to Type-C",
+          "Length": "1m"
+        },
+        "sha256": "8d7ffaabdce84ecc7bb63719aa684be30fe9c9d1f2b42a9f9685c9790044958d",
+        "fragments": {
+          "product": "ee5c3cb1aad41f8eae24fa0f1615ad9b5a339408577ad785d1be675bfc53b6eb",
+          "Ports": "bcecf9be86e13009d0ed3aace0b0de763ee7615976788cd4823c25bf3dac33a6",
+          "Length": "60e78ff05f178d01aadc2a5f73423176a825a06555cf0a05d661542f1dd8a047"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
     }
   },
   "usb_extension": {
@@ -1791,18 +1896,123 @@
     }
   },
   "power_bank": {
-    "status": "pending",
-    "sha256": "22a8c7d2469099a52742c91b493a778ce4f4f03f94d87fcad331b03bf35e1728",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
+    "status": "spec",
+    "sha256": "5bc39104c245aa538252768979ae8aa734675b71ea8a857941ae7d771f730dd9",
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "source": "小米全球规格页",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "before": {
+      "id": "power_bank",
+      "item": "充电宝（移动电源）",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 PB1030ZM · 额定容量 5600mAh (5V/3A)",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "PB1030ZM"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
     "after": {
-      "audit_status": "pending"
+      "id": "power_bank",
+      "item": "充电宝（移动电源）",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 PB1030ZM · 额定容量 5600mAh (5V/3A)",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "PB1030ZM"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro",
+        "sha256": "4745323ed5c516371eb716f8669f5301cb80dd8bbf8ac9ba503651b9f63de6f6",
+        "fragment": "f3220ce043edf74907471a9660b7464fdbf04891014fdf9c62a61b84a1babf11"
+      },
+      "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "PB1030ZM",
+        "sha256": "4745323ed5c516371eb716f8669f5301cb80dd8bbf8ac9ba503651b9f63de6f6",
+        "fragment": "2ecd29bcc8f343a8bfb4905a4c87df8d93c7476390d95f9ab7325fc020831c94"
+      },
+      "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/.Rated capacity": {
+        "url": "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "5600mAh (5V/3A)",
+        "sha256": "4745323ed5c516371eb716f8669f5301cb80dd8bbf8ac9ba503651b9f63de6f6",
+        "fragment": "28310b74721d23b10a5f060144d7333577222cd5d4458aedf3ff5a24f35d9853"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Rated capacity"
+        ],
+        "values": {
+          "product": "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro",
+          "Model": "PB1030ZM",
+          "Rated capacity": "5600mAh (5V/3A)"
+        },
+        "sha256": "4745323ed5c516371eb716f8669f5301cb80dd8bbf8ac9ba503651b9f63de6f6",
+        "fragments": {
+          "product": "f3220ce043edf74907471a9660b7464fdbf04891014fdf9c62a61b84a1babf11",
+          "Model": "2ecd29bcc8f343a8bfb4905a4c87df8d93c7476390d95f9ab7325fc020831c94",
+          "Rated capacity": "28310b74721d23b10a5f060144d7333577222cd5d4458aedf3ff5a24f35d9853"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
     }
   },
   "crimp_terminal": {
@@ -2036,18 +2246,123 @@
     }
   },
   "pd_gan_charger": {
-    "status": "pending",
-    "sha256": "166ebb3c4187b3768d8663d4f862caea6fa436a2577d9bc2ce970a7d0dd7fa37",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
+    "status": "spec",
+    "sha256": "6009bca2c67011c8ba30ab6292f68cfc795f25f9192d02d30c703ba5043ab300",
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "source": "小米全球规格页",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "before": {
+      "id": "pd_gan_charger",
+      "item": "PD/GaN 快充充电头",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi 67W GaN Charger 2C1A"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 A07ZMEU · 接口 Type-C ×2 + Type-A ×1",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "A07ZMEU"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
     "after": {
-      "audit_status": "pending"
+      "id": "pd_gan_charger",
+      "item": "PD/GaN 快充充电头",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi 67W GaN Charger 2C1A"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 A07ZMEU · 接口 Type-C ×2 + Type-A ×1",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "A07ZMEU"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi 67W GaN Charger 2C1A",
+        "sha256": "18b5df30fc2d02ca7c6d12d8a71c551e36a1fc6bdad4f9927b7e0db3bfe0c831",
+        "fragment": "83fc9d2d21a90f135e9d3f1c31189c1d975dc54fbe761f3319ac37b2c1cfb02d"
+      },
+      "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/",
+        "date": "2026-12-14",
+        "excerpt": "A07ZMEU",
+        "sha256": "18b5df30fc2d02ca7c6d12d8a71c551e36a1fc6bdad4f9927b7e0db3bfe0c831",
+        "fragment": "bfc6ccd0fbc7f5dfc0bd8b2d0bfaedb2e11e9f234a9f4be95bcc6b2bd8a4626e"
+      },
+      "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/.Port type": {
+        "url": "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Type-C ×2 + Type-A ×1",
+        "sha256": "18b5df30fc2d02ca7c6d12d8a71c551e36a1fc6bdad4f9927b7e0db3bfe0c831",
+        "fragment": "3896ae4085f0f721c8aa79d7d99f834450d62f4435d357c1043c9614de495e05"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Port type"
+        ],
+        "values": {
+          "product": "Xiaomi 67W GaN Charger 2C1A",
+          "Product model": "A07ZMEU",
+          "Port type": "Type-C ×2 + Type-A ×1"
+        },
+        "sha256": "18b5df30fc2d02ca7c6d12d8a71c551e36a1fc6bdad4f9927b7e0db3bfe0c831",
+        "fragments": {
+          "product": "83fc9d2d21a90f135e9d3f1c31189c1d975dc54fbe761f3319ac37b2c1cfb02d",
+          "Product model": "bfc6ccd0fbc7f5dfc0bd8b2d0bfaedb2e11e9f234a9f4be95bcc6b2bd8a4626e",
+          "Port type": "3896ae4085f0f721c8aa79d7d99f834450d62f4435d357c1043c9614de495e05"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
     }
   },
   "junction_box": {
@@ -2636,18 +2951,123 @@
     }
   },
   "vacuum_bottle": {
-    "status": "pending",
-    "sha256": "2a4c61bff35c75f98d32de01b871987b119185ecf6f087e17159509d225bd783",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
+    "status": "spec",
+    "sha256": "433c222324c933d963790db09bc8d69ee27a1ad726f43a6af7adde5ed1b16149",
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "source": "小米全球规格页",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "before": {
+      "id": "vacuum_bottle",
+      "item": "保温杯（真空）",
+      "category": "厨房用品",
+      "bar": [
+        "Xiaomi Insulated Water Bottle"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJKDB01PL · 材质 Polypropylene (propylene polymer) \nSilicone rubber \n304 austenitic stainless steel (enclosure) \n316L austenitic stainless steel (interior)",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "MJKDB01PL"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
     "after": {
-      "audit_status": "pending"
+      "id": "vacuum_bottle",
+      "item": "保温杯（真空）",
+      "category": "厨房用品",
+      "bar": [
+        "Xiaomi Insulated Water Bottle"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJKDB01PL · 材质 Polypropylene (propylene polymer) \nSilicone rubber \n304 austenitic stainless steel (enclosure) \n316L austenitic stainless steel (interior)",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "aliases": [
+        "小米",
+        "MJKDB01PL"
+      ],
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Insulated Water Bottle",
+        "sha256": "e897655912bc8495e15bc677d674f7d6bbbb7b397f68d3cb0d4c08241412f246",
+        "fragment": "2d3c7244c00d44f1bc91643cfc369a4b16668e1d960f07b967e10804f168d83d"
+      },
+      "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/.Product Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJKDB01PL",
+        "sha256": "e897655912bc8495e15bc677d674f7d6bbbb7b397f68d3cb0d4c08241412f246",
+        "fragment": "af68de238cfa01d99da99769486ea12a8d4addb57a98a529acf5bd703da804fd"
+      },
+      "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/.Materials": {
+        "url": "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Polypropylene (propylene polymer) \nSilicone rubber \n304 austenitic stainless steel (enclosure) \n316L austenitic stainless steel (interior)",
+        "sha256": "e897655912bc8495e15bc677d674f7d6bbbb7b397f68d3cb0d4c08241412f246",
+        "fragment": "1550ad524b6660ee6b33711dd1c34e4bca9313a049b5c3d864164a215de27659"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product Model",
+          "Materials"
+        ],
+        "values": {
+          "product": "Xiaomi Insulated Water Bottle",
+          "Product Model": "MJKDB01PL",
+          "Materials": "Polypropylene (propylene polymer) \nSilicone rubber \n304 austenitic stainless steel (enclosure) \n316L austenitic stainless steel (interior)"
+        },
+        "sha256": "e897655912bc8495e15bc677d674f7d6bbbb7b397f68d3cb0d4c08241412f246",
+        "fragments": {
+          "product": "2d3c7244c00d44f1bc91643cfc369a4b16668e1d960f07b967e10804f168d83d",
+          "Product Model": "af68de238cfa01d99da99769486ea12a8d4addb57a98a529acf5bd703da804fd",
+          "Materials": "1550ad524b6660ee6b33711dd1c34e4bca9313a049b5c3d864164a215de27659"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
     }
   },
   "kitchen_scissors": {
@@ -8513,6 +8933,486 @@
       "verified_on": "2026-12-14",
       "audit_scope": [
         "型号及列明规格"
+      ]
+    }
+  },
+  "mi_portable_blender": {
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-portable-blender/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-portable-blender/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-blender/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Portable Blender",
+        "sha256": "5837e7b477240b4a8dfe65618f35b1ec4cfddddf977d2472da0944f8bcc56559",
+        "fragment": "6086eec602968962c868ab36ee2478a418a45af0e45402e060de4d15221fae3e"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-blender/specs/.Rated capacity": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-blender/specs/",
+        "date": "2026-12-14",
+        "excerpt": "300mL",
+        "sha256": "5837e7b477240b4a8dfe65618f35b1ec4cfddddf977d2472da0944f8bcc56559",
+        "fragment": "a9a56547e8356b509358017d5226322d93f7308ceb94ac5378f40e92a982b034"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-blender/specs/.Product dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-blender/specs/",
+        "date": "2026-12-14",
+        "excerpt": "82 x 82 x 197mm",
+        "sha256": "5837e7b477240b4a8dfe65618f35b1ec4cfddddf977d2472da0944f8bcc56559",
+        "fragment": "d28c5c9737b67f432d8780402019b37b922e15a6d04c9c7f0e5a7cbb854ac92d"
+      }
+    },
+    "status": "spec",
+    "sha256": "7fe0407bd07dc30f6664e7978879908c38c223046fb8b5f13bfb50abbb80c736",
+    "source": "小米全球规格页",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-portable-blender/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Rated capacity",
+          "Product dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Portable Blender",
+          "Rated capacity": "300mL",
+          "Product dimensions": "82 x 82 x 197mm"
+        },
+        "sha256": "5837e7b477240b4a8dfe65618f35b1ec4cfddddf977d2472da0944f8bcc56559",
+        "fragments": {
+          "product": "6086eec602968962c868ab36ee2478a418a45af0e45402e060de4d15221fae3e",
+          "Rated capacity": "a9a56547e8356b509358017d5226322d93f7308ceb94ac5378f40e92a982b034",
+          "Product dimensions": "d28c5c9737b67f432d8780402019b37b922e15a6d04c9c7f0e5a7cbb854ac92d"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_portable_blender",
+      "item": "便携榨汁杯",
+      "category": "厨房用品",
+      "aliases": [
+        "小米",
+        "300mL"
+      ],
+      "bar": [
+        "Xiaomi Portable Blender"
+      ],
+      "origin_company": "",
+      "origin_traits": "额定容量 300mL · 尺寸 82 x 82 x 197mm",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-portable-blender/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    }
+  },
+  "mi_smart_air_purifier_4_lite": {
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Air Purifier 4 Lite",
+        "sha256": "fa46c02541e78f19856a47713b4d302578edf3434e6d7d7a5149e34b0185862a",
+        "fragment": "d49cc9c3192b62c0dd9c9ec7c65877e730f5d8497dc4aec6e36bb8f3dce504f9"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "AC-M17-SC",
+        "sha256": "fa46c02541e78f19856a47713b4d302578edf3434e6d7d7a5149e34b0185862a",
+        "fragment": "c29aff146223be9559358b3cc7b81d6217cf1284cf10ef26a52d99df63d5e256"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/.Product dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "240 x 240 x 533.5mm",
+        "sha256": "fa46c02541e78f19856a47713b4d302578edf3434e6d7d7a5149e34b0185862a",
+        "fragment": "21aa0c82bbe5765d0970b9f6939e897b397486a1739e9adfa4d2486d21e96a21"
+      }
+    },
+    "status": "spec",
+    "sha256": "5a536fe32934a9ef92fab6fcaf9988eea8867170e42c0fb0ee3c946e83ea809c",
+    "source": "小米全球规格页",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Product dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Air Purifier 4 Lite",
+          "Product model": "AC-M17-SC",
+          "Product dimensions": "240 x 240 x 533.5mm"
+        },
+        "sha256": "fa46c02541e78f19856a47713b4d302578edf3434e6d7d7a5149e34b0185862a",
+        "fragments": {
+          "product": "d49cc9c3192b62c0dd9c9ec7c65877e730f5d8497dc4aec6e36bb8f3dce504f9",
+          "Product model": "c29aff146223be9559358b3cc7b81d6217cf1284cf10ef26a52d99df63d5e256",
+          "Product dimensions": "21aa0c82bbe5765d0970b9f6939e897b397486a1739e9adfa4d2486d21e96a21"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_smart_air_purifier_4_lite",
+      "item": "空气净化器",
+      "category": "家庭用品",
+      "aliases": [
+        "小米",
+        "AC-M17-SC"
+      ],
+      "bar": [
+        "Xiaomi Smart Air Purifier 4 Lite"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 AC-M17-SC · 尺寸 240 x 240 x 533.5mm",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    }
+  },
+  "mi_smart_dehumidifier_lite": {
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Dehumidifier Lite",
+        "sha256": "9f34689f2aeeed8211633fcc0be2916428491f0ddec707f3ddab5ad4e24195d6",
+        "fragment": "3714268ab0a9e576c7ec1945a5b47bc886d67915d5c003dd54eb9fe3ad10d360"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "DM-CS13BFA5B",
+        "sha256": "9f34689f2aeeed8211633fcc0be2916428491f0ddec707f3ddab5ad4e24195d6",
+        "fragment": "f16eb07289065ca3e87fd0a327c30c3cc1ae4b5d38a48a45b037dfb172e5e48e"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/.Net weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "11.1kg",
+        "sha256": "9f34689f2aeeed8211633fcc0be2916428491f0ddec707f3ddab5ad4e24195d6",
+        "fragment": "44343b507a17a788953ae6829bd8369b84b350e4bab77fcb1bd017b395ead414"
+      }
+    },
+    "status": "spec",
+    "sha256": "972abdc64fc57ce309f01617a503da45923c06dfd02f36dc59a447ba3a6fc962",
+    "source": "小米全球规格页",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Net weight"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Dehumidifier Lite",
+          "Model": "DM-CS13BFA5B",
+          "Net weight": "11.1kg"
+        },
+        "sha256": "9f34689f2aeeed8211633fcc0be2916428491f0ddec707f3ddab5ad4e24195d6",
+        "fragments": {
+          "product": "3714268ab0a9e576c7ec1945a5b47bc886d67915d5c003dd54eb9fe3ad10d360",
+          "Model": "f16eb07289065ca3e87fd0a327c30c3cc1ae4b5d38a48a45b037dfb172e5e48e",
+          "Net weight": "44343b507a17a788953ae6829bd8369b84b350e4bab77fcb1bd017b395ead414"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_smart_dehumidifier_lite",
+      "item": "家用除湿机",
+      "category": "家庭用品",
+      "aliases": [
+        "小米",
+        "DM-CS13BFA5B"
+      ],
+      "bar": [
+        "Xiaomi Smart Dehumidifier Lite"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 DM-CS13BFA5B · 净重 11.1kg",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    }
+  },
+  "mi_smart_cooking_robot": {
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Cooking Robot",
+        "sha256": "38e5c043783e42586614a4949ec97ae069b1922e719aaf452213ed4d7f255dfd",
+        "fragment": "9bcbcf00c82788529189cacf4c4c3ef33f9021e0e44a6cdda44fc2be95b4ab76"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MCC01M",
+        "sha256": "38e5c043783e42586614a4949ec97ae069b1922e719aaf452213ed4d7f255dfd",
+        "fragment": "48698eb73583912845436cbe7cfa998eedb828b5c9d444a02b007e61877370a6"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/.Rated power": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1700W",
+        "sha256": "38e5c043783e42586614a4949ec97ae069b1922e719aaf452213ed4d7f255dfd",
+        "fragment": "2724d2e8fb84e58acce38f2ae12d062ee57b95034e6540e13abba09ab8cf20fc"
+      }
+    },
+    "status": "spec",
+    "sha256": "0797066f3c651e2c189197e3891e4ceed70784d8499bf82cb97a6a1c3a96e695",
+    "source": "小米全球规格页",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Rated power"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Cooking Robot",
+          "Product model": "MCC01M",
+          "Rated power": "1700W"
+        },
+        "sha256": "38e5c043783e42586614a4949ec97ae069b1922e719aaf452213ed4d7f255dfd",
+        "fragments": {
+          "product": "9bcbcf00c82788529189cacf4c4c3ef33f9021e0e44a6cdda44fc2be95b4ab76",
+          "Product model": "48698eb73583912845436cbe7cfa998eedb828b5c9d444a02b007e61877370a6",
+          "Rated power": "2724d2e8fb84e58acce38f2ae12d062ee57b95034e6540e13abba09ab8cf20fc"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_smart_cooking_robot",
+      "item": "智能烹饪机器人",
+      "category": "厨房用品",
+      "aliases": [
+        "小米",
+        "MCC01M"
+      ],
+      "bar": [
+        "Xiaomi Smart Cooking Robot"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MCC01M · 额定功率 1700W",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    }
+  },
+  "mi_smart_air_fryer_pro_4l": {
+    "fields": [
+      "bar",
+      "origin_traits",
+      "item"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Air Fryer Pro 4L",
+        "sha256": "869fe03b821f4545ba508a16f4b409b03d4a08d39184ee94c7c54a6037677303",
+        "fragment": "c9f6ff18e704392e65da9ea274d7f34099522407f0b5e9fd11840bb2351dee7f"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MAF05",
+        "sha256": "869fe03b821f4545ba508a16f4b409b03d4a08d39184ee94c7c54a6037677303",
+        "fragment": "d5a81556081b52692a77e1b019c435883b0b8548d6b77c99b1786433d94dfb7c"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/.Rated volume": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/",
+        "date": "2026-12-14",
+        "excerpt": "4L",
+        "sha256": "869fe03b821f4545ba508a16f4b409b03d4a08d39184ee94c7c54a6037677303",
+        "fragment": "3449fa203b3418b5568a227295c5ecbc38752f8114a7b50a69ec1428de021b2b"
+      }
+    },
+    "status": "spec",
+    "sha256": "f808a255c3cb5a7e609fc20abc18e395ba64c4001912d03b1c882bb9a5c76dbd",
+    "source": "小米全球规格页",
+    "summary": "仅核实列明参数，不推断生产地或同类产品优劣",
+    "review": {
+      "kind": "仅核实列明参数，不推断生产地或同类产品优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "207d62a",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Rated volume"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Air Fryer Pro 4L",
+          "Product model": "MAF05",
+          "Rated volume": "4L"
+        },
+        "sha256": "869fe03b821f4545ba508a16f4b409b03d4a08d39184ee94c7c54a6037677303",
+        "fragments": {
+          "product": "c9f6ff18e704392e65da9ea274d7f34099522407f0b5e9fd11840bb2351dee7f",
+          "Product model": "d5a81556081b52692a77e1b019c435883b0b8548d6b77c99b1786433d94dfb7c",
+          "Rated volume": "3449fa203b3418b5568a227295c5ecbc38752f8114a7b50a69ec1428de021b2b"
+        },
+        "fields": [
+          "bar",
+          "origin_traits",
+          "item"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_smart_air_fryer_pro_4l",
+      "item": "空气炸锅",
+      "category": "厨房用品",
+      "aliases": [
+        "小米",
+        "MAF05"
+      ],
+      "bar": [
+        "Xiaomi Smart Air Fryer Pro 4L"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MAF05 · 额定容量 4L",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
       ]
     }
   }

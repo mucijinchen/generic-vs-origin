@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产 vs 原厂 · 工具耗材",
-    "count": 317,
+    "count": 322,
     "updated": "2026-12-14",
     "disclaimer": "本库提供品类及品牌示例，不代表同产地产品性能一致。未附来源的性能比较及选购倾向尚待逐型号核验；以具体规格、技术数据表、安全数据表和同条件检测为准。"
   },
@@ -3164,31 +3164,25 @@
       "item": "USB-C 数据线（快充/传输）",
       "category": "电子电工",
       "bar": [
-        "贝尔金 Belkin",
-        "Apple 原装"
+        "Xiaomi 6A Type-A to Type-C Cable"
       ],
-      "origin_company": "美国",
-      "origin_traits": "内置 E-Marker 芯片，5A/240W 握手正常；线芯截面足、镀锡铜；接头应力消除做得好，插拔上万次不断头",
-      "domestic_traits": "白牌线常无 E-Marker，快充掉回 18W；铜丝细（多为 0.1mm² 级），大电流发烫；用一年接头内部断裂，只能特定角度充电",
-      "gap": "线芯截面与连接器镀层 + 认证（USB-IF / MFi）成本，白牌把这三样全省了",
-      "domestic_examples": [
-        "电商白牌快充线",
-        "国产配件品牌的入门线"
-      ],
+      "origin_company": "",
+      "origin_traits": "接口 USB-A to Type-C · 长度 1m",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
       "verdict": "depends",
-      "verify": "插上充电器看实际功率（手机或 USB 测试仪读数），标 100W 实际只有 18W 就是没 E-Marker；拽一拽接头听有无异响；剪开看线芯根数与粗细",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
       "aliases": [
-        "数据线",
-        "type-c线",
-        "快充线",
-        "充电线",
-        "usb-c",
-        "Type-C 线",
-        "C to C 线",
-        "PD 快充线",
-        "usb c cable"
+        "小米",
+        "USB-A to Type-C"
       ],
-      "audit_status": "pending"
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-6a-type-a-to-type-c-cable/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
     },
     {
       "id": "usb_extension",
@@ -3250,27 +3244,25 @@
       "item": "充电宝（移动电源）",
       "category": "电子电工",
       "bar": [
-        "Belkin 贝尔金",
-        "Mophie 摩菲"
+        "Xiaomi 33W Power Bank 10000mAh Pocket Edition Pro"
       ],
-      "origin_company": "美国 Belkin / 美国 Mophie",
-      "origin_traits": "标称容量与实测放出电量差距小（转换效率约 85% 以上），电芯多为一线品牌，保护板有过充过放与温度保护，循环几百次后容量衰减小",
-      "domestic_traits": "国产头部（安克、小米、罗马仕等）用 ATL/力神等正规电芯，表现已属第一梯队；低价白牌普遍容量虚标（标 20000mAh 实放不足一半）、用拆机或杂牌电芯、保护板简化",
-      "gap": "根因是电芯来源与保护电路：一线电芯按颗计价且分选严格，白牌用 B 品电芯或回收电芯，再省掉均衡与温度检测，容量与安全余量一起缩水",
-      "domestic_examples": [
-        "安克 Anker",
-        "小米移动电源",
-        "电商白牌（深圳/东莞）"
-      ],
+      "origin_company": "",
+      "origin_traits": "型号 PB1030ZM · 额定容量 5600mAh (5V/3A)",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
       "verdict": "depends",
-      "verify": "按 3.7V 折算看额定能量（Wh）是否与容量对得上，再实际给手机充几次算放出电量；看铭牌是否有 CCC（移动电源已纳入强制认证）与电芯品牌；空载放置一个月看掉电速度；充电时摸是否局部发烫",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
       "aliases": [
-        "移动电源",
-        "充电宝",
-        "power bank",
-        "快充电宝"
+        "小米",
+        "PB1030ZM"
       ],
-      "audit_status": "pending"
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-33w-power-bank-10000mah-pocket-edition-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
     },
     {
       "id": "crimp_terminal",
@@ -3645,28 +3637,25 @@
       "item": "PD/GaN 快充充电头",
       "category": "电子电工",
       "bar": [
-        "Apple 苹果",
-        "Belkin 贝尔金"
+        "Xiaomi 67W GaN Charger 2C1A"
       ],
-      "origin_company": "美国 Apple / 美国 Belkin",
-      "origin_traits": "协议兼容性测试充分，多口同时用时功率分配稳定；空载与满载纹波低，外壳阻燃与温升控制保守",
-      "domestic_traits": "国产 GaN 方案是全球主力供应链，头部品牌（安克、倍思、绿联、奥海代工）体积小、协议全、性价比高；低价白牌存在功率虚标、纹波大、温升偏高、无 CCC 的情况",
-      "gap": "差距不在方案而在用料与验证：同功率下变压器、电容与散热灌胶用量决定温升与寿命，白牌靠缩料压成本，且缺少完整安规与协议兼容测试",
-      "domestic_examples": [
-        "安克 Anker",
-        "倍思 Baseus",
-        "绿联 UGREEN"
-      ],
-      "verdict": "domestic_ok",
-      "verify": "看外壳 CCC 标志与铭牌功率是否印全（输入电压、输出档位）；满载充半小时摸外壳，烫手到握不住说明余量不足；多口同时插设备看是否掉功率；用 USB 测试仪看电压波动",
+      "origin_company": "",
+      "origin_traits": "型号 A07ZMEU · 接口 Type-C ×2 + Type-A ×1",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
       "aliases": [
-        "氮化镓充电器",
-        "PD 充电头",
-        "快充头",
-        "GaN 充电器",
-        "充电器"
+        "小米",
+        "A07ZMEU"
       ],
-      "audit_status": "pending"
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-67w-gan-charger-2c1a/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
     },
     {
       "id": "junction_box",
@@ -4733,28 +4722,25 @@
       "item": "保温杯（真空）",
       "category": "厨房用品",
       "bar": [
-        "日本 象印 Zojirushi",
-        "日本 虎牌 Tiger",
-        "日本 膳魔师 Thermos"
+        "Xiaomi Insulated Water Bottle"
       ],
-      "origin_company": "日本 象印 / 虎牌 / 膳魔师",
-      "origin_traits": "真空层抽气彻底，开水注入数小时后温度仍高；杯口内壁处理细腻不易挂茶垢，杯盖密封圈贴合好、倒置不渗",
-      "domestic_traits": "国产头部（富光、哈尔斯等）保温性能已达同等水平且价格低；低价白牌真空度不足、杯口毛刺、密封圈偏硬，倒置渗水",
-      "gap": "真空抽气工艺与内胆表面处理：真空度不够就靠厚度补，重量和保温一起变差",
-      "domestic_examples": [
-        "富光",
-        "哈尔斯",
-        "电商白牌（低价保温杯）"
-      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJKDB01PL · 材质 Polypropylene (propylene polymer) \nSilicone rubber \n304 austenitic stainless steel (enclosure) \n316L austenitic stainless steel (interior)",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "domestic_examples": [],
       "verdict": "depends",
-      "verify": "注满开水盖紧，4–6 小时后测水温（仍明显烫手说明保温合格）；倒置晃动看是否渗水；摸杯身外壁，温热说明真空层失效；看内胆是否有焊缝与毛刺",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
       "aliases": [
-        "保温杯",
-        "真空杯",
-        "保温壶",
-        "vacuum bottle"
+        "小米",
+        "MJKDB01PL"
       ],
-      "audit_status": "pending"
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-insulated-water-bottle/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
     },
     {
       "id": "kitchen_scissors",
@@ -8582,6 +8568,131 @@
       "verified_on": "2026-12-14",
       "audit_scope": [
         "型号及列明规格"
+      ]
+    },
+    {
+      "id": "mi_portable_blender",
+      "item": "便携榨汁杯",
+      "category": "厨房用品",
+      "aliases": [
+        "小米",
+        "300mL"
+      ],
+      "bar": [
+        "Xiaomi Portable Blender"
+      ],
+      "origin_company": "",
+      "origin_traits": "额定容量 300mL · 尺寸 82 x 82 x 197mm",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-portable-blender/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    {
+      "id": "mi_smart_air_purifier_4_lite",
+      "item": "空气净化器",
+      "category": "家庭用品",
+      "aliases": [
+        "小米",
+        "AC-M17-SC"
+      ],
+      "bar": [
+        "Xiaomi Smart Air Purifier 4 Lite"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 AC-M17-SC · 尺寸 240 x 240 x 533.5mm",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-air-purifier-4-lite/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    {
+      "id": "mi_smart_dehumidifier_lite",
+      "item": "家用除湿机",
+      "category": "家庭用品",
+      "aliases": [
+        "小米",
+        "DM-CS13BFA5B"
+      ],
+      "bar": [
+        "Xiaomi Smart Dehumidifier Lite"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 DM-CS13BFA5B · 净重 11.1kg",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-dehumidifier-lite/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    {
+      "id": "mi_smart_cooking_robot",
+      "item": "智能烹饪机器人",
+      "category": "厨房用品",
+      "aliases": [
+        "小米",
+        "MCC01M"
+      ],
+      "bar": [
+        "Xiaomi Smart Cooking Robot"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MCC01M · 额定功率 1700W",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-cooking-robot/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
+      ]
+    },
+    {
+      "id": "mi_smart_air_fryer_pro_4l",
+      "item": "空气炸锅",
+      "category": "厨房用品",
+      "aliases": [
+        "小米",
+        "MAF05"
+      ],
+      "bar": [
+        "Xiaomi Smart Air Fryer Pro 4L"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MAF05 · 额定容量 4L",
+      "domestic_traits": "同类产品性能差异待核。",
+      "gap": "",
+      "verify": "核对当地版本、额定参数及兼容性，遵循厂家安全说明。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-air-fryer-pro-4l/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "所列型号与参数"
       ]
     }
   ]

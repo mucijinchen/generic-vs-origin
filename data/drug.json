@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 685,
+    "count": 706,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -70,7 +70,17 @@
       "aliases": [
         "Etanercept"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Enbrel",
+        "number": "EMEA/H/C/000262",
+        "status": "Authorised",
+        "active": "etanercept",
+        "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "02/02/2000"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "allopurinol",
@@ -142,7 +152,16 @@
         "Applicant_Full_Name": "ROCHE PALO ALTO LLC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "CellCept",
+        "number": "EMEA/H/C/000082",
+        "status": "Authorised",
+        "active": "mycophenolate mofetil",
+        "area": "Graft Rejection",
+        "listed_company": "Roche Registration GmbH",
+        "date": "14/02/1996"
+      }
     },
     {
       "id": "zoledronic_acid",
@@ -162,7 +181,17 @@
       "aliases": [
         "Zoledronic Acid"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Aclasta",
+        "number": "EMEA/H/C/000595",
+        "status": "Authorised",
+        "active": "zoledronic acid",
+        "area": "Osteoporosis;Osteitis Deformans;Osteoporosis, Postmenopausal",
+        "listed_company": "Sandoz Pharmaceuticals d.d.",
+        "date": "15/04/2005"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "tocilizumab",
@@ -533,7 +562,17 @@
       "aliases": [
         "Infliximab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Remicade",
+        "number": "EMEA/H/C/000240",
+        "status": "Authorised",
+        "active": "infliximab",
+        "area": "Spondylitis, Ankylosing;Arthritis, Rheumatoid;Psoriasis;Crohn Disease;Arthritis, Psoriatic;Colitis, Ulcerative",
+        "listed_company": "Janssen Cilag International NV",
+        "date": "13/08/1999"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "sirolimus",
@@ -550,7 +589,17 @@
       "aliases": [
         "Sirolimus"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Rapamune",
+        "number": "EMEA/H/C/000273",
+        "status": "Authorised",
+        "active": "sirolimus",
+        "area": "Graft Rejection;Kidney Transplantation",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "13/03/2001"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "alendronate",
@@ -608,7 +657,17 @@
       "aliases": [
         "Adalimumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Humira",
+        "number": "EMEA/H/C/000481",
+        "status": "Authorised",
+        "active": "adalimumab",
+        "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Uveitis;Colitis, Ulcerative;Psoriasis;Arthritis, Psoriatic;Crohn Disease;Arthritis, Rheumatoid",
+        "listed_company": "AbbVie Deutschland GmbH & Co. KG",
+        "date": "08/09/2003"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "tripterygium",
@@ -900,7 +959,17 @@
       "aliases": [
         "Denosumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Prolia",
+        "number": "EMEA/H/C/001120",
+        "status": "Authorised",
+        "active": "denosumab",
+        "area": "Bone Resorption;Osteoporosis, Postmenopausal;Osteoporosis",
+        "listed_company": "Amgen Europe B.V.",
+        "date": "26/05/2010"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "polysaccharide_iron",
@@ -990,7 +1059,16 @@
         "Applicant_Full_Name": "VIFOR PHARMA INC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Veltassa",
+        "number": "EMEA/H/C/004180",
+        "status": "Authorised",
+        "active": "patiromer sorbitex calcium",
+        "area": "Hyperkalemia",
+        "listed_company": "Vifor Fresenius Medical Care Renal Pharma France",
+        "date": "19/07/2017"
+      }
     },
     {
       "id": "glucosamine",
@@ -1109,21 +1187,23 @@
     {
       "id": "sevelamer",
       "generic": "碳酸司维拉姆",
-      "origin_brand": "诺维乐",
-      "origin_brand_en": "Renagel",
-      "origin_company": "赛诺菲（原Genzyme）",
-      "domestic_examples": [
-        "碳酸司维拉姆片（南京先声药业）"
-      ],
+      "origin_brand": "Renvela（欧盟）",
+      "origin_brand_en": "Renvela",
+      "origin_company": "",
+      "domestic_examples": [],
       "category": "其他",
       "forms": [
         "片剂"
       ],
-      "note": "非钙磷结合剂，原研Genzyme（现赛诺菲）商品名Renagel。",
+      "note": "",
       "aliases": [
-        "Sevelamer"
+        "Sevelamer carbonate"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela",
+      "second_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/renagel",
+      "verified_on": "2026-12-14",
+      "source_warning": "欧盟 Renvela 为碳酸司维拉姆。Renagel 为盐酸盐，不能混作同一盐型。"
     },
     {
       "id": "sodium_bicarbonate",
@@ -1468,7 +1548,17 @@
       "aliases": [
         "Desloratadine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Aerius",
+        "number": "EMEA/H/C/000313",
+        "status": "Authorised",
+        "active": "desloratadine",
+        "area": "Rhinitis, Allergic, Perennial;Urticaria;Rhinitis, Allergic, Seasonal",
+        "listed_company": "Organon N.V.",
+        "date": "15/01/2001"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "ipratropium_salbutamol",
@@ -1520,7 +1610,17 @@
       "aliases": [
         "Omalizumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Xolair",
+        "number": "EMEA/H/C/000606",
+        "status": "Authorised",
+        "active": "omalizumab",
+        "area": "Asthma;Urticaria;Rhinitis",
+        "listed_company": "Novartis Europharm Limited",
+        "date": "25/10/2005"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "montelukast",
@@ -1687,7 +1787,17 @@
       "aliases": [
         "Benralizumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Fasenra",
+        "number": "EMEA/H/C/004433",
+        "status": "Authorised",
+        "active": "Benralizumab",
+        "area": "Asthma",
+        "listed_company": "AstraZeneca AB",
+        "date": "08/01/2018"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "eucalyptol_limonene_pinene",
@@ -1917,7 +2027,17 @@
       "aliases": [
         "Mepolizumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Nucala",
+        "number": "EMEA/H/C/003860",
+        "status": "Authorised",
+        "active": "Mepolizumab",
+        "area": "Asthma",
+        "listed_company": "GlaxoSmithKline Trading Services Limited",
+        "date": "01/12/2015"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "xylometazoline",
@@ -2425,7 +2545,17 @@
         "Raloxifene",
         "雷洛昔芬"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Evista",
+        "number": "EMEA/H/C/000184",
+        "status": "Authorised",
+        "active": "raloxifene hydrochloride",
+        "area": "Osteoporosis, Postmenopausal",
+        "listed_company": "Substipharm",
+        "date": "05/08/1998"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "nifuratel_nystatin",
@@ -2677,7 +2807,17 @@
       "aliases": [
         "Evolocumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Repatha",
+        "number": "EMEA/H/C/003766",
+        "status": "Authorised",
+        "active": "Evolocumab",
+        "area": "Dyslipidemias;Hypercholesterolemia",
+        "listed_company": "Amgen Europe B.V.",
+        "date": "17/07/2015"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "rivaroxaban",
@@ -2714,7 +2854,16 @@
         "Applicant_Full_Name": "JANSSEN PHARMACEUTICALS INC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Xarelto",
+        "number": "EMEA/H/C/000944",
+        "status": "Authorised",
+        "active": "rivaroxaban",
+        "area": "Arthroplasty, Replacement;Venous Thromboembolism",
+        "listed_company": "Bayer AG",
+        "date": "30/09/2008"
+      }
     },
     {
       "id": "pitavastatin",
@@ -2809,7 +2958,17 @@
       "aliases": [
         "Irbesartan"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Aprovel",
+        "number": "EMEA/H/C/000141",
+        "status": "Authorised",
+        "active": "irbesartan",
+        "area": "Hypertension",
+        "listed_company": "Sanofi Winthrop Industrie",
+        "date": "26/08/1997"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "irbesartan_hctz",
@@ -3190,7 +3349,17 @@
       "aliases": [
         "Telmisartan"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Micardis",
+        "number": "EMEA/H/C/000209",
+        "status": "Authorised",
+        "active": "telmisartan",
+        "area": "Hypertension",
+        "listed_company": "Boehringer Ingelheim International GmbH",
+        "date": "16/12/1998"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "telmisartan_hctz",
@@ -3678,7 +3847,16 @@
         "Applicant_Full_Name": "SANOFI AVENTIS US LLC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Plavix",
+        "number": "EMEA/H/C/000174",
+        "status": "Authorised",
+        "active": "clopidogrel hydrogen sulfate",
+        "area": "Stroke;Peripheral Vascular Diseases;Atrial Fibrillation;Myocardial Infarction;Acute Coronary Syndrome",
+        "listed_company": "Sanofi Winthrop Industrie",
+        "date": "15/07/1998"
+      }
     },
     {
       "id": "fosinopril",
@@ -3992,7 +4170,17 @@
       "aliases": [
         "Alirocumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Praluent",
+        "number": "EMEA/H/C/003882",
+        "status": "Authorised",
+        "active": "alirocumab",
+        "area": "Dyslipidemias",
+        "listed_company": "Sanofi Winthrop Industrie",
+        "date": "23/09/2015"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "argatroban",
@@ -4048,7 +4236,17 @@
       "aliases": [
         "Apixaban"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Eliquis",
+        "number": "EMEA/H/C/002148",
+        "status": "Authorised",
+        "active": "apixaban",
+        "area": "Arthroplasty;Venous Thromboembolism",
+        "listed_company": "Bristol-Myers Squibb / Pfizer EEIG",
+        "date": "18/05/2011"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "atorvastatin",
@@ -4270,7 +4468,17 @@
       "aliases": [
         "Voriconazole"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Vfend",
+        "number": "EMEA/H/C/000387",
+        "status": "Authorised",
+        "active": "voriconazole",
+        "area": "Candidiasis;Mycoses;Aspergillosis",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "19/03/2002"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "clarithromycin",
@@ -4788,7 +4996,17 @@
       "aliases": [
         "Tigecycline"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Tygacil",
+        "number": "EMEA/H/C/000644",
+        "status": "Authorised",
+        "active": "tigecycline",
+        "area": "Bacterial Infections;Skin Diseases, Bacterial;Soft Tissue Infections",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "24/04/2006"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "tinidazole",
@@ -5246,7 +5464,17 @@
         "Tenofovir Alafenamide",
         "丙酚替诺福韦"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Vemlidy",
+        "number": "EMEA/H/C/004169",
+        "status": "Authorised",
+        "active": "tenofovir alafenamide fumarate",
+        "area": "Hepatitis B",
+        "listed_company": "Gilead Sciences Ireland UC",
+        "date": "09/01/2017"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "tenofovir_df",
@@ -5267,7 +5495,17 @@
         "替诺福韦",
         "替诺福韦二吡呋酯"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Viread",
+        "number": "EMEA/H/C/000419",
+        "status": "Authorised",
+        "active": "tenofovir disoproxil fumarate",
+        "area": "Hepatitis B, Chronic;HIV Infections",
+        "listed_company": "Gilead Sciences Ireland UC",
+        "date": "04/02/2002"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "entecavir",
@@ -5291,7 +5529,17 @@
         "Entecavir",
         "恩替卡韦片"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Baraclude",
+        "number": "EMEA/H/C/000623",
+        "status": "Authorised",
+        "active": "Entecavir",
+        "area": "Hepatitis B, Chronic",
+        "listed_company": "Bristol-Myers Squibb Pharma EEIG",
+        "date": "26/06/2006"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "zanamivir",
@@ -5325,7 +5573,17 @@
       "aliases": [
         "Lamivudine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Zeffix",
+        "number": "EMEA/H/C/000242",
+        "status": "Authorised",
+        "active": "lamivudine",
+        "area": "Hepatitis B, Chronic",
+        "listed_company": "GlaxoSmithKline Trading Services Limited",
+        "date": "29/07/1999"
+      },
+      "verified_on": "2026-12-14"
     },
     {
       "id": "telbivudine",
@@ -6718,12 +6976,12 @@
       "id": "ilaprazole",
       "generic": "艾普拉唑",
       "origin_brand": "",
-      "origin_brand_en": "",
+      "origin_brand_en": "Noltec（韩国片剂）",
       "origin_company": "",
       "domestic_examples": [],
       "category": "消化系统",
       "forms": [
-        "肠溶片"
+        "片剂"
       ],
       "note": "",
       "aliases": [
@@ -6733,7 +6991,8 @@
       "domestic_original": false,
       "source_url": "https://www.ilyang.co.kr/sub/rnd/pipeline?language=en",
       "verified_on": "2026-12-14",
-      "audit_status": "conflict"
+      "audit_status": "partial_pending",
+      "source_warning": "韩国企业资料仅支持片剂。中国品牌、注射剂归属仍有争议，暂不展示。"
     },
     {
       "id": "diosmectite",
@@ -7970,19 +8229,39 @@
     {
       "id": "eletriptan",
       "generic": "依来曲普坦",
-      "origin_brand": "瑞美隆",
+      "origin_brand": "",
       "origin_brand_en": "Relpax",
-      "origin_company": "辉瑞",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
         "片剂"
       ],
-      "note": "曲普坦类偏头痛急性治疗药，原研辉瑞商品名Relpax，国内以进口为主。",
+      "note": "",
       "aliases": [
         "Eletriptan"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "ELETRIPTAN HYDROBROMIDE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "RELPAX",
+        "Applicant": "UPJOHN",
+        "Strength": "EQ 20MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "021016",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Dec 26, 2002",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "UPJOHN MANUFACTURING IRELAND UNLTD"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "source_warning": "旧库同一中文商品名关联不同成分，暂隐该名称，待中国说明书确认。"
     },
     {
       "id": "edaravone",
@@ -8101,20 +8380,31 @@
     },
     {
       "id": "cariprazine",
-      "generic": "卡利拉嗪",
-      "origin_brand": "卡利拉嗪胶囊",
-      "origin_brand_en": "Vraylar",
-      "origin_company": "艾伯维（原Forest/Gedeon Richter）",
+      "generic": "盐酸卡立哌嗪胶囊",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
         "胶囊"
       ],
-      "note": "多巴胺D3受体偏向性激动剂类抗精神病药，原研匈牙利Gedeon Richter，商品名Vraylar。",
-      "aliases": [
-        "Cariprazine"
+      "note": "",
+      "aliases": [],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600526/YPSW202600526.pdf",
+      "verified_on": "2026-12-14",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600526/YPSW202600526.pdf",
+          "name": "盐酸卡立哌嗪胶囊",
+          "brand": "",
+          "holder": "浙江京新药业股份有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        }
       ],
-      "audit_status": "pending"
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "rivastigmine",
@@ -8579,7 +8869,16 @@
         "Applicant_Full_Name": "CHEPLAPHARM REGISTRATION GMBH"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Zyprexa",
+        "number": "EMEA/H/C/000115",
+        "status": "Authorised",
+        "active": "olanzapine",
+        "area": "Schizophrenia;Bipolar Disorder",
+        "listed_company": "CHEPLAPHARM Registration GmbH",
+        "date": "27/09/1996"
+      }
     },
     {
       "id": "olanzapine_odt",
@@ -8916,7 +9215,16 @@
         "Applicant_Full_Name": "UPJOHN US 2 LLC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Lyrica",
+        "number": "EMEA/H/C/000546",
+        "status": "Authorised",
+        "active": "pregabalin",
+        "area": "Epilepsy;Anxiety Disorders;Neuralgia",
+        "listed_company": "Viatris EESV",
+        "date": "05/07/2004"
+      }
     },
     {
       "id": "tandospirone",
@@ -9173,20 +9481,31 @@
     },
     {
       "id": "safinamide",
-      "generic": "沙芬酰胺",
-      "origin_brand": "沙芬酰胺片",
-      "origin_brand_en": "Xadago",
-      "origin_company": "Zambon/Newron",
+      "generic": "甲磺酸沙非胺片",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
-        "片剂"
+        "片"
       ],
-      "note": "MAO-B抑制剂类抗帕金森药，原研意大利Newron/Zambon，国内尚未广泛上市。",
-      "aliases": [
-        "Safinamide"
+      "note": "",
+      "aliases": [],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600531/YPSW202600531.pdf",
+      "verified_on": "2026-12-14",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600531/YPSW202600531.pdf",
+          "name": "甲磺酸沙非胺片",
+          "brand": "",
+          "holder": "石家庄四药有限公司",
+          "registration": "化学药品4类",
+          "numbers": []
+        }
       ],
-      "audit_status": "pending"
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "rimegepant",
@@ -9798,22 +10117,39 @@
     {
       "id": "mirtazapine",
       "generic": "米氮平",
-      "origin_brand": "瑞美隆",
+      "origin_brand": "",
       "origin_brand_en": "Remeron",
-      "origin_company": "默克",
-      "domestic_examples": [
-        "米氮平片（江苏豪森药业）",
-        "米氮平片（四川科伦药业）"
-      ],
+      "origin_company": "",
+      "domestic_examples": [],
       "category": "神经精神",
       "forms": [
         "片剂"
       ],
-      "note": "去甲肾上腺素和特异性5-HT能抗抑郁药，原研荷兰默克",
+      "note": "",
       "aliases": [
         "Mirtazapine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "MIRTAZAPINE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "REMERON",
+        "Applicant": "ORGANON",
+        "Strength": "15MG",
+        "Appl_Type": "N",
+        "Appl_No": "020415",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Jun 14, 1996",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ORGANON USA LLC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "source_warning": "旧库同一中文商品名关联不同成分，暂隐该名称，待中国说明书确认。"
     },
     {
       "id": "mirtazapine_odt",
@@ -10857,7 +11193,16 @@
         "Applicant_Full_Name": "TAKEDA PHARMACEUTICALS USA INC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Actos",
+        "number": "EMEA/H/C/000285",
+        "status": "Authorised",
+        "active": "pioglitazone hydrochloride",
+        "area": "Diabetes Mellitus, Type 2",
+        "listed_company": "CHEPLAPHARM Arzneimittel GmbH",
+        "date": "13/10/2000"
+      }
     },
     {
       "id": "insulin_lispro_mix",
@@ -11019,7 +11364,16 @@
         "Applicant_Full_Name": "MERCK SHARP AND DOHME LLC"
       },
       "us_rld": true,
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-14",
+      "eu_summary": {
+        "brand": "Januvia",
+        "number": "EMEA/H/C/000722",
+        "status": "Authorised",
+        "active": "sitagliptin",
+        "area": "Diabetes Mellitus, Type 2",
+        "listed_company": "Merck Sharp and Dohme B.V",
+        "date": "20/03/2007"
+      }
     },
     {
       "id": "sitagliptin_metformin",
@@ -12106,28 +12460,27 @@
       "generic": "Resmetirom",
       "origin_brand": "Rezdiffra（欧盟）",
       "origin_brand_en": "Rezdiffra",
-      "origin_company": "",
+      "origin_company": "欧盟上市许可持有人：Madrigal Pharmaceuticals EU Limited",
       "domestic_examples": [],
       "category": "消化系统",
       "forms": [
         "片剂"
       ],
-      "note": "",
+      "note": "欧盟批准日期：2025-08-18（附条件批准）。本条仅核验欧盟品牌、成分、剂型、持证商及批准日期；原开发企业、中国批准、参比制剂、在售和仿制厂家尚待核实。",
       "aliases": [
         "瑞司美替罗",
         "resmetirom"
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra",
       "verified_on": "2026-12-14",
-      "audit_status": "stale",
+      "audit_status": "scope_verified",
       "audit_scope": [
         "EU active substance",
         "EU brand",
         "dosage form",
         "EU marketing authorisation holder",
         "EU initial authorisation date"
-      ],
-      "source_warning": "原件复查未能稳定访问，历史信息待重新核验。"
+      ]
     },
     {
       "id": "vutrisiran",
@@ -13211,7 +13564,7 @@
       "note": "",
       "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
       "verified_on": "2026-12-14",
-      "audit_status": "stale",
+      "audit_status": "cn_scope",
       "cn": [
         {
           "name": "度普利尤单抗注射液",
@@ -13222,8 +13575,7 @@
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf"
         }
       ],
-      "cn_checked": "2026-12-14",
-      "source_warning": "原件复查未能稳定访问，历史信息待重新核验。"
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "cn_fruq",
@@ -13579,7 +13931,7 @@
       "note": "",
       "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
       "verified_on": "2026-12-14",
-      "audit_status": "stale",
+      "audit_status": "cn_scope",
       "cn": [
         {
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
@@ -13592,8 +13944,7 @@
           ]
         }
       ],
-      "cn_checked": "2026-12-14",
-      "source_warning": "原件复查未能稳定访问，历史信息待重新核验。"
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "cn_ypsw26_065",
@@ -14448,7 +14799,18 @@
       "verified_on": "2026-12-14",
       "audit_scope": [
         "美国参比产品、成分、剂型、途径、规格和申请人"
-      ]
+      ],
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600396/YPSW202600396.pdf",
+          "name": "恩考芬尼胶囊",
+          "brand": "毕太维",
+          "holder": "PIERRE FABRE MEDICAMENT",
+          "registration": "化药5.1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "us_210259",
@@ -15102,6 +15464,621 @@
           "registration": "化学药品3类",
           "numbers": [
             "H20234276"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_601",
+      "generic": "利伐沙班干混悬剂",
+      "forms": [
+        "干混悬剂"
+      ],
+      "category": "血液系统",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600601/YPSW202600601.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600601/YPSW202600601.pdf",
+          "name": "利伐沙班干混悬剂",
+          "brand": "",
+          "holder": "桂林南药股份有限公司",
+          "registration": "化学药品4类",
+          "numbers": [
+            "H20256099",
+            "H20256098"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_613",
+      "generic": "法赞雷生片",
+      "forms": [
+        "片"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600613/YPSW202600613.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600613/YPSW202600613.pdf",
+          "name": "法赞雷生片",
+          "brand": "孟平",
+          "holder": "江苏海岸药业有限公司",
+          "registration": "化药1类",
+          "numbers": [
+            "H20260025",
+            "H20260026"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_069",
+      "generic": "甲苯磺酸依仑司群片",
+      "forms": [
+        "片"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600069/YPSW202600069.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600069/YPSW202600069.pdf",
+          "name": "甲苯磺酸依仑司群片",
+          "brand": "择叙",
+          "holder": "Eli Lilly Nederland B.V.",
+          "registration": "化学药品1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_093",
+      "generic": "斯鲁利单抗注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf",
+          "name": "斯鲁利单抗注射液",
+          "brand": "汉斯状",
+          "holder": "上海复宏瑞霖生物技术有限公司",
+          "registration": "治疗用生物制品1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_190",
+      "generic": "洛索洛芬钠滴眼液",
+      "forms": [
+        "滴眼液"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600190/YPSW202600190.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600190/YPSW202600190.pdf",
+          "name": "洛索洛芬钠滴眼液",
+          "brand": "润尔卓",
+          "holder": "润尔眼科药物（广州）有限公司",
+          "registration": "化药2.2类；化药2.4类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_222",
+      "generic": "环孢素眼用凝胶",
+      "forms": [
+        "眼用凝胶"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600222/YPSW202600222.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600222/YPSW202600222.pdf",
+          "name": "环孢素眼用凝胶",
+          "brand": "",
+          "holder": "兆科（广州）眼科药物有限公司",
+          "registration": "2.2 类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_267",
+      "generic": "苯磺酸氨氯地平口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600267/YPSW202600267.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600267/YPSW202600267.pdf",
+          "name": "苯磺酸氨氯地平口服溶液",
+          "brand": "",
+          "holder": "四川奥邦古得药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_287",
+      "generic": "螺内酯口服混悬液",
+      "forms": [
+        "口服混悬液"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600287/YPSW202600287.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600287/YPSW202600287.pdf",
+          "name": "螺内酯口服混悬液",
+          "brand": "",
+          "holder": "成都倍特得诺药业有限公司",
+          "registration": "化药3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_326",
+      "generic": "布瑞哌唑口溶膜",
+      "forms": [
+        "口溶膜"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600326/YPSW202600326.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600326/YPSW202600326.pdf",
+          "name": "布瑞哌唑口溶膜",
+          "brand": "",
+          "holder": "上海欣峰制药有限公司",
+          "registration": "化药2.2类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_341",
+      "generic": "聚普瑞锌口崩片",
+      "forms": [
+        "口崩片"
+      ],
+      "category": "消化系统",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600341/YPSW202600341.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600341/YPSW202600341.pdf",
+          "name": "聚普瑞锌口崩片",
+          "brand": "",
+          "holder": "海南金瑞宝医药科技有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_365",
+      "generic": "氘丁苯那嗪缓释片",
+      "forms": [
+        "缓释片"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600365/YPSW202600365.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600365/YPSW202600365.pdf",
+          "name": "氘丁苯那嗪缓释片",
+          "brand": "安泰坦XR / AUSTEDO XR",
+          "holder": "Teva Neuroscience, Inc.",
+          "registration": "化学药品5.1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_436",
+      "generic": "布立西坦口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600436/YPSW202600436.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600436/YPSW202600436.pdf",
+          "name": "布立西坦口服溶液",
+          "brand": "",
+          "holder": "江西科睿药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_456",
+      "generic": "盐酸兰诺可泮片",
+      "forms": [
+        "片"
+      ],
+      "category": "血液系统",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600456/YPSW202600456.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600456/YPSW202600456.pdf",
+          "name": "盐酸兰诺可泮片",
+          "brand": "依适宁",
+          "holder": "武汉朗来科技发展有限公司",
+          "registration": "化药1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_481",
+      "generic": "枸地氯雷他定口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600481/YPSW202600481.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600481/YPSW202600481.pdf",
+          "name": "枸地氯雷他定口服溶液",
+          "brand": "",
+          "holder": "合肥恩瑞特药业有限公司",
+          "registration": "化药2类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_502",
+      "generic": "阿贝那肽注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "糖尿病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600502/YPSW202600502.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600502/YPSW202600502.pdf",
+          "name": "阿贝那肽注射液",
+          "brand": "常盛泰",
+          "holder": "常山凯捷健生物药物研发（河北）有限公司",
+          "registration": "化药1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_507",
+      "generic": "头孢地尼干混悬剂",
+      "forms": [
+        "干混悬剂"
+      ],
+      "category": "抗感染",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600236/YPSW202600236.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600507/YPSW202600507.pdf",
+          "name": "头孢地尼干混悬剂",
+          "brand": "",
+          "holder": "广东万泰元科创药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        },
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600236/YPSW202600236.pdf",
+          "name": "头孢地尼干混悬剂",
+          "brand": "",
+          "holder": "浙江普洛巨泰药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20255948",
+            "H20255949"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_575",
+      "generic": "布瑞哌唑口崩片",
+      "forms": [
+        "口崩片"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600575/YPSW202600575.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600575/YPSW202600575.pdf",
+          "name": "布瑞哌唑口崩片",
+          "brand": "",
+          "holder": "华益泰康药业股份有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_584",
+      "generic": "乙酰半胱氨酸口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600584/YPSW202600584.pdf",
+          "name": "乙酰半胱氨酸口服溶液",
+          "brand": "",
+          "holder": "安徽茂康药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": []
+        },
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf",
+          "name": "乙酰半胱氨酸口服溶液",
+          "brand": "",
+          "holder": "舒美奇成都生物科技有限公司",
+          "registration": "化药3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_588",
+      "generic": "无水甜菜碱散剂",
+      "forms": [
+        "散剂"
+      ],
+      "category": "罕见病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600588/YPSW202600588.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600588/YPSW202600588.pdf",
+          "name": "无水甜菜碱散剂",
+          "brand": "",
+          "holder": "北京斯利安药业有限公司",
+          "registration": "化药3类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_616",
+      "generic": "琥珀酸思普可泮片",
+      "forms": [
+        "片"
+      ],
+      "category": "血液系统",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600616/YPSW202600616.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600616/YPSW202600616.pdf",
+          "name": "琥珀酸思普可泮片",
+          "brand": "优可盼",
+          "holder": "四川海思科制药有限公司",
+          "registration": "化药1类",
+          "numbers": []
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_235",
+      "generic": "盐酸氨溴索喷雾剂",
+      "forms": [
+        "喷雾剂"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600235/YPSW202600235.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600235/YPSW202600235.pdf",
+          "name": "盐酸氨溴索喷雾剂",
+          "brand": "",
+          "holder": "远方新药（北京）科技有限公司",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20240130"
           ]
         }
       ],
