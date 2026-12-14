@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_214998",
+    "generic": "Mavacamten",
+    "category": "心血管",
+    "aliases": [
+      "214998"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "MAVACAMTEN · CAPSULE;ORAL · 1MG · NDA 214998",
+    "us_record": {
+      "Ingredient": "MAVACAMTEN",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "CAMZYOS",
+      "Applicant": "BRISTOL",
+      "Strength": "1MG",
+      "Appl_Type": "N",
+      "Appl_No": "214998",
+      "Product_No": "005",
+      "TE_Code": "",
+      "Approval_Date": "Sep 30, 2026",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "BRISTOL MYERS SQUIBB CO"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "CAMZYOS",
+    "origin_company": "美国申请人：BRISTOL MYERS SQUIBB CO",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "MAVACAMTEN",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "348f9527fed8e8450b9c7c4e044c09d2cdcbd5d30432dcc69c7c42d3377ede5c"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAMZYOS",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "709ab573a4e22be81d4eb0c8a2eacdaa3c2aa8c227a50457816256ef834c5e96"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BRISTOL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b43b2e5d034eba6373b6c278732cf388fab718f588a5401634b57a5326780484"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "1MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "ed895c1a93c127984ddf53a17ef97783d7fed6ddb26575abbe5966bf3e8d64f4"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "214998",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "8303b0edc843a2425c4b0177500eecb7d6c85ba7bfa60bcea0b3da35f04c30de"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "005",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "da9e3f29ca761cb114f7f30b68936519d99f52e73d5f3058bb545fec41c9bfda"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Sep 30, 2026",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "41e1ba9bac1df9889245f7e2a8e37bfbada6c068847dcd0efd16813a7054e8ff"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "No",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BRISTOL MYERS SQUIBB CO",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "4610eb9a5cd7e5418ff4ae2415047576cf944e45e3f7a485f12ce8407314380f"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "bcfffc2240f46bcd73de506d9b25d34086fb68205242794a8c099bcf9a059101",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "心血管",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "CAMZYOS",
+        "number": "EMEA/H/C/005457",
+        "active": "Mavacamten",
+        "area": "Cardiomyopathy, Hypertrophic",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "214998",
+        "product": "005",
+        "values": {
+          "Ingredient": "MAVACAMTEN",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "CAMZYOS",
+          "Applicant": "BRISTOL",
+          "Strength": "1MG",
+          "Appl_Type": "N",
+          "Appl_No": "214998",
+          "Product_No": "005",
+          "TE_Code": "",
+          "Approval_Date": "Sep 30, 2026",
+          "RLD": "Yes",
+          "RS": "No",
+          "Type": "RX",
+          "Applicant_Full_Name": "BRISTOL MYERS SQUIBB CO"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "348f9527fed8e8450b9c7c4e044c09d2cdcbd5d30432dcc69c7c42d3377ede5c",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "709ab573a4e22be81d4eb0c8a2eacdaa3c2aa8c227a50457816256ef834c5e96",
+          "Applicant": "b43b2e5d034eba6373b6c278732cf388fab718f588a5401634b57a5326780484",
+          "Strength": "ed895c1a93c127984ddf53a17ef97783d7fed6ddb26575abbe5966bf3e8d64f4",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "8303b0edc843a2425c4b0177500eecb7d6c85ba7bfa60bcea0b3da35f04c30de",
+          "Product_No": "da9e3f29ca761cb114f7f30b68936519d99f52e73d5f3058bb545fec41c9bfda",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "41e1ba9bac1df9889245f7e2a8e37bfbada6c068847dcd0efd16813a7054e8ff",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "4610eb9a5cd7e5418ff4ae2415047576cf944e45e3f7a485f12ce8407314380f"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "CAMZYOS / 214998/005"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_214998",
+      "generic": "Mavacamten",
+      "category": "心血管",
+      "aliases": [
+        "214998"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "MAVACAMTEN · CAPSULE;ORAL · 1MG · NDA 214998",
+      "us_record": {
+        "Ingredient": "MAVACAMTEN",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CAMZYOS",
+        "Applicant": "BRISTOL",
+        "Strength": "1MG",
+        "Appl_Type": "N",
+        "Appl_No": "214998",
+        "Product_No": "005",
+        "TE_Code": "",
+        "Approval_Date": "Sep 30, 2026",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB CO"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "CAMZYOS",
+      "origin_company": "美国申请人：BRISTOL MYERS SQUIBB CO",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "f80a9016d7c46741c0794281b20b091eec35e9c74daab9a22c5b58ca5ffc6e4c"
+}

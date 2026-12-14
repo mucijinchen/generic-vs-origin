@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_215498",
+    "generic": "Odevixibat",
+    "category": "消化系统",
+    "aliases": [
+      "215498"
+    ],
+    "forms": [
+      "CAPSULE, PELLETS"
+    ],
+    "note": "ODEVIXIBAT · CAPSULE, PELLETS;ORAL · 0.2MG · NDA 215498",
+    "us_record": {
+      "Ingredient": "ODEVIXIBAT",
+      "DF;Route": "CAPSULE, PELLETS;ORAL",
+      "Trade_Name": "BYLVAY",
+      "Applicant": "IPSEN",
+      "Strength": "0.2MG",
+      "Appl_Type": "N",
+      "Appl_No": "215498",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Jul 20, 2021",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "IPSEN BIOPHARMACEUTICALS INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "BYLVAY",
+    "origin_company": "美国申请人：IPSEN BIOPHARMACEUTICALS INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ODEVIXIBAT",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "98b3d4b8ae84dc1a986bef3a761bb8b0ea72d9d81f8adb731032d35d39def42d"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE, PELLETS;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "ff0a2492bffd23b317cbd20e7b63cc11a011418916075a9acaad315cec90d7d7"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BYLVAY",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "7365ac08d932f8a954a0fd81cc56716c453758f944ded315004bbb64a4e68ba3"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "IPSEN",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "3de80bbc8e2d668434739a0870351a4124d2f0402478adb72ea5d773781497d7"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "0.2MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0f7bc63b2bfb2354456c7774cb259f790c36afa534894c765a214196840e3d3c"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "215498",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "5cbda880f3e16055d65a453040d63ffd343c358388f5d83f4f1c2e2a431b0339"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Jul 20, 2021",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "897fa3db1f4fd75153fa5b7190a757cc3fc778168064b0890e3b61125f65ff30"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "No",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "IPSEN BIOPHARMACEUTICALS INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f596132bd34e0cb9395fbbedd4841513a67351f375d680e33940ec776104e67e"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "9f4fad76eb24ea3fe97b0afd35739680cee66ac05169559104bcf8c06a3ac8bd",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "消化系统",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "BYLVAY",
+        "number": "EMEA/H/C/004691",
+        "active": "odevixibat",
+        "area": "Cholestasis, Intrahepatic",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "215498",
+        "product": "001",
+        "values": {
+          "Ingredient": "ODEVIXIBAT",
+          "DF;Route": "CAPSULE, PELLETS;ORAL",
+          "Trade_Name": "BYLVAY",
+          "Applicant": "IPSEN",
+          "Strength": "0.2MG",
+          "Appl_Type": "N",
+          "Appl_No": "215498",
+          "Product_No": "001",
+          "TE_Code": "",
+          "Approval_Date": "Jul 20, 2021",
+          "RLD": "Yes",
+          "RS": "No",
+          "Type": "RX",
+          "Applicant_Full_Name": "IPSEN BIOPHARMACEUTICALS INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "98b3d4b8ae84dc1a986bef3a761bb8b0ea72d9d81f8adb731032d35d39def42d",
+          "DF;Route": "ff0a2492bffd23b317cbd20e7b63cc11a011418916075a9acaad315cec90d7d7",
+          "Trade_Name": "7365ac08d932f8a954a0fd81cc56716c453758f944ded315004bbb64a4e68ba3",
+          "Applicant": "3de80bbc8e2d668434739a0870351a4124d2f0402478adb72ea5d773781497d7",
+          "Strength": "0f7bc63b2bfb2354456c7774cb259f790c36afa534894c765a214196840e3d3c",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "5cbda880f3e16055d65a453040d63ffd343c358388f5d83f4f1c2e2a431b0339",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "897fa3db1f4fd75153fa5b7190a757cc3fc778168064b0890e3b61125f65ff30",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "f596132bd34e0cb9395fbbedd4841513a67351f375d680e33940ec776104e67e"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "BYLVAY / 215498/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_215498",
+      "generic": "Odevixibat",
+      "category": "消化系统",
+      "aliases": [
+        "215498"
+      ],
+      "forms": [
+        "CAPSULE, PELLETS"
+      ],
+      "note": "ODEVIXIBAT · CAPSULE, PELLETS;ORAL · 0.2MG · NDA 215498",
+      "us_record": {
+        "Ingredient": "ODEVIXIBAT",
+        "DF;Route": "CAPSULE, PELLETS;ORAL",
+        "Trade_Name": "BYLVAY",
+        "Applicant": "IPSEN",
+        "Strength": "0.2MG",
+        "Appl_Type": "N",
+        "Appl_No": "215498",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jul 20, 2021",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "IPSEN BIOPHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "BYLVAY",
+      "origin_company": "美国申请人：IPSEN BIOPHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "4c39f7112e8d24ee096f456076e2f3ad8f117306ccea82c7d2388aa297f13c0a"
+}

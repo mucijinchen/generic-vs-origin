@@ -1,0 +1,168 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "cn_ypsw26_244",
+    "generic": "非那雄胺他达拉非胶囊",
+    "forms": [
+      "胶囊"
+    ],
+    "category": "泌尿与男科",
+    "origin_brand": "",
+    "origin_brand_en": "",
+    "origin_company": "",
+    "domestic_examples": [],
+    "aliases": [],
+    "note": "",
+    "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+    "verified_on": "2026-12-14",
+    "audit_status": "cn_scope",
+    "cn": [
+      {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+        "name": "非那雄胺他达拉非胶囊",
+        "brand": "",
+        "holder": "山东华铂凯盛生物科技有限公司",
+        "registration": "化药3类",
+        "numbers": [
+          "H20256305"
+        ]
+      }
+    ],
+    "cn_checked": "2026-12-14"
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "forms",
+      "cn",
+      "cn_checked"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf"
+    ],
+    "field_evidence": {
+      "YPSW202600244.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+        "date": "2026-12-14",
+        "excerpt": "非那雄胺他达拉非胶囊",
+        "sha256": "c4cf9df2311acaead6a3883e5c8ba9af8bdae8deaed0533bd77556930e3cf40e",
+        "fragment": "e7e0ac37d1c072bc2ae9fbfdc691972cb745d0cabe01b7ff1ac7780897b34826"
+      },
+      "YPSW202600244.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+        "date": "2026-12-14",
+        "excerpt": "山东华铂凯盛生物科技有限公司",
+        "sha256": "c4cf9df2311acaead6a3883e5c8ba9af8bdae8deaed0533bd77556930e3cf40e",
+        "fragment": "937ffe7c7b74e54812ee9425050f1a6ec907b5fd14fd3a47d42ac305496599c8"
+      },
+      "YPSW202600244.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+        "date": "2026-12-14",
+        "excerpt": "化药3类",
+        "sha256": "c4cf9df2311acaead6a3883e5c8ba9af8bdae8deaed0533bd77556930e3cf40e",
+        "fragment": "821ac027933b367d362c56d6aeb6e90b3201ce9892c624fd298e3b339b354b05"
+      },
+      "YPSW202600244.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+        "date": "2026-12-14",
+        "excerpt": [
+          "H20256305"
+        ],
+        "sha256": "c4cf9df2311acaead6a3883e5c8ba9af8bdae8deaed0533bd77556930e3cf40e",
+        "fragment": "a9b391e70bf87b1ccf718fde6103f946803b71d2af55b35215a46fa0192cdb15"
+      },
+      "YPSW202600244.indication": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+        "date": "2026-12-14",
+        "excerpt": "用于前列腺肥大的男性良性前列腺增生(BPH)的体征和症状的初始治疗，最长不超过26周使用限制:本品不推荐使用超过26周，因为他达拉非的增量益处从4周到26周逐渐减少，超过26周的增量益处未知。",
+        "sha256": "c4cf9df2311acaead6a3883e5c8ba9af8bdae8deaed0533bd77556930e3cf40e",
+        "fragment": "f4c77762291acad7534059474ba9ce006a8a4304a1e5621c028c14049fd0990d"
+      }
+    },
+    "status": "cn_scope",
+    "sha256": "2cb42c57f928cc11e8ae1c53814fd5b8f8d1ab29bb11b50a6ed94ffa09afe715",
+    "source": "国家医保局 2026 年企业申报公示",
+    "summary": "filing_only",
+    "review": {
+      "kind": "filing_only",
+      "category": "泌尿与男科",
+      "form": [
+        "胶囊"
+      ],
+      "clinical_basis": {
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf": "用于前列腺肥大的男性良性前列腺增生(BPH)的体征和症状的初始治疗，最长不超过26周使用限制:本品不推荐使用超过26周，因为他达拉非的增量益处从4周到26周逐渐减少，超过26周的增量益处未知。"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf": {
+        "kind": "nhsa_application",
+        "code": "YPSW202600244",
+        "values": {
+          "name": "非那雄胺他达拉非胶囊",
+          "brand": "",
+          "holder": "山东华铂凯盛生物科技有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20256305"
+          ],
+          "indication": "用于前列腺肥大的男性良性前列腺增生(BPH)的体征和症状的初始治疗，最长不超过26周使用限制:本品不推荐使用超过26周，因为他达拉非的增量益处从4周到26周逐渐减少，超过26周的增量益处未知。"
+        },
+        "sha256": "c4cf9df2311acaead6a3883e5c8ba9af8bdae8deaed0533bd77556930e3cf40e",
+        "fragments": {
+          "name": "e7e0ac37d1c072bc2ae9fbfdc691972cb745d0cabe01b7ff1ac7780897b34826",
+          "brand": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "holder": "937ffe7c7b74e54812ee9425050f1a6ec907b5fd14fd3a47d42ac305496599c8",
+          "registration": "821ac027933b367d362c56d6aeb6e90b3201ce9892c624fd298e3b339b354b05",
+          "numbers": "a9b391e70bf87b1ccf718fde6103f946803b71d2af55b35215a46fa0192cdb15",
+          "indication": "f4c77762291acad7534059474ba9ce006a8a4304a1e5621c028c14049fd0990d"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "forms",
+          "cn",
+          "cn_checked"
+        ],
+        "excerpt": "医保申报基本信息及适应症栏"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "cn_ypsw26_244",
+      "generic": "非那雄胺他达拉非胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "泌尿与男科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+          "name": "非那雄胺他达拉非胶囊",
+          "brand": "",
+          "holder": "山东华铂凯盛生物科技有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20256305"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    }
+  },
+  "reviewed_hash": "2c827a85a16be8f3363d6079e59f1518d5e1d3ab06c686ebe8db54d812213873"
+}

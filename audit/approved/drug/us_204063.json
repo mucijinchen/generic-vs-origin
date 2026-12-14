@@ -1,0 +1,276 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_204063",
+    "generic": "Dimethyl fumarate",
+    "category": "神经精神",
+    "aliases": [
+      "204063"
+    ],
+    "forms": [
+      "CAPSULE, DELAYED RELEASE"
+    ],
+    "note": "DIMETHYL FUMARATE · CAPSULE, DELAYED RELEASE;ORAL · 120MG · NDA 204063",
+    "us_record": {
+      "Ingredient": "DIMETHYL FUMARATE",
+      "DF;Route": "CAPSULE, DELAYED RELEASE;ORAL",
+      "Trade_Name": "TECFIDERA",
+      "Applicant": "BIOGEN",
+      "Strength": "120MG",
+      "Appl_Type": "N",
+      "Appl_No": "204063",
+      "Product_No": "001",
+      "TE_Code": "AB",
+      "Approval_Date": "Mar 27, 2013",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "BIOGEN INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "TECFIDERA",
+    "origin_company": "美国申请人：BIOGEN INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "DIMETHYL FUMARATE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "ce3ca0a4342c5e21eb95b3b61c2671e75d56e8a3fec38e68fb0eee4defa88232"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE, DELAYED RELEASE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "7737289e24692c403c6a77118f0a58676bd5d4b81967d307b2cf2c283b756e5c"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "TECFIDERA",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a0c600ce7853d230e40c1243bdd337f547fbac2547ef21da9e3ff01e8bbe7231"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BIOGEN",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "504e8861492979bdd28c297770e57bb58e2e35ce9776854b8a8293581abd9356"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "120MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "fa3bcb7a480c036d6e353da517c499547363ef6e6e460bb457dfbd4714cb690e"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "204063",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "68df3c455f2cc9e0745dc785a5335d36c2f507419f8ae871f50baf23dc47ef18"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.TE_Code": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "AB",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0fa857722eef06a51df06b37f01c556468c874a23b3eb57654f395134b3b6b94"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Mar 27, 2013",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a8d32b6aaab109be00471d6f76c0af8cb0d735179ffe312d67e7f4a6a20f254f"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "No",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BIOGEN INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "840ac3dc8f3fc5433081e6850a55e229fca2a8ecf7c4b2a12d4e5b1e7d562aed"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "67136a7f5ea645d9c87c7e19c89d1b6d573c7d4b6486b49e9b104bbf48ee0097",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "神经精神",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "TECFIDERA",
+        "number": "EMEA/H/C/002601",
+        "active": "dimethyl fumarate",
+        "area": "Multiple Sclerosis",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "204063",
+        "product": "001",
+        "values": {
+          "Ingredient": "DIMETHYL FUMARATE",
+          "DF;Route": "CAPSULE, DELAYED RELEASE;ORAL",
+          "Trade_Name": "TECFIDERA",
+          "Applicant": "BIOGEN",
+          "Strength": "120MG",
+          "Appl_Type": "N",
+          "Appl_No": "204063",
+          "Product_No": "001",
+          "TE_Code": "AB",
+          "Approval_Date": "Mar 27, 2013",
+          "RLD": "Yes",
+          "RS": "No",
+          "Type": "RX",
+          "Applicant_Full_Name": "BIOGEN INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "ce3ca0a4342c5e21eb95b3b61c2671e75d56e8a3fec38e68fb0eee4defa88232",
+          "DF;Route": "7737289e24692c403c6a77118f0a58676bd5d4b81967d307b2cf2c283b756e5c",
+          "Trade_Name": "a0c600ce7853d230e40c1243bdd337f547fbac2547ef21da9e3ff01e8bbe7231",
+          "Applicant": "504e8861492979bdd28c297770e57bb58e2e35ce9776854b8a8293581abd9356",
+          "Strength": "fa3bcb7a480c036d6e353da517c499547363ef6e6e460bb457dfbd4714cb690e",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "68df3c455f2cc9e0745dc785a5335d36c2f507419f8ae871f50baf23dc47ef18",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "0fa857722eef06a51df06b37f01c556468c874a23b3eb57654f395134b3b6b94",
+          "Approval_Date": "a8d32b6aaab109be00471d6f76c0af8cb0d735179ffe312d67e7f4a6a20f254f",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "840ac3dc8f3fc5433081e6850a55e229fca2a8ecf7c4b2a12d4e5b1e7d562aed"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "TECFIDERA / 204063/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_204063",
+      "generic": "Dimethyl fumarate",
+      "category": "神经精神",
+      "aliases": [
+        "204063"
+      ],
+      "forms": [
+        "CAPSULE, DELAYED RELEASE"
+      ],
+      "note": "DIMETHYL FUMARATE · CAPSULE, DELAYED RELEASE;ORAL · 120MG · NDA 204063",
+      "us_record": {
+        "Ingredient": "DIMETHYL FUMARATE",
+        "DF;Route": "CAPSULE, DELAYED RELEASE;ORAL",
+        "Trade_Name": "TECFIDERA",
+        "Applicant": "BIOGEN",
+        "Strength": "120MG",
+        "Appl_Type": "N",
+        "Appl_No": "204063",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Mar 27, 2013",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "BIOGEN INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "TECFIDERA",
+      "origin_company": "美国申请人：BIOGEN INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "c84cd276f30244901ef848999ff52e2ede208882c49fbb332b96ab0ccb1cc092"
+}

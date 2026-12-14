@@ -597,6 +597,7 @@
     "meloxicam",
     "bempedoic_acid",
     "finerenone",
+    "resmetirom",
     "deucravacitinib",
     "cn_eze_ator",
     "cn_preg_odt",
@@ -631,7 +632,12 @@
     "cn_ypsw26_124",
     "cn_ypsw26_155",
     "cn_ypsw26_156",
-    "cn_ypsw26_154"
+    "cn_ypsw26_154",
+    "cn_ypsw26_230",
+    "cn_ypsw26_244",
+    "cn_ypsw26_253",
+    "cn_ypsw26_254",
+    "cn_ypsw26_175"
   ],
   "tools": [
     "super_glue_502",

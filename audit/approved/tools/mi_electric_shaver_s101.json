@@ -1,0 +1,134 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "mi_electric_shaver_s101",
+    "item": "电动剃须刀",
+    "category": "清洁洗护",
+    "bar": [
+      "Xiaomi Electric Shaver S101"
+    ],
+    "origin_company": "",
+    "origin_traits": "型号 S101 · 充电口 Type-C",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+    "aliases": [
+      "小米"
+    ],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "型号及列明规格"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Shaver S101",
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragment": "727bd5785285b53bf5754f0509c336c7c4b2651e3bb7d58bd5b108e6bedf5fe3"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+        "date": "2026-12-14",
+        "excerpt": "S101",
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragment": "cec1097810aed831e36124b362834411ba8e231cadfca87e39d2e1bff9600999"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/.Charging port": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Type-C",
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragment": "106520b5d50e6ea6b8f2a3873720a60faa535a98292ae38cb64347e075d1cf28"
+      }
+    },
+    "status": "spec",
+    "sha256": "9180b1986d127a536fe58d5fd8beca6385f3cd0bdc044c2e22c6083fd1fab9f0",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Charging port"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Shaver S101",
+          "Product model": "S101",
+          "Charging port": "Type-C"
+        },
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragments": {
+          "product": "727bd5785285b53bf5754f0509c336c7c4b2651e3bb7d58bd5b108e6bedf5fe3",
+          "Product model": "cec1097810aed831e36124b362834411ba8e231cadfca87e39d2e1bff9600999",
+          "Charging port": "106520b5d50e6ea6b8f2a3873720a60faa535a98292ae38cb64347e075d1cf28"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_electric_shaver_s101",
+      "item": "电动剃须刀",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Electric Shaver S101"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 S101 · 充电口 Type-C",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "reviewed_hash": "4956dea4288f4978552c98e2159aa5bd4e0b5bc1fdd064dc267b1fa4df2808a4"
+}

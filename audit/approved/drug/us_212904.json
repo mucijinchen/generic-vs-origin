@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_212904",
+    "generic": "Tivozanib hydrochloride",
+    "category": "肿瘤靶向",
+    "aliases": [
+      "212904"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "TIVOZANIB HYDROCHLORIDE · CAPSULE;ORAL · EQ 0.89MG BASE · NDA 212904",
+    "us_record": {
+      "Ingredient": "TIVOZANIB HYDROCHLORIDE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "FOTIVDA",
+      "Applicant": "AVEO PHARMS",
+      "Strength": "EQ 0.89MG BASE",
+      "Appl_Type": "N",
+      "Appl_No": "212904",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Mar 10, 2021",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "AVEO PHARMACEUTICALS INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "FOTIVDA",
+    "origin_company": "美国申请人：AVEO PHARMACEUTICALS INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "TIVOZANIB HYDROCHLORIDE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "731e11d35cbe62582b7ba5d910f4f1ec57ad4b9cfd9dc551c0bc1d5963f734cb"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "FOTIVDA",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "ffba4066c6e9beccd794b58a418ee764d5d9e1088bc127099b6d9fd1304685b2"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "AVEO PHARMS",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "e22c03977348aa408f9ad6c852a159f0e28636205f5de4702e9115fa5c7eab80"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "EQ 0.89MG BASE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a560a1028cbcabffa36245a5dc5858a3c453f14c6d53b2565bf6fbd277685dd3"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "212904",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "7d55ed18994a8e11b9ded836580f0bccf2288a0d1223baf27805489deba9c433"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Mar 10, 2021",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "63e3ae038120e52949989381e91dc3afaa997930ccbde07517ec48079c197cf8"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "No",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "AVEO PHARMACEUTICALS INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "1f41331abd0bf193f0a293323375c6fc4183e56e8bc849d57f57f6da131cda44"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "ae1a90b426b2a5a8708d5bc9236dfe416c9fc968f22b124b750193bda2f09538",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "肿瘤靶向",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "FOTIVDA",
+        "number": "EMEA/H/C/004131",
+        "active": "tivozanib",
+        "area": "Carcinoma, Renal Cell",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "212904",
+        "product": "001",
+        "values": {
+          "Ingredient": "TIVOZANIB HYDROCHLORIDE",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "FOTIVDA",
+          "Applicant": "AVEO PHARMS",
+          "Strength": "EQ 0.89MG BASE",
+          "Appl_Type": "N",
+          "Appl_No": "212904",
+          "Product_No": "001",
+          "TE_Code": "",
+          "Approval_Date": "Mar 10, 2021",
+          "RLD": "Yes",
+          "RS": "No",
+          "Type": "RX",
+          "Applicant_Full_Name": "AVEO PHARMACEUTICALS INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "731e11d35cbe62582b7ba5d910f4f1ec57ad4b9cfd9dc551c0bc1d5963f734cb",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "ffba4066c6e9beccd794b58a418ee764d5d9e1088bc127099b6d9fd1304685b2",
+          "Applicant": "e22c03977348aa408f9ad6c852a159f0e28636205f5de4702e9115fa5c7eab80",
+          "Strength": "a560a1028cbcabffa36245a5dc5858a3c453f14c6d53b2565bf6fbd277685dd3",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "7d55ed18994a8e11b9ded836580f0bccf2288a0d1223baf27805489deba9c433",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "63e3ae038120e52949989381e91dc3afaa997930ccbde07517ec48079c197cf8",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "1f41331abd0bf193f0a293323375c6fc4183e56e8bc849d57f57f6da131cda44"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "FOTIVDA / 212904/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_212904",
+      "generic": "Tivozanib hydrochloride",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "212904"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "TIVOZANIB HYDROCHLORIDE · CAPSULE;ORAL · EQ 0.89MG BASE · NDA 212904",
+      "us_record": {
+        "Ingredient": "TIVOZANIB HYDROCHLORIDE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "FOTIVDA",
+        "Applicant": "AVEO PHARMS",
+        "Strength": "EQ 0.89MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "212904",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Mar 10, 2021",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "AVEO PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "FOTIVDA",
+      "origin_company": "美国申请人：AVEO PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "f5916d83a8b7cc77060bbaedaffd52aa5421f368a5a6fa537dd4344766f2e3b5"
+}

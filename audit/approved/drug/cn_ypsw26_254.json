@@ -1,0 +1,168 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "cn_ypsw26_254",
+    "generic": "玛仕度肽注射液",
+    "forms": [
+      "注射液"
+    ],
+    "category": "糖尿病",
+    "origin_brand": "",
+    "origin_brand_en": "",
+    "origin_company": "",
+    "domestic_examples": [],
+    "aliases": [],
+    "note": "",
+    "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+    "verified_on": "2026-12-14",
+    "audit_status": "cn_scope",
+    "cn": [
+      {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+        "name": "玛仕度肽注射液",
+        "brand": "",
+        "holder": "信达生物制药（苏州）有限公司",
+        "registration": "化学药品1类",
+        "numbers": [
+          "H20269105"
+        ]
+      }
+    ],
+    "cn_checked": "2026-12-14"
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "forms",
+      "cn",
+      "cn_checked"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf"
+    ],
+    "field_evidence": {
+      "YPSW202600254.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+        "date": "2026-12-14",
+        "excerpt": "玛仕度肽注射液",
+        "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+        "fragment": "4d8e59ee637afd4e7242f48e6baf891da9bc3f083bdcce6f3a1f4d410e6fcc8a"
+      },
+      "YPSW202600254.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+        "date": "2026-12-14",
+        "excerpt": "信达生物制药（苏州）有限公司",
+        "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+        "fragment": "3e2430a40ece186091d6b0e10fc3fb16356a75a593f9699490d50846406d2f5e"
+      },
+      "YPSW202600254.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+        "date": "2026-12-14",
+        "excerpt": "化学药品1类",
+        "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+        "fragment": "eae148d4852017c7558c55730dbdff60b42c7ce82e4ce71894de025ef73daa78"
+      },
+      "YPSW202600254.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+        "date": "2026-12-14",
+        "excerpt": [
+          "H20269105"
+        ],
+        "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+        "fragment": "2bc9f38552a11340c1540830d546a6b7d91a38594373031f08d7df3ce29a5f2e"
+      },
+      "YPSW202600254.indication": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+        "date": "2026-12-14",
+        "excerpt": "本品适用于成人2型糖尿病患者的血糖控制：1.单药治疗-单纯饮食控制和运动干预后血糖仍控制不佳的成人2型糖尿病患者；2.联合治疗-在饮食控制和运动基础上，接受二甲双胍和/或磺脲类药物、接受二甲双胍和/或钠-葡萄糖共转运蛋白2抑制剂（SGLT2i）类药物治疗血糖仍控制不佳的成人2型糖尿病患者。",
+        "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+        "fragment": "f6daf7b6527ac0d581aed34b06f7f41210b07b905fb81381c4a75ecfc524f748"
+      }
+    },
+    "status": "cn_scope",
+    "sha256": "293764c846f7ea4282ee588dcca7401cfe57204a5287e607823938d55eae23e0",
+    "source": "国家医保局 2026 年企业申报公示",
+    "summary": "filing_only",
+    "review": {
+      "kind": "filing_only",
+      "category": "糖尿病",
+      "form": [
+        "注射液"
+      ],
+      "clinical_basis": {
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf": "本品适用于成人2型糖尿病患者的血糖控制：1.单药治疗-单纯饮食控制和运动干预后血糖仍控制不佳的成人2型糖尿病患者；2.联合治疗-在饮食控制和运动基础上，接受二甲双胍和/或磺脲类药物、接受二甲双胍和/或钠-葡萄糖共转运蛋白2抑制剂（SGLT2i）类药物治疗血糖仍控制不佳的成人2型糖尿病患者。"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf": {
+        "kind": "nhsa_application",
+        "code": "YPSW202600254",
+        "values": {
+          "name": "玛仕度肽注射液",
+          "brand": "",
+          "holder": "信达生物制药（苏州）有限公司",
+          "registration": "化学药品1类",
+          "numbers": [
+            "H20269105"
+          ],
+          "indication": "本品适用于成人2型糖尿病患者的血糖控制：1.单药治疗-单纯饮食控制和运动干预后血糖仍控制不佳的成人2型糖尿病患者；2.联合治疗-在饮食控制和运动基础上，接受二甲双胍和/或磺脲类药物、接受二甲双胍和/或钠-葡萄糖共转运蛋白2抑制剂（SGLT2i）类药物治疗血糖仍控制不佳的成人2型糖尿病患者。"
+        },
+        "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+        "fragments": {
+          "name": "4d8e59ee637afd4e7242f48e6baf891da9bc3f083bdcce6f3a1f4d410e6fcc8a",
+          "brand": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "holder": "3e2430a40ece186091d6b0e10fc3fb16356a75a593f9699490d50846406d2f5e",
+          "registration": "eae148d4852017c7558c55730dbdff60b42c7ce82e4ce71894de025ef73daa78",
+          "numbers": "2bc9f38552a11340c1540830d546a6b7d91a38594373031f08d7df3ce29a5f2e",
+          "indication": "f6daf7b6527ac0d581aed34b06f7f41210b07b905fb81381c4a75ecfc524f748"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "forms",
+          "cn",
+          "cn_checked"
+        ],
+        "excerpt": "医保申报基本信息及适应症栏"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "cn_ypsw26_254",
+      "generic": "玛仕度肽注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "糖尿病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+          "name": "玛仕度肽注射液",
+          "brand": "",
+          "holder": "信达生物制药（苏州）有限公司",
+          "registration": "化学药品1类",
+          "numbers": [
+            "H20269105"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    }
+  },
+  "reviewed_hash": "f25486952faf25bdae17db2d1fcbf662d3764463f4fa1392c36a67bf98c6e00e"
+}

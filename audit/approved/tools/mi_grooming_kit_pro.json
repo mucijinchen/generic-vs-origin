@@ -1,0 +1,134 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "mi_grooming_kit_pro",
+    "item": "多功能理容套装",
+    "category": "清洁洗护",
+    "bar": [
+      "Xiaomi Grooming Kit Pro"
+    ],
+    "origin_company": "",
+    "origin_traits": "型号 XMGHT2KITLF · 电池容量 800mAh",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+    "aliases": [
+      "小米"
+    ],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "型号及列明规格"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Grooming Kit Pro",
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragment": "ad4ba352236de7d2488b7c703daeb61a1d93e90eac28bb400361db0d43942594"
+      },
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/.Model:": {
+        "url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMGHT2KITLF",
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragment": "5b0a923ebae0b36e33d5b29346ef859908d2f8943d1893a49f0b7362df534247"
+      },
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/.Battery capacity:": {
+        "url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "800mAh",
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragment": "34612b249fd3837deddef953e1927c578c918b411ad3666a5a2928e85721f6c1"
+      }
+    },
+    "status": "spec",
+    "sha256": "8646d3912b88343d097e8b8e9aac533b6851ced80c864f4cce178ccb464ef311",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model:",
+          "Battery capacity:"
+        ],
+        "values": {
+          "product": "Xiaomi Grooming Kit Pro",
+          "Model:": "XMGHT2KITLF",
+          "Battery capacity:": "800mAh"
+        },
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragments": {
+          "product": "ad4ba352236de7d2488b7c703daeb61a1d93e90eac28bb400361db0d43942594",
+          "Model:": "5b0a923ebae0b36e33d5b29346ef859908d2f8943d1893a49f0b7362df534247",
+          "Battery capacity:": "34612b249fd3837deddef953e1927c578c918b411ad3666a5a2928e85721f6c1"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_grooming_kit_pro",
+      "item": "多功能理容套装",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Grooming Kit Pro"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMGHT2KITLF · 电池容量 800mAh",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "reviewed_hash": "82a279cb0d388beb84627cf3baaaef950066ac55b27a3151482dbdd3b038f9a9"
+}

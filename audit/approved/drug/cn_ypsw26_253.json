@@ -1,0 +1,175 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "cn_ypsw26_253",
+    "generic": "苯丁酸钠颗粒",
+    "forms": [
+      "颗粒"
+    ],
+    "category": "罕见病",
+    "origin_brand": "",
+    "origin_brand_en": "",
+    "origin_company": "",
+    "domestic_examples": [],
+    "aliases": [],
+    "note": "",
+    "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+    "verified_on": "2026-12-14",
+    "audit_status": "cn_scope",
+    "cn": [
+      {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "name": "苯丁酸钠颗粒",
+        "brand": "瑞本纳平",
+        "holder": "兆科药业（广州）有限公司",
+        "registration": "化学药品3类",
+        "numbers": [
+          "H20213365"
+        ]
+      }
+    ],
+    "cn_checked": "2026-12-14"
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "forms",
+      "cn",
+      "cn_checked"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf"
+    ],
+    "field_evidence": {
+      "YPSW202600253.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "date": "2026-12-14",
+        "excerpt": "苯丁酸钠颗粒",
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragment": "cbf485f93d08126f0894f0e536f7be8b8da5421f2857dbf3b107008d893232cf"
+      },
+      "YPSW202600253.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "date": "2026-12-14",
+        "excerpt": "瑞本纳平",
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragment": "e06451e6f1a38bdc5208d6470e6378c6e17c556cbf7283c95d87305c1594d158"
+      },
+      "YPSW202600253.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "date": "2026-12-14",
+        "excerpt": "兆科药业（广州）有限公司",
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragment": "256831420d8a7e0d97d610f36980994a286df3da8e564dcc2849147766285796"
+      },
+      "YPSW202600253.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "date": "2026-12-14",
+        "excerpt": "化学药品3类",
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragment": "a8e6ed58bb1291846f712de9cec1237db3561fe88cf8c3bd5dfd8077aa02998e"
+      },
+      "YPSW202600253.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "date": "2026-12-14",
+        "excerpt": [
+          "H20213365"
+        ],
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragment": "18c6f498d8a862ad7a4dcf470dc001d86d3588458488ff414fd5eea30a769b6e"
+      },
+      "YPSW202600253.indication": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+        "date": "2026-12-14",
+        "excerpt": "作为辅助治疗药物，用于氨基甲酰磷酸合成酶缺乏症、鸟氨酸氨甲酰基转移酶缺乏症或精氨基琥珀酸合成酶缺乏症引起的尿素循环异常患者。本品适用于所有新生儿期（出生28天内）出现完全酶缺乏症的患者，也适用于有高血氨性脑病病史的迟发型（部分酶缺乏症，发生于出生1个月后）患者。",
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragment": "4c62eb4ac635cc5fbf224488e43575d3ad1b1769c1fb01bd24842c1e3e9c0f83"
+      }
+    },
+    "status": "cn_scope",
+    "sha256": "0393199de45895ee5e3238785f3becf4bdcc03a47397f4804d548d26b193fe6d",
+    "source": "国家医保局 2026 年企业申报公示",
+    "summary": "filing_only",
+    "review": {
+      "kind": "filing_only",
+      "category": "罕见病",
+      "form": [
+        "颗粒"
+      ],
+      "clinical_basis": {
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf": "作为辅助治疗药物，用于氨基甲酰磷酸合成酶缺乏症、鸟氨酸氨甲酰基转移酶缺乏症或精氨基琥珀酸合成酶缺乏症引起的尿素循环异常患者。本品适用于所有新生儿期（出生28天内）出现完全酶缺乏症的患者，也适用于有高血氨性脑病病史的迟发型（部分酶缺乏症，发生于出生1个月后）患者。"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf": {
+        "kind": "nhsa_application",
+        "code": "YPSW202600253",
+        "values": {
+          "name": "苯丁酸钠颗粒",
+          "brand": "瑞本纳平",
+          "holder": "兆科药业（广州）有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20213365"
+          ],
+          "indication": "作为辅助治疗药物，用于氨基甲酰磷酸合成酶缺乏症、鸟氨酸氨甲酰基转移酶缺乏症或精氨基琥珀酸合成酶缺乏症引起的尿素循环异常患者。本品适用于所有新生儿期（出生28天内）出现完全酶缺乏症的患者，也适用于有高血氨性脑病病史的迟发型（部分酶缺乏症，发生于出生1个月后）患者。"
+        },
+        "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+        "fragments": {
+          "name": "cbf485f93d08126f0894f0e536f7be8b8da5421f2857dbf3b107008d893232cf",
+          "brand": "e06451e6f1a38bdc5208d6470e6378c6e17c556cbf7283c95d87305c1594d158",
+          "holder": "256831420d8a7e0d97d610f36980994a286df3da8e564dcc2849147766285796",
+          "registration": "a8e6ed58bb1291846f712de9cec1237db3561fe88cf8c3bd5dfd8077aa02998e",
+          "numbers": "18c6f498d8a862ad7a4dcf470dc001d86d3588458488ff414fd5eea30a769b6e",
+          "indication": "4c62eb4ac635cc5fbf224488e43575d3ad1b1769c1fb01bd24842c1e3e9c0f83"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "forms",
+          "cn",
+          "cn_checked"
+        ],
+        "excerpt": "医保申报基本信息及适应症栏"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "cn_ypsw26_253",
+      "generic": "苯丁酸钠颗粒",
+      "forms": [
+        "颗粒"
+      ],
+      "category": "罕见病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+          "name": "苯丁酸钠颗粒",
+          "brand": "瑞本纳平",
+          "holder": "兆科药业（广州）有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20213365"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    }
+  },
+  "reviewed_hash": "0e02bba9aa4f2ecff661fedb0df26d62c37c83bd75cab6f42987fd554abcf899"
+}

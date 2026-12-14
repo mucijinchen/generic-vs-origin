@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 660,
+    "count": 685,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -87,7 +87,25 @@
       "aliases": [
         "Allopurinol"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "ALLOPURINOL",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ZYLOPRIM",
+        "Applicant": "CASPER PHARMA LLC",
+        "Strength": "100MG",
+        "Appl_Type": "N",
+        "Appl_No": "016084",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Approved Prior to Jan 1, 1982",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "CASPER PHARMA LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "mycophenolate",
@@ -106,7 +124,25 @@
       "aliases": [
         "Mycophenolate Mofetil"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "MYCOPHENOLATE MOFETIL",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CELLCEPT",
+        "Applicant": "ROCHE PALO",
+        "Strength": "250MG",
+        "Appl_Type": "N",
+        "Appl_No": "050722",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "May 3, 1995",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ROCHE PALO ALTO LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "zoledronic_acid",
@@ -218,7 +254,25 @@
       "aliases": [
         "Teriparatide"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "TERIPARATIDE",
+        "DF;Route": "SOLUTION;SUBCUTANEOUS",
+        "Trade_Name": "FORTEO",
+        "Applicant": "LILLY",
+        "Strength": "0.56MG/2.24ML (0.25MG/ML)",
+        "Appl_Type": "N",
+        "Appl_No": "021318",
+        "Product_No": "002",
+        "TE_Code": "AP",
+        "Approval_Date": "Jun 25, 2008",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ELI LILLY AND CO"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "cyclosporine",
@@ -347,7 +401,25 @@
       "aliases": [
         "Azathioprine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "AZATHIOPRINE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "IMURAN",
+        "Applicant": "LEGACY",
+        "Strength": "50MG",
+        "Appl_Type": "N",
+        "Appl_No": "016324",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Approved Prior to Jan 1, 1982",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "LEGACY PHARMA INC SEZC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "hydroxychloroquine",
@@ -367,7 +439,25 @@
         "Hydroxychloroquine",
         "羟氯喹"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "HYDROXYCHLOROQUINE SULFATE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "PLAQUENIL",
+        "Applicant": "ADVANZ PHARMA",
+        "Strength": "200MG",
+        "Appl_Type": "N",
+        "Appl_No": "009768",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Approved Prior to Jan 1, 1982",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ADVANZ PHARMA (US) CORP"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "colchicine",
@@ -480,7 +570,25 @@
         "Alendronate",
         "阿仑膦酸"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "ALENDRONATE SODIUM",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "FOSAMAX",
+        "Applicant": "ORGANON",
+        "Strength": "EQ 70MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "020560",
+        "Product_No": "005",
+        "TE_Code": "AB",
+        "Approval_Date": "Oct 20, 2000",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ORGANON LLC A SUB OF ORGANON AND CO"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "adalimumab",
@@ -605,7 +713,25 @@
         "Calcitriol",
         "骨化三醇软胶囊"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "CALCITRIOL",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "ROCALTROL",
+        "Applicant": "ESJAY PHARMA",
+        "Strength": "0.25MCG",
+        "Appl_Type": "N",
+        "Appl_No": "018044",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Approved Prior to Jan 1, 1982",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ESJAY PHARMA LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "ibandronate",
@@ -663,7 +789,25 @@
       "aliases": [
         "Risedronate"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "RISEDRONATE SODIUM",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ACTONEL",
+        "Applicant": "APIL",
+        "Strength": "35MG",
+        "Appl_Type": "N",
+        "Appl_No": "020835",
+        "Product_No": "003",
+        "TE_Code": "AB",
+        "Approval_Date": "May 25, 2002",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ALLERGAN PHARMACEUTICALS INTERNATIONAL LTD"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "deferoxamine",
@@ -682,7 +826,25 @@
       "aliases": [
         "Deferoxamine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "DEFEROXAMINE MESYLATE",
+        "DF;Route": "INJECTABLE;INJECTION",
+        "Trade_Name": "DESFERAL",
+        "Applicant": "MITEM PHARMA",
+        "Strength": "500MG/VIAL",
+        "Appl_Type": "N",
+        "Appl_No": "016267",
+        "Product_No": "001",
+        "TE_Code": "AP",
+        "Approval_Date": "Approved Prior to Jan 1, 1982",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "MITEM PHARMA INC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "folic_acid",
@@ -775,7 +937,25 @@
       "aliases": [
         "Levocarnitine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "LEVOCARNITINE",
+        "DF;Route": "INJECTABLE;INJECTION",
+        "Trade_Name": "CARNITOR",
+        "Applicant": "LEADIANT BIOSCI INC",
+        "Strength": "200MG/ML",
+        "Appl_Type": "N",
+        "Appl_No": "020182",
+        "Product_No": "001",
+        "TE_Code": "AP",
+        "Approval_Date": "Dec 16, 1992",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "LEADIANT BIOSCIENCES INC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "patiromer",
@@ -792,7 +972,25 @@
       "aliases": [
         "Patiromer"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "PATIROMER SORBITEX CALCIUM",
+        "DF;Route": "POWDER;ORAL",
+        "Trade_Name": "VELTASSA",
+        "Applicant": "VIFOR PHARMA",
+        "Strength": "EQ 1GM BASE/PACKET",
+        "Appl_Type": "N",
+        "Appl_No": "205739",
+        "Product_No": "004",
+        "TE_Code": "",
+        "Approval_Date": "Oct 2, 2023",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "VIFOR PHARMA INC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "glucosamine",
@@ -5544,7 +5742,21 @@
         "Sildenafil",
         "西地那非"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600237/YPSW202600237.pdf",
+          "name": "枸橼酸西地那非片",
+          "brand": "",
+          "holder": "江苏亚邦爱普森药业有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20213155"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14",
+      "verified_on": "2026-12-14"
     },
     {
       "id": "sildenafil_odt",
@@ -11894,20 +12106,20 @@
       "generic": "Resmetirom",
       "origin_brand": "Rezdiffra（欧盟）",
       "origin_brand_en": "Rezdiffra",
-      "origin_company": "欧盟上市许可持有人：Madrigal Pharmaceuticals EU Limited",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "消化系统",
       "forms": [
         "片剂"
       ],
-      "note": "欧盟批准日期：2025-08-18（附条件批准）。本条仅核验欧盟品牌、成分、剂型、持证商及批准日期；原开发企业、中国批准、参比制剂、在售和仿制厂家尚待核实。",
+      "note": "",
       "aliases": [
         "瑞司美替罗",
         "resmetirom"
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra",
       "verified_on": "2026-12-14",
-      "audit_status": "scope_verified",
+      "audit_status": "stale",
       "audit_scope": [
         "EU active substance",
         "EU brand",
@@ -11915,7 +12127,7 @@
         "EU marketing authorisation holder",
         "EU initial authorisation date"
       ],
-      "source_warning": "部分来源复查未能访问，请核对原件。"
+      "source_warning": "原件复查未能稳定访问，历史信息待重新核验。"
     },
     {
       "id": "vutrisiran",
@@ -12999,7 +13211,7 @@
       "note": "",
       "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
       "verified_on": "2026-12-14",
-      "audit_status": "cn_scope",
+      "audit_status": "stale",
       "cn": [
         {
           "name": "度普利尤单抗注射液",
@@ -13011,7 +13223,7 @@
         }
       ],
       "cn_checked": "2026-12-14",
-      "source_warning": "部分来源复查未能访问，请核对原件。"
+      "source_warning": "原件复查未能稳定访问，历史信息待重新核验。"
     },
     {
       "id": "cn_fruq",
@@ -13320,8 +13532,7 @@
           ]
         }
       ],
-      "cn_checked": "2026-12-14",
-      "source_warning": "部分来源复查未能访问，请核对原件。"
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "cn_ypsw26_058",
@@ -13368,7 +13579,7 @@
       "note": "",
       "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
       "verified_on": "2026-12-14",
-      "audit_status": "cn_scope",
+      "audit_status": "stale",
       "cn": [
         {
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
@@ -13382,7 +13593,7 @@
         }
       ],
       "cn_checked": "2026-12-14",
-      "source_warning": "部分来源复查未能访问，请核对原件。"
+      "source_warning": "原件复查未能稳定访问，历史信息待重新核验。"
     },
     {
       "id": "cn_ypsw26_065",
@@ -13470,6 +13681,16 @@
           "registration": "化学药品3类",
           "numbers": [
             "H20244273"
+          ]
+        },
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600229/YPSW202600229.pdf",
+          "name": "重酒石酸利斯的明口服溶液",
+          "brand": "",
+          "holder": "北京双鹭药业股份有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20264085"
           ]
         }
       ],
@@ -13951,6 +14172,936 @@
           "registration": "化学药品5.1类",
           "numbers": [
             "HJ20260028"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "us_203389",
+      "generic": "Cysteamine bitartrate",
+      "category": "罕见病",
+      "aliases": [
+        "203389"
+      ],
+      "forms": [
+        "CAPSULE, DELAYED RELEASE"
+      ],
+      "note": "CYSTEAMINE BITARTRATE · CAPSULE, DELAYED RELEASE;ORAL · EQ 25MG BASE · NDA 203389",
+      "us_record": {
+        "Ingredient": "CYSTEAMINE BITARTRATE",
+        "DF;Route": "CAPSULE, DELAYED RELEASE;ORAL",
+        "Trade_Name": "PROCYSBI",
+        "Applicant": "HORIZON",
+        "Strength": "EQ 25MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "203389",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Apr 30, 2013",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "HORIZON THERAPEUTICS USA INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "PROCYSBI",
+      "origin_company": "美国申请人：HORIZON THERAPEUTICS USA INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_204063",
+      "generic": "Dimethyl fumarate",
+      "category": "神经精神",
+      "aliases": [
+        "204063"
+      ],
+      "forms": [
+        "CAPSULE, DELAYED RELEASE"
+      ],
+      "note": "DIMETHYL FUMARATE · CAPSULE, DELAYED RELEASE;ORAL · 120MG · NDA 204063",
+      "us_record": {
+        "Ingredient": "DIMETHYL FUMARATE",
+        "DF;Route": "CAPSULE, DELAYED RELEASE;ORAL",
+        "Trade_Name": "TECFIDERA",
+        "Applicant": "BIOGEN",
+        "Strength": "120MG",
+        "Appl_Type": "N",
+        "Appl_No": "204063",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Mar 27, 2013",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "BIOGEN INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "TECFIDERA",
+      "origin_company": "美国申请人：BIOGEN INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_211855",
+      "generic": "Diroximel fumarate",
+      "category": "神经精神",
+      "aliases": [
+        "211855"
+      ],
+      "forms": [
+        "CAPSULE, DELAYED RELEASE"
+      ],
+      "note": "DIROXIMEL FUMARATE · CAPSULE, DELAYED RELEASE;ORAL · 231MG · NDA 211855",
+      "us_record": {
+        "Ingredient": "DIROXIMEL FUMARATE",
+        "DF;Route": "CAPSULE, DELAYED RELEASE;ORAL",
+        "Trade_Name": "VUMERITY",
+        "Applicant": "BIOGEN",
+        "Strength": "231MG",
+        "Appl_Type": "N",
+        "Appl_No": "211855",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Oct 29, 2019",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "BIOGEN INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "VUMERITY",
+      "origin_company": "美国申请人：BIOGEN INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_215498",
+      "generic": "Odevixibat",
+      "category": "消化系统",
+      "aliases": [
+        "215498"
+      ],
+      "forms": [
+        "CAPSULE, PELLETS"
+      ],
+      "note": "ODEVIXIBAT · CAPSULE, PELLETS;ORAL · 0.2MG · NDA 215498",
+      "us_record": {
+        "Ingredient": "ODEVIXIBAT",
+        "DF;Route": "CAPSULE, PELLETS;ORAL",
+        "Trade_Name": "BYLVAY",
+        "Applicant": "IPSEN",
+        "Strength": "0.2MG",
+        "Appl_Type": "N",
+        "Appl_No": "215498",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jul 20, 2021",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "IPSEN BIOPHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "BYLVAY",
+      "origin_company": "美国申请人：IPSEN BIOPHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_021814",
+      "generic": "Tipranavir",
+      "category": "抗病毒",
+      "aliases": [
+        "021814"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "TIPRANAVIR · CAPSULE;ORAL · 250MG · NDA 021814",
+      "us_record": {
+        "Ingredient": "TIPRANAVIR",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "APTIVUS",
+        "Applicant": "BOEHRINGER INGELHEIM",
+        "Strength": "250MG",
+        "Appl_Type": "N",
+        "Appl_No": "021814",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jun 22, 2005",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "BOEHRINGER INGELHEIM PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "APTIVUS",
+      "origin_company": "美国申请人：BOEHRINGER INGELHEIM PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_218213",
+      "generic": "Repotrectinib",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "218213"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "REPOTRECTINIB · CAPSULE;ORAL · 40MG · NDA 218213",
+      "us_record": {
+        "Ingredient": "REPOTRECTINIB",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "AUGTYRO",
+        "Applicant": "BRISTOL",
+        "Strength": "40MG",
+        "Appl_Type": "N",
+        "Appl_No": "218213",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Nov 15, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB CO"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "AUGTYRO",
+      "origin_company": "美国申请人：BRISTOL MYERS SQUIBB CO",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_210496",
+      "generic": "Encorafenib",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "210496"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "ENCORAFENIB · CAPSULE;ORAL · 75MG · NDA 210496",
+      "us_record": {
+        "Ingredient": "ENCORAFENIB",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "BRAFTOVI",
+        "Applicant": "ARRAY BIOPHARMA INC",
+        "Strength": "75MG",
+        "Appl_Type": "N",
+        "Appl_No": "210496",
+        "Product_No": "002",
+        "TE_Code": "",
+        "Approval_Date": "Jun 27, 2018",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ARRAY BIOPHARMA INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "BRAFTOVI",
+      "origin_company": "美国申请人：ARRAY BIOPHARMA INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_210259",
+      "generic": "Acalabrutinib",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "210259"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "ACALABRUTINIB · CAPSULE;ORAL · 100MG · NDA 210259",
+      "us_record": {
+        "Ingredient": "ACALABRUTINIB",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CALQUENCE",
+        "Applicant": "ASTRAZENECA",
+        "Strength": "100MG",
+        "Appl_Type": "N",
+        "Appl_No": "210259",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Oct 31, 2017",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ASTRAZENECA UK LTD"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "CALQUENCE",
+      "origin_company": "美国申请人：ASTRAZENECA UK LTD",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_214998",
+      "generic": "Mavacamten",
+      "category": "心血管",
+      "aliases": [
+        "214998"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "MAVACAMTEN · CAPSULE;ORAL · 1MG · NDA 214998",
+      "us_record": {
+        "Ingredient": "MAVACAMTEN",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CAMZYOS",
+        "Applicant": "BRISTOL",
+        "Strength": "1MG",
+        "Appl_Type": "N",
+        "Appl_No": "214998",
+        "Product_No": "005",
+        "TE_Code": "",
+        "Approval_Date": "Sep 30, 2026",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB CO"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "CAMZYOS",
+      "origin_company": "美国申请人：BRISTOL MYERS SQUIBB CO",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_205494",
+      "generic": "Eliglustat tartrate",
+      "category": "罕见病",
+      "aliases": [
+        "205494"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "ELIGLUSTAT TARTRATE · CAPSULE;ORAL · EQ 84MG BASE · NDA 205494",
+      "us_record": {
+        "Ingredient": "ELIGLUSTAT TARTRATE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CERDELGA",
+        "Applicant": "GENZYME CORP",
+        "Strength": "EQ 84MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "205494",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Aug 19, 2014",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "GENZYME CORP"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "CERDELGA",
+      "origin_company": "美国申请人：GENZYME CORP",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_207500",
+      "generic": "Isavuconazonium sulfate",
+      "category": "抗感染",
+      "aliases": [
+        "207500"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "ISAVUCONAZONIUM SULFATE · CAPSULE;ORAL · 74.5MG · NDA 207500",
+      "us_record": {
+        "Ingredient": "ISAVUCONAZONIUM SULFATE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CRESEMBA",
+        "Applicant": "ASTELLAS",
+        "Strength": "74.5MG",
+        "Appl_Type": "N",
+        "Appl_No": "207500",
+        "Product_No": "002",
+        "TE_Code": "",
+        "Approval_Date": "Nov 22, 2022",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ASTELLAS PHARMA US INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "CRESEMBA",
+      "origin_company": "美国申请人：ASTELLAS PHARMA US INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_020193",
+      "generic": "Pentosan polysulfate sodium",
+      "category": "泌尿与男科",
+      "aliases": [
+        "020193"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "PENTOSAN POLYSULFATE SODIUM · CAPSULE;ORAL · 100MG · NDA 020193",
+      "us_record": {
+        "Ingredient": "PENTOSAN POLYSULFATE SODIUM",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "ELMIRON",
+        "Applicant": "JANSSEN PHARMS",
+        "Strength": "100MG",
+        "Appl_Type": "N",
+        "Appl_No": "020193",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Sep 26, 1996",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "JANSSEN PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "ELMIRON",
+      "origin_company": "美国申请人：JANSSEN PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_021500",
+      "generic": "Emtricitabine",
+      "category": "抗病毒",
+      "aliases": [
+        "021500"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "EMTRICITABINE · CAPSULE;ORAL · 200MG · NDA 021500",
+      "us_record": {
+        "Ingredient": "EMTRICITABINE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "EMTRIVA",
+        "Applicant": "GILEAD",
+        "Strength": "200MG",
+        "Appl_Type": "N",
+        "Appl_No": "021500",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Jul 2, 2003",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "GILEAD SCIENCES INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "EMTRIVA",
+      "origin_company": "美国申请人：GILEAD SCIENCES INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_203388",
+      "generic": "Vismodegib",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "203388"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "VISMODEGIB · CAPSULE;ORAL · 150MG · NDA 203388",
+      "us_record": {
+        "Ingredient": "VISMODEGIB",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "ERIVEDGE",
+        "Applicant": "GENENTECH",
+        "Strength": "150MG",
+        "Appl_Type": "N",
+        "Appl_No": "203388",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jan 30, 2012",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "GENENTECH INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "ERIVEDGE",
+      "origin_company": "美国申请人：GENENTECH INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_022535",
+      "generic": "Pirfenidone",
+      "category": "呼吸与抗过敏",
+      "aliases": [
+        "022535"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "PIRFENIDONE · CAPSULE;ORAL · 267MG · NDA 022535",
+      "us_record": {
+        "Ingredient": "PIRFENIDONE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "ESBRIET",
+        "Applicant": "LEGACY",
+        "Strength": "267MG",
+        "Appl_Type": "N",
+        "Appl_No": "022535",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Oct 15, 2014",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "LEGACY PHARMA INC SEZC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "ESBRIET",
+      "origin_company": "美国申请人：LEGACY PHARMA INC SEZC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_212904",
+      "generic": "Tivozanib hydrochloride",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "212904"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "TIVOZANIB HYDROCHLORIDE · CAPSULE;ORAL · EQ 0.89MG BASE · NDA 212904",
+      "us_record": {
+        "Ingredient": "TIVOZANIB HYDROCHLORIDE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "FOTIVDA",
+        "Applicant": "AVEO PHARMS",
+        "Strength": "EQ 0.89MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "212904",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Mar 10, 2021",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "AVEO PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "FOTIVDA",
+      "origin_company": "美国申请人：AVEO PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_208623",
+      "generic": "Migalastat hydrochloride",
+      "category": "罕见病",
+      "aliases": [
+        "208623"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "MIGALASTAT HYDROCHLORIDE · CAPSULE;ORAL · EQ 123MG BASE · NDA 208623",
+      "us_record": {
+        "Ingredient": "MIGALASTAT HYDROCHLORIDE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "GALAFOLD",
+        "Applicant": "AMICUS THERAP US",
+        "Strength": "EQ 123MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "208623",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Aug 10, 2018",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "AMICUS THERAPEUTICS US LLC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "GALAFOLD",
+      "origin_company": "美国申请人：AMICUS THERAPEUTICS US LLC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_205677",
+      "generic": "Tasimelteon",
+      "category": "神经精神",
+      "aliases": [
+        "205677"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "TASIMELTEON · CAPSULE;ORAL · 20MG · NDA 205677",
+      "us_record": {
+        "Ingredient": "TASIMELTEON",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "HETLIOZ",
+        "Applicant": "VANDA PHARMS INC",
+        "Strength": "20MG",
+        "Appl_Type": "N",
+        "Appl_No": "205677",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Jan 31, 2014",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "VANDA PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "HETLIOZ",
+      "origin_company": "美国申请人：VANDA PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_215830",
+      "generic": "Ritlecitinib tosylate",
+      "category": "皮肤科",
+      "aliases": [
+        "215830"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "RITLECITINIB TOSYLATE · CAPSULE;ORAL · EQ 50MG BASE · NDA 215830",
+      "us_record": {
+        "Ingredient": "RITLECITINIB TOSYLATE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "LITFULO",
+        "Applicant": "PFIZER",
+        "Strength": "EQ 50MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "215830",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jun 23, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "PFIZER INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "LITFULO",
+      "origin_company": "美国申请人：PFIZER INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "us_213716",
+      "generic": "Voclosporin",
+      "category": "肾脏疾病",
+      "aliases": [
+        "213716"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "VOCLOSPORIN · CAPSULE;ORAL · 7.9MG · NDA 213716",
+      "us_record": {
+        "Ingredient": "VOCLOSPORIN",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "LUPKYNIS",
+        "Applicant": "AURINIA",
+        "Strength": "7.9MG",
+        "Appl_Type": "N",
+        "Appl_No": "213716",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jan 22, 2021",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "AURINIA PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "LUPKYNIS",
+      "origin_company": "美国申请人：AURINIA PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    },
+    {
+      "id": "cn_ypsw26_230",
+      "generic": "替米沙坦氨氯地平片（Ⅱ）",
+      "forms": [
+        "片"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+          "name": "替米沙坦氨氯地平片（Ⅱ）",
+          "brand": "",
+          "holder": "北京双鹭药业股份有限公司",
+          "registration": "化学药品4类",
+          "numbers": [
+            "H20253588"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_244",
+      "generic": "非那雄胺他达拉非胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "泌尿与男科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf",
+          "name": "非那雄胺他达拉非胶囊",
+          "brand": "",
+          "holder": "山东华铂凯盛生物科技有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20256305"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_253",
+      "generic": "苯丁酸钠颗粒",
+      "forms": [
+        "颗粒"
+      ],
+      "category": "罕见病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+          "name": "苯丁酸钠颗粒",
+          "brand": "瑞本纳平",
+          "holder": "兆科药业（广州）有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20213365"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_254",
+      "generic": "玛仕度肽注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "糖尿病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+          "name": "玛仕度肽注射液",
+          "brand": "",
+          "holder": "信达生物制药（苏州）有限公司",
+          "registration": "化学药品1类",
+          "numbers": [
+            "H20269105"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_175",
+      "generic": "多种维生素注射液（13）（10／3）",
+      "forms": [
+        "注射液"
+      ],
+      "category": "其他",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+          "name": "多种维生素注射液（13）（10／3）",
+          "brand": "",
+          "holder": "西藏中卫诚康药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20234276"
           ]
         }
       ],

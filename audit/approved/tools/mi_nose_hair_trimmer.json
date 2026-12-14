@@ -1,0 +1,134 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "mi_nose_hair_trimmer",
+    "item": "鼻毛修剪器",
+    "category": "清洁洗护",
+    "bar": [
+      "Xiaomi Nose Hair Trimmer"
+    ],
+    "origin_company": "",
+    "origin_traits": "型号 MJGHB1LF · 标称充电时间 Approx. 1.5 hours",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+    "aliases": [
+      "小米"
+    ],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "型号及列明规格"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Nose Hair Trimmer",
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragment": "e59d3d8d46fd5911174c5dce2b8b591e01f9782fed188deabae3afaa2c52e2ea"
+      },
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJGHB1LF",
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragment": "3284a1a483cb2090fd7b9efcd689f088eb4f9c92c6a5e1490f3aee272cf0fe51"
+      },
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/.Charging time": {
+        "url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Approx. 1.5 hours",
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragment": "66a090f0242d0cb4d66c4251409cafe1832c41dd608fb742816eafa3db0b91e2"
+      }
+    },
+    "status": "spec",
+    "sha256": "bf0b5d1f098077548899f1d6e7cc7131f18e97a7ef03f8ecc7b0083328653878",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Charging time"
+        ],
+        "values": {
+          "product": "Xiaomi Nose Hair Trimmer",
+          "Model": "MJGHB1LF",
+          "Charging time": "Approx. 1.5 hours"
+        },
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragments": {
+          "product": "e59d3d8d46fd5911174c5dce2b8b591e01f9782fed188deabae3afaa2c52e2ea",
+          "Model": "3284a1a483cb2090fd7b9efcd689f088eb4f9c92c6a5e1490f3aee272cf0fe51",
+          "Charging time": "66a090f0242d0cb4d66c4251409cafe1832c41dd608fb742816eafa3db0b91e2"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_nose_hair_trimmer",
+      "item": "鼻毛修剪器",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Nose Hair Trimmer"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJGHB1LF · 标称充电时间 Approx. 1.5 hours",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "reviewed_hash": "cdfe8b822d3771fb0bc21d971a4631c7f41a37ebe0f3e6f088217e778c5fcf95"
+}

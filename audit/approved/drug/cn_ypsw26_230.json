@@ -1,0 +1,168 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "cn_ypsw26_230",
+    "generic": "替米沙坦氨氯地平片（Ⅱ）",
+    "forms": [
+      "片"
+    ],
+    "category": "心血管",
+    "origin_brand": "",
+    "origin_brand_en": "",
+    "origin_company": "",
+    "domestic_examples": [],
+    "aliases": [],
+    "note": "",
+    "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+    "verified_on": "2026-12-14",
+    "audit_status": "cn_scope",
+    "cn": [
+      {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+        "name": "替米沙坦氨氯地平片（Ⅱ）",
+        "brand": "",
+        "holder": "北京双鹭药业股份有限公司",
+        "registration": "化学药品4类",
+        "numbers": [
+          "H20253588"
+        ]
+      }
+    ],
+    "cn_checked": "2026-12-14"
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "forms",
+      "cn",
+      "cn_checked"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf"
+    ],
+    "field_evidence": {
+      "YPSW202600230.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+        "date": "2026-12-14",
+        "excerpt": "替米沙坦氨氯地平片（Ⅱ）",
+        "sha256": "eb562f97bb2b53aa5f49c0b55df97f312116b1316b528b2d9ea5b694e2357893",
+        "fragment": "9ca28dc5053d5fbe280629c5c6b1703bdb5bdafde75ed0932fde9690290c9b32"
+      },
+      "YPSW202600230.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+        "date": "2026-12-14",
+        "excerpt": "北京双鹭药业股份有限公司",
+        "sha256": "eb562f97bb2b53aa5f49c0b55df97f312116b1316b528b2d9ea5b694e2357893",
+        "fragment": "a9ca9a084a8242581446e2ec1b24e7f3bf5f1b6b3d63e9de68de2c47653b14ab"
+      },
+      "YPSW202600230.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+        "date": "2026-12-14",
+        "excerpt": "化学药品4类",
+        "sha256": "eb562f97bb2b53aa5f49c0b55df97f312116b1316b528b2d9ea5b694e2357893",
+        "fragment": "d5d0dff1ca9d6ac55b27ffabc41bc74a3649f8b207e0ee1a3c2b13035cf93138"
+      },
+      "YPSW202600230.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+        "date": "2026-12-14",
+        "excerpt": [
+          "H20253588"
+        ],
+        "sha256": "eb562f97bb2b53aa5f49c0b55df97f312116b1316b528b2d9ea5b694e2357893",
+        "fragment": "e766e02c4a6d6d5e1c248cf1e75a97546e1b41f45ff6c2e9d083295fde9ed83a"
+      },
+      "YPSW202600230.indication": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+        "date": "2026-12-14",
+        "excerpt": "治疗原发性⾼⾎压。替代治疗接受替⽶沙坦⽚和氨氯地平⽚联合治疗的患者可以改为接受相同成份剂量的本品治疗添加治疗。本品适⽤于5mg氨氯地平单药治疗⽆法有效控制⾎压的患者。",
+        "sha256": "eb562f97bb2b53aa5f49c0b55df97f312116b1316b528b2d9ea5b694e2357893",
+        "fragment": "a97c1753de89851d9ba0439a05ccc69346cec961ad1cd65b9f0eebab6b0b2c37"
+      }
+    },
+    "status": "cn_scope",
+    "sha256": "b2d1405745ff2b516b932c0aa630d1163c5db42d66bcc20942cb92baecd41639",
+    "source": "国家医保局 2026 年企业申报公示",
+    "summary": "filing_only",
+    "review": {
+      "kind": "filing_only",
+      "category": "心血管",
+      "form": [
+        "片"
+      ],
+      "clinical_basis": {
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf": "治疗原发性⾼⾎压。替代治疗接受替⽶沙坦⽚和氨氯地平⽚联合治疗的患者可以改为接受相同成份剂量的本品治疗添加治疗。本品适⽤于5mg氨氯地平单药治疗⽆法有效控制⾎压的患者。"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf": {
+        "kind": "nhsa_application",
+        "code": "YPSW202600230",
+        "values": {
+          "name": "替米沙坦氨氯地平片（Ⅱ）",
+          "brand": "",
+          "holder": "北京双鹭药业股份有限公司",
+          "registration": "化学药品4类",
+          "numbers": [
+            "H20253588"
+          ],
+          "indication": "治疗原发性⾼⾎压。替代治疗接受替⽶沙坦⽚和氨氯地平⽚联合治疗的患者可以改为接受相同成份剂量的本品治疗添加治疗。本品适⽤于5mg氨氯地平单药治疗⽆法有效控制⾎压的患者。"
+        },
+        "sha256": "eb562f97bb2b53aa5f49c0b55df97f312116b1316b528b2d9ea5b694e2357893",
+        "fragments": {
+          "name": "9ca28dc5053d5fbe280629c5c6b1703bdb5bdafde75ed0932fde9690290c9b32",
+          "brand": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "holder": "a9ca9a084a8242581446e2ec1b24e7f3bf5f1b6b3d63e9de68de2c47653b14ab",
+          "registration": "d5d0dff1ca9d6ac55b27ffabc41bc74a3649f8b207e0ee1a3c2b13035cf93138",
+          "numbers": "e766e02c4a6d6d5e1c248cf1e75a97546e1b41f45ff6c2e9d083295fde9ed83a",
+          "indication": "a97c1753de89851d9ba0439a05ccc69346cec961ad1cd65b9f0eebab6b0b2c37"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "forms",
+          "cn",
+          "cn_checked"
+        ],
+        "excerpt": "医保申报基本信息及适应症栏"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "cn_ypsw26_230",
+      "generic": "替米沙坦氨氯地平片（Ⅱ）",
+      "forms": [
+        "片"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf",
+          "name": "替米沙坦氨氯地平片（Ⅱ）",
+          "brand": "",
+          "holder": "北京双鹭药业股份有限公司",
+          "registration": "化学药品4类",
+          "numbers": [
+            "H20253588"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    }
+  },
+  "reviewed_hash": "eb3ec7f6ab137083857eabfb6e00e19f95796e5c925cd8ff1ecb939d8f796973"
+}

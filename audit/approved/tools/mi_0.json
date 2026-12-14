@@ -1,0 +1,134 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "mi_0",
+    "item": "电动滑板车",
+    "category": "户外运动",
+    "bar": [
+      "Xiaomi Electric Scooter 4"
+    ],
+    "origin_company": "",
+    "origin_traits": "重量 17.2kg · 额定功率 300W",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+    "aliases": [
+      "小米"
+    ],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "型号及列明规格"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Scooter 4",
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragment": "6daac4d02ff92d18f2783006d557cf7d459ba2e237aaeadd030e7b502533ffd4"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/.Product weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+        "date": "2026-12-14",
+        "excerpt": "17.2kg",
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragment": "a4303bfb6ace66a3c13767e2558b2da8cd24dae7742e30833c4d4e57bb9bafbb"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/.Rated power": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+        "date": "2026-12-14",
+        "excerpt": "300W",
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragment": "26faef72504b6d2b6ebe6bca71ab62befba3f5bea66cdac406863eea39faefc3"
+      }
+    },
+    "status": "spec",
+    "sha256": "3efb6961ca80ca0a833b68888dc88ce72b296253d67dd7dc867215098706e641",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product weight",
+          "Rated power"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Scooter 4",
+          "Product weight": "17.2kg",
+          "Rated power": "300W"
+        },
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragments": {
+          "product": "6daac4d02ff92d18f2783006d557cf7d459ba2e237aaeadd030e7b502533ffd4",
+          "Product weight": "a4303bfb6ace66a3c13767e2558b2da8cd24dae7742e30833c4d4e57bb9bafbb",
+          "Rated power": "26faef72504b6d2b6ebe6bca71ab62befba3f5bea66cdac406863eea39faefc3"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_0",
+      "item": "电动滑板车",
+      "category": "户外运动",
+      "bar": [
+        "Xiaomi Electric Scooter 4"
+      ],
+      "origin_company": "",
+      "origin_traits": "重量 17.2kg · 额定功率 300W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "reviewed_hash": "1f7d711643306ff09cf7de0bbc8cb38d8eb6a288f3ba193cb868f1cac0fb7d50"
+}

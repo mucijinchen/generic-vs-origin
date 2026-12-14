@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_208623",
+    "generic": "Migalastat hydrochloride",
+    "category": "罕见病",
+    "aliases": [
+      "208623"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "MIGALASTAT HYDROCHLORIDE · CAPSULE;ORAL · EQ 123MG BASE · NDA 208623",
+    "us_record": {
+      "Ingredient": "MIGALASTAT HYDROCHLORIDE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "GALAFOLD",
+      "Applicant": "AMICUS THERAP US",
+      "Strength": "EQ 123MG BASE",
+      "Appl_Type": "N",
+      "Appl_No": "208623",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Aug 10, 2018",
+      "RLD": "Yes",
+      "RS": "Yes",
+      "Type": "RX",
+      "Applicant_Full_Name": "AMICUS THERAPEUTICS US LLC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "GALAFOLD",
+    "origin_company": "美国申请人：AMICUS THERAPEUTICS US LLC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "MIGALASTAT HYDROCHLORIDE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0a4e466f311001070731a2876de69e93e4f6591aa44c8e1a5f6dc6223b97a486"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "GALAFOLD",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "8fc0aeefed7af49fb75ef0fb2aa1ed957b8216524e3ef9635d846963a437b015"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "AMICUS THERAP US",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "dbd61e7267d0189f3251b91c5b9dfb46ced4235d0fe4bdf360958c75b1b88ded"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "EQ 123MG BASE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f4fb6db3e2d1ededf8c976530c708a6e4bc27a62938adfe65e4791226fb03fb7"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "208623",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a4f9d2dfa67e691438d780a1e03e4cf51f8f1f395b692f21e176a17bf1101bcf"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Aug 10, 2018",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f30c2e8dd05e95dab8cbc04335ad5be6b1b772b14fe91b907418ae74cb69cae1"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "AMICUS THERAPEUTICS US LLC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "8e25b343062dc473231dd804fa03ed17e31f67cfe963a111cc6e60ab8fde7d6b"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "d58c96b28019d359596d7220f947e0939876f26bf8ec9d0f5365a75003101ec5",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "罕见病",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "GALAFOLD",
+        "number": "EMEA/H/C/004059",
+        "active": "migalastat hydrochloride",
+        "area": "Fabry Disease",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "208623",
+        "product": "001",
+        "values": {
+          "Ingredient": "MIGALASTAT HYDROCHLORIDE",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "GALAFOLD",
+          "Applicant": "AMICUS THERAP US",
+          "Strength": "EQ 123MG BASE",
+          "Appl_Type": "N",
+          "Appl_No": "208623",
+          "Product_No": "001",
+          "TE_Code": "",
+          "Approval_Date": "Aug 10, 2018",
+          "RLD": "Yes",
+          "RS": "Yes",
+          "Type": "RX",
+          "Applicant_Full_Name": "AMICUS THERAPEUTICS US LLC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "0a4e466f311001070731a2876de69e93e4f6591aa44c8e1a5f6dc6223b97a486",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "8fc0aeefed7af49fb75ef0fb2aa1ed957b8216524e3ef9635d846963a437b015",
+          "Applicant": "dbd61e7267d0189f3251b91c5b9dfb46ced4235d0fe4bdf360958c75b1b88ded",
+          "Strength": "f4fb6db3e2d1ededf8c976530c708a6e4bc27a62938adfe65e4791226fb03fb7",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "a4f9d2dfa67e691438d780a1e03e4cf51f8f1f395b692f21e176a17bf1101bcf",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "f30c2e8dd05e95dab8cbc04335ad5be6b1b772b14fe91b907418ae74cb69cae1",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "8e25b343062dc473231dd804fa03ed17e31f67cfe963a111cc6e60ab8fde7d6b"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "GALAFOLD / 208623/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_208623",
+      "generic": "Migalastat hydrochloride",
+      "category": "罕见病",
+      "aliases": [
+        "208623"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "MIGALASTAT HYDROCHLORIDE · CAPSULE;ORAL · EQ 123MG BASE · NDA 208623",
+      "us_record": {
+        "Ingredient": "MIGALASTAT HYDROCHLORIDE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "GALAFOLD",
+        "Applicant": "AMICUS THERAP US",
+        "Strength": "EQ 123MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "208623",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Aug 10, 2018",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "AMICUS THERAPEUTICS US LLC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "GALAFOLD",
+      "origin_company": "美国申请人：AMICUS THERAPEUTICS US LLC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "e925206a2364a71091fb2a5fd2c0263c3d85b37b130ad212d09a3c7d72036ff9"
+}

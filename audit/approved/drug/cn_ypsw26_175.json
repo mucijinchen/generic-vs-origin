@@ -1,0 +1,168 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "cn_ypsw26_175",
+    "generic": "多种维生素注射液（13）（10／3）",
+    "forms": [
+      "注射液"
+    ],
+    "category": "其他",
+    "origin_brand": "",
+    "origin_brand_en": "",
+    "origin_company": "",
+    "domestic_examples": [],
+    "aliases": [],
+    "note": "",
+    "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+    "verified_on": "2026-12-14",
+    "audit_status": "cn_scope",
+    "cn": [
+      {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+        "name": "多种维生素注射液（13）（10／3）",
+        "brand": "",
+        "holder": "西藏中卫诚康药业有限公司",
+        "registration": "化学药品3类",
+        "numbers": [
+          "H20234276"
+        ]
+      }
+    ],
+    "cn_checked": "2026-12-14"
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "forms",
+      "cn",
+      "cn_checked"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf"
+    ],
+    "field_evidence": {
+      "YPSW202600175.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+        "date": "2026-12-14",
+        "excerpt": "多种维生素注射液（13）（10／3）",
+        "sha256": "a80848893fafe53b86884c43e9b7930ecca2340b0d98558c42662d01092fe049",
+        "fragment": "f093b93000f78879c98bb260a09feef8a985b590e7dcce778fb59ac69a7ac4b9"
+      },
+      "YPSW202600175.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+        "date": "2026-12-14",
+        "excerpt": "西藏中卫诚康药业有限公司",
+        "sha256": "a80848893fafe53b86884c43e9b7930ecca2340b0d98558c42662d01092fe049",
+        "fragment": "604404a7e2ded743759306d8e7c890220568b6e889530798d643f7058b1647d3"
+      },
+      "YPSW202600175.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+        "date": "2026-12-14",
+        "excerpt": "化学药品3类",
+        "sha256": "a80848893fafe53b86884c43e9b7930ecca2340b0d98558c42662d01092fe049",
+        "fragment": "a8e6ed58bb1291846f712de9cec1237db3561fe88cf8c3bd5dfd8077aa02998e"
+      },
+      "YPSW202600175.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+        "date": "2026-12-14",
+        "excerpt": [
+          "H20234276"
+        ],
+        "sha256": "a80848893fafe53b86884c43e9b7930ecca2340b0d98558c42662d01092fe049",
+        "fragment": "62657492e615665f97c6e4aa87b6569477a5751d07d350c04d2f53c22b8e0427"
+      },
+      "YPSW202600175.indication": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+        "date": "2026-12-14",
+        "excerpt": "本品适用于接受肠外营养的成人和11岁及以上儿童维生素缺乏的预防。医生不必等到出现维生素缺乏症状之后才开始维生素治疗。",
+        "sha256": "a80848893fafe53b86884c43e9b7930ecca2340b0d98558c42662d01092fe049",
+        "fragment": "1260401efe0e2a17e8a64d6e0988c9074cd4916a1ee2c09bba7fb8645648530b"
+      }
+    },
+    "status": "cn_scope",
+    "sha256": "b2d497ba4e11396986cd6f7e3e809f1feb4e40038dc4ccc4e8520715d4a8f080",
+    "source": "国家医保局 2026 年企业申报公示",
+    "summary": "filing_only",
+    "review": {
+      "kind": "filing_only",
+      "category": "其他",
+      "form": [
+        "注射液"
+      ],
+      "clinical_basis": {
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf": "本品适用于接受肠外营养的成人和11岁及以上儿童维生素缺乏的预防。医生不必等到出现维生素缺乏症状之后才开始维生素治疗。"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf": {
+        "kind": "nhsa_application",
+        "code": "YPSW202600175",
+        "values": {
+          "name": "多种维生素注射液（13）（10／3）",
+          "brand": "",
+          "holder": "西藏中卫诚康药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20234276"
+          ],
+          "indication": "本品适用于接受肠外营养的成人和11岁及以上儿童维生素缺乏的预防。医生不必等到出现维生素缺乏症状之后才开始维生素治疗。"
+        },
+        "sha256": "a80848893fafe53b86884c43e9b7930ecca2340b0d98558c42662d01092fe049",
+        "fragments": {
+          "name": "f093b93000f78879c98bb260a09feef8a985b590e7dcce778fb59ac69a7ac4b9",
+          "brand": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "holder": "604404a7e2ded743759306d8e7c890220568b6e889530798d643f7058b1647d3",
+          "registration": "a8e6ed58bb1291846f712de9cec1237db3561fe88cf8c3bd5dfd8077aa02998e",
+          "numbers": "62657492e615665f97c6e4aa87b6569477a5751d07d350c04d2f53c22b8e0427",
+          "indication": "1260401efe0e2a17e8a64d6e0988c9074cd4916a1ee2c09bba7fb8645648530b"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "forms",
+          "cn",
+          "cn_checked"
+        ],
+        "excerpt": "医保申报基本信息及适应症栏"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "cn_ypsw26_175",
+      "generic": "多种维生素注射液（13）（10／3）",
+      "forms": [
+        "注射液"
+      ],
+      "category": "其他",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf",
+          "name": "多种维生素注射液（13）（10／3）",
+          "brand": "",
+          "holder": "西藏中卫诚康药业有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20234276"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    }
+  },
+  "reviewed_hash": "e7322137a5a61762603dee0fee7c149b08a764e374b957dfac083edac170228b"
+}

@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_215830",
+    "generic": "Ritlecitinib tosylate",
+    "category": "皮肤科",
+    "aliases": [
+      "215830"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "RITLECITINIB TOSYLATE · CAPSULE;ORAL · EQ 50MG BASE · NDA 215830",
+    "us_record": {
+      "Ingredient": "RITLECITINIB TOSYLATE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "LITFULO",
+      "Applicant": "PFIZER",
+      "Strength": "EQ 50MG BASE",
+      "Appl_Type": "N",
+      "Appl_No": "215830",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Jun 23, 2023",
+      "RLD": "Yes",
+      "RS": "Yes",
+      "Type": "RX",
+      "Applicant_Full_Name": "PFIZER INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "LITFULO",
+    "origin_company": "美国申请人：PFIZER INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RITLECITINIB TOSYLATE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9a0d30e1a6334acc59cbc90b38ace4c0144e91a75da2edcffe673876c7cb15b"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "LITFULO",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "86a7d108fb712af5b1a61a5fa393a11c1658d69d3ddd14f51f192619105ecd2b"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "PFIZER",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a53e4a85fd8974be29f601b5311630f1d3576d3fa2ef09fb65320666342ae9ff"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "EQ 50MG BASE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0fb2ebf31ae2646041487ea8af2713b024b4440bd12b7d4961e8f5b59d703ef7"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "215830",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "676959b3d3b64cc09c023791670b1f57476eac6810bf474f5866abe9d0fd2c1b"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Jun 23, 2023",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "fb0d9778153d727b84bb5187dabdc0e67681ebf0a03a67d7816b25aa5e862945"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "PFIZER INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "c1beadc853128ec133489012307f17fe25fdf6fa0613ffb1cbd4e86bd9d68b70"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "e4b1c23a94d29127cebeb3060ca71d67c1ec769d6f21b116f328553689a41183",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "皮肤科",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "LITFULO",
+        "number": "EMEA/H/C/006025",
+        "active": "ritlecitinib tosilate",
+        "area": "Alopecia Areata",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "215830",
+        "product": "001",
+        "values": {
+          "Ingredient": "RITLECITINIB TOSYLATE",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "LITFULO",
+          "Applicant": "PFIZER",
+          "Strength": "EQ 50MG BASE",
+          "Appl_Type": "N",
+          "Appl_No": "215830",
+          "Product_No": "001",
+          "TE_Code": "",
+          "Approval_Date": "Jun 23, 2023",
+          "RLD": "Yes",
+          "RS": "Yes",
+          "Type": "RX",
+          "Applicant_Full_Name": "PFIZER INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "f9a0d30e1a6334acc59cbc90b38ace4c0144e91a75da2edcffe673876c7cb15b",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "86a7d108fb712af5b1a61a5fa393a11c1658d69d3ddd14f51f192619105ecd2b",
+          "Applicant": "a53e4a85fd8974be29f601b5311630f1d3576d3fa2ef09fb65320666342ae9ff",
+          "Strength": "0fb2ebf31ae2646041487ea8af2713b024b4440bd12b7d4961e8f5b59d703ef7",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "676959b3d3b64cc09c023791670b1f57476eac6810bf474f5866abe9d0fd2c1b",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "fb0d9778153d727b84bb5187dabdc0e67681ebf0a03a67d7816b25aa5e862945",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "c1beadc853128ec133489012307f17fe25fdf6fa0613ffb1cbd4e86bd9d68b70"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "LITFULO / 215830/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_215830",
+      "generic": "Ritlecitinib tosylate",
+      "category": "皮肤科",
+      "aliases": [
+        "215830"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "RITLECITINIB TOSYLATE · CAPSULE;ORAL · EQ 50MG BASE · NDA 215830",
+      "us_record": {
+        "Ingredient": "RITLECITINIB TOSYLATE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "LITFULO",
+        "Applicant": "PFIZER",
+        "Strength": "EQ 50MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "215830",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jun 23, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "PFIZER INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "LITFULO",
+      "origin_company": "美国申请人：PFIZER INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "a321fd871ca53173623bba36c673a47d7a954f59b4eb38cd9fc7659cbe28e6f0"
+}

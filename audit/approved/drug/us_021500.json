@@ -1,0 +1,276 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_021500",
+    "generic": "Emtricitabine",
+    "category": "抗病毒",
+    "aliases": [
+      "021500"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "EMTRICITABINE · CAPSULE;ORAL · 200MG · NDA 021500",
+    "us_record": {
+      "Ingredient": "EMTRICITABINE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "EMTRIVA",
+      "Applicant": "GILEAD",
+      "Strength": "200MG",
+      "Appl_Type": "N",
+      "Appl_No": "021500",
+      "Product_No": "001",
+      "TE_Code": "AB",
+      "Approval_Date": "Jul 2, 2003",
+      "RLD": "Yes",
+      "RS": "Yes",
+      "Type": "RX",
+      "Applicant_Full_Name": "GILEAD SCIENCES INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "EMTRIVA",
+    "origin_company": "美国申请人：GILEAD SCIENCES INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "EMTRICITABINE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "c827255e006d68629938f625d64e9749d4415dfa4eebda471b11bcbb3f95d83d"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "EMTRIVA",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "02c5ac9e6f2b7dc2fdc3ee12cf9d233f3f7eaa557ea83b1ab166d1db4af5b413"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "GILEAD",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "6b83dcafc26550d643e06f04506540a2e0e5c156cd8efb555b3afbedb4547cce"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "200MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "774123c8cee6d20ba845031308ea6918c1d7ac076dfd9197f6696bc937b73483"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "021500",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "5947defda7be7552bdeddc194ba21af8db2db5a9c1fe9b3bcc35b0dc15956b2c"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.TE_Code": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "AB",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0fa857722eef06a51df06b37f01c556468c874a23b3eb57654f395134b3b6b94"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Jul 2, 2003",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "8428e95e5f81255d14667b01e2ee5bb294eee3bab1910e0c734e906248ea6995"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "GILEAD SCIENCES INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "88dd5dae4777d509897eec1df024872dfae2e22c9a91af4110835212f83bcc42"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "d91f587c010366b8ec4af30ef30f0c45bb15afdd7329217afa5edfbd9e5b080e",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "抗病毒",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "EMTRIVA",
+        "number": "EMEA/H/C/000533",
+        "active": "emtricitabine",
+        "area": "HIV Infections",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "021500",
+        "product": "001",
+        "values": {
+          "Ingredient": "EMTRICITABINE",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "EMTRIVA",
+          "Applicant": "GILEAD",
+          "Strength": "200MG",
+          "Appl_Type": "N",
+          "Appl_No": "021500",
+          "Product_No": "001",
+          "TE_Code": "AB",
+          "Approval_Date": "Jul 2, 2003",
+          "RLD": "Yes",
+          "RS": "Yes",
+          "Type": "RX",
+          "Applicant_Full_Name": "GILEAD SCIENCES INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "c827255e006d68629938f625d64e9749d4415dfa4eebda471b11bcbb3f95d83d",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "02c5ac9e6f2b7dc2fdc3ee12cf9d233f3f7eaa557ea83b1ab166d1db4af5b413",
+          "Applicant": "6b83dcafc26550d643e06f04506540a2e0e5c156cd8efb555b3afbedb4547cce",
+          "Strength": "774123c8cee6d20ba845031308ea6918c1d7ac076dfd9197f6696bc937b73483",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "5947defda7be7552bdeddc194ba21af8db2db5a9c1fe9b3bcc35b0dc15956b2c",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "0fa857722eef06a51df06b37f01c556468c874a23b3eb57654f395134b3b6b94",
+          "Approval_Date": "8428e95e5f81255d14667b01e2ee5bb294eee3bab1910e0c734e906248ea6995",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "88dd5dae4777d509897eec1df024872dfae2e22c9a91af4110835212f83bcc42"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "EMTRIVA / 021500/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_021500",
+      "generic": "Emtricitabine",
+      "category": "抗病毒",
+      "aliases": [
+        "021500"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "EMTRICITABINE · CAPSULE;ORAL · 200MG · NDA 021500",
+      "us_record": {
+        "Ingredient": "EMTRICITABINE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "EMTRIVA",
+        "Applicant": "GILEAD",
+        "Strength": "200MG",
+        "Appl_Type": "N",
+        "Appl_No": "021500",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Jul 2, 2003",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "GILEAD SCIENCES INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "EMTRIVA",
+      "origin_company": "美国申请人：GILEAD SCIENCES INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "ccc3abe97a66586bc0a6574276aa53b74cf53eb92036c4b4d7b543af9c525bce"
+}

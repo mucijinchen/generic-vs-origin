@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_207500",
+    "generic": "Isavuconazonium sulfate",
+    "category": "抗感染",
+    "aliases": [
+      "207500"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "ISAVUCONAZONIUM SULFATE · CAPSULE;ORAL · 74.5MG · NDA 207500",
+    "us_record": {
+      "Ingredient": "ISAVUCONAZONIUM SULFATE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "CRESEMBA",
+      "Applicant": "ASTELLAS",
+      "Strength": "74.5MG",
+      "Appl_Type": "N",
+      "Appl_No": "207500",
+      "Product_No": "002",
+      "TE_Code": "",
+      "Approval_Date": "Nov 22, 2022",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "ASTELLAS PHARMA US INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "CRESEMBA",
+    "origin_company": "美国申请人：ASTELLAS PHARMA US INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ISAVUCONAZONIUM SULFATE",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "781b9f7d9b3c81468851f22b1ff395063319742a30476aaf0c250ba77b6f1d8f"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CRESEMBA",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "c57dfdb328073768bf5889778639fe635e5a7ec1d1aa61d4766ee854e592309c"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ASTELLAS",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "9a2a05599a01587d02e2f5c1972478a1d7e59643b8ea956187983eaa04405e52"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "74.5MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "8c265cb02378681812308f0f077656ca1ba5a4f3002ccbb3b26d5acf61e5420c"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "207500",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "4bfbff2efde25514cba30318e62b2859d81cb76ea21364d81c8776ecc5572149"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "002",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f3f2837c2b6669057a26306e8098ee05a18044658898e07528da159fd9a0f57f"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Nov 22, 2022",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "2040920697977d3476794afc8616e5bf716380626377e7050539a31f5eac57aa"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "No",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ASTELLAS PHARMA US INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "453283283dd3ef15544fc8d33fbc86b8f73f52ddfa107ea5028f4bf928de163b"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "a7710e6c27f1d26a925f90b1573ec221dadb2f3e1ab71a58caafbd4ec5ee0e70",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "抗感染",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "CRESEMBA",
+        "number": "EMEA/H/C/002734",
+        "active": "isavuconazole",
+        "area": "Aspergillosis",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "207500",
+        "product": "002",
+        "values": {
+          "Ingredient": "ISAVUCONAZONIUM SULFATE",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "CRESEMBA",
+          "Applicant": "ASTELLAS",
+          "Strength": "74.5MG",
+          "Appl_Type": "N",
+          "Appl_No": "207500",
+          "Product_No": "002",
+          "TE_Code": "",
+          "Approval_Date": "Nov 22, 2022",
+          "RLD": "Yes",
+          "RS": "No",
+          "Type": "RX",
+          "Applicant_Full_Name": "ASTELLAS PHARMA US INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "781b9f7d9b3c81468851f22b1ff395063319742a30476aaf0c250ba77b6f1d8f",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "c57dfdb328073768bf5889778639fe635e5a7ec1d1aa61d4766ee854e592309c",
+          "Applicant": "9a2a05599a01587d02e2f5c1972478a1d7e59643b8ea956187983eaa04405e52",
+          "Strength": "8c265cb02378681812308f0f077656ca1ba5a4f3002ccbb3b26d5acf61e5420c",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "4bfbff2efde25514cba30318e62b2859d81cb76ea21364d81c8776ecc5572149",
+          "Product_No": "f3f2837c2b6669057a26306e8098ee05a18044658898e07528da159fd9a0f57f",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "2040920697977d3476794afc8616e5bf716380626377e7050539a31f5eac57aa",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "b2cbc4e2e5545a6c43f6f8cc8f0e4766773fa6c83d238076313b6fa1e349caf6",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "453283283dd3ef15544fc8d33fbc86b8f73f52ddfa107ea5028f4bf928de163b"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "CRESEMBA / 207500/002"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_207500",
+      "generic": "Isavuconazonium sulfate",
+      "category": "抗感染",
+      "aliases": [
+        "207500"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "ISAVUCONAZONIUM SULFATE · CAPSULE;ORAL · 74.5MG · NDA 207500",
+      "us_record": {
+        "Ingredient": "ISAVUCONAZONIUM SULFATE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "CRESEMBA",
+        "Applicant": "ASTELLAS",
+        "Strength": "74.5MG",
+        "Appl_Type": "N",
+        "Appl_No": "207500",
+        "Product_No": "002",
+        "TE_Code": "",
+        "Approval_Date": "Nov 22, 2022",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ASTELLAS PHARMA US INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "CRESEMBA",
+      "origin_company": "美国申请人：ASTELLAS PHARMA US INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "c1f44d085de125474d71784f9211aec18e05b4c81d2670dbd918ed848d417b0a"
+}

@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_210496",
+    "generic": "Encorafenib",
+    "category": "肿瘤靶向",
+    "aliases": [
+      "210496"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "ENCORAFENIB · CAPSULE;ORAL · 75MG · NDA 210496",
+    "us_record": {
+      "Ingredient": "ENCORAFENIB",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "BRAFTOVI",
+      "Applicant": "ARRAY BIOPHARMA INC",
+      "Strength": "75MG",
+      "Appl_Type": "N",
+      "Appl_No": "210496",
+      "Product_No": "002",
+      "TE_Code": "",
+      "Approval_Date": "Jun 27, 2018",
+      "RLD": "Yes",
+      "RS": "Yes",
+      "Type": "RX",
+      "Applicant_Full_Name": "ARRAY BIOPHARMA INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "BRAFTOVI",
+    "origin_company": "美国申请人：ARRAY BIOPHARMA INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ENCORAFENIB",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f3f592f466a59b244ea73d565b15731038cbaf3448347e9ead43007330d24143"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BRAFTOVI",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "407709a54330192fb7bf9c659ef5fa5c322ace636b0fb006beaf282f8cd53a64"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ARRAY BIOPHARMA INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0c02d20355dd68247b31fa922baf48285f69289a68b8a6338782138908815aac"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "75MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "5733670a1dfae667407d3877edc3cbd71c718e4bc5573adeccd5c43681fd357f"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "210496",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "06aeec8d8499dbcf2d3a67b325fac02bef53182f8ccf0e8f4fa1d8359e2e3c95"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "002",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f3f2837c2b6669057a26306e8098ee05a18044658898e07528da159fd9a0f57f"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Jun 27, 2018",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "17a65e6619b585af37cf9fc0bc0de4e7a498619ee8f26a381ef0b458c6b0e0c6"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "ARRAY BIOPHARMA INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0c02d20355dd68247b31fa922baf48285f69289a68b8a6338782138908815aac"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "4d43cb35ea67226a6bdb0dbf126c367e220c4d2c51940e385ce0c26c6ca56f83",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "肿瘤靶向",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "BRAFTOVI",
+        "number": "EMEA/H/C/004580",
+        "active": "Encorafenib",
+        "area": "Melanoma;Colorectal Neoplasms",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "210496",
+        "product": "002",
+        "values": {
+          "Ingredient": "ENCORAFENIB",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "BRAFTOVI",
+          "Applicant": "ARRAY BIOPHARMA INC",
+          "Strength": "75MG",
+          "Appl_Type": "N",
+          "Appl_No": "210496",
+          "Product_No": "002",
+          "TE_Code": "",
+          "Approval_Date": "Jun 27, 2018",
+          "RLD": "Yes",
+          "RS": "Yes",
+          "Type": "RX",
+          "Applicant_Full_Name": "ARRAY BIOPHARMA INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "f3f592f466a59b244ea73d565b15731038cbaf3448347e9ead43007330d24143",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "407709a54330192fb7bf9c659ef5fa5c322ace636b0fb006beaf282f8cd53a64",
+          "Applicant": "0c02d20355dd68247b31fa922baf48285f69289a68b8a6338782138908815aac",
+          "Strength": "5733670a1dfae667407d3877edc3cbd71c718e4bc5573adeccd5c43681fd357f",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "06aeec8d8499dbcf2d3a67b325fac02bef53182f8ccf0e8f4fa1d8359e2e3c95",
+          "Product_No": "f3f2837c2b6669057a26306e8098ee05a18044658898e07528da159fd9a0f57f",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "17a65e6619b585af37cf9fc0bc0de4e7a498619ee8f26a381ef0b458c6b0e0c6",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "0c02d20355dd68247b31fa922baf48285f69289a68b8a6338782138908815aac"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "BRAFTOVI / 210496/002"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_210496",
+      "generic": "Encorafenib",
+      "category": "肿瘤靶向",
+      "aliases": [
+        "210496"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "ENCORAFENIB · CAPSULE;ORAL · 75MG · NDA 210496",
+      "us_record": {
+        "Ingredient": "ENCORAFENIB",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "BRAFTOVI",
+        "Applicant": "ARRAY BIOPHARMA INC",
+        "Strength": "75MG",
+        "Appl_Type": "N",
+        "Appl_No": "210496",
+        "Product_No": "002",
+        "TE_Code": "",
+        "Approval_Date": "Jun 27, 2018",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ARRAY BIOPHARMA INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "BRAFTOVI",
+      "origin_company": "美国申请人：ARRAY BIOPHARMA INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "5b8ce55d265e10e7c11ac09378d4cd807583811d9cd52c6a24f9cf834fae2ef9"
+}

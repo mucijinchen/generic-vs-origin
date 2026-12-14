@@ -1,0 +1,269 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "us_021814",
+    "generic": "Tipranavir",
+    "category": "抗病毒",
+    "aliases": [
+      "021814"
+    ],
+    "forms": [
+      "CAPSULE"
+    ],
+    "note": "TIPRANAVIR · CAPSULE;ORAL · 250MG · NDA 021814",
+    "us_record": {
+      "Ingredient": "TIPRANAVIR",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "APTIVUS",
+      "Applicant": "BOEHRINGER INGELHEIM",
+      "Strength": "250MG",
+      "Appl_Type": "N",
+      "Appl_No": "021814",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Jun 22, 2005",
+      "RLD": "Yes",
+      "RS": "Yes",
+      "Type": "RX",
+      "Applicant_Full_Name": "BOEHRINGER INGELHEIM PHARMACEUTICALS INC"
+    },
+    "us_rld": true,
+    "source_url": "https://www.fda.gov/media/76860/download",
+    "origin_brand": "美国参比制剂",
+    "origin_brand_en": "APTIVUS",
+    "origin_company": "美国申请人：BOEHRINGER INGELHEIM PHARMACEUTICALS INC",
+    "domestic_examples": [],
+    "audit_status": "us_scope",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国参比产品、成分、剂型、途径、规格和申请人"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "aliases",
+      "forms",
+      "note",
+      "us_record",
+      "us_rld",
+      "origin_brand",
+      "origin_brand_en",
+      "origin_company",
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "field_evidence": {
+      "https://www.fda.gov/media/76860/download.Ingredient": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "TIPRANAVIR",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "c191f1a3fa27121cb20022db79ebe9a5218e5228d06b0517af5577b6987c2051"
+      },
+      "https://www.fda.gov/media/76860/download.DF;Route": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "CAPSULE;ORAL",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca"
+      },
+      "https://www.fda.gov/media/76860/download.Trade_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "APTIVUS",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "6c6844b6665dee8d4653096c256de56e306fdc40ea1ab4ebd7e1c09f160d7df0"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BOEHRINGER INGELHEIM",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "8ad6cbbc015bb2fbae3737bfa8d22b65121153a29af4ee81600b0bf4d4ea3679"
+      },
+      "https://www.fda.gov/media/76860/download.Strength": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "250MG",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b0c24fd05a2e604033a1f9c0e19daf85ac9ecdea8f094c86a6f8501f3b5477fa"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "N",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb"
+      },
+      "https://www.fda.gov/media/76860/download.Appl_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "021814",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "29e74141e44488929a613981e0ff12c486d17c7568379c88e86b2fb62a085435"
+      },
+      "https://www.fda.gov/media/76860/download.Product_No": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "001",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d"
+      },
+      "https://www.fda.gov/media/76860/download.Approval_Date": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Jun 22, 2005",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "9d32ef5cdb562d6cf074d8c5319944581adcaeee534dc4238e0715240c470175"
+      },
+      "https://www.fda.gov/media/76860/download.RLD": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.RS": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "Yes",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63"
+      },
+      "https://www.fda.gov/media/76860/download.Type": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "RX",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907"
+      },
+      "https://www.fda.gov/media/76860/download.Applicant_Full_Name": {
+        "url": "https://www.fda.gov/media/76860/download",
+        "date": "2026-12-14",
+        "excerpt": "BOEHRINGER INGELHEIM PHARMACEUTICALS INC",
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragment": "b58b912d09fd320fe3c3e4c77ac2ee3b567f09b6369f196d328a1831ddd0d176"
+      }
+    },
+    "status": "us_scope",
+    "sha256": "4e3caf74689e7bc32ddb4de196a1fcbd41fc4431a63eec0906f44752925d3cb7",
+    "source": "FDA Orange Book",
+    "summary": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+    "review": {
+      "kind": "美国参比产品行，分类参考 EMA 同品牌同成分疾病领域",
+      "category": "抗病毒",
+      "clinical_basis": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "brand": "APTIVUS",
+        "number": "EMEA/H/C/000631",
+        "active": "tipranavir",
+        "area": "HIV Infections",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.fda.gov/media/76860/download": {
+        "kind": "fda_ob",
+        "application": "021814",
+        "product": "001",
+        "values": {
+          "Ingredient": "TIPRANAVIR",
+          "DF;Route": "CAPSULE;ORAL",
+          "Trade_Name": "APTIVUS",
+          "Applicant": "BOEHRINGER INGELHEIM",
+          "Strength": "250MG",
+          "Appl_Type": "N",
+          "Appl_No": "021814",
+          "Product_No": "001",
+          "TE_Code": "",
+          "Approval_Date": "Jun 22, 2005",
+          "RLD": "Yes",
+          "RS": "Yes",
+          "Type": "RX",
+          "Applicant_Full_Name": "BOEHRINGER INGELHEIM PHARMACEUTICALS INC"
+        },
+        "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da",
+        "fragments": {
+          "Ingredient": "c191f1a3fa27121cb20022db79ebe9a5218e5228d06b0517af5577b6987c2051",
+          "DF;Route": "d7af0f1f4fd1f76fa3714f6651239fc052c0a4b4a1379af2b52f1b72d7988aca",
+          "Trade_Name": "6c6844b6665dee8d4653096c256de56e306fdc40ea1ab4ebd7e1c09f160d7df0",
+          "Applicant": "8ad6cbbc015bb2fbae3737bfa8d22b65121153a29af4ee81600b0bf4d4ea3679",
+          "Strength": "b0c24fd05a2e604033a1f9c0e19daf85ac9ecdea8f094c86a6f8501f3b5477fa",
+          "Appl_Type": "f9dfd61493ca94a454a5eed57383fda3e8c36afd6315c3aa952415d6f2637cdb",
+          "Appl_No": "29e74141e44488929a613981e0ff12c486d17c7568379c88e86b2fb62a085435",
+          "Product_No": "a3feaa646c54c2326763b52932b8dca80a69cf44bb81d7293e4f1c913a54f77d",
+          "TE_Code": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "Approval_Date": "9d32ef5cdb562d6cf074d8c5319944581adcaeee534dc4238e0715240c470175",
+          "RLD": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "RS": "184fda5c980b9d9cb375f42a528817c6235fbd4f79775a8018fae5afcbdf2a63",
+          "Type": "0204f1ccde76aad17b1afbbb6693162e66f2f47a804dfa6e2e769689eaf89907",
+          "Applicant_Full_Name": "b58b912d09fd320fe3c3e4c77ac2ee3b567f09b6369f196d328a1831ddd0d176"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "aliases",
+          "forms",
+          "note",
+          "us_record",
+          "us_rld",
+          "origin_brand",
+          "origin_brand_en",
+          "origin_company",
+          "domestic_examples"
+        ],
+        "excerpt": "APTIVUS / 021814/001"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "us_021814",
+      "generic": "Tipranavir",
+      "category": "抗病毒",
+      "aliases": [
+        "021814"
+      ],
+      "forms": [
+        "CAPSULE"
+      ],
+      "note": "TIPRANAVIR · CAPSULE;ORAL · 250MG · NDA 021814",
+      "us_record": {
+        "Ingredient": "TIPRANAVIR",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "APTIVUS",
+        "Applicant": "BOEHRINGER INGELHEIM",
+        "Strength": "250MG",
+        "Appl_Type": "N",
+        "Appl_No": "021814",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jun 22, 2005",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "BOEHRINGER INGELHEIM PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "APTIVUS",
+      "origin_company": "美国申请人：BOEHRINGER INGELHEIM PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比产品、成分、剂型、途径、规格和申请人"
+      ]
+    }
+  },
+  "reviewed_hash": "48ff51ba0cd756fb5e30d0dc5f4e8706d9e4d772e4de049f2e95296342fa878d"
+}

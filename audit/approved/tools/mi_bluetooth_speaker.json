@@ -1,0 +1,134 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "mi_bluetooth_speaker",
+    "item": "便携蓝牙音箱",
+    "category": "数码配件",
+    "bar": [
+      "Xiaomi Bluetooth Speaker"
+    ],
+    "origin_company": "",
+    "origin_traits": "标称重量 660g · 长宽高 20.2cm x 7.3cm x 7.3cm",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+    "aliases": [
+      "小米"
+    ],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "型号及列明规格"
+    ]
+  },
+  "evidence": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Bluetooth Speaker",
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragment": "99b00028b4924e0b28743e16cbd8afb34dd19c03ffed9d7d9e7220b3f25244c1"
+      },
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/.Weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+        "date": "2026-12-14",
+        "excerpt": "660g",
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragment": "6bcfdd5a2d644c4113eb63dcdc82ee1176f07a78a9fbcf6b014b2da71144bf1b"
+      },
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/.Length, width, height": {
+        "url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+        "date": "2026-12-14",
+        "excerpt": "20.2cm x 7.3cm x 7.3cm",
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragment": "6d24bcc24888c56be80a7fc26a1738ffcad94328a7cc22a874c4607f1f52c69e"
+      }
+    },
+    "status": "spec",
+    "sha256": "de7a5555c04cbc435435571e094c98acbcfcb78eac9eae1084980c8baa0240c7",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Weight",
+          "Length, width, height"
+        ],
+        "values": {
+          "product": "Xiaomi Bluetooth Speaker",
+          "Weight": "660g",
+          "Length, width, height": "20.2cm x 7.3cm x 7.3cm"
+        },
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragments": {
+          "product": "99b00028b4924e0b28743e16cbd8afb34dd19c03ffed9d7d9e7220b3f25244c1",
+          "Weight": "6bcfdd5a2d644c4113eb63dcdc82ee1176f07a78a9fbcf6b014b2da71144bf1b",
+          "Length, width, height": "6d24bcc24888c56be80a7fc26a1738ffcad94328a7cc22a874c4607f1f52c69e"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_bluetooth_speaker",
+      "item": "便携蓝牙音箱",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Bluetooth Speaker"
+      ],
+      "origin_company": "",
+      "origin_traits": "标称重量 660g · 长宽高 20.2cm x 7.3cm x 7.3cm",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "reviewed_hash": "6b538823454b1a82d472d44958c73293b822e420501c4188611fe3c444fbf8c5"
+}

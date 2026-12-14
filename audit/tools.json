@@ -2817,49 +2817,23 @@
   },
   "electric_kettle": {
     "status": "partial_pending",
-    "sha256": "a37e8d94340ac4dca5a73c8987131029567b5921ddb4c1315b2b68f75e7eeb4c",
+    "sha256": "15b1ccddbfa8aea130acd38d280ab0722156fe7469055a8e68dce6dc63591c1a",
     "fields": [
-      "domestic_examples"
+      "domestic_examples",
+      "aliases"
     ],
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/"
+      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
+      "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/"
     ],
     "date": "2026-12-14",
-    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
-    "source": "www.mi.com",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "source": "小米全球站",
     "pending": "产地、寿命与同条件差异未核",
     "review": {
-      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
     "before": {
-      "id": "electric_kettle",
-      "item": "电热水壶（304 内胆）",
-      "category": "厨房用品",
-      "bar": [
-        "日本 Tiger 虎牌",
-        "荷兰 Philips 飞利浦"
-      ],
-      "origin_company": "日本 Tiger / 荷兰 Philips",
-      "origin_traits": "内胆、壶嘴、滤网为 304 不锈钢且接触水的部位无裸露塑料件；温控器动作准确，干烧保护可靠；壶盖与壶身配合紧，倒水不滴漏；壶底与焊缝处理细致，长期烧水不点蚀、不结厚垢",
-      "domestic_traits": "国产电热水壶是全球主要产能，正规品牌（美的、苏泊尔、九阳等）性价比高、日常完全够用；风险集中在低价与礼品渠道：内胆用 201 甚至不锈铁冒充 304、壶盖内部与底盘用回收塑料，烧水带塑料味；温控用劣质双金属片，跳断温度不准、干烧保护不动作",
-      "gap": "内胆钢号（304 与 201 成本差明显）、接触水的塑料件用料与温控器件品质：省钢材、省温控器是低价壶最主要的两个降本点",
-      "domestic_examples": [
-        "美的 Midea",
-        "苏泊尔 SUPOR",
-        "九阳 Joyoung"
-      ],
-      "verdict": "domestic_ok",
-      "verify": "看 CCC（3C）认证标志——液体加热器在强制性认证范围内；看内胆上的 304/SUS304 钢印，并确认壶嘴、滤网、内盖接触水的部位都是一体不锈钢；首次烧水闻有无塑料味；烧开后看是否准点跳断，倒水看壶嘴是否滴漏；连用一两周看壶底有无锈点（201 易点蚀）；壶内容量刻度与额定功率要与家里插座匹配",
-      "aliases": [
-        "电热水壶",
-        "电水壶",
-        "烧水壶",
-        "304 内胆",
-        "electric kettle"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
       "id": "electric_kettle",
       "item": "电热水壶（304 内胆）",
       "category": "厨房用品",
@@ -2888,6 +2862,37 @@
       "second_url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
       "verified_on": "2026-12-14"
     },
+    "after": {
+      "id": "electric_kettle",
+      "item": "电热水壶（304 内胆）",
+      "category": "厨房用品",
+      "bar": [
+        "日本 Tiger 虎牌",
+        "荷兰 Philips 飞利浦"
+      ],
+      "origin_company": "日本 Tiger / 荷兰 Philips",
+      "origin_traits": "内胆、壶嘴、滤网为 304 不锈钢且接触水的部位无裸露塑料件；温控器动作准确，干烧保护可靠；壶盖与壶身配合紧，倒水不滴漏；壶底与焊缝处理细致，长期烧水不点蚀、不结厚垢",
+      "domestic_traits": "国产电热水壶是全球主要产能，正规品牌（美的、苏泊尔、九阳等）性价比高、日常完全够用；风险集中在低价与礼品渠道：内胆用 201 甚至不锈铁冒充 304、壶盖内部与底盘用回收塑料，烧水带塑料味；温控用劣质双金属片，跳断温度不准、干烧保护不动作",
+      "gap": "内胆钢号（304 与 201 成本差明显）、接触水的塑料件用料与温控器件品质：省钢材、省温控器是低价壶最主要的两个降本点",
+      "domestic_examples": [
+        "Xiaomi Electric Kettle 2 · 额定功率 1800W · 容量 1.7L",
+        "Xiaomi Electric Glass Kettle · 型号 MJDSH05FD · 额定电压 220-240V~"
+      ],
+      "verdict": "domestic_ok",
+      "verify": "看 CCC（3C）认证标志——液体加热器在强制性认证范围内；看内胆上的 304/SUS304 钢印，并确认壶嘴、滤网、内盖接触水的部位都是一体不锈钢；首次烧水闻有无塑料味；烧开后看是否准点跳断，倒水看壶嘴是否滴漏；连用一两周看壶底有无锈点（201 易点蚀）；壶内容量刻度与额定功率要与家里插座匹配",
+      "aliases": [
+        "电热水壶",
+        "电水壶",
+        "烧水壶",
+        "304 内胆",
+        "electric kettle",
+        "Xiaomi Electric Kettle 2",
+        "Xiaomi Electric Glass Kettle"
+      ],
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/",
+      "verified_on": "2026-12-14"
+    },
     "field_evidence": {
       "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/.product": {
         "url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
@@ -2909,10 +2914,31 @@
         "excerpt": "1.7L",
         "sha256": "6b65ee7dc618455c55b406419567e1248bb820df573692f96ef886707c794979",
         "fragment": "b970451ef4c92956e9548955823933e8f72b2b8bdc2e83bebd3115d4b845329f"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Glass Kettle",
+        "sha256": "8abb86c7a4dc47eb3b53ddb2653ce305fd79859632e195f0ef98c4e2976ada0e",
+        "fragment": "332e1fcdb3f28c7f64984243163bdfb5f2ebe532298f2c1aa2d256ad2e64df59"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJDSH05FD",
+        "sha256": "8abb86c7a4dc47eb3b53ddb2653ce305fd79859632e195f0ef98c4e2976ada0e",
+        "fragment": "ecbb9d2f8ca6f92dd97a7269a01636bb626f1b424c3f788f11a862f0e39a601d"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/.Rated voltage": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/",
+        "date": "2026-12-14",
+        "excerpt": "220-240V~",
+        "sha256": "8abb86c7a4dc47eb3b53ddb2653ce305fd79859632e195f0ef98c4e2976ada0e",
+        "fragment": "6466e810c449ba48696920a73291aedf11c71fe84fa381563a06f939031e6512"
       }
     },
     "review_due": "90天或证据变化",
-    "prior_commit": "bc8f825",
+    "prior_commit": "b64f0ae",
     "proof": {
       "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/": {
         "kind": "mi_spec",
@@ -2935,6 +2961,29 @@
           "domestic_examples"
         ],
         "excerpt": "小米全球版规格页"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-glass-kettle/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Rated voltage"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Glass Kettle",
+          "Product model": "MJDSH05FD",
+          "Rated voltage": "220-240V~"
+        },
+        "sha256": "8abb86c7a4dc47eb3b53ddb2653ce305fd79859632e195f0ef98c4e2976ada0e",
+        "fragments": {
+          "product": "332e1fcdb3f28c7f64984243163bdfb5f2ebe532298f2c1aa2d256ad2e64df59",
+          "Product model": "ecbb9d2f8ca6f92dd97a7269a01636bb626f1b424c3f788f11a862f0e39a601d",
+          "Rated voltage": "6466e810c449ba48696920a73291aedf11c71fe84fa381563a06f939031e6512"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
       }
     }
   },
@@ -4775,26 +4824,24 @@
   },
   "fitness_band": {
     "status": "spec",
-    "sha256": "ee2e16ae82aeb108d574678c523fc4ce3d2407af329ff73788ccb589b822d980",
+    "sha256": "9760aefd5ff93c4510a9b1fc547bbb88101922b7919afadfab8bca6d083b57b9",
     "fields": [
-      "型号与所列规格"
+      "型号与所列规格",
+      "domestic_examples",
+      "aliases"
     ],
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/"
+      "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/",
+      "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/"
     ],
     "date": "2026-12-14",
-    "summary": {
-      "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/": [
-        "Smart Band 9",
-        "1.62",
-        "490"
-      ]
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "source": "小米全球站",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
-    "source": "厂商规格页",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "fitness_band",
       "item": "运动手环",
       "category": "数码配件",
@@ -4825,6 +4872,92 @@
       "audit_scope": [
         "型号与所列规格"
       ]
+    },
+    "after": {
+      "id": "fitness_band",
+      "item": "运动手环",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Smart Band 9"
+      ],
+      "origin_company": "",
+      "origin_traits": "1.62 英寸 AMOLED 触控屏，分辨率 192 × 490。",
+      "domestic_traits": "其他型号待核。",
+      "domestic_examples": [
+        "Xiaomi Smart Band 9 Pro · 不含表带净重 Approx. 24.5g (weight without the strap) · 尺寸 43.27 × 32.49 × 10.8mm \n(without the heart rate sensor)"
+      ],
+      "verdict": "depends",
+      "gap": "仅对照公开规格，未进行同条件测试。",
+      "verify": "核对具体版本和适用条件，品牌所属地不能证明制造地。",
+      "aliases": [
+        "小米手环",
+        "fitness tracker",
+        "Xiaomi Smart Band 9 Pro"
+      ],
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/",
+      "verified_on": "2026-12-14",
+      "audit_status": "spec",
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-smart-band-9/specs/": [
+          "Smart Band 9",
+          "1.62",
+          "490"
+        ]
+      },
+      "audit_scope": [
+        "型号与所列规格"
+      ],
+      "second_url": "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/"
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Band 9 Pro",
+        "sha256": "4d639b6c61055d28ec88586d2fefc7e1afa1321802b1605d0ad2da9e0fd44d64",
+        "fragment": "ce7713f9f7690ab4b31ed47329a3c7ab4736d78a7543dd60f21b587752133a36"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/.Net Weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Approx. 24.5g (weight without the strap)",
+        "sha256": "4d639b6c61055d28ec88586d2fefc7e1afa1321802b1605d0ad2da9e0fd44d64",
+        "fragment": "ec0c3dd17b513c70963e5f1b5307822e587577511d7ee630c31f73cfdcaaaf40"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/.Dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "43.27 × 32.49 × 10.8mm \n(without the heart rate sensor)",
+        "sha256": "4d639b6c61055d28ec88586d2fefc7e1afa1321802b1605d0ad2da9e0fd44d64",
+        "fragment": "d3d7ce27a9f4ea80103ebae8091420801f75034b81145ede9ce8c60c44a9d5be"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-band-9-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Net Weight",
+          "Dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Band 9 Pro",
+          "Net Weight": "Approx. 24.5g (weight without the strap)",
+          "Dimensions": "43.27 × 32.49 × 10.8mm \n(without the heart rate sensor)"
+        },
+        "sha256": "4d639b6c61055d28ec88586d2fefc7e1afa1321802b1605d0ad2da9e0fd44d64",
+        "fragments": {
+          "product": "ce7713f9f7690ab4b31ed47329a3c7ab4736d78a7543dd60f21b587752133a36",
+          "Net Weight": "ec0c3dd17b513c70963e5f1b5307822e587577511d7ee630c31f73cfdcaaaf40",
+          "Dimensions": "d3d7ce27a9f4ea80103ebae8091420801f75034b81145ede9ce8c60c44a9d5be"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
+      }
     }
   },
   "side_shields": {
@@ -5001,15 +5134,18 @@
   },
   "smart_camera_c300": {
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/"
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/"
     ],
     "fields": [
       "model_specs",
-      "型号与规格"
+      "型号与规格",
+      "domestic_examples",
+      "aliases"
     ],
     "pending": "产地、寿命与同条件差异未核",
     "review": {
-      "kind": "复核型号对应规格，动态页面非正文变更不影响该字段"
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
     "field_evidence": {
       "model_specs": {
@@ -5042,13 +5178,33 @@
         "excerpt": "2304 × 1296",
         "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d",
         "fragment": "cec98a4291949a63ed23d15cd3fc1e80f6c047759ed14a0756a60fa10e2ee53d"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Camera C500 Pro",
+        "sha256": "c79b263ff38adf9ef94b9f005316b1ea2c2ea89c2696453b6f045e57f1ae4e72",
+        "fragment": "1e547eb237bb7a730277a30978bdf5475916da66d5c0a984873436e44305f625"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/.Product Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJSXJ16CM",
+        "sha256": "c79b263ff38adf9ef94b9f005316b1ea2c2ea89c2696453b6f045e57f1ae4e72",
+        "fragment": "7c8d84ca6cf7c3a27e3206d930e8b8aa652f02a908c1ffc1319bccf9daaba5ec"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/.Product Dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "78 x 78 x 124mm",
+        "sha256": "c79b263ff38adf9ef94b9f005316b1ea2c2ea89c2696453b6f045e57f1ae4e72",
+        "fragment": "2535848287cf597855bba5fb083b0153b35ace00b60001850d3ffae056bc6299"
       }
     },
     "date": "2026-12-14",
     "status": "spec",
-    "sha256": "0d854f8983487e0fc5400a55a81cb66e11b17c12a0552ce5b9277c7624d23669",
-    "before": null,
-    "after": {
+    "sha256": "9c65efd99a99efedd1b1b784fc2bfe32e0ec22840b4fc45d73fa389d54e97d81",
+    "before": {
       "id": "smart_camera_c300",
       "item": "室内智能摄像机",
       "category": "数码配件",
@@ -5080,10 +5236,46 @@
         ]
       }
     },
-    "source": "小米全球规格页",
-    "summary": "复核型号对应规格，动态页面非正文变更不影响该字段",
+    "after": {
+      "id": "smart_camera_c300",
+      "item": "室内智能摄像机",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi XMC01"
+      ],
+      "origin_company": "",
+      "origin_traits": "Xiaomi Smart Camera C300，分辨率 2304 × 1296。",
+      "domestic_traits": "暂无同条件对照。",
+      "domestic_examples": [
+        "Xiaomi Smart Camera C500 Pro · 型号 MJSXJ16CM · 尺寸 78 x 78 x 124mm"
+      ],
+      "gap": "",
+      "verify": "按具体型号核对规格和使用限制。",
+      "aliases": [
+        "小米",
+        "XMC01",
+        "Xiaomi Smart Camera C500 Pro"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号与规格"
+      ],
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/": [
+          "XMC01",
+          "2304",
+          "1296"
+        ]
+      },
+      "second_url": "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/"
+    },
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
     "review_due": "90天或证据变化",
-    "prior_commit": "bc8f825",
+    "prior_commit": "b64f0ae",
     "proof": {
       "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/": {
         "kind": "mi_spec",
@@ -5106,6 +5298,29 @@
           "型号与规格"
         ],
         "excerpt": "复核厂家规格页中型号及对应参数"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c500-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product Model",
+          "Product Dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Camera C500 Pro",
+          "Product Model": "MJSXJ16CM",
+          "Product Dimensions": "78 x 78 x 124mm"
+        },
+        "sha256": "c79b263ff38adf9ef94b9f005316b1ea2c2ea89c2696453b6f045e57f1ae4e72",
+        "fragments": {
+          "product": "1e547eb237bb7a730277a30978bdf5475916da66d5c0a984873436e44305f625",
+          "Product Model": "7c8d84ca6cf7c3a27e3206d930e8b8aa652f02a908c1ffc1319bccf9daaba5ec",
+          "Product Dimensions": "2535848287cf597855bba5fb083b0153b35ace00b60001850d3ffae056bc6299"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
       }
     }
   },
@@ -5873,10 +6088,13 @@
     "fields": [
       "item",
       "bar",
-      "origin_traits"
+      "origin_traits",
+      "domestic_examples",
+      "aliases"
     ],
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/"
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/"
     ],
     "field_evidence": {
       "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/.product": {
@@ -5899,19 +6117,40 @@
         "excerpt": "LCD",
         "sha256": "473458dcc462d084a4458f2402349cec564b6bc380ede4176107aba2cba5ee85",
         "fragment": "b87357496f4b068d45a78be2bf180c0b19906f974ec5806fb7253ff95a77ad43"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Projector L1 Pro",
+        "sha256": "ff4343fb8a7aea71f49140ce6a8c7eb3cd3e87142c75aea00d99a7b8f47ec837",
+        "fragment": "65ffced9b4a6dda7a1337add5816edca9df20e713e3532123908cb845838e1e9"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMTYY03PFMG",
+        "sha256": "ff4343fb8a7aea71f49140ce6a8c7eb3cd3e87142c75aea00d99a7b8f47ec837",
+        "fragment": "a3c8923b48834929f87aa9707cf75c5c1fcf39576152ff21637acc9e824ce693"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/.Items Dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "210 × 128 × 189 mm",
+        "sha256": "ff4343fb8a7aea71f49140ce6a8c7eb3cd3e87142c75aea00d99a7b8f47ec837",
+        "fragment": "efd8d86052b10756f09aba7ee19abd14bad251f4e7d1c71a2f99b4b289603cdf"
       }
     },
     "status": "spec",
-    "sha256": "910a8f23fa758cce68afefcdb3cb19871af3816b97716e74696f57ab3022f482",
-    "source": "www.mi.com",
-    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "sha256": "5eb73ad9c81b00b7595367c33f993b69037858fc90f22e7f329d9b3224798d70",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
     "review": {
-      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
     "date": "2026-12-14",
     "pending": "产地、寿命与同条件差异未核",
     "review_due": "90天或证据变化",
-    "prior_commit": "bc8f825",
+    "prior_commit": "b64f0ae",
     "proof": {
       "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/": {
         "kind": "mi_spec",
@@ -5936,10 +6175,32 @@
           "origin_traits"
         ],
         "excerpt": "小米全球版规格页"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Items Dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Projector L1 Pro",
+          "Model": "XMTYY03PFMG",
+          "Items Dimensions": "210 × 128 × 189 mm"
+        },
+        "sha256": "ff4343fb8a7aea71f49140ce6a8c7eb3cd3e87142c75aea00d99a7b8f47ec837",
+        "fragments": {
+          "product": "65ffced9b4a6dda7a1337add5816edca9df20e713e3532123908cb845838e1e9",
+          "Model": "a3c8923b48834929f87aa9707cf75c5c1fcf39576152ff21637acc9e824ce693",
+          "Items Dimensions": "efd8d86052b10756f09aba7ee19abd14bad251f4e7d1c71a2f99b4b289603cdf"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
       }
     },
-    "before": null,
-    "after": {
+    "before": {
       "id": "model_15",
       "item": "智能投影机",
       "category": "摄影器材及耗材",
@@ -5962,16 +6223,47 @@
       "audit_scope": [
         "型号及列明规格"
       ]
+    },
+    "after": {
+      "id": "model_15",
+      "item": "智能投影机",
+      "category": "摄影器材及耗材",
+      "bar": [
+        "Xiaomi Smart Projector L1"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMTYY03FMG · 显示技术 LCD",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [
+        "Xiaomi Smart Projector L1 Pro · 型号 XMTYY03PFMG · 尺寸 210 × 128 × 189 mm"
+      ],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米",
+        "Xiaomi Smart Projector L1 Pro"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ],
+      "second_url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1-pro/specs/"
     }
   },
   "model_16": {
     "fields": [
       "item",
       "bar",
-      "origin_traits"
+      "origin_traits",
+      "domestic_examples",
+      "aliases"
     ],
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/"
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/"
     ],
     "field_evidence": {
       "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/.product": {
@@ -5994,19 +6286,40 @@
         "excerpt": "2 x 3\" (50 x 76mm)",
         "sha256": "2d5c87154773b258f5f83afdd84ef1846cb8d52bb1edd6b4fc3c7d8b843f1b50",
         "fragment": "d38a86ba350c9e61af385d466123113284a9965ffa5fbd170373108a6be9827d"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Portable Photo Printer Pro",
+        "sha256": "a69a1695a5e1df0956a87acca6f8d9a9608719ad0075667c6e1d8b5f92399004",
+        "fragment": "85bb238af15fe244aedbcd0471d9c59488ad53516b58fd1ad78b9ab1f2f22a72"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/.Printing technology": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Dye sublimation",
+        "sha256": "a69a1695a5e1df0956a87acca6f8d9a9608719ad0075667c6e1d8b5f92399004",
+        "fragment": "21c1b12c0c1c87cf8c0210e3cd4c84986c7b067ce42e592b3178d268c5a99df2"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/.Printer paper size": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "2 × 3 inches (50 × 76mm)",
+        "sha256": "a69a1695a5e1df0956a87acca6f8d9a9608719ad0075667c6e1d8b5f92399004",
+        "fragment": "20adef720a37fd0d5c959fba569688a0db7b09fde6f0c67a5700328ac9c19f34"
       }
     },
     "status": "spec",
-    "sha256": "7b24681eba658b1e94798c3fa3bb34ab3f966a4bad03a2f616377a0165126759",
-    "source": "www.mi.com",
-    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "sha256": "5cc4ed9899bbdf1974dddcfe3bd70c4933ca3499e29cd8a5b478bf00dbe4ce73",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
     "review": {
-      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
     "date": "2026-12-14",
     "pending": "产地、寿命与同条件差异未核",
     "review_due": "90天或证据变化",
-    "prior_commit": "bc8f825",
+    "prior_commit": "b64f0ae",
     "proof": {
       "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/": {
         "kind": "mi_spec",
@@ -6031,10 +6344,32 @@
           "origin_traits"
         ],
         "excerpt": "小米全球版规格页"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Printing technology",
+          "Printer paper size"
+        ],
+        "values": {
+          "product": "Xiaomi Portable Photo Printer Pro",
+          "Printing technology": "Dye sublimation",
+          "Printer paper size": "2 × 3 inches (50 × 76mm)"
+        },
+        "sha256": "a69a1695a5e1df0956a87acca6f8d9a9608719ad0075667c6e1d8b5f92399004",
+        "fragments": {
+          "product": "85bb238af15fe244aedbcd0471d9c59488ad53516b58fd1ad78b9ab1f2f22a72",
+          "Printing technology": "21c1b12c0c1c87cf8c0210e3cd4c84986c7b067ce42e592b3178d268c5a99df2",
+          "Printer paper size": "20adef720a37fd0d5c959fba569688a0db7b09fde6f0c67a5700328ac9c19f34"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
       }
     },
-    "before": null,
-    "after": {
+    "before": {
       "id": "model_16",
       "item": "便携照片打印机",
       "category": "摄影器材及耗材",
@@ -6057,6 +6392,34 @@
       "audit_scope": [
         "型号及列明规格"
       ]
+    },
+    "after": {
+      "id": "model_16",
+      "item": "便携照片打印机",
+      "category": "摄影器材及耗材",
+      "bar": [
+        "Xiaomi Portable Photo Printer 1S"
+      ],
+      "origin_company": "",
+      "origin_traits": "打印技术 Heat-sensitive (ZINK) · 相纸规格 2 x 3\" (50 x 76mm)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [
+        "Xiaomi Portable Photo Printer Pro · 打印技术 Dye sublimation · 相纸尺寸 2 × 3 inches (50 × 76mm)"
+      ],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米",
+        "Xiaomi Portable Photo Printer Pro"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ],
+      "second_url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-pro/specs/"
     }
   },
   "model_17": {
@@ -6253,10 +6616,13 @@
     "fields": [
       "item",
       "bar",
-      "origin_traits"
+      "origin_traits",
+      "domestic_examples",
+      "aliases"
     ],
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/"
+      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+      "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/"
     ],
     "field_evidence": {
       "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/.product": {
@@ -6279,19 +6645,40 @@
         "excerpt": "1920 x 1080",
         "sha256": "337dc497335f0ffcb5e155b5e67681d509231abf689052b0802c2b05bcd76a57",
         "fragment": "bb879ea9f6a3f11955d2ca6952fa53a99e451a0b295cf10b0f232e7441f465ed"
+      },
+      "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Mini LED Gaming Monitor G Pro 27i",
+        "sha256": "9f784c2452783caaba60a37482865bbba089d6e50bec25f2bf5ec25bebc27092",
+        "fragment": "010931d308f796cabddea593fa4db8d167102a74c78fa06531fdfc0762ea1b63"
+      },
+      "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/.Product Model:": {
+        "url": "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/",
+        "date": "2026-12-14",
+        "excerpt": "P27QBA-RGPGL",
+        "sha256": "9f784c2452783caaba60a37482865bbba089d6e50bec25f2bf5ec25bebc27092",
+        "fragment": "b5d8a78b7d9e924390531ab4779178d808d53f5a8745bedfe85acb9fb86aa7d0"
+      },
+      "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/.Rated Power:": {
+        "url": "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/",
+        "date": "2026-12-14",
+        "excerpt": "65W",
+        "sha256": "9f784c2452783caaba60a37482865bbba089d6e50bec25f2bf5ec25bebc27092",
+        "fragment": "93315452133f285199c0a71e96d75b815d2d2b7f8f61c5fcbbe8878288e10e36"
       }
     },
     "status": "spec",
-    "sha256": "e672f7d77000de3b8db10fc63618dea8133483dd59b80dcdc7d1cda891ab61bf",
-    "source": "www.mi.com",
-    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "sha256": "e2449dfb78be83d723dfc254a2f0b6c0a6ac4d3af0ce06b675f5f74261e1d2fe",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
     "review": {
-      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
     "date": "2026-12-14",
     "pending": "产地、寿命与同条件差异未核",
     "review_due": "90天或证据变化",
-    "prior_commit": "bc8f825",
+    "prior_commit": "b64f0ae",
     "proof": {
       "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/": {
         "kind": "mi_spec",
@@ -6316,10 +6703,32 @@
           "origin_traits"
         ],
         "excerpt": "小米全球版规格页"
+      },
+      "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product Model:",
+          "Rated Power:"
+        ],
+        "values": {
+          "product": "Xiaomi Mini LED Gaming Monitor G Pro 27i",
+          "Product Model:": "P27QBA-RGPGL",
+          "Rated Power:": "65W"
+        },
+        "sha256": "9f784c2452783caaba60a37482865bbba089d6e50bec25f2bf5ec25bebc27092",
+        "fragments": {
+          "product": "010931d308f796cabddea593fa4db8d167102a74c78fa06531fdfc0762ea1b63",
+          "Product Model:": "b5d8a78b7d9e924390531ab4779178d808d53f5a8745bedfe85acb9fb86aa7d0",
+          "Rated Power:": "93315452133f285199c0a71e96d75b815d2d2b7f8f61c5fcbbe8878288e10e36"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
       }
     },
-    "before": null,
-    "after": {
+    "before": {
       "id": "model_20",
       "item": "桌面显示器",
       "category": "数码配件",
@@ -6342,16 +6751,47 @@
       "audit_scope": [
         "型号及列明规格"
       ]
+    },
+    "after": {
+      "id": "model_20",
+      "item": "桌面显示器",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Monitor A24i"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 P24FBA-RAGL · 最高分辨率 1920 x 1080",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [
+        "Xiaomi Mini LED Gaming Monitor G Pro 27i · 型号 P27QBA-RGPGL · 额定功率 65W"
+      ],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米",
+        "Xiaomi Mini LED Gaming Monitor G Pro 27i"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ],
+      "second_url": "https://www.mi.com/global/product/xiaomi-mini-led-gaming-monitor-g-pro-27i/specs/"
     }
   },
   "model_21": {
     "fields": [
       "item",
       "bar",
-      "origin_traits"
+      "origin_traits",
+      "domestic_examples",
+      "aliases"
     ],
     "urls": [
-      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/"
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/"
     ],
     "field_evidence": {
       "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/.product": {
@@ -6374,19 +6814,40 @@
         "excerpt": "628g",
         "sha256": "9eeffd0a24089757c1ddd8434feb5c115aae2b4194a30ffea77a868e33611898",
         "fragment": "1932f57d3d3e45b6a70d8523fb3acf051ebb0e8e38c3988b7045cf7f3d65fe9a"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Speaker Lite",
+        "sha256": "558fd62342ef904378d3b613b0fd7e7c393a173b6e7b214f70492881544a18c8",
+        "fragment": "763822334a112e27515a21f20223beef723a355626746755fa3aaf0e3770bd29"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/.Model Number:": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "07G",
+        "sha256": "558fd62342ef904378d3b613b0fd7e7c393a173b6e7b214f70492881544a18c8",
+        "fragment": "7a78f5ba53ff25ef4fdb9b21da296f37d8a8069f13c674f64c71e9f811d4ad58"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/.Product Weight:": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/",
+        "date": "2026-12-14",
+        "excerpt": "460g",
+        "sha256": "558fd62342ef904378d3b613b0fd7e7c393a173b6e7b214f70492881544a18c8",
+        "fragment": "6f47aba5ce6ea289e7753fd8d99f6f2411cc648189e8645ba9e2d9ce7b408b55"
       }
     },
     "status": "spec",
-    "sha256": "50d175a16f84fa9306d5fe9ab2099c0f05540b8860e44f4c7c1acd67c74f7a37",
-    "source": "www.mi.com",
-    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "sha256": "6af7fbc1b0816de714aae529a95e77f22fe9c5bbf0bb505717dd5d499f26dc9f",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
     "review": {
-      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
     },
     "date": "2026-12-14",
     "pending": "产地、寿命与同条件差异未核",
     "review_due": "90天或证据变化",
-    "prior_commit": "bc8f825",
+    "prior_commit": "b64f0ae",
     "proof": {
       "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/": {
         "kind": "mi_spec",
@@ -6411,10 +6872,32 @@
           "origin_traits"
         ],
         "excerpt": "小米全球版规格页"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model Number:",
+          "Product Weight:"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Speaker Lite",
+          "Model Number:": "07G",
+          "Product Weight:": "460g"
+        },
+        "sha256": "558fd62342ef904378d3b613b0fd7e7c393a173b6e7b214f70492881544a18c8",
+        "fragments": {
+          "product": "763822334a112e27515a21f20223beef723a355626746755fa3aaf0e3770bd29",
+          "Model Number:": "7a78f5ba53ff25ef4fdb9b21da296f37d8a8069f13c674f64c71e9f811d4ad58",
+          "Product Weight:": "6f47aba5ce6ea289e7753fd8d99f6f2411cc648189e8645ba9e2d9ce7b408b55"
+        },
+        "fields": [
+          "domestic_examples",
+          "aliases"
+        ],
+        "excerpt": "小米全球规格页"
       }
     },
-    "before": null,
-    "after": {
+    "before": {
       "id": "model_21",
       "item": "智能音箱",
       "category": "数码配件",
@@ -6437,6 +6920,34 @@
       "audit_scope": [
         "型号及列明规格"
       ]
+    },
+    "after": {
+      "id": "model_21",
+      "item": "智能音箱",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Smart Speaker IR Control"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 L05G · 重量 628g",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [
+        "Xiaomi Smart Speaker Lite · 型号 07G · 重量 460g"
+      ],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米",
+        "Xiaomi Smart Speaker Lite"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ],
+      "second_url": "https://www.mi.com/global/product/xiaomi-smart-speaker-lite/specs/"
     }
   },
   "model_22": {
@@ -7479,5 +7990,530 @@
     "source": "TP-Link US 产品页标题",
     "pending": "实际制造地、地区版本差异和同条件性能未核实",
     "review_due": "标题变化或满90天"
+  },
+  "mi_0": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Scooter 4",
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragment": "6daac4d02ff92d18f2783006d557cf7d459ba2e237aaeadd030e7b502533ffd4"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/.Product weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+        "date": "2026-12-14",
+        "excerpt": "17.2kg",
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragment": "a4303bfb6ace66a3c13767e2558b2da8cd24dae7742e30833c4d4e57bb9bafbb"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/.Rated power": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+        "date": "2026-12-14",
+        "excerpt": "300W",
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragment": "26faef72504b6d2b6ebe6bca71ab62befba3f5bea66cdac406863eea39faefc3"
+      }
+    },
+    "status": "spec",
+    "sha256": "3efb6961ca80ca0a833b68888dc88ce72b296253d67dd7dc867215098706e641",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product weight",
+          "Rated power"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Scooter 4",
+          "Product weight": "17.2kg",
+          "Rated power": "300W"
+        },
+        "sha256": "4b16e10790041b36a3022834b1b4c867dc03ea29e8e10c3c1c6f069596a3ce29",
+        "fragments": {
+          "product": "6daac4d02ff92d18f2783006d557cf7d459ba2e237aaeadd030e7b502533ffd4",
+          "Product weight": "a4303bfb6ace66a3c13767e2558b2da8cd24dae7742e30833c4d4e57bb9bafbb",
+          "Rated power": "26faef72504b6d2b6ebe6bca71ab62befba3f5bea66cdac406863eea39faefc3"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_0",
+      "item": "电动滑板车",
+      "category": "户外运动",
+      "bar": [
+        "Xiaomi Electric Scooter 4"
+      ],
+      "origin_company": "",
+      "origin_traits": "重量 17.2kg · 额定功率 300W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-scooter-4/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "mi_electric_shaver_s101": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Shaver S101",
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragment": "727bd5785285b53bf5754f0509c336c7c4b2651e3bb7d58bd5b108e6bedf5fe3"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+        "date": "2026-12-14",
+        "excerpt": "S101",
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragment": "cec1097810aed831e36124b362834411ba8e231cadfca87e39d2e1bff9600999"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/.Charging port": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Type-C",
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragment": "106520b5d50e6ea6b8f2a3873720a60faa535a98292ae38cb64347e075d1cf28"
+      }
+    },
+    "status": "spec",
+    "sha256": "9180b1986d127a536fe58d5fd8beca6385f3cd0bdc044c2e22c6083fd1fab9f0",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Charging port"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Shaver S101",
+          "Product model": "S101",
+          "Charging port": "Type-C"
+        },
+        "sha256": "2eec87a91a619c3d1c68f000f036618a16ad926a04dac07655024703c316fa27",
+        "fragments": {
+          "product": "727bd5785285b53bf5754f0509c336c7c4b2651e3bb7d58bd5b108e6bedf5fe3",
+          "Product model": "cec1097810aed831e36124b362834411ba8e231cadfca87e39d2e1bff9600999",
+          "Charging port": "106520b5d50e6ea6b8f2a3873720a60faa535a98292ae38cb64347e075d1cf28"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_electric_shaver_s101",
+      "item": "电动剃须刀",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Electric Shaver S101"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 S101 · 充电口 Type-C",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-shaver-s101/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "mi_nose_hair_trimmer": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Nose Hair Trimmer",
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragment": "e59d3d8d46fd5911174c5dce2b8b591e01f9782fed188deabae3afaa2c52e2ea"
+      },
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJGHB1LF",
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragment": "3284a1a483cb2090fd7b9efcd689f088eb4f9c92c6a5e1490f3aee272cf0fe51"
+      },
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/.Charging time": {
+        "url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Approx. 1.5 hours",
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragment": "66a090f0242d0cb4d66c4251409cafe1832c41dd608fb742816eafa3db0b91e2"
+      }
+    },
+    "status": "spec",
+    "sha256": "bf0b5d1f098077548899f1d6e7cc7131f18e97a7ef03f8ecc7b0083328653878",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Charging time"
+        ],
+        "values": {
+          "product": "Xiaomi Nose Hair Trimmer",
+          "Model": "MJGHB1LF",
+          "Charging time": "Approx. 1.5 hours"
+        },
+        "sha256": "acd7a437fb941d930ccdf6f93ebef6e8f9c3c8cb8e70a918ade4a90221420a2e",
+        "fragments": {
+          "product": "e59d3d8d46fd5911174c5dce2b8b591e01f9782fed188deabae3afaa2c52e2ea",
+          "Model": "3284a1a483cb2090fd7b9efcd689f088eb4f9c92c6a5e1490f3aee272cf0fe51",
+          "Charging time": "66a090f0242d0cb4d66c4251409cafe1832c41dd608fb742816eafa3db0b91e2"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_nose_hair_trimmer",
+      "item": "鼻毛修剪器",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Nose Hair Trimmer"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJGHB1LF · 标称充电时间 Approx. 1.5 hours",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-nose-hair-trimmer/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "mi_grooming_kit_pro": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Grooming Kit Pro",
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragment": "ad4ba352236de7d2488b7c703daeb61a1d93e90eac28bb400361db0d43942594"
+      },
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/.Model:": {
+        "url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMGHT2KITLF",
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragment": "5b0a923ebae0b36e33d5b29346ef859908d2f8943d1893a49f0b7362df534247"
+      },
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/.Battery capacity:": {
+        "url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "800mAh",
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragment": "34612b249fd3837deddef953e1927c578c918b411ad3666a5a2928e85721f6c1"
+      }
+    },
+    "status": "spec",
+    "sha256": "8646d3912b88343d097e8b8e9aac533b6851ced80c864f4cce178ccb464ef311",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model:",
+          "Battery capacity:"
+        ],
+        "values": {
+          "product": "Xiaomi Grooming Kit Pro",
+          "Model:": "XMGHT2KITLF",
+          "Battery capacity:": "800mAh"
+        },
+        "sha256": "6a03160aa31ac5586cb5d88f9612fe970243c9bc8e4a165d3302dbcaf57f2c3a",
+        "fragments": {
+          "product": "ad4ba352236de7d2488b7c703daeb61a1d93e90eac28bb400361db0d43942594",
+          "Model:": "5b0a923ebae0b36e33d5b29346ef859908d2f8943d1893a49f0b7362df534247",
+          "Battery capacity:": "34612b249fd3837deddef953e1927c578c918b411ad3666a5a2928e85721f6c1"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_grooming_kit_pro",
+      "item": "多功能理容套装",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Grooming Kit Pro"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMGHT2KITLF · 电池容量 800mAh",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-grooming-kit-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "mi_bluetooth_speaker": {
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "aliases",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Bluetooth Speaker",
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragment": "99b00028b4924e0b28743e16cbd8afb34dd19c03ffed9d7d9e7220b3f25244c1"
+      },
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/.Weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+        "date": "2026-12-14",
+        "excerpt": "660g",
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragment": "6bcfdd5a2d644c4113eb63dcdc82ee1176f07a78a9fbcf6b014b2da71144bf1b"
+      },
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/.Length, width, height": {
+        "url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+        "date": "2026-12-14",
+        "excerpt": "20.2cm x 7.3cm x 7.3cm",
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragment": "6d24bcc24888c56be80a7fc26a1738ffcad94328a7cc22a874c4607f1f52c69e"
+      }
+    },
+    "status": "spec",
+    "sha256": "de7a5555c04cbc435435571e094c98acbcfcb78eac9eae1084980c8baa0240c7",
+    "source": "小米全球站",
+    "summary": "小米全球规格页，所列参数，不代表产地或性能优劣",
+    "review": {
+      "kind": "小米全球规格页，所列参数，不代表产地或性能优劣"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "b64f0ae",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Weight",
+          "Length, width, height"
+        ],
+        "values": {
+          "product": "Xiaomi Bluetooth Speaker",
+          "Weight": "660g",
+          "Length, width, height": "20.2cm x 7.3cm x 7.3cm"
+        },
+        "sha256": "2c26b7e495e58203b2957ab2aad22805602a93a48d87878b1ba92da0017ea669",
+        "fragments": {
+          "product": "99b00028b4924e0b28743e16cbd8afb34dd19c03ffed9d7d9e7220b3f25244c1",
+          "Weight": "6bcfdd5a2d644c4113eb63dcdc82ee1176f07a78a9fbcf6b014b2da71144bf1b",
+          "Length, width, height": "6d24bcc24888c56be80a7fc26a1738ffcad94328a7cc22a874c4607f1f52c69e"
+        },
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "aliases",
+          "verdict"
+        ],
+        "excerpt": "小米全球规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "mi_bluetooth_speaker",
+      "item": "便携蓝牙音箱",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Bluetooth Speaker"
+      ],
+      "origin_company": "",
+      "origin_traits": "标称重量 660g · 长宽高 20.2cm x 7.3cm x 7.3cm",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-bluetooth-speaker/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
   }
 }
