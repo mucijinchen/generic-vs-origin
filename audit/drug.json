@@ -700,25 +700,143 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "febuxostat": {
-    "status": "pending",
-    "sha256": "f9305e464eb6b673cd5b6e476fd52bd10c35d10a77921ccebbbc0ddfa17c7731",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {
-      "domestic_examples": [
-        "优立通（江苏万邦）",
-        "非布司他片（国内多家）"
+    "status": "us_scope",
+    "sha256": "34d3eb7ef92cfa898dff530ae660811c440f498ea9ed2ce6e32772382831b230",
+    "fields": [
+      "美国参比片剂和申请人",
+      "欧盟与日本商品名",
+      "成分",
+      "分类"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download",
+      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "https://www.pmda.go.jp/files/000281190.pdf"
+    ],
+    "date": "2026-12-14",
+    "source": "FDA products.txt、EMA 药品目录、PMDA 批准清单",
+    "summary": {
+      "Ingredient": "FEBUXOSTAT",
+      "DF;Route": "TABLET;ORAL",
+      "Trade_Name": "ULORIC",
+      "Applicant": "TAKEDA PHARMS USA",
+      "Strength": "40MG",
+      "Appl_Type": "N",
+      "Appl_No": "021856",
+      "Product_No": "001",
+      "TE_Code": "AB",
+      "Approval_Date": "Feb 13, 2009",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "TAKEDA PHARMACEUTICALS USA INC"
+    },
+    "before": [
+      {
+        "id": "febuxostat_tab",
+        "generic": "非布司他片",
+        "origin_brand": "",
+        "origin_brand_en": "Uloric",
+        "origin_company": "帝人制药（Teijin）",
+        "domestic_examples": [
+          "非布司他片（江苏万邦生化医药）",
+          "非布司他片（杭州朱养心药业）"
+        ],
+        "category": "解热镇痛抗炎",
+        "forms": [
+          "片剂"
+        ],
+        "note": "非布司他为黄嘌呤氧化酶抑制剂，欧洲获批品牌Adenuric；不是中国原创成分。中国上市及商品名需另查。",
+        "aliases": [
+          "Febuxostat"
+        ],
+        "domestic_original": false,
+        "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adenuric",
+        "verified_on": "2026-12-14",
+        "audit_status": "partial_pending"
+      },
+      {
+        "id": "febuxostat",
+        "generic": "非布司他",
+        "origin_brand": "菲布力",
+        "origin_brand_en": "Feburic",
+        "origin_company": "帝人",
+        "domestic_examples": [
+          "优立通（江苏万邦）"
+        ],
+        "category": "免疫与风湿",
+        "forms": [
+          "片剂"
+        ],
+        "note": "黄嘌呤氧化酶抑制剂，原研为日本帝人（商品名 Feburic/菲布力），国内以优立通等仿制为主。",
+        "aliases": [
+          "Febuxostat"
+        ],
+        "audit_status": "pending"
+      }
+    ],
+    "after": {
+      "id": "febuxostat",
+      "generic": "非布司他片",
+      "forms": [
+        "TABLET"
+      ],
+      "category": "免疫与风湿",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Uloric",
+      "origin_company": "美国申请人：TAKEDA PHARMACEUTICALS USA INC",
+      "note": "Febuxostat · ORAL · 美国规格示例 40MG · NDA 021856。日本资料列 Feburic，欧盟资料列 Adenuric。各地区批准信息独立，不能推定可替换。",
+      "aliases": [
+        "非布司他",
+        "Febuxostat",
+        "Adenuric",
+        "Feburic"
+      ],
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "us_rld": true,
+      "us_record": {
+        "Ingredient": "FEBUXOSTAT",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ULORIC",
+        "Applicant": "TAKEDA PHARMS USA",
+        "Strength": "40MG",
+        "Appl_Type": "N",
+        "Appl_No": "021856",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Feb 13, 2009",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "TAKEDA PHARMACEUTICALS USA INC"
+      },
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "pmda_url": "https://www.pmda.go.jp/files/000281190.pdf",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比片剂和申请人",
+        "欧盟与日本商品名",
+        "成分",
+        "分类"
       ]
     },
-    "after": {
-      "domestic_examples": [
-        "优立通（江苏万邦）"
-      ]
+    "pending": "中国批准信息、原研身份、厂商及过评待核",
+    "review": "资料变化或90天",
+    "field_evidence": {
+      "日本商品名及成分": {
+        "url": "https://www.pmda.go.jp/files/000281190.pdf",
+        "excerpt": "Jun. 26, 2023 Feburic Tablet 10 mg · Febuxostat",
+        "sha256": "e1771f98c653699d0e4fc893650f27af047c5a60406013243786c8944c14e272",
+        "date": "2026-12-14"
+      },
+      "欧盟商品名及分类": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "excerpt": "EMEA/H/C/000777 Adenuric · febuxostat · Gout",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+        "date": "2026-12-14"
+      }
     }
   },
   "calcitriol": {
@@ -11135,19 +11253,6 @@
     "after": {
       "domestic_examples": []
     }
-  },
-  "febuxostat_tab": {
-    "status": "partial_pending",
-    "sha256": "340ff45012a2aba7da6fb0004c1020d5af4b813667ad3a142ad6aaf2377f3013",
-    "fields": [],
-    "urls": [
-      "https://www.ema.europa.eu/en/medicines/human/EPAR/adenuric"
-    ],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "bempedoic_acid": {
     "status": "stale",

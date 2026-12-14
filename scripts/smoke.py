@@ -1,14 +1,15 @@
+import shutil
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path='/usr/bin/chromium' if Path('/usr/bin/chromium').exists() else None)
+ b=p.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'))
  for w in (390,1440):
   page=b.new_page(color_scheme='dark' if w==390 else 'light',viewport={'width':w,'height':850})
   page.route("http://localhost/**",lambda route:route.fulfill(path=Path(route.request.url.split("/")[-1]).name))
   page.set_default_timeout(3500)
   errors=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
-  for name,queries in [('drug',[('H20244251','帝乐通'),('江西施美','施达津'),('可申达','非奈利酮'),('Prograf','他克莫司'),('Aristada','阿立哌唑月桂酰'),('拉坦噻吗','拉坦前列素'),('Journavx','Suzetrigine')]),('tools',[('MJDDLSD003QW','电动精密螺丝刀'),('MJCQB06QW','轮胎充气泵'),('护目镜','带侧护的防护眼镜'),('AX3000T','双频 Wi-Fi 6')])]:
+  for name,queries in [('drug',[('Feburic','Adenuric'),('H20244251','帝乐通'),('江西施美','施达津'),('可申达','非奈利酮'),('Prograf','他克莫司'),('Aristada','阿立哌唑月桂酰'),('拉坦噻吗','拉坦前列素'),('Journavx','Suzetrigine')]),('tools',[('MJDDLSD003QW','电动精密螺丝刀'),('MJCQB06QW','轮胎充气泵'),('护目镜','带侧护的防护眼镜'),('AX3000T','双频 Wi-Fi 6')])]:
    page.goto('http://localhost/index.html')
    page.click(f'a[href="{name}.html"]')
    if name=='drug' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).drugs.some(x=>x.id==='cn_ciclo_eye')") and ('HJ20220043','Santen Oy') not in queries: queries.append(('HJ20220043','Santen Oy'))

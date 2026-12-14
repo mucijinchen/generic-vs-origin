@@ -23,6 +23,7 @@ if __name__=='__main__':
     urls={url for r in drugs+tools for url in [r.get('source_url'),r.get('second_url')] if url}
     urls.update(p['url'] for r in drugs for p in r.get('cn',[]))
     urls.update(r['category_url'] for r in drugs if r.get('category_url'))
+    urls.update(r["pmda_url"] for r in drugs if r.get("pmda_url"))
     urls.add("https://www.tp-link.com/us/home-networking/wifi-router/")
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         pages=dict(zip(sorted(urls),pool.map(get,sorted(urls))))

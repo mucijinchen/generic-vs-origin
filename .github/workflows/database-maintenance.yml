@@ -13,16 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - run: python scripts/build.py --check
-      - run: pip install playwright && python -m playwright install --with-deps chromium
+      - run: python scripts/test_release.py && python scripts/build.py --check
+      - run: pip install --retries 4 playwright==1.58.0 && google-chrome --version
       - run: python scripts/smoke.py
       - if: github.event_name != 'pull_request'
-        run: pip install openpyxl==3.1.5 && sudo apt-get install -y poppler-utils && python scripts/sources.py
-      - uses: actions/upload-artifact@v4
+        run: pip install openpyxl==3.1.5 && (which pdftotext || sudo apt-get install -y poppler-utils) && python scripts/sources.py
+      - uses: actions/upload-artifact@v6
         if: github.event_name != 'pull_request'
         with:
           name: source-check
@@ -38,10 +38,10 @@ jobs:
       contents: write
       pages: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Validate baseline and apply approved records only
@@ -57,8 +57,8 @@ jobs:
           if ! git diff --quiet -- data audit; then echo 'ready=yes' >> "$GITHUB_OUTPUT"; fi
       - if: steps.changes.outputs.ready == 'yes'
         run: |
-          pip install playwright
-          python -m playwright install --with-deps chromium
+          pip install --retries 4 playwright==1.58.0
+          google-chrome --version
           python scripts/smoke.py
       - name: Fast-forward main and request a Pages build
         if: steps.changes.outputs.ready == 'yes'

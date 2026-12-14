@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 632,
+    "count": 631,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -509,22 +509,50 @@
     },
     {
       "id": "febuxostat",
-      "generic": "非布司他",
-      "origin_brand": "菲布力",
-      "origin_brand_en": "Feburic",
-      "origin_company": "帝人",
-      "domestic_examples": [
-        "优立通（江苏万邦）"
+      "generic": "非布司他片",
+      "forms": [
+        "TABLET"
       ],
       "category": "免疫与风湿",
-      "forms": [
-        "片剂"
-      ],
-      "note": "黄嘌呤氧化酶抑制剂，原研为日本帝人（商品名 Feburic/菲布力），国内以优立通等仿制为主。",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Uloric",
+      "origin_company": "美国申请人：TAKEDA PHARMACEUTICALS USA INC",
+      "note": "Febuxostat · ORAL · 美国规格示例 40MG · NDA 021856。日本资料列 Feburic，欧盟资料列 Adenuric。各地区批准信息独立，不能推定可替换。",
       "aliases": [
-        "Febuxostat"
+        "非布司他",
+        "Febuxostat",
+        "Adenuric",
+        "Feburic"
       ],
-      "audit_status": "pending"
+      "domestic_examples": [],
+      "audit_status": "us_scope",
+      "us_rld": true,
+      "us_record": {
+        "Ingredient": "FEBUXOSTAT",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ULORIC",
+        "Applicant": "TAKEDA PHARMS USA",
+        "Strength": "40MG",
+        "Appl_Type": "N",
+        "Appl_No": "021856",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Feb 13, 2009",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "TAKEDA PHARMACEUTICALS USA INC"
+      },
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "pmda_url": "https://www.pmda.go.jp/files/000281190.pdf",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国参比片剂和申请人",
+        "欧盟与日本商品名",
+        "成分",
+        "分类"
+      ]
     },
     {
       "id": "calcitriol",
@@ -11381,29 +11409,6 @@
         "Meloxicam"
       ],
       "audit_status": "pending"
-    },
-    {
-      "id": "febuxostat_tab",
-      "generic": "非布司他片",
-      "origin_brand": "",
-      "origin_brand_en": "Uloric",
-      "origin_company": "帝人制药（Teijin）",
-      "domestic_examples": [
-        "非布司他片（江苏万邦生化医药）",
-        "非布司他片（杭州朱养心药业）"
-      ],
-      "category": "解热镇痛抗炎",
-      "forms": [
-        "片剂"
-      ],
-      "note": "非布司他为黄嘌呤氧化酶抑制剂，欧洲获批品牌Adenuric；不是中国原创成分。中国上市及商品名需另查。",
-      "aliases": [
-        "Febuxostat"
-      ],
-      "domestic_original": false,
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/adenuric",
-      "verified_on": "2026-12-14",
-      "audit_status": "partial_pending"
     },
     {
       "id": "bempedoic_acid",
