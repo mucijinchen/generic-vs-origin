@@ -1,6 +1,8 @@
 """Validate canonical JSON and refresh the embedded, offline-readable catalogues."""
 import json, hashlib, sys, re, collections, datetime, subprocess
 from pathlib import Path
+from evidence import host,fragments,clinical_gate
+if not __debug__:raise RuntimeError("Checks require assertions")
 
 def encode(x):
     return json.dumps(x,ensure_ascii=False,sort_keys=True,separators=(',',':'))
@@ -19,8 +21,8 @@ def archive(path,x):
     write(path,json.dumps(x,ensure_ascii=False,indent=2)+'\n')
 
 def validate(r):
-    for field in ['source_url','second_url']:
-        if field in r: assert re.fullmatch(r'https://[^\s"<>]+',r[field])
+    for field in ['source_url','second_url','category_url','pmda_url']:
+        if field in r: host(r[field]); assert re.fullmatch(r'https://[^\s"<>]+',r[field])
     status=r['audit_status']
     assert status in ['pending','partial_pending','scope_verified','us_scope','spec','stale','conflict','cn_scope','verified']
     if status in ['scope_verified','us_scope','spec','verified']:
@@ -56,6 +58,13 @@ for page,key,title in [('drug','drugs','generic'),('tools','items','item')]:
         validate(r)
         e=evidence[r['id']]
         assert e['sha256']==fingerprint(r) and e['status']==r['audit_status'],r['id']
+        for url,proof in e.get('proof',{}).items():
+            host(url)
+            if proof.get('kind'):
+                assert proof['fragments']==fragments(proof['values']), r['id']
+                if proof['kind']=='fda_ob':assert r['us_record']==proof['values']
+        if isinstance(e.get('review'),dict) and e['review']['kind']=='filing_only':
+            clinical_gate(r,e)
         if r.get("cn"):
             assert all(p["url"] in e["urls"] and p["name"] and p["holder"] for p in r["cn"])
             assert e["field_evidence"] and e["date"]

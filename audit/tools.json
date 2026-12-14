@@ -1866,18 +1866,53 @@
     }
   },
   "soldering_iron_tip": {
-    "status": "pending",
-    "sha256": "d59c9594626437ed95e79d29c8dfae865ae9b1ade24db4a9c8ab717217bd9923",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
+    "status": "partial_pending",
+    "sha256": "cc071efea392f6b16281deed04d9a376cd84c9278f1bf5e73d64cf3d60c1a3ae",
+    "fields": [
+      "bar"
+    ],
+    "urls": [
+      "https://www.hakko.com/english/products/hakko_fx600.html"
+    ],
+    "date": "2026-12-14",
+    "summary": "历史品类补充指定型号",
+    "source": "www.hakko.com",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "历史品类补充指定型号"
+    },
     "before": {},
     "after": {
       "audit_status": "pending"
+    },
+    "field_evidence": {
+      "bar": {
+        "url": "https://www.hakko.com/english/products/hakko_fx600.html",
+        "date": "2026-12-14",
+        "excerpt": "Adjustable temperature range 200-500&deg;C",
+        "sha256": "4ac34950254d5b3d35fcd972401fa76ebfa74c910c368a7d6098d22c861b0432"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.hakko.com/english/products/hakko_fx600.html": {
+        "kind": "hakko",
+        "label": "Adjustable temperature range",
+        "values": {
+          "model": "Top of Products",
+          "model_spec": "Adjustable temperature range 200-500&deg;C"
+        },
+        "sha256": "4ac34950254d5b3d35fcd972401fa76ebfa74c910c368a7d6098d22c861b0432",
+        "fragments": {
+          "model": "075a4263ced8d60a974baa89c8555395bedcee423dff6af5e98bb9dd21a1ad35",
+          "model_spec": "09d2fa4f78dc3464f90cc31dce5f80886fc1e35daee2a1af91607c898ad10c0c"
+        },
+        "fields": [
+          "bar"
+        ],
+        "excerpt": "Adjustable temperature range 200-500&deg;C"
+      }
     }
   },
   "wire_bv_bvr": {
@@ -2781,18 +2816,126 @@
     }
   },
   "electric_kettle": {
-    "status": "pending",
-    "sha256": "db11379ffde17256ffbd6945ec0073b50cb8e0e7f31a92f92f21c75b76c190a9",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "status": "partial_pending",
+    "sha256": "a37e8d94340ac4dca5a73c8987131029567b5921ddb4c1315b2b68f75e7eeb4c",
+    "fields": [
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "source": "www.mi.com",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "before": {
+      "id": "electric_kettle",
+      "item": "电热水壶（304 内胆）",
+      "category": "厨房用品",
+      "bar": [
+        "日本 Tiger 虎牌",
+        "荷兰 Philips 飞利浦"
+      ],
+      "origin_company": "日本 Tiger / 荷兰 Philips",
+      "origin_traits": "内胆、壶嘴、滤网为 304 不锈钢且接触水的部位无裸露塑料件；温控器动作准确，干烧保护可靠；壶盖与壶身配合紧，倒水不滴漏；壶底与焊缝处理细致，长期烧水不点蚀、不结厚垢",
+      "domestic_traits": "国产电热水壶是全球主要产能，正规品牌（美的、苏泊尔、九阳等）性价比高、日常完全够用；风险集中在低价与礼品渠道：内胆用 201 甚至不锈铁冒充 304、壶盖内部与底盘用回收塑料，烧水带塑料味；温控用劣质双金属片，跳断温度不准、干烧保护不动作",
+      "gap": "内胆钢号（304 与 201 成本差明显）、接触水的塑料件用料与温控器件品质：省钢材、省温控器是低价壶最主要的两个降本点",
+      "domestic_examples": [
+        "美的 Midea",
+        "苏泊尔 SUPOR",
+        "九阳 Joyoung"
+      ],
+      "verdict": "domestic_ok",
+      "verify": "看 CCC（3C）认证标志——液体加热器在强制性认证范围内；看内胆上的 304/SUS304 钢印，并确认壶嘴、滤网、内盖接触水的部位都是一体不锈钢；首次烧水闻有无塑料味；烧开后看是否准点跳断，倒水看壶嘴是否滴漏；连用一两周看壶底有无锈点（201 易点蚀）；壶内容量刻度与额定功率要与家里插座匹配",
+      "aliases": [
+        "电热水壶",
+        "电水壶",
+        "烧水壶",
+        "304 内胆",
+        "electric kettle"
+      ],
       "audit_status": "pending"
+    },
+    "after": {
+      "id": "electric_kettle",
+      "item": "电热水壶（304 内胆）",
+      "category": "厨房用品",
+      "bar": [
+        "日本 Tiger 虎牌",
+        "荷兰 Philips 飞利浦"
+      ],
+      "origin_company": "日本 Tiger / 荷兰 Philips",
+      "origin_traits": "内胆、壶嘴、滤网为 304 不锈钢且接触水的部位无裸露塑料件；温控器动作准确，干烧保护可靠；壶盖与壶身配合紧，倒水不滴漏；壶底与焊缝处理细致，长期烧水不点蚀、不结厚垢",
+      "domestic_traits": "国产电热水壶是全球主要产能，正规品牌（美的、苏泊尔、九阳等）性价比高、日常完全够用；风险集中在低价与礼品渠道：内胆用 201 甚至不锈铁冒充 304、壶盖内部与底盘用回收塑料，烧水带塑料味；温控用劣质双金属片，跳断温度不准、干烧保护不动作",
+      "gap": "内胆钢号（304 与 201 成本差明显）、接触水的塑料件用料与温控器件品质：省钢材、省温控器是低价壶最主要的两个降本点",
+      "domestic_examples": [
+        "Xiaomi Electric Kettle 2 · 额定功率 1800W · 容量 1.7L"
+      ],
+      "verdict": "domestic_ok",
+      "verify": "看 CCC（3C）认证标志——液体加热器在强制性认证范围内；看内胆上的 304/SUS304 钢印，并确认壶嘴、滤网、内盖接触水的部位都是一体不锈钢；首次烧水闻有无塑料味；烧开后看是否准点跳断，倒水看壶嘴是否滴漏；连用一两周看壶底有无锈点（201 易点蚀）；壶内容量刻度与额定功率要与家里插座匹配",
+      "aliases": [
+        "电热水壶",
+        "电水壶",
+        "烧水壶",
+        "304 内胆",
+        "electric kettle",
+        "Xiaomi Electric Kettle 2"
+      ],
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
+      "verified_on": "2026-12-14"
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Kettle 2",
+        "sha256": "6b65ee7dc618455c55b406419567e1248bb820df573692f96ef886707c794979",
+        "fragment": "9ffbf751ea4ea79ff4a1a546c42baf47b2bc6a3047e14acc2b90e171690293cd"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/.Rated power": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1800W",
+        "sha256": "6b65ee7dc618455c55b406419567e1248bb820df573692f96ef886707c794979",
+        "fragment": "209ee30bf4b6d725820139e22b0c2959d999d9736b4a686eb091830aa64cb1a6"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/.Volume": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1.7L",
+        "sha256": "6b65ee7dc618455c55b406419567e1248bb820df573692f96ef886707c794979",
+        "fragment": "b970451ef4c92956e9548955823933e8f72b2b8bdc2e83bebd3115d4b845329f"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Rated power",
+          "Volume"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Kettle 2",
+          "Rated power": "1800W",
+          "Volume": "1.7L"
+        },
+        "sha256": "6b65ee7dc618455c55b406419567e1248bb820df573692f96ef886707c794979",
+        "fragments": {
+          "product": "9ffbf751ea4ea79ff4a1a546c42baf47b2bc6a3047e14acc2b90e171690293cd",
+          "Rated power": "209ee30bf4b6d725820139e22b0c2959d999d9736b4a686eb091830aa64cb1a6",
+          "Volume": "b970451ef4c92956e9548955823933e8f72b2b8bdc2e83bebd3115d4b845329f"
+        },
+        "fields": [
+          "domestic_examples"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
     }
   },
   "silicone_spatula": {
@@ -3849,22 +3992,19 @@
     "status": "partial_pending",
     "sha256": "3652579a2a1bef0740188e857f45e01818a349d9a5381ee1eaf451431b18ff47",
     "fields": [
-      "model_specs"
+      "model_specs",
+      "型号与规格"
     ],
     "urls": [
       "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/"
     ],
     "date": "2026-12-14",
-    "summary": {
-      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/": [
-        "MJCQB06QW",
-        "Type-C",
-        "Lithium-ion"
-      ]
+    "summary": "复核型号对应规格，动态页面非正文变更不影响该字段",
+    "source": "小米全球规格页",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "复核型号对应规格，动态页面非正文变更不影响该字段"
     },
-    "source": "小米官方规格页",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
       "id": "tire_inflator",
       "item": "轮胎充气泵（车载打气泵）",
@@ -3940,9 +4080,65 @@
         ],
         "date": "2026-12-14",
         "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Portable Electric Air Compressor 2",
+        "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88",
+        "fragment": "20594720b3a53f9930c97e425c4d54f061f11e14bec37adecfe735f4e31ffd0e"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJCQB06QW",
+        "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88",
+        "fragment": "33bb283e27e1cea18e728e7b0983293cc44058563cbd4066426e8ea2f7de0daa"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/.Battery type": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Lithium-ion battery",
+        "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88",
+        "fragment": "f31f8a665b25ecf952eb114c88003c532da19dbe7b6e9655f4de7b5ba5251f6b"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/.Charging port": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Type-C",
+        "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88",
+        "fragment": "106520b5d50e6ea6b8f2a3873720a60faa535a98292ae38cb64347e075d1cf28"
       }
     },
-    "prior_commit": "08445c4"
+    "prior_commit": "bc8f825",
+    "review_due": "90天或证据变化",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Battery type",
+          "Charging port"
+        ],
+        "values": {
+          "product": "Xiaomi Portable Electric Air Compressor 2",
+          "Product model": "MJCQB06QW",
+          "Battery type": "Lithium-ion battery",
+          "Charging port": "Type-C"
+        },
+        "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88",
+        "fragments": {
+          "product": "20594720b3a53f9930c97e425c4d54f061f11e14bec37adecfe735f4e31ffd0e",
+          "Product model": "33bb283e27e1cea18e728e7b0983293cc44058563cbd4066426e8ea2f7de0daa",
+          "Battery type": "f31f8a665b25ecf952eb114c88003c532da19dbe7b6e9655f4de7b5ba5251f6b",
+          "Charging port": "106520b5d50e6ea6b8f2a3873720a60faa535a98292ae38cb64347e075d1cf28"
+        },
+        "fields": [
+          "型号与规格"
+        ],
+        "excerpt": "复核厂家规格页中型号及对应参数"
+      }
+    }
   },
   "portable_stove": {
     "status": "pending",
@@ -4050,18 +4246,123 @@
     }
   },
   "flashlight_strong": {
-    "status": "pending",
-    "sha256": "512baa8053451aeb7ec0c672bb8f4141360356e4a1c89bba2dcfd8c9aa7f1e43",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "产地与实测差异待核",
-    "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "status": "partial_pending",
+    "sha256": "eab269a673ce39c1cb9486fb0745488cf502cd63ad5c1f66cb9b33c2abc639d1",
+    "fields": [
+      "domestic_examples"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "source": "www.mi.com",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "before": {
+      "id": "flashlight_strong",
+      "item": "手电筒（强光手电）",
+      "category": "户外运动",
+      "bar": [
+        "美国 SureFire 神火",
+        "德国 LED Lenser"
+      ],
+      "origin_company": "美国 SureFire LLC / 德国 Zweibrüder Optoelectronics（LED Lenser）",
+      "origin_traits": "恒流驱动＋温控降档逻辑清楚，续航标注接近实测；筒身铝合金厚、螺纹顺滑、O 圈密封到位，跌落不熄；光杯反射面加工精度高，光斑边缘干净",
+      "domestic_traits": "国产强光手电两极分化：头部品牌已接近国际水平，但白牌普遍按 LED 理论值标流明、毫安时标电池，实测一档高亮撑不过几分钟；筒壁薄、螺纹毛刺，跌落即接触不良；防水多只做纸面标注",
+      "gap": "驱动与温控电路、LED 分档与光杯加工精度；参数虚标（流明、续航、防水等级）是最主要的风险点",
+      "domestic_examples": [
+        "国产照明品牌（广东深圳、中山产）",
+        "电商白牌（浙江、广东产）"
+      ],
+      "verdict": "depends",
+      "verify": "高亮连开 10 分钟看亮度曲线是否断崖式下降；摸筒身温度是否烫手（无温控的会烫到不敢握）；拧开尾盖看 O 圈是否在位、螺纹有无毛刺；照墙看光斑是否干净、有无明显偏心；把标称流明与电池容量换算一下（不合理即为虚标）；跌落一次（在软垫上）看是否仍正常点亮",
+      "aliases": [
+        "手电筒",
+        "强光手电",
+        "led手电",
+        "flashlight"
+      ],
       "audit_status": "pending"
+    },
+    "after": {
+      "id": "flashlight_strong",
+      "item": "手电筒（强光手电）",
+      "category": "户外运动",
+      "bar": [
+        "美国 SureFire 神火",
+        "德国 LED Lenser"
+      ],
+      "origin_company": "美国 SureFire LLC / 德国 Zweibrüder Optoelectronics（LED Lenser）",
+      "origin_traits": "恒流驱动＋温控降档逻辑清楚，续航标注接近实测；筒身铝合金厚、螺纹顺滑、O 圈密封到位，跌落不熄；光杯反射面加工精度高，光斑边缘干净",
+      "domestic_traits": "国产强光手电两极分化：头部品牌已接近国际水平，但白牌普遍按 LED 理论值标流明、毫安时标电池，实测一档高亮撑不过几分钟；筒壁薄、螺纹毛刺，跌落即接触不良；防水多只做纸面标注",
+      "gap": "驱动与温控电路、LED 分档与光杯加工精度；参数虚标（流明、续航、防水等级）是最主要的风险点",
+      "domestic_examples": [
+        "Xiaomi Multi Function Flashlight · 型号 MJSDT001QW · 尺寸 188 × 40.5 × 36mm"
+      ],
+      "verdict": "depends",
+      "verify": "高亮连开 10 分钟看亮度曲线是否断崖式下降；摸筒身温度是否烫手（无温控的会烫到不敢握）；拧开尾盖看 O 圈是否在位、螺纹有无毛刺；照墙看光斑是否干净、有无明显偏心；把标称流明与电池容量换算一下（不合理即为虚标）；跌落一次（在软垫上）看是否仍正常点亮",
+      "aliases": [
+        "手电筒",
+        "强光手电",
+        "led手电",
+        "flashlight",
+        "Xiaomi Multi Function Flashlight"
+      ],
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/",
+      "verified_on": "2026-12-14"
+    },
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Multi Function Flashlight",
+        "sha256": "d5a1d6fae7885a8a95e2b1e90b8d78a0c6c2ce32ee7882b2fba18de980c6a0a0",
+        "fragment": "8821fafa8b0e47c5ca2c29758ba4d753ee35f9893dfbf904a6a2406761ca7f65"
+      },
+      "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJSDT001QW",
+        "sha256": "d5a1d6fae7885a8a95e2b1e90b8d78a0c6c2ce32ee7882b2fba18de980c6a0a0",
+        "fragment": "10762c5cbf5a10558546bf615f8944c5b5f36ef950d36a49356d210f10be3f23"
+      },
+      "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/.Product dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/",
+        "date": "2026-12-14",
+        "excerpt": "188 × 40.5 × 36mm",
+        "sha256": "d5a1d6fae7885a8a95e2b1e90b8d78a0c6c2ce32ee7882b2fba18de980c6a0a0",
+        "fragment": "4f1795e463048bc76a123889768c26e9cd7eb1344898387603792aed29a965ba"
+      }
+    },
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Product dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Multi Function Flashlight",
+          "Product model": "MJSDT001QW",
+          "Product dimensions": "188 × 40.5 × 36mm"
+        },
+        "sha256": "d5a1d6fae7885a8a95e2b1e90b8d78a0c6c2ce32ee7882b2fba18de980c6a0a0",
+        "fragments": {
+          "product": "8821fafa8b0e47c5ca2c29758ba4d753ee35f9893dfbf904a6a2406761ca7f65",
+          "Product model": "10762c5cbf5a10558546bf615f8944c5b5f36ef950d36a49356d210f10be3f23",
+          "Product dimensions": "4f1795e463048bc76a123889768c26e9cd7eb1344898387603792aed29a965ba"
+        },
+        "fields": [
+          "domestic_examples"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
     }
   },
   "carabiner": {
@@ -4583,10 +4884,13 @@
       "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/"
     ],
     "fields": [
-      "model_specs"
+      "model_specs",
+      "型号与规格"
     ],
-    "pending": "生产地、在售及未列字段待核",
-    "review": "来源变化或90日",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "复核型号对应规格，动态页面非正文变更不影响该字段"
+    },
     "field_evidence": {
       "model_specs": {
         "url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
@@ -4597,6 +4901,34 @@
         ],
         "date": "2026-12-14",
         "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Precision Screwdriver",
+        "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9",
+        "fragment": "04f1d0684759d0213125a3745bedf84d84ea6ec069e1f292f464f55c57684f1e"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJDDLSD003QW",
+        "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9",
+        "fragment": "3c1efd87baa60b5a4ab00fd2d9ffb13f193bcbdb8c5d6997cb713f6220762262"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/.Maximum torque at level I": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
+        "date": "2026-12-14",
+        "excerpt": "0.05Nm",
+        "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9",
+        "fragment": "742f63ec758ed5cf556f0fd3cf009bd8603f774d86e834465a7b75d8f87d235d"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/.Maximum torque at level II": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
+        "date": "2026-12-14",
+        "excerpt": "0.2Nm",
+        "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9",
+        "fragment": "3fa190006ce063a7acfcbd33ee3133c4a9d6b21113bbf6f7c287ec113c3c6e79"
       }
     },
     "date": "2026-12-14",
@@ -4635,13 +4967,36 @@
         ]
       }
     },
-    "source": "小米官方规格页",
-    "summary": {
-      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/": [
-        "MJDDLSD003QW",
-        "0.05Nm",
-        "0.2Nm"
-      ]
+    "source": "小米全球规格页",
+    "summary": "复核型号对应规格，动态页面非正文变更不影响该字段",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Maximum torque at level I",
+          "Maximum torque at level II"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Precision Screwdriver",
+          "Product model": "MJDDLSD003QW",
+          "Maximum torque at level I": "0.05Nm",
+          "Maximum torque at level II": "0.2Nm"
+        },
+        "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9",
+        "fragments": {
+          "product": "04f1d0684759d0213125a3745bedf84d84ea6ec069e1f292f464f55c57684f1e",
+          "Product model": "3c1efd87baa60b5a4ab00fd2d9ffb13f193bcbdb8c5d6997cb713f6220762262",
+          "Maximum torque at level I": "742f63ec758ed5cf556f0fd3cf009bd8603f774d86e834465a7b75d8f87d235d",
+          "Maximum torque at level II": "3fa190006ce063a7acfcbd33ee3133c4a9d6b21113bbf6f7c287ec113c3c6e79"
+        },
+        "fields": [
+          "型号与规格"
+        ],
+        "excerpt": "复核厂家规格页中型号及对应参数"
+      }
     }
   },
   "smart_camera_c300": {
@@ -4649,10 +5004,13 @@
       "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/"
     ],
     "fields": [
-      "model_specs"
+      "model_specs",
+      "型号与规格"
     ],
-    "pending": "生产地、在售及未列字段待核",
-    "review": "来源变化或90日",
+    "pending": "产地、寿命与同条件差异未核",
+    "review": {
+      "kind": "复核型号对应规格，动态页面非正文变更不影响该字段"
+    },
     "field_evidence": {
       "model_specs": {
         "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
@@ -4663,6 +5021,27 @@
         ],
         "date": "2026-12-14",
         "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Camera C300",
+        "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d",
+        "fragment": "a6fc6a5de61fccc64245a99f758986e6b36ab87bfc7bed49966cd696f7531b8a"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/.Product model no.": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMC01",
+        "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d",
+        "fragment": "1aa041a6fb28878b627b43c640d7eca33d7af1d5021ced57d9180aadf5ed1364"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/.Resolution": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+        "date": "2026-12-14",
+        "excerpt": "2304 × 1296",
+        "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d",
+        "fragment": "cec98a4291949a63ed23d15cd3fc1e80f6c047759ed14a0756a60fa10e2ee53d"
       }
     },
     "date": "2026-12-14",
@@ -4701,12 +5080,2131 @@
         ]
       }
     },
-    "source": "小米官方规格页",
-    "summary": {
-      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/": [
-        "XMC01",
-        "2304",
-        "1296"
+    "source": "小米全球规格页",
+    "summary": "复核型号对应规格，动态页面非正文变更不影响该字段",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model no.",
+          "Resolution"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Camera C300",
+          "Product model no.": "XMC01",
+          "Resolution": "2304 × 1296"
+        },
+        "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d",
+        "fragments": {
+          "product": "a6fc6a5de61fccc64245a99f758986e6b36ab87bfc7bed49966cd696f7531b8a",
+          "Product model no.": "1aa041a6fb28878b627b43c640d7eca33d7af1d5021ced57d9180aadf5ed1364",
+          "Resolution": "cec98a4291949a63ed23d15cd3fc1e80f6c047759ed14a0756a60fa10e2ee53d"
+        },
+        "fields": [
+          "型号与规格"
+        ],
+        "excerpt": "复核厂家规格页中型号及对应参数"
+      }
+    }
+  },
+  "model_2": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi 12V Max Brushless Cordless Drill",
+        "sha256": "c8b151309d6d0e09df477ffaf052328ae5c156c575c1ad0647273f216d85d2af",
+        "fragment": "64e0a92642c57c708fe64bfcbcef271c1677116a845c784bfc23867000e18089"
+      },
+      "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/.Rated voltage": {
+        "url": "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/",
+        "date": "2026-12-14",
+        "excerpt": "12V⎓",
+        "sha256": "c8b151309d6d0e09df477ffaf052328ae5c156c575c1ad0647273f216d85d2af",
+        "fragment": "acae5df1674559fa1cecfb049caf2780fcd18e78f7b1087bfdd5712903300dbd"
+      },
+      "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/.No-load drilling speed": {
+        "url": "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/",
+        "date": "2026-12-14",
+        "excerpt": "0–1400rpm (electric drill speed)",
+        "sha256": "c8b151309d6d0e09df477ffaf052328ae5c156c575c1ad0647273f216d85d2af",
+        "fragment": "44a7b0d5af1815f7a3c79f89367bf01cf01199be204ca4ca91999baec0229ad2"
+      }
+    },
+    "status": "spec",
+    "sha256": "70ecec1dfb89305f15c6efbfed2866f787bcf9f5cad7374a8f30bff063f57a8d",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Rated voltage",
+          "No-load drilling speed"
+        ],
+        "values": {
+          "product": "Xiaomi 12V Max Brushless Cordless Drill",
+          "Rated voltage": "12V⎓",
+          "No-load drilling speed": "0–1400rpm (electric drill speed)"
+        },
+        "sha256": "c8b151309d6d0e09df477ffaf052328ae5c156c575c1ad0647273f216d85d2af",
+        "fragments": {
+          "product": "64e0a92642c57c708fe64bfcbcef271c1677116a845c784bfc23867000e18089",
+          "Rated voltage": "acae5df1674559fa1cecfb049caf2780fcd18e78f7b1087bfdd5712903300dbd",
+          "No-load drilling speed": "44a7b0d5af1815f7a3c79f89367bf01cf01199be204ca4ca91999baec0229ad2"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_2",
+      "item": "无刷充电手电钻",
+      "category": "电动工具耗材",
+      "bar": [
+        "Xiaomi 12V Max Brushless Cordless Drill"
+      ],
+      "origin_company": "",
+      "origin_traits": "额定电压 12V⎓ · 空载钻孔转速 0–1400rpm (electric drill speed)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_7": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-blender/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-blender/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-blender/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Blender",
+        "sha256": "31c696dc5f197aa2e35c5511cff61b63c2414269746fe42564e38e0778e3b860",
+        "fragment": "af195ef98cda93bdd83c24ab47582c6036b128162e4e3cf2d0c522dbc5899cb8"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-blender/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-blender/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MPBJ001ACM-1A",
+        "sha256": "31c696dc5f197aa2e35c5511cff61b63c2414269746fe42564e38e0778e3b860",
+        "fragment": "a35e12cb4d248b9110bedb98b9bdf88337341020b662e2f0c1faaf8058279a7a"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-blender/specs/.Blending Power": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-blender/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1000W",
+        "sha256": "31c696dc5f197aa2e35c5511cff61b63c2414269746fe42564e38e0778e3b860",
+        "fragment": "77a9cd1b4fe651e5094f1c186b22e712282083482e01ae9f4d020412932eae93"
+      }
+    },
+    "status": "spec",
+    "sha256": "43ee7bfdb32cb66347245a256056fdc212423696bbe7653da24ac033f9bb9079",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-blender/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Blending Power"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Blender",
+          "Model": "MPBJ001ACM-1A",
+          "Blending Power": "1000W"
+        },
+        "sha256": "31c696dc5f197aa2e35c5511cff61b63c2414269746fe42564e38e0778e3b860",
+        "fragments": {
+          "product": "af195ef98cda93bdd83c24ab47582c6036b128162e4e3cf2d0c522dbc5899cb8",
+          "Model": "a35e12cb4d248b9110bedb98b9bdf88337341020b662e2f0c1faaf8058279a7a",
+          "Blending Power": "77a9cd1b4fe651e5094f1c186b22e712282083482e01ae9f4d020412932eae93"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_7",
+      "item": "加热料理机",
+      "category": "厨房用品",
+      "bar": [
+        "Xiaomi Smart Blender"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MPBJ001ACM-1A · 搅拌功率 1000W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-blender/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_9": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Humidifier 2",
+        "sha256": "30fcd903967b044dc5677c1c262bd4b432648fc50eca82935e5b7959cf7661f2",
+        "fragment": "9f2c89f396963c1c0139df6da4cc70b078c64616e15163afe8fe15fe12720cf6"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJJSQ05DY",
+        "sha256": "30fcd903967b044dc5677c1c262bd4b432648fc50eca82935e5b7959cf7661f2",
+        "fragment": "6e15cbc55bbac668328f305f91086acd558b0eb31cacd799e8ce5738cb222dbf"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/.Humidification rate": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "350 mL/h",
+        "sha256": "30fcd903967b044dc5677c1c262bd4b432648fc50eca82935e5b7959cf7661f2",
+        "fragment": "1e1e38faa51e943e063afc2328d64e0fc96a6d7c0bbcf563fd3ba2ea197e1790"
+      }
+    },
+    "status": "spec",
+    "sha256": "3fa49ec74384fa108fe2cfd2af33cfba4f39e42c50688ae219473ac4960d1076",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Humidification rate"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Humidifier 2",
+          "Product model": "MJJSQ05DY",
+          "Humidification rate": "350 mL/h"
+        },
+        "sha256": "30fcd903967b044dc5677c1c262bd4b432648fc50eca82935e5b7959cf7661f2",
+        "fragments": {
+          "product": "9f2c89f396963c1c0139df6da4cc70b078c64616e15163afe8fe15fe12720cf6",
+          "Product model": "6e15cbc55bbac668328f305f91086acd558b0eb31cacd799e8ce5738cb222dbf",
+          "Humidification rate": "1e1e38faa51e943e063afc2328d64e0fc96a6d7c0bbcf563fd3ba2ea197e1790"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_9",
+      "item": "智能加湿器",
+      "category": "家装五金",
+      "bar": [
+        "Xiaomi Smart Humidifier 2"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJJSQ05DY · 标称加湿量 350 mL/h",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_10": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Scale S200",
+        "sha256": "f83712591fb2c138b8e4f403692d6f63ecce8a9e6841bc7f6c90c981ebc37002",
+        "fragment": "6b695d00dda46951430d1f7b4e1382b6a091985d456fefba6d58281a389cba56"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/.Dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/",
+        "date": "2026-12-14",
+        "excerpt": "280 x 280 x 24.5mm",
+        "sha256": "f83712591fb2c138b8e4f403692d6f63ecce8a9e6841bc7f6c90c981ebc37002",
+        "fragment": "358edeaad74019a7037cb85662722945f2207f6c25e1baf45380fec300eaf0a8"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/.Measurement unit": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/",
+        "date": "2026-12-14",
+        "excerpt": "kg/lb",
+        "sha256": "f83712591fb2c138b8e4f403692d6f63ecce8a9e6841bc7f6c90c981ebc37002",
+        "fragment": "797db25ace8038d7ce60b21cbcdee3278521386c6ddfc1fe8dc2598e0c52f0a2"
+      }
+    },
+    "status": "spec",
+    "sha256": "77f42331f83057c2bf3a1e577e89b3ff55cad30222bb81dd31751c8ffa5928ba",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Dimensions",
+          "Measurement unit"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Scale S200",
+          "Dimensions": "280 x 280 x 24.5mm",
+          "Measurement unit": "kg/lb"
+        },
+        "sha256": "f83712591fb2c138b8e4f403692d6f63ecce8a9e6841bc7f6c90c981ebc37002",
+        "fragments": {
+          "product": "6b695d00dda46951430d1f7b4e1382b6a091985d456fefba6d58281a389cba56",
+          "Dimensions": "358edeaad74019a7037cb85662722945f2207f6c25e1baf45380fec300eaf0a8",
+          "Measurement unit": "797db25ace8038d7ce60b21cbcdee3278521386c6ddfc1fe8dc2598e0c52f0a2"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_10",
+      "item": "电子体重秤",
+      "category": "精密测量工具",
+      "bar": [
+        "Xiaomi Smart Scale S200"
+      ],
+      "origin_company": "",
+      "origin_traits": "尺寸 280 x 280 x 24.5mm · 单位 kg/lb",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_11": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Pet Food Feeder 2",
+        "sha256": "cfd9ecc1f349149c12f06fa402b0dc87f64c5a596744416005d64d08d92ca5b0",
+        "fragment": "91c8903796704550721e2d858c446e19cc4b8d5e8d694636ad34d839dd44cd59"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/.Product model number": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMWSQ02",
+        "sha256": "cfd9ecc1f349149c12f06fa402b0dc87f64c5a596744416005d64d08d92ca5b0",
+        "fragment": "d78e59963356b548d45c20884bd661bbaf39d5a16732a2c9565fda2110d6bda2"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/.Rated power": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "5.9W",
+        "sha256": "cfd9ecc1f349149c12f06fa402b0dc87f64c5a596744416005d64d08d92ca5b0",
+        "fragment": "f898a2da93f3898120ee9db93c8d528cec838680c013d0c22283139e0b17ff0d"
+      }
+    },
+    "status": "spec",
+    "sha256": "07fc0b5ff0fba35f6da134fa121e62b0b8125b0d973758fd5da9d418dc6c3385",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model number",
+          "Rated power"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Pet Food Feeder 2",
+          "Product model number": "XMWSQ02",
+          "Rated power": "5.9W"
+        },
+        "sha256": "cfd9ecc1f349149c12f06fa402b0dc87f64c5a596744416005d64d08d92ca5b0",
+        "fragments": {
+          "product": "91c8903796704550721e2d858c446e19cc4b8d5e8d694636ad34d839dd44cd59",
+          "Product model number": "d78e59963356b548d45c20884bd661bbaf39d5a16732a2c9565fda2110d6bda2",
+          "Rated power": "f898a2da93f3898120ee9db93c8d528cec838680c013d0c22283139e0b17ff0d"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_11",
+      "item": "自动喂食器",
+      "category": "家庭用品",
+      "bar": [
+        "Xiaomi Smart Pet Food Feeder 2"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMWSQ02 · 额定功率 5.9W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_12": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Lightstrip Pro",
+        "sha256": "651125263061a53c1f2ade62ad905fb4e7547f4b7498fff566bbc9de767a763d",
+        "fragment": "08bf0327adb892e7482e0e3fc888e95fb9755e1f111c159fc950cd527d467b6e"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/.Lightstrip length": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "2m",
+        "sha256": "651125263061a53c1f2ade62ad905fb4e7547f4b7498fff566bbc9de767a763d",
+        "fragment": "8ab7d668dcd7ed0b706eb8c49b074d1365aebba40d05d10fb4bce9fea8155322"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/.Rated frequency": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/",
+        "date": "2026-12-14",
+        "excerpt": "50/60Hz",
+        "sha256": "651125263061a53c1f2ade62ad905fb4e7547f4b7498fff566bbc9de767a763d",
+        "fragment": "cda643c085e609eebaf6159d3644f03050c6949243203a01628a2d27c8e5ac73"
+      }
+    },
+    "status": "spec",
+    "sha256": "8a96c1001c268cc16252bfe0aa3f0a3a187124495319123eadff6e7b22b44212",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Lightstrip length",
+          "Rated frequency"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Lightstrip Pro",
+          "Lightstrip length": "2m",
+          "Rated frequency": "50/60Hz"
+        },
+        "sha256": "651125263061a53c1f2ade62ad905fb4e7547f4b7498fff566bbc9de767a763d",
+        "fragments": {
+          "product": "08bf0327adb892e7482e0e3fc888e95fb9755e1f111c159fc950cd527d467b6e",
+          "Lightstrip length": "8ab7d668dcd7ed0b706eb8c49b074d1365aebba40d05d10fb4bce9fea8155322",
+          "Rated frequency": "cda643c085e609eebaf6159d3644f03050c6949243203a01628a2d27c8e5ac73"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_12",
+      "item": "智能灯带",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi Smart Lightstrip Pro"
+      ],
+      "origin_company": "",
+      "origin_traits": "长度 2m · 额定频率 50/60Hz",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_13": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Plug 2 (Wi-Fi)",
+        "sha256": "c0165208e5064b5187f80d7cc358cc64035937153b99ffafa25929883916e93f",
+        "fragment": "a8532d963dbda4b9adda8fdc14f48b9c9c4bcdaabdc95243e1b42ba64a48275a"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/.Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/",
+        "date": "2026-12-14",
+        "excerpt": "ZNCZ302KK",
+        "sha256": "c0165208e5064b5187f80d7cc358cc64035937153b99ffafa25929883916e93f",
+        "fragment": "2602a02a729e3c4ee9cfc5ea07e44ba846bdbc6a912c21251c9b73e510090ec4"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/.Plug dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/",
+        "date": "2026-12-14",
+        "excerpt": "74 x 52 x 76.6mm",
+        "sha256": "c0165208e5064b5187f80d7cc358cc64035937153b99ffafa25929883916e93f",
+        "fragment": "186926230409e64bffeb37c40066c84a147f641e5b3e0b1a2fdcda7e1d63a82b"
+      }
+    },
+    "status": "spec",
+    "sha256": "951d06f3429dd146aaaeebab92fac8834b30a5405a93fc4ae74b7e66ef8f38fe",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model",
+          "Plug dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Plug 2 (Wi-Fi)",
+          "Product model": "ZNCZ302KK",
+          "Plug dimensions": "74 x 52 x 76.6mm"
+        },
+        "sha256": "c0165208e5064b5187f80d7cc358cc64035937153b99ffafa25929883916e93f",
+        "fragments": {
+          "product": "a8532d963dbda4b9adda8fdc14f48b9c9c4bcdaabdc95243e1b42ba64a48275a",
+          "Product model": "2602a02a729e3c4ee9cfc5ea07e44ba846bdbc6a912c21251c9b73e510090ec4",
+          "Plug dimensions": "186926230409e64bffeb37c40066c84a147f641e5b3e0b1a2fdcda7e1d63a82b"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_13",
+      "item": "无线智能插座",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi Smart Plug 2 (Wi-Fi)"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 ZNCZ302KK · 尺寸 74 x 52 x 76.6mm",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_14": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Outdoor Camera CW400",
+        "sha256": "e7a55af109ef903224b35a0bff395395c0f98ebd6037f2acbf46452afdc1aaf5",
+        "fragment": "7afe32828fa0c268510c9c71143f8ca67214fd15829feb4ae8acd17218042b87"
+      },
+      "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/.Product Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MJSXJ04HL",
+        "sha256": "e7a55af109ef903224b35a0bff395395c0f98ebd6037f2acbf46452afdc1aaf5",
+        "fragment": "e1b95c35bfd7e583c0d76573fdc076a0f054ae08add20adb242e4ade6f54c643"
+      },
+      "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/.Resolution": {
+        "url": "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/",
+        "date": "2026-12-14",
+        "excerpt": "2560 x 1440",
+        "sha256": "e7a55af109ef903224b35a0bff395395c0f98ebd6037f2acbf46452afdc1aaf5",
+        "fragment": "ae000a7ea5633d4489d8e2f47485a3918d2722c26f8dd355612f767940f16640"
+      }
+    },
+    "status": "spec",
+    "sha256": "a5362fdc9ee754e1fdfcbaf48f89819d70d7c3a54e06765dbd8ae32439711ebe",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product Model",
+          "Resolution"
+        ],
+        "values": {
+          "product": "Xiaomi Outdoor Camera CW400",
+          "Product Model": "MJSXJ04HL",
+          "Resolution": "2560 x 1440"
+        },
+        "sha256": "e7a55af109ef903224b35a0bff395395c0f98ebd6037f2acbf46452afdc1aaf5",
+        "fragments": {
+          "product": "7afe32828fa0c268510c9c71143f8ca67214fd15829feb4ae8acd17218042b87",
+          "Product Model": "e1b95c35bfd7e583c0d76573fdc076a0f054ae08add20adb242e4ade6f54c643",
+          "Resolution": "ae000a7ea5633d4489d8e2f47485a3918d2722c26f8dd355612f767940f16640"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_14",
+      "item": "室外网络摄像机",
+      "category": "网络设备",
+      "bar": [
+        "Xiaomi Outdoor Camera CW400"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJSXJ04HL · 分辨率 2560 x 1440",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_15": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Projector L1",
+        "sha256": "473458dcc462d084a4458f2402349cec564b6bc380ede4176107aba2cba5ee85",
+        "fragment": "679d65ca04bb884da90bafa42d246854ae4c604615f9e9462a480b40baf8abda"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMTYY03FMG",
+        "sha256": "473458dcc462d084a4458f2402349cec564b6bc380ede4176107aba2cba5ee85",
+        "fragment": "ce863359b54500d8f870c2d32c01ddde9753795d066b991e69770055bf306fc5"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/.Display Technology": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+        "date": "2026-12-14",
+        "excerpt": "LCD",
+        "sha256": "473458dcc462d084a4458f2402349cec564b6bc380ede4176107aba2cba5ee85",
+        "fragment": "b87357496f4b068d45a78be2bf180c0b19906f974ec5806fb7253ff95a77ad43"
+      }
+    },
+    "status": "spec",
+    "sha256": "910a8f23fa758cce68afefcdb3cb19871af3816b97716e74696f57ab3022f482",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Display Technology"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Projector L1",
+          "Model": "XMTYY03FMG",
+          "Display Technology": "LCD"
+        },
+        "sha256": "473458dcc462d084a4458f2402349cec564b6bc380ede4176107aba2cba5ee85",
+        "fragments": {
+          "product": "679d65ca04bb884da90bafa42d246854ae4c604615f9e9462a480b40baf8abda",
+          "Model": "ce863359b54500d8f870c2d32c01ddde9753795d066b991e69770055bf306fc5",
+          "Display Technology": "b87357496f4b068d45a78be2bf180c0b19906f974ec5806fb7253ff95a77ad43"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_15",
+      "item": "智能投影机",
+      "category": "摄影器材及耗材",
+      "bar": [
+        "Xiaomi Smart Projector L1"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMTYY03FMG · 显示技术 LCD",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_16": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Portable Photo Printer 1S",
+        "sha256": "2d5c87154773b258f5f83afdd84ef1846cb8d52bb1edd6b4fc3c7d8b843f1b50",
+        "fragment": "20553ba1b5806423653bc9778abceccd8a0eead98122a80fd9c583d7cf8b7318"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/.Printing technology": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Heat-sensitive (ZINK)",
+        "sha256": "2d5c87154773b258f5f83afdd84ef1846cb8d52bb1edd6b4fc3c7d8b843f1b50",
+        "fragment": "f07e4e23c4b3b97377d42ce1394ab8b342c32d88a0a6c1dda628be4a0ecb20bb"
+      },
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/.Print size": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+        "date": "2026-12-14",
+        "excerpt": "2 x 3\" (50 x 76mm)",
+        "sha256": "2d5c87154773b258f5f83afdd84ef1846cb8d52bb1edd6b4fc3c7d8b843f1b50",
+        "fragment": "d38a86ba350c9e61af385d466123113284a9965ffa5fbd170373108a6be9827d"
+      }
+    },
+    "status": "spec",
+    "sha256": "7b24681eba658b1e94798c3fa3bb34ab3f966a4bad03a2f616377a0165126759",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Printing technology",
+          "Print size"
+        ],
+        "values": {
+          "product": "Xiaomi Portable Photo Printer 1S",
+          "Printing technology": "Heat-sensitive (ZINK)",
+          "Print size": "2 x 3\" (50 x 76mm)"
+        },
+        "sha256": "2d5c87154773b258f5f83afdd84ef1846cb8d52bb1edd6b4fc3c7d8b843f1b50",
+        "fragments": {
+          "product": "20553ba1b5806423653bc9778abceccd8a0eead98122a80fd9c583d7cf8b7318",
+          "Printing technology": "f07e4e23c4b3b97377d42ce1394ab8b342c32d88a0a6c1dda628be4a0ecb20bb",
+          "Print size": "d38a86ba350c9e61af385d466123113284a9965ffa5fbd170373108a6be9827d"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_16",
+      "item": "便携照片打印机",
+      "category": "摄影器材及耗材",
+      "bar": [
+        "Xiaomi Portable Photo Printer 1S"
+      ],
+      "origin_company": "",
+      "origin_traits": "打印技术 Heat-sensitive (ZINK) · 相纸规格 2 x 3\" (50 x 76mm)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_17": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Wireless Mouse Lite 2",
+        "sha256": "ed7192411c2463fc62716ba6bf4d4899b71c45d77f988810f396afb21b7c6cd6",
+        "fragment": "a983d0b2f3b4420f64a9fc516ad900ad67f3990f8d47fc66813c418cc68e7c2e"
+      },
+      "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/.Product model no.:": {
+        "url": "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "XMWXSB02YM",
+        "sha256": "ed7192411c2463fc62716ba6bf4d4899b71c45d77f988810f396afb21b7c6cd6",
+        "fragment": "07c3702b4289b3181fc0b7a88e8049bc6dec493341022ad2b77b864c2ff7a630"
+      },
+      "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/.Product dimensions:": {
+        "url": "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/",
+        "date": "2026-12-14",
+        "excerpt": "108.5 x 57.5 x 35.6mm",
+        "sha256": "ed7192411c2463fc62716ba6bf4d4899b71c45d77f988810f396afb21b7c6cd6",
+        "fragment": "a71e37b4e72a3e229848856a4c07b581797ed15bfed9523b3cc429a2a7e81e76"
+      }
+    },
+    "status": "spec",
+    "sha256": "d027e24e337416837fa9a6d89e07c8ae5565b638de00e64d07ef9cca1c090da6",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model no.:",
+          "Product dimensions:"
+        ],
+        "values": {
+          "product": "Xiaomi Wireless Mouse Lite 2",
+          "Product model no.:": "XMWXSB02YM",
+          "Product dimensions:": "108.5 x 57.5 x 35.6mm"
+        },
+        "sha256": "ed7192411c2463fc62716ba6bf4d4899b71c45d77f988810f396afb21b7c6cd6",
+        "fragments": {
+          "product": "a983d0b2f3b4420f64a9fc516ad900ad67f3990f8d47fc66813c418cc68e7c2e",
+          "Product model no.:": "07c3702b4289b3181fc0b7a88e8049bc6dec493341022ad2b77b864c2ff7a630",
+          "Product dimensions:": "a71e37b4e72a3e229848856a4c07b581797ed15bfed9523b3cc429a2a7e81e76"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_17",
+      "item": "无线鼠标",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Wireless Mouse Lite 2"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMWXSB02YM · 尺寸 108.5 x 57.5 x 35.6mm",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_18": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Wireless Keyboard and Mouse Combo",
+        "sha256": "3b8e5d4b6f2192aaec5d5463653b3217992c07eac12a8194ebed82ae321dde9b",
+        "fragment": "620310fc90df36ff1ad4451937adb1deb868eea25546acd1a9ffa784499aa24f"
+      },
+      "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/.Product model no.": {
+        "url": "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/",
+        "date": "2026-12-14",
+        "excerpt": "WXJS01YM",
+        "sha256": "3b8e5d4b6f2192aaec5d5463653b3217992c07eac12a8194ebed82ae321dde9b",
+        "fragment": "5fd986b1bdd1e0478be67011ba5d10e3939d3fc42c31a41bd25ddd286a731c88"
+      },
+      "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/.Product dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/",
+        "date": "2026-12-14",
+        "excerpt": "436.5 x 127.5 x 27.5mm (keyboard)\n113 x 60 x 36mm (mouse)",
+        "sha256": "3b8e5d4b6f2192aaec5d5463653b3217992c07eac12a8194ebed82ae321dde9b",
+        "fragment": "2c2ee7ce7992e4f1b8ba5c5f575f414f398bc1f9a2cf898384b17cffd89f5c08"
+      }
+    },
+    "status": "spec",
+    "sha256": "63213fd1371e22e03d9ca0b7c76ad264eabe2c0d20a94853d8aa4f85ad5364a3",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product model no.",
+          "Product dimensions"
+        ],
+        "values": {
+          "product": "Xiaomi Wireless Keyboard and Mouse Combo",
+          "Product model no.": "WXJS01YM",
+          "Product dimensions": "436.5 x 127.5 x 27.5mm (keyboard)\n113 x 60 x 36mm (mouse)"
+        },
+        "sha256": "3b8e5d4b6f2192aaec5d5463653b3217992c07eac12a8194ebed82ae321dde9b",
+        "fragments": {
+          "product": "620310fc90df36ff1ad4451937adb1deb868eea25546acd1a9ffa784499aa24f",
+          "Product model no.": "5fd986b1bdd1e0478be67011ba5d10e3939d3fc42c31a41bd25ddd286a731c88",
+          "Product dimensions": "2c2ee7ce7992e4f1b8ba5c5f575f414f398bc1f9a2cf898384b17cffd89f5c08"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_18",
+      "item": "无线键鼠套装",
+      "category": "文具办公",
+      "bar": [
+        "Xiaomi Wireless Keyboard and Mouse Combo"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 WXJS01YM · 键盘及鼠标尺寸 436.5 x 127.5 x 27.5mm (keyboard)\n113 x 60 x 36mm (mouse)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_20": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Monitor A24i",
+        "sha256": "337dc497335f0ffcb5e155b5e67681d509231abf689052b0802c2b05bcd76a57",
+        "fragment": "1b21002f5476775eaf8d054c9fa5ff5fdd024fa86ad3b11338517cd75c2aee62"
+      },
+      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/.Product Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+        "date": "2026-12-14",
+        "excerpt": "P24FBA-RAGL",
+        "sha256": "337dc497335f0ffcb5e155b5e67681d509231abf689052b0802c2b05bcd76a57",
+        "fragment": "764fb0a517d113c2b8b024481d2b46f8b95e58978a341185c4dfb8e5b9e16133"
+      },
+      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/.Maximum Resolution": {
+        "url": "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1920 x 1080",
+        "sha256": "337dc497335f0ffcb5e155b5e67681d509231abf689052b0802c2b05bcd76a57",
+        "fragment": "bb879ea9f6a3f11955d2ca6952fa53a99e451a0b295cf10b0f232e7441f465ed"
+      }
+    },
+    "status": "spec",
+    "sha256": "e672f7d77000de3b8db10fc63618dea8133483dd59b80dcdc7d1cda891ab61bf",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product Model",
+          "Maximum Resolution"
+        ],
+        "values": {
+          "product": "Xiaomi Monitor A24i",
+          "Product Model": "P24FBA-RAGL",
+          "Maximum Resolution": "1920 x 1080"
+        },
+        "sha256": "337dc497335f0ffcb5e155b5e67681d509231abf689052b0802c2b05bcd76a57",
+        "fragments": {
+          "product": "1b21002f5476775eaf8d054c9fa5ff5fdd024fa86ad3b11338517cd75c2aee62",
+          "Product Model": "764fb0a517d113c2b8b024481d2b46f8b95e58978a341185c4dfb8e5b9e16133",
+          "Maximum Resolution": "bb879ea9f6a3f11955d2ca6952fa53a99e451a0b295cf10b0f232e7441f465ed"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_20",
+      "item": "桌面显示器",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Monitor A24i"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 P24FBA-RAGL · 最高分辨率 1920 x 1080",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_21": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Speaker IR Control",
+        "sha256": "9eeffd0a24089757c1ddd8434feb5c115aae2b4194a30ffea77a868e33611898",
+        "fragment": "635bd5e0074c03c085b4f5dadcfc1009045950eab30100188edd6e30864674ac"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/.Model number": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+        "date": "2026-12-14",
+        "excerpt": "L05G",
+        "sha256": "9eeffd0a24089757c1ddd8434feb5c115aae2b4194a30ffea77a868e33611898",
+        "fragment": "e5ebc8c04388a84b71822f5399f7efc09d1d280b0636376791e456c4fbe7b064"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/.Product weight": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+        "date": "2026-12-14",
+        "excerpt": "628g",
+        "sha256": "9eeffd0a24089757c1ddd8434feb5c115aae2b4194a30ffea77a868e33611898",
+        "fragment": "1932f57d3d3e45b6a70d8523fb3acf051ebb0e8e38c3988b7045cf7f3d65fe9a"
+      }
+    },
+    "status": "spec",
+    "sha256": "50d175a16f84fa9306d5fe9ab2099c0f05540b8860e44f4c7c1acd67c74f7a37",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model number",
+          "Product weight"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Speaker IR Control",
+          "Model number": "L05G",
+          "Product weight": "628g"
+        },
+        "sha256": "9eeffd0a24089757c1ddd8434feb5c115aae2b4194a30ffea77a868e33611898",
+        "fragments": {
+          "product": "635bd5e0074c03c085b4f5dadcfc1009045950eab30100188edd6e30864674ac",
+          "Model number": "e5ebc8c04388a84b71822f5399f7efc09d1d280b0636376791e456c4fbe7b064",
+          "Product weight": "1932f57d3d3e45b6a70d8523fb3acf051ebb0e8e38c3988b7045cf7f3d65fe9a"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_21",
+      "item": "智能音箱",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Smart Speaker IR Control"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 L05G · 重量 628g",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_22": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Vacuum Cleaner G20",
+        "sha256": "3a03d9897e82e6107e32c4c2b5b76e6ed46751f698a929933c7e8b027fd2ded0",
+        "fragment": "17537ca8cd351fbfa2aa1c19dd3ae5ab4d962e1f67427d7c38c57c4385fe9058"
+      },
+      "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/.Model:": {
+        "url": "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/",
+        "date": "2026-12-14",
+        "excerpt": "D205",
+        "sha256": "3a03d9897e82e6107e32c4c2b5b76e6ed46751f698a929933c7e8b027fd2ded0",
+        "fragment": "ab4b1b253f989d97df99840f145371d672d924bbd9ed42bbf17c9bbd62aea56f"
+      },
+      "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/.Rated power:": {
+        "url": "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/",
+        "date": "2026-12-14",
+        "excerpt": "460W",
+        "sha256": "3a03d9897e82e6107e32c4c2b5b76e6ed46751f698a929933c7e8b027fd2ded0",
+        "fragment": "549b6450da553238bbdec054bde12807bba8517969d56d9d54c3ba477a4b2200"
+      }
+    },
+    "status": "spec",
+    "sha256": "2605ed74137e56c9e75431fad48670175def41224dd87ed3d95104cae90c9520",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model:",
+          "Rated power:"
+        ],
+        "values": {
+          "product": "Xiaomi Vacuum Cleaner G20",
+          "Model:": "D205",
+          "Rated power:": "460W"
+        },
+        "sha256": "3a03d9897e82e6107e32c4c2b5b76e6ed46751f698a929933c7e8b027fd2ded0",
+        "fragments": {
+          "product": "17537ca8cd351fbfa2aa1c19dd3ae5ab4d962e1f67427d7c38c57c4385fe9058",
+          "Model:": "ab4b1b253f989d97df99840f145371d672d924bbd9ed42bbf17c9bbd62aea56f",
+          "Rated power:": "549b6450da553238bbdec054bde12807bba8517969d56d9d54c3ba477a4b2200"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_22",
+      "item": "无线吸尘器",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Vacuum Cleaner G20"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 D205 · 额定功率 460W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_23": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Robot Vacuum S20",
+        "sha256": "6012a0e74e3be2495dbbf421dc8f9f9f41d776a9fe4d30a53a5669b3402ef33d",
+        "fragment": "c5f9b5a7ff66d80d00561c7aab68b3748e9cb73a15100f97ed7c490f5e2a015e"
+      },
+      "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/.Product Model Number": {
+        "url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/",
+        "date": "2026-12-14",
+        "excerpt": "D106",
+        "sha256": "6012a0e74e3be2495dbbf421dc8f9f9f41d776a9fe4d30a53a5669b3402ef33d",
+        "fragment": "64770b4cb9b41f3b5dc8ab30186712170a6738824b53a9762fe3f682660a7491"
+      },
+      "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/.Rated Power": {
+        "url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/",
+        "date": "2026-12-14",
+        "excerpt": "45W",
+        "sha256": "6012a0e74e3be2495dbbf421dc8f9f9f41d776a9fe4d30a53a5669b3402ef33d",
+        "fragment": "72e38f2b75d89b287894017c6268e4f5fbd85a17b75fab2cefd6428ee43bc559"
+      }
+    },
+    "status": "spec",
+    "sha256": "010a31114a795d106b089fe6dcc92a41e39bfd49003dfad3034efc3d3eddb7aa",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Product Model Number",
+          "Rated Power"
+        ],
+        "values": {
+          "product": "Xiaomi Robot Vacuum S20",
+          "Product Model Number": "D106",
+          "Rated Power": "45W"
+        },
+        "sha256": "6012a0e74e3be2495dbbf421dc8f9f9f41d776a9fe4d30a53a5669b3402ef33d",
+        "fragments": {
+          "product": "c5f9b5a7ff66d80d00561c7aab68b3748e9cb73a15100f97ed7c490f5e2a015e",
+          "Product Model Number": "64770b4cb9b41f3b5dc8ab30186712170a6738824b53a9762fe3f682660a7491",
+          "Rated Power": "72e38f2b75d89b287894017c6268e4f5fbd85a17b75fab2cefd6428ee43bc559"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_23",
+      "item": "扫地机器人",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Robot Vacuum S20"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 D106 · 额定功率 45W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_24": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Water Ionic Hair Dryer H500",
+        "sha256": "e3aaaee46db276ff65db234dc09bfd02f62eae391dc908285211959802fd4f2f",
+        "fragment": "b725db72d01593c8893e868da29a28afe045636a3fa37211f2ebc296b065d257"
+      },
+      "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/.Model": {
+        "url": "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/",
+        "date": "2026-12-14",
+        "excerpt": "CMJ03LX",
+        "sha256": "e3aaaee46db276ff65db234dc09bfd02f62eae391dc908285211959802fd4f2f",
+        "fragment": "e2862c8a023d8827b41ad79b78586f892f1c5ad5c6f895022b33f1f03210f7ed"
+      },
+      "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/.Rated Power": {
+        "url": "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/",
+        "date": "2026-12-14",
+        "excerpt": "1800W",
+        "sha256": "e3aaaee46db276ff65db234dc09bfd02f62eae391dc908285211959802fd4f2f",
+        "fragment": "209ee30bf4b6d725820139e22b0c2959d999d9736b4a686eb091830aa64cb1a6"
+      }
+    },
+    "status": "spec",
+    "sha256": "8c2384cb32bd1a87b9ecdadd985dc25dc0c96ccb5875f87286c0b4cfa6589664",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model",
+          "Rated Power"
+        ],
+        "values": {
+          "product": "Xiaomi Water Ionic Hair Dryer H500",
+          "Model": "CMJ03LX",
+          "Rated Power": "1800W"
+        },
+        "sha256": "e3aaaee46db276ff65db234dc09bfd02f62eae391dc908285211959802fd4f2f",
+        "fragments": {
+          "product": "b725db72d01593c8893e868da29a28afe045636a3fa37211f2ebc296b065d257",
+          "Model": "e2862c8a023d8827b41ad79b78586f892f1c5ad5c6f895022b33f1f03210f7ed",
+          "Rated Power": "209ee30bf4b6d725820139e22b0c2959d999d9736b4a686eb091830aa64cb1a6"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_24",
+      "item": "电吹风",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Water Ionic Hair Dryer H500"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 CMJ03LX · 额定功率 1800W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_27": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Smart Temperature and Humidity Monitor 3",
+        "sha256": "0eeca368e222a9a6ed34cacf8f2bfa8c05ffea938ca85524a4032a46e7beedc1",
+        "fragment": "b8af937c5322d9d47424258f6c6b7278997448840f5b5bb8a8b0bb07f27d6a65"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/.Dimensions": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/",
+        "date": "2026-12-14",
+        "excerpt": "79.6 x 70.2 x 14.5mm",
+        "sha256": "0eeca368e222a9a6ed34cacf8f2bfa8c05ffea938ca85524a4032a46e7beedc1",
+        "fragment": "3b0d0365c0b70041e4bc23d94a7cf7157719e7c43985d3a3c27d831c4e60f190"
+      },
+      "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/.Temperature resolution": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/",
+        "date": "2026-12-14",
+        "excerpt": "0.1°C",
+        "sha256": "0eeca368e222a9a6ed34cacf8f2bfa8c05ffea938ca85524a4032a46e7beedc1",
+        "fragment": "32b35b323f48c2c928528e0caf35be22e6de4db13a5a0073fbb2c7feb9159f6f"
+      }
+    },
+    "status": "spec",
+    "sha256": "ae8d103201e2ebc5c77cfec0936a75f867eb4face487850fc6b24606eb43f71e",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Dimensions",
+          "Temperature resolution"
+        ],
+        "values": {
+          "product": "Xiaomi Smart Temperature and Humidity Monitor 3",
+          "Dimensions": "79.6 x 70.2 x 14.5mm",
+          "Temperature resolution": "0.1°C"
+        },
+        "sha256": "0eeca368e222a9a6ed34cacf8f2bfa8c05ffea938ca85524a4032a46e7beedc1",
+        "fragments": {
+          "product": "b8af937c5322d9d47424258f6c6b7278997448840f5b5bb8a8b0bb07f27d6a65",
+          "Dimensions": "3b0d0365c0b70041e4bc23d94a7cf7157719e7c43985d3a3c27d831c4e60f190",
+          "Temperature resolution": "32b35b323f48c2c928528e0caf35be22e6de4db13a5a0073fbb2c7feb9159f6f"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_27",
+      "item": "数字温湿度计",
+      "category": "精密测量工具",
+      "bar": [
+        "Xiaomi Smart Temperature and Humidity Monitor 3"
+      ],
+      "origin_company": "",
+      "origin_traits": "尺寸 79.6 x 70.2 x 14.5mm · 温度分辨率 0.1°C",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_28": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/"
+    ],
+    "field_evidence": {
+      "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/.product": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/",
+        "date": "2026-12-14",
+        "excerpt": "Xiaomi Electric Toothbrush T302",
+        "sha256": "7c9dbdf82780164c1e25b09af8d17bacbdedfdec0361bb2e9b3e9db7157b3b2c",
+        "fragment": "acfc6922eb0fd5f4514088958355ed98bcd56eedb25ac822db9cce441997aec7"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/.Model no.": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/",
+        "date": "2026-12-14",
+        "excerpt": "MES608",
+        "sha256": "7c9dbdf82780164c1e25b09af8d17bacbdedfdec0361bb2e9b3e9db7157b3b2c",
+        "fragment": "64adc7309566e20b022406633fd330bf8ad370c726be29668530b9d5188f008d"
+      },
+      "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/.Power": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/",
+        "date": "2026-12-14",
+        "excerpt": "2W",
+        "sha256": "7c9dbdf82780164c1e25b09af8d17bacbdedfdec0361bb2e9b3e9db7157b3b2c",
+        "fragment": "fc62699fcc8b0d7ec66e2c25f7a559fe847da5601c00ec0bde3db7392171a834"
+      }
+    },
+    "status": "spec",
+    "sha256": "dd6e3f4d8b5c930c3a15a22dee3f24d4b2d4ad7c821e04d6d794630e779b6065",
+    "source": "www.mi.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/": {
+        "kind": "mi_spec",
+        "labels": [
+          "Model no.",
+          "Power"
+        ],
+        "values": {
+          "product": "Xiaomi Electric Toothbrush T302",
+          "Model no.": "MES608",
+          "Power": "2W"
+        },
+        "sha256": "7c9dbdf82780164c1e25b09af8d17bacbdedfdec0361bb2e9b3e9db7157b3b2c",
+        "fragments": {
+          "product": "acfc6922eb0fd5f4514088958355ed98bcd56eedb25ac822db9cce441997aec7",
+          "Model no.": "64adc7309566e20b022406633fd330bf8ad370c726be29668530b9d5188f008d",
+          "Power": "fc62699fcc8b0d7ec66e2c25f7a559fe847da5601c00ec0bde3db7392171a834"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "小米全球版规格页"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_28",
+      "item": "电动牙刷",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Electric Toothbrush T302"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MES608 · 功率 2W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_switch": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/business-networking/soho-switch-unmanaged/tl-sg105/"
+    ],
+    "field_evidence": {
+      "https://www.tp-link.com/us/business-networking/soho-switch-unmanaged/tl-sg105/.model_spec": {
+        "url": "https://www.tp-link.com/us/business-networking/soho-switch-unmanaged/tl-sg105/",
+        "date": "2026-12-14",
+        "excerpt": "TL-SG105 | 5-Port 10/100/1000Mbps Desktop Switch | TP-Link",
+        "sha256": "95fbac1ae9441defbdeb794ca580de4a4e789f757a8187b3b70bc1d6cf450ab5",
+        "fragment": "2ae2cd171333a0fca4a2252234d2b06bc83b1ae0953b6388d163c9aef7180509"
+      }
+    },
+    "status": "spec",
+    "sha256": "855fe14a8f86d1fd5a08f0854c59900410be883f560102ee51e096c78a995f8d",
+    "source": "www.tp-link.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.tp-link.com/us/business-networking/soho-switch-unmanaged/tl-sg105/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "TL-SG105 | 5-Port 10/100/1000Mbps Desktop Switch | TP-Link"
+        },
+        "sha256": "95fbac1ae9441defbdeb794ca580de4a4e789f757a8187b3b70bc1d6cf450ab5",
+        "fragments": {
+          "model_spec": "2ae2cd171333a0fca4a2252234d2b06bc83b1ae0953b6388d163c9aef7180509"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "TL-SG105 | 5-Port 10/100/1000Mbps Desktop Switch | TP-Link"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_switch",
+      "item": "五口千兆交换机",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link TL-SG105"
+      ],
+      "origin_company": "",
+      "origin_traits": "5 个 10/100/1000 Mbps 端口。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/business-networking/soho-switch-unmanaged/tl-sg105/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_wifi": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/range-extender/re315/"
+    ],
+    "field_evidence": {
+      "https://www.tp-link.com/us/home-networking/range-extender/re315/.model_spec": {
+        "url": "https://www.tp-link.com/us/home-networking/range-extender/re315/",
+        "date": "2026-12-14",
+        "excerpt": "RE315 | AC1200 Mesh Wi-Fi Range Extender | TP-Link",
+        "sha256": "d154fc0b6cb756c6cb64292061880cdff6e54ff7c34d2cb83e0195b74aa8d899",
+        "fragment": "dc6932c235970c2a5612898825a98494ec88bf89a025dfcd9b76f8c25cb8a210"
+      }
+    },
+    "status": "spec",
+    "sha256": "6e382731275f38b6b2a15615c5caaa88aac95b00b674298de9a87ec432ca7126",
+    "source": "www.tp-link.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/range-extender/re315/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "RE315 | AC1200 Mesh Wi-Fi Range Extender | TP-Link"
+        },
+        "sha256": "d154fc0b6cb756c6cb64292061880cdff6e54ff7c34d2cb83e0195b74aa8d899",
+        "fragments": {
+          "model_spec": "dc6932c235970c2a5612898825a98494ec88bf89a025dfcd9b76f8c25cb8a210"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "RE315 | AC1200 Mesh Wi-Fi Range Extender | TP-Link"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_wifi",
+      "item": "无线信号扩展器",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link RE315"
+      ],
+      "origin_company": "",
+      "origin_traits": "AC1200 Mesh Wi-Fi 扩展器。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/range-extender/re315/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_usb": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u/"
+    ],
+    "field_evidence": {
+      "https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u/.model_spec": {
+        "url": "https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u/",
+        "date": "2026-12-14",
+        "excerpt": "Archer T3U | AC1300 Mini Wireless MU-MIMO USB Adapter | TP-Link",
+        "sha256": "ec975b5ec9261d3f2b2bddd9991034b74cfa0d81067168c073e3fde3390784a8",
+        "fragment": "e5193a6fc4eca74679619ada245a9fb647c377ef9b18ffbded5bfa781360787d"
+      }
+    },
+    "status": "spec",
+    "sha256": "7f23fcb3dd32e25d2ad93faf25d7a936f75532620d65a68116f51abb74695c10",
+    "source": "www.tp-link.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "Archer T3U | AC1300 Mini Wireless MU-MIMO USB Adapter | TP-Link"
+        },
+        "sha256": "ec975b5ec9261d3f2b2bddd9991034b74cfa0d81067168c073e3fde3390784a8",
+        "fragments": {
+          "model_spec": "e5193a6fc4eca74679619ada245a9fb647c377ef9b18ffbded5bfa781360787d"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "Archer T3U | AC1300 Mini Wireless MU-MIMO USB Adapter | TP-Link"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_usb",
+      "item": "无线 USB 网卡",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link Archer T3U"
+      ],
+      "origin_company": "",
+      "origin_traits": "AC1300 Mini 无线 MU-MIMO 网卡。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    }
+  },
+  "model_hp": {
+    "fields": [
+      "item",
+      "bar",
+      "origin_traits"
+    ],
+    "urls": [
+      "https://www.hakko.com/english/products/hakko_fr301.html"
+    ],
+    "field_evidence": {
+      "https://www.hakko.com/english/products/hakko_fr301.html.model": {
+        "url": "https://www.hakko.com/english/products/hakko_fr301.html",
+        "date": "2026-12-14",
+        "excerpt": "Top of Products",
+        "sha256": "486bc60a84bf82f95219dee21849b55b2b6f205d03a62d9ed3276c0aab62a8f2",
+        "fragment": "075a4263ced8d60a974baa89c8555395bedcee423dff6af5e98bb9dd21a1ad35"
+      },
+      "https://www.hakko.com/english/products/hakko_fr301.html.model_spec": {
+        "url": "https://www.hakko.com/english/products/hakko_fr301.html",
+        "date": "2026-12-14",
+        "excerpt": "Use of high thermal efficiency N61 series nozzles",
+        "sha256": "486bc60a84bf82f95219dee21849b55b2b6f205d03a62d9ed3276c0aab62a8f2",
+        "fragment": "9759a4b11e589ec747583c8518074b46d2ae81b014d99890ad8a17e3fa29f8d4"
+      }
+    },
+    "status": "spec",
+    "sha256": "06bc46912c3ba7bc84cd5f3fefc8083dfc33c0d717dd48567892c24a9563436c",
+    "source": "www.hakko.com",
+    "summary": "型号与厂家公开参数对照，不推断产地或相对性能",
+    "review": {
+      "kind": "型号与厂家公开参数对照，不推断产地或相对性能"
+    },
+    "date": "2026-12-14",
+    "pending": "产地、寿命与同条件差异未核",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.hakko.com/english/products/hakko_fr301.html": {
+        "kind": "hakko",
+        "label": "Use of high thermal efficiency",
+        "values": {
+          "model": "Top of Products",
+          "model_spec": "Use of high thermal efficiency N61 series nozzles"
+        },
+        "sha256": "486bc60a84bf82f95219dee21849b55b2b6f205d03a62d9ed3276c0aab62a8f2",
+        "fragments": {
+          "model": "075a4263ced8d60a974baa89c8555395bedcee423dff6af5e98bb9dd21a1ad35",
+          "model_spec": "9759a4b11e589ec747583c8518074b46d2ae81b014d99890ad8a17e3fa29f8d4"
+        },
+        "fields": [
+          "item",
+          "bar",
+          "origin_traits"
+        ],
+        "excerpt": "N61 series nozzles for FR-301"
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "model_hp",
+      "item": "电动吸锡器",
+      "category": "焊接工具",
+      "bar": [
+        "HAKKO FR-301"
+      ],
+      "origin_company": "",
+      "origin_traits": "适配 N61 系列吸锡嘴。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.hakko.com/english/products/hakko_fr301.html",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
       ]
     }
   }

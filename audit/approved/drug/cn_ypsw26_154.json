@@ -1,0 +1,137 @@
+{
+  "decision": "approved",
+  "base": null,
+  "row": {
+    "id": "cn_ypsw26_154",
+    "generic": "洛替拉纳滴眼液",
+    "forms": [
+      "滴眼液"
+    ],
+    "category": "眼科",
+    "origin_brand": "",
+    "origin_brand_en": "",
+    "origin_company": "",
+    "domestic_examples": [],
+    "aliases": [],
+    "note": "",
+    "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+    "verified_on": "2026-12-14",
+    "audit_status": "cn_scope",
+    "cn": [
+      {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+        "name": "洛替拉纳滴眼液",
+        "brand": "",
+        "holder": "Tarsus Pharmaceuticals, Inc.",
+        "registration": "化学药品5.1类",
+        "numbers": [
+          "HJ20260028"
+        ]
+      }
+    ],
+    "cn_checked": "2026-12-14"
+  },
+  "evidence": {
+    "fields": [
+      "generic",
+      "category",
+      "forms",
+      "cn",
+      "cn_checked"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf"
+    ],
+    "field_evidence": {
+      "YPSW202600154.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+        "date": "2026-12-14",
+        "excerpt": "洛替拉纳滴眼液",
+        "sha256": "43ab481812434276cd8ffa0b9396bd9b6135a3b0c3434bca3a0989f211091f53",
+        "fragment": "eaa1ee91c4293e78aae543ef3e37f93a2b3b182740d989d55d717efaae0215c1"
+      },
+      "YPSW202600154.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+        "date": "2026-12-14",
+        "excerpt": "Tarsus Pharmaceuticals, Inc.",
+        "sha256": "43ab481812434276cd8ffa0b9396bd9b6135a3b0c3434bca3a0989f211091f53",
+        "fragment": "80043bd313f16bc12a0a0b1e96043daa4cd358fa84c8cfbca9d4e626e075daaf"
+      },
+      "YPSW202600154.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+        "date": "2026-12-14",
+        "excerpt": "化学药品5.1类",
+        "sha256": "43ab481812434276cd8ffa0b9396bd9b6135a3b0c3434bca3a0989f211091f53",
+        "fragment": "80ffd5c182cd57b8c717ca5fe13e5362435f3b8e46caae530bf43b61c95dc6c2"
+      },
+      "YPSW202600154.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+        "date": "2026-12-14",
+        "excerpt": [
+          "HJ20260028"
+        ],
+        "sha256": "43ab481812434276cd8ffa0b9396bd9b6135a3b0c3434bca3a0989f211091f53",
+        "fragment": "5c3abda07e290f034ddd8b86d14de6bf922ce376cb0bd7695c3bb8d04761b1ca"
+      },
+      "YPSW202600154.indication": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+        "date": "2026-12-14",
+        "excerpt": "本品适用于治疗蠕形螨睑缘炎。",
+        "sha256": "43ab481812434276cd8ffa0b9396bd9b6135a3b0c3434bca3a0989f211091f53",
+        "fragment": "a573fab75df7d1f0b4d1d95a25a69de7b50f9b84dbe04b209a9aca939a80a11b"
+      }
+    },
+    "status": "cn_scope",
+    "sha256": "75b3ddd25fcc914c508063ed99bb63f854a7b0c685dd71167d036efa0196b81d",
+    "source": "国家医保局 2026 年企业申报公示",
+    "summary": "filing_only",
+    "review": {
+      "kind": "filing_only",
+      "category": "眼科",
+      "form": [
+        "滴眼液"
+      ],
+      "clinical_basis": {
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf": "本品适用于治疗蠕形螨睑缘炎。"
+      }
+    },
+    "date": "2026-12-14",
+    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "review_due": "90天或证据变化",
+    "prior_commit": "bc8f825",
+    "proof": {
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf": {
+        "kind": "nhsa_application",
+        "code": "YPSW202600154",
+        "values": {
+          "name": "洛替拉纳滴眼液",
+          "brand": "",
+          "holder": "Tarsus Pharmaceuticals, Inc.",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20260028"
+          ],
+          "indication": "本品适用于治疗蠕形螨睑缘炎。"
+        },
+        "sha256": "43ab481812434276cd8ffa0b9396bd9b6135a3b0c3434bca3a0989f211091f53",
+        "fragments": {
+          "name": "eaa1ee91c4293e78aae543ef3e37f93a2b3b182740d989d55d717efaae0215c1",
+          "brand": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+          "holder": "80043bd313f16bc12a0a0b1e96043daa4cd358fa84c8cfbca9d4e626e075daaf",
+          "registration": "80ffd5c182cd57b8c717ca5fe13e5362435f3b8e46caae530bf43b61c95dc6c2",
+          "numbers": "5c3abda07e290f034ddd8b86d14de6bf922ce376cb0bd7695c3bb8d04761b1ca",
+          "indication": "a573fab75df7d1f0b4d1d95a25a69de7b50f9b84dbe04b209a9aca939a80a11b"
+        },
+        "fields": [
+          "generic",
+          "category",
+          "forms",
+          "cn",
+          "cn_checked"
+        ],
+        "excerpt": "医保申报基本信息及适应症栏"
+      }
+    }
+  },
+  "reviewed_hash": "e842192a456440b53e4f740765335afd8b74bca69a77c360d28aaa236e6ce1ff"
+}

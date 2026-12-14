@@ -15,13 +15,37 @@
     "cyclosporine",
     "cyclosporine_oral"
   ],
+  "环孢素": [
+    "cyclosporine",
+    "cyclosporine_oral"
+  ],
   "玻璃酸钠": [
     "hyaluronic_acid_inj",
     "sodium_hyaluronate_eye"
   ],
+  "依巴斯汀": [
+    "ebastine",
+    "cn_ypsw26_056"
+  ],
   "mometasonefuroate": [
     "mometasone",
     "mometasone_cream"
+  ],
+  "利伐沙班": [
+    "rivaroxaban",
+    "cn_ypsw26_122"
+  ],
+  "拜新同": [
+    "nifedipine",
+    "nifedipine_gits"
+  ],
+  "左氧氟沙星": [
+    "levofloxacin",
+    "cn_ypsw26_058"
+  ],
+  "万艾可": [
+    "sildenafil",
+    "sildenafil_odt"
   ],
   "枸橼酸西地那非": [
     "sildenafil",
@@ -31,6 +55,42 @@
     "sildenafil",
     "sildenafil_odt"
   ],
+  "nexium": [
+    "esomeprazole",
+    "esomeprazole_sodium"
+  ],
+  "耐信": [
+    "esomeprazole",
+    "esomeprazole_sodium"
+  ],
+  "bactroban": [
+    "mupirocin",
+    "mupirocin_nasal"
+  ],
+  "百多邦": [
+    "mupirocin",
+    "mupirocin_nasal"
+  ],
+  "瑞美隆": [
+    "eletriptan",
+    "mirtazapine"
+  ],
+  "善思达": [
+    "risperidone_la",
+    "paliperidone_palmitate"
+  ],
+  "艾斯能": [
+    "rivastigmine",
+    "rivastigmine_2"
+  ],
+  "donepezil": [
+    "donepezil",
+    "donepezil_2"
+  ],
+  "再普乐": [
+    "olanzapine",
+    "olanzapine_odt"
+  ],
   "奥氮平": [
     "olanzapine",
     "olanzapine_odt"
@@ -39,13 +99,41 @@
     "paliperidone",
     "paliperidone_palmitate"
   ],
+  "vimpat": [
+    "lacosamide",
+    "lacosamide_oral_solution"
+  ],
+  "拉考沙胺": [
+    "lacosamide",
+    "lacosamide_oral_solution"
+  ],
+  "维派特": [
+    "lacosamide",
+    "lacosamide_oral_solution"
+  ],
   "普瑞巴林": [
     "pregabalin",
     "cn_preg_odt"
   ],
-  "盐酸安非他酮": [
+  "安非他酮": [
     "bupropion",
     "bupropion_sr"
+  ],
+  "赛乐特": [
+    "paroxetine",
+    "paroxetine_cr"
+  ],
+  "怡诺思": [
+    "venlafaxine",
+    "venlafaxine_xr"
+  ],
+  "memantine": [
+    "memantine",
+    "memantine_2"
+  ],
+  "米氮平": [
+    "mirtazapine",
+    "mirtazapine_odt"
   ],
   "酒石酸唑吡坦": [
     "zolpidem",
@@ -54,5 +142,21 @@
   "aripiprazole": [
     "aripiprazole",
     "aripiprazole_lauryl"
+  ],
+  "瑞易宁": [
+    "glipizide",
+    "glipizide_er"
+  ],
+  "百泌达": [
+    "exenatide",
+    "exenatide_weekly"
+  ],
+  "扶他林": [
+    "diclofenac_diethylamine",
+    "diclofenac"
+  ],
+  "洛索洛芬钠": [
+    "loxoprofen",
+    "cn_ypsw26_090"
   ]
 }

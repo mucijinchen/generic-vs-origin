@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 631,
+    "count": 659,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -170,7 +170,38 @@
       "domestic_original": false,
       "source_url": "https://dailymed-beta.nlm.nih.gov/dailymed/drugInfo.cfm?setid=320f63f2-fac3-4aee-aff8-85724e00ef52",
       "verified_on": "2026-12-14",
-      "audit_status": "partial_pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "LEFLUNOMIDE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ARAVA",
+        "Applicant": "SANOFI AVENTIS US",
+        "Strength": "10MG",
+        "Appl_Type": "N",
+        "Appl_No": "020905",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Sep 10, 1998",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "SANOFI AVENTIS US LLC"
+      },
+      "us_rld": true,
+      "eu_summary": {
+        "brand": "Arava",
+        "number": "EMEA/H/C/000235",
+        "status": "Authorised",
+        "active": "leflunomide",
+        "area": "Arthritis, Rheumatoid;Arthritis, Psoriatic",
+        "listed_company": "Sanofi-aventis Deutschland GmbH",
+        "date": "02/09/1999"
+      },
+      "original_source_date": "2026-12-14",
+      "audit_scope": [
+        "欧盟目录商品名、成分、授权状态、日期",
+        "美国所列参比记录"
+      ]
     },
     {
       "id": "teriparatide",
@@ -2467,7 +2498,25 @@
       "aliases": [
         "Rivaroxaban"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "RIVAROXABAN",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "XARELTO",
+        "Applicant": "JANSSEN PHARMS",
+        "Strength": "2.5MG",
+        "Appl_Type": "N",
+        "Appl_No": "022406",
+        "Product_No": "004",
+        "TE_Code": "AB",
+        "Approval_Date": "Oct 11, 2018",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "JANSSEN PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "pitavastatin",
@@ -3036,7 +3085,25 @@
         "Losartan",
         "氯沙坦"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "LOSARTAN POTASSIUM",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "COZAAR",
+        "Applicant": "ORGANON",
+        "Strength": "25MG",
+        "Appl_Type": "N",
+        "Appl_No": "020386",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Apr 14, 1995",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ORGANON LLC A SUB OF ORGANON AND CO"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "losartan_hctz",
@@ -3093,7 +3160,25 @@
         "Rosuvastatin",
         "瑞舒伐他汀"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "ROSUVASTATIN CALCIUM",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "CRESTOR",
+        "Applicant": "ASTRAZENECA",
+        "Strength": "EQ 5MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "021366",
+        "Product_No": "002",
+        "TE_Code": "AB",
+        "Approval_Date": "Aug 12, 2003",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ASTRAZENECA UK LTD"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "rosuvastatin_ezetimibe",
@@ -3377,7 +3462,25 @@
         "Clopidogrel",
         "氯吡格雷"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "CLOPIDOGREL BISULFATE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "PLAVIX",
+        "Applicant": "SANOFI AVENTIS US",
+        "Strength": "EQ 75MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "020839",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Nov 17, 1997",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "SANOFI AVENTIS US LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "fosinopril",
@@ -3452,7 +3555,25 @@
         "Amlodipine",
         "氨氯地平"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "AMLODIPINE BESYLATE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "NORVASC",
+        "Applicant": "VIATRIS",
+        "Strength": "EQ 2.5MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "019787",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Jul 31, 1992",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "VIATRIS SPECIALTY LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "inclisiran",
@@ -3752,7 +3873,25 @@
         "阿伐他汀",
         "阿托伐他汀"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "ATORVASTATIN CALCIUM",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "LIPITOR",
+        "Applicant": "UPJOHN",
+        "Strength": "EQ 10MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "020702",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Dec 17, 1996",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "UPJOHN MANUFACTURING IRELAND UNLTD"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "azelnidipine",
@@ -5266,7 +5405,39 @@
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/toviaz",
       "verified_on": "2026-12-14",
-      "audit_status": "partial_pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "FESOTERODINE FUMARATE",
+        "DF;Route": "TABLET, EXTENDED RELEASE;ORAL",
+        "Trade_Name": "TOVIAZ",
+        "Applicant": "PFIZER",
+        "Strength": "4MG",
+        "Appl_Type": "N",
+        "Appl_No": "022030",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Oct 31, 2008",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "PFIZER INC"
+      },
+      "us_rld": true,
+      "eu_summary": {
+        "brand": "Toviaz",
+        "number": "EMEA/H/C/000723",
+        "status": "Authorised",
+        "active": "fesoterodine fumarate",
+        "area": "Urinary Bladder, Overactive",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "20/04/2007"
+      },
+      "source_warning": "部分来源复查未能访问，请核对原件。",
+      "original_source_date": "2026-12-14",
+      "audit_scope": [
+        "欧盟目录商品名、成分、授权状态、日期",
+        "美国所列参比记录"
+      ]
     },
     {
       "id": "dutasteride",
@@ -6333,19 +6504,16 @@
     },
     {
       "id": "ilaprazole",
-      "generic": "艾普拉唑（含钠盐制剂）",
-      "origin_brand": "Noltec（韩国口服片）",
-      "origin_brand_en": "Noltec",
-      "origin_company": "韩国一洋药品（Il-Yang）",
-      "domestic_examples": [
-        "壹丽安（丽珠医药）"
-      ],
+      "generic": "艾普拉唑",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
       "category": "消化系统",
       "forms": [
-        "肠溶片",
-        "注射剂"
+        "肠溶片"
       ],
-      "note": "一洋药品开发艾普拉唑，先在中国上市后在韩国推出Noltec；国内注射剂与口服片应分开核对参比制剂，不据此判断等效。",
+      "note": "",
       "aliases": [
         "Ilaprazole",
         "艾普拉唑"
@@ -6353,7 +6521,7 @@
       "domestic_original": false,
       "source_url": "https://www.ilyang.co.kr/sub/rnd/pipeline?language=en",
       "verified_on": "2026-12-14",
-      "audit_status": "partial_pending"
+      "audit_status": "conflict"
     },
     {
       "id": "diosmectite",
@@ -7753,7 +7921,38 @@
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exelon",
       "verified_on": "2026-12-14",
-      "audit_status": "stale"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "RIVASTIGMINE TARTRATE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "EXELON",
+        "Applicant": "NOVARTIS",
+        "Strength": "EQ 1.5MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Appl_Type": "N",
+        "Appl_No": "020823",
+        "Product_No": "003",
+        "TE_Code": "",
+        "Approval_Date": "Apr 21, 2000",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "DISCN",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP"
+      },
+      "us_rld": true,
+      "eu_summary": {
+        "brand": "Exelon",
+        "number": "EMEA/H/C/000169",
+        "status": "Authorised",
+        "active": "rivastigmine",
+        "area": "Dementia;Alzheimer Disease;Parkinson Disease",
+        "listed_company": "Novartis Europharm Limited",
+        "date": "11/05/1998"
+      },
+      "original_source_date": "2026-12-14",
+      "audit_scope": [
+        "欧盟目录商品名、成分、授权状态、日期",
+        "美国所列参比记录"
+      ]
     },
     {
       "id": "rivastigmine_2",
@@ -8020,7 +8219,25 @@
       ],
       "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2022/212304s000lbl.pdf",
       "verified_on": "2026-12-14",
-      "audit_status": "partial_pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "DONEPEZIL HYDROCHLORIDE",
+        "DF;Route": "SYSTEM;TRANSDERMAL",
+        "Trade_Name": "ADLARITY",
+        "Applicant": "CORIUM",
+        "Strength": "5MG/DAY",
+        "Appl_Type": "N",
+        "Appl_No": "212304",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Mar 11, 2022",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "DISCN",
+        "Applicant_Full_Name": "CORIUM LLC"
+      },
+      "us_rld": true,
+      "original_source_date": "2026-12-14"
     },
     {
       "id": "cannabidiol",
@@ -8132,7 +8349,25 @@
       "aliases": [
         "Olanzapine"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "OLANZAPINE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ZYPREXA",
+        "Applicant": "CHEPLAPHARM",
+        "Strength": "2.5MG",
+        "Appl_Type": "N",
+        "Appl_No": "020592",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Sep 30, 1996",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "CHEPLAPHARM REGISTRATION GMBH"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "olanzapine_odt",
@@ -8445,14 +8680,31 @@
       ],
       "category": "神经精神",
       "forms": [
-        "胶囊",
-        "缓释片"
+        "胶囊"
       ],
       "note": "抗癫痫及神经痛用药，原研辉瑞",
       "aliases": [
         "Pregabalin"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "PREGABALIN",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "LYRICA",
+        "Applicant": "UPJOHN",
+        "Strength": "25MG",
+        "Appl_Type": "N",
+        "Appl_No": "021446",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Dec 30, 2004",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "UPJOHN US 2 LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "tandospirone",
@@ -8726,20 +8978,50 @@
     },
     {
       "id": "rimegepant",
-      "generic": "瑞美吉泮",
-      "origin_brand": "瑞美吉泮",
-      "origin_brand_en": "Nurtec ODT / Vydura",
-      "origin_company": "辉瑞（原Biohaven）",
+      "generic": "硫酸瑞美吉泮口崩片",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
         "口腔崩解片"
       ],
-      "note": "CGRP受体拮抗剂类抗偏头痛药，原研属Biohaven、后归辉瑞；国内仿制/类似药进展待核",
-      "aliases": [
-        "Rimegepant"
+      "note": "",
+      "aliases": [],
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600072/YPSW202600072.pdf",
+          "name": "硫酸瑞美吉泮口崩片",
+          "brand": "乐泰可",
+          "holder": "Pfizer Inc",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20240004"
+          ]
+        }
       ],
-      "audit_status": "pending"
+      "cn_checked": "2026-12-14",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600072/YPSW202600072.pdf",
+      "verified_on": "2026-12-14",
+      "us_record": {
+        "Ingredient": "RIMEGEPANT SULFATE",
+        "DF;Route": "TABLET, ORALLY DISINTEGRATING;ORAL",
+        "Trade_Name": "NURTEC ODT",
+        "Applicant": "PFIZER",
+        "Strength": "EQ 75MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "212728",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Feb 27, 2020",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "PFIZER INC"
+      },
+      "us_rld": true
     },
     {
       "id": "remifentanil",
@@ -8854,7 +9136,25 @@
         "Donepezil",
         "多奈哌齐"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "DONEPEZIL HYDROCHLORIDE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ARICEPT",
+        "Applicant": "EISAI INC",
+        "Strength": "5MG",
+        "Appl_Type": "N",
+        "Appl_No": "020690",
+        "Product_No": "002",
+        "TE_Code": "AB",
+        "Approval_Date": "Nov 25, 1996",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "EISAI INC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "bupropion",
@@ -9090,7 +9390,25 @@
       ],
       "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=710f523f-0158-4639-8ce7-57598247d48c",
       "verified_on": "2026-12-14",
-      "audit_status": "partial_pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "MEMANTINE HYDROCHLORIDE",
+        "DF;Route": "CAPSULE, EXTENDED RELEASE;ORAL",
+        "Trade_Name": "NAMENDA XR",
+        "Applicant": "ABBVIE",
+        "Strength": "7MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Appl_Type": "N",
+        "Appl_No": "022525",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jun 21, 2010",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "DISCN",
+        "Applicant_Full_Name": "ABBVIE INC"
+      },
+      "us_rld": true,
+      "original_source_date": "2026-12-14"
     },
     {
       "id": "sertraline",
@@ -10309,7 +10627,25 @@
         "Pioglitazone",
         "吡格列酮"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "PIOGLITAZONE HYDROCHLORIDE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ACTOS",
+        "Applicant": "TAKEDA PHARMS USA",
+        "Strength": "EQ 15MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "021073",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Jul 15, 1999",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "TAKEDA PHARMACEUTICALS USA INC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "insulin_lispro_mix",
@@ -10453,7 +10789,25 @@
       "aliases": [
         "Sitagliptin"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "us_record": {
+        "Ingredient": "SITAGLIPTIN PHOSPHATE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "JANUVIA",
+        "Applicant": "MSD",
+        "Strength": "EQ 25MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "021995",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Oct 16, 2006",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "MERCK SHARP AND DOHME LLC"
+      },
+      "us_rld": true,
+      "verified_on": "2026-12-14"
     },
     {
       "id": "sitagliptin_metformin",
@@ -10509,20 +10863,50 @@
     },
     {
       "id": "bexagliflozin",
-      "generic": "贝格列净",
+      "generic": "贝沙格列净片",
       "origin_brand": "",
-      "origin_brand_en": "Brenzavvy",
-      "origin_company": "TheracosBio",
+      "origin_brand_en": "",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "糖尿病",
       "forms": [
         "片剂"
       ],
-      "note": "SGLT2抑制剂，原研为TheracosBio；原研在华上市有限；国内仿制/类似药进展待核",
-      "aliases": [
-        "Bexagliflozin"
+      "note": "",
+      "aliases": [],
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600084/YPSW202600084.pdf",
+          "name": "贝沙格列净片",
+          "brand": "恒达维",
+          "holder": "TheracosBio, LLC",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20260020"
+          ]
+        }
       ],
-      "audit_status": "pending"
+      "cn_checked": "2026-12-14",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600084/YPSW202600084.pdf",
+      "verified_on": "2026-12-14",
+      "us_record": {
+        "Ingredient": "BEXAGLIFLOZIN",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "BRENZAVVY",
+        "Applicant": "THERACOSBIO",
+        "Strength": "20MG",
+        "Appl_Type": "N",
+        "Appl_No": "214373",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jan 20, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "THERACOSBIO LLC"
+      },
+      "us_rld": true
     },
     {
       "id": "insulin_lispro",
@@ -11428,14 +11812,19 @@
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nilemdo",
       "verified_on": "2026-12-14",
-      "audit_status": "stale",
+      "audit_status": "partial_pending",
       "audit_scope": [
-        "EU active substance",
-        "EU brand",
-        "dosage form",
-        "EU marketing authorisation holder",
-        "EU initial authorisation date"
-      ]
+        "欧盟目录商品名、成分、授权状态、日期"
+      ],
+      "eu_summary": {
+        "brand": "Nilemdo",
+        "number": "EMEA/H/C/004958",
+        "status": "Authorised",
+        "active": "bempedoic acid",
+        "area": "Hypercholesterolemia;Dyslipidemias",
+        "listed_company": "Daiichi Sankyo Europe GmbH",
+        "date": "01/04/2020"
+      }
     },
     {
       "id": "finerenone",
@@ -11456,13 +11845,10 @@
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
       "verified_on": "2026-12-14",
-      "audit_status": "stale",
+      "audit_status": "partial_pending",
       "audit_scope": [
-        "EU active substance",
-        "EU brand",
-        "dosage form",
-        "EU marketing authorisation holder",
-        "EU initial authorisation date"
+        "欧盟目录商品名、成分、授权状态、日期",
+        "美国所列参比记录"
       ],
       "cn": [
         {
@@ -11474,7 +11860,34 @@
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf"
         }
       ],
-      "cn_checked": "2026-12-14"
+      "cn_checked": "2026-12-14",
+      "us_record": {
+        "Ingredient": "FINERENONE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "KERENDIA",
+        "Applicant": "BAYER HLTHCARE",
+        "Strength": "10MG",
+        "Appl_Type": "N",
+        "Appl_No": "215341",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jul 9, 2021",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "BAYER HEALTHCARE PHARMACEUTICALS INC"
+      },
+      "us_rld": true,
+      "eu_summary": {
+        "brand": "Kerendia",
+        "number": "EMEA/H/C/005200",
+        "status": "Authorised",
+        "active": "finerenone",
+        "area": "Renal Insufficiency, Chronic;Diabetes Mellitus, Type 2;Heart Failure",
+        "listed_company": "Bayer AG",
+        "date": "16/02/2022"
+      },
+      "original_source_date": "2026-12-14"
     },
     {
       "id": "resmetirom",
@@ -11501,7 +11914,8 @@
         "dosage form",
         "EU marketing authorisation holder",
         "EU initial authorisation date"
-      ]
+      ],
+      "source_warning": "部分来源复查未能访问，请核对原件。"
     },
     {
       "id": "vutrisiran",
@@ -11573,14 +11987,39 @@
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sotyktu",
       "verified_on": "2026-12-14",
-      "audit_status": "stale",
+      "audit_status": "partial_pending",
       "audit_scope": [
-        "EU active substance",
-        "EU brand",
-        "dosage form",
-        "EU marketing authorisation holder",
-        "EU initial authorisation date"
-      ]
+        "欧盟目录商品名、成分、授权状态、日期",
+        "美国所列参比记录"
+      ],
+      "us_record": {
+        "Ingredient": "DEUCRAVACITINIB",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "SOTYKTU",
+        "Applicant": "BRISTOL",
+        "Strength": "6MG",
+        "Appl_Type": "N",
+        "Appl_No": "214958",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Sep 9, 2022",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB CO"
+      },
+      "us_rld": true,
+      "eu_summary": {
+        "brand": "Sotyktu",
+        "number": "EMEA/H/C/005755",
+        "status": "Authorised",
+        "active": "deucravacitinib",
+        "area": "Psoriasis",
+        "listed_company": "Bristol-Myers Squibb Pharma EEIG",
+        "date": "24/03/2023"
+      },
+      "source_warning": "部分来源复查未能访问，请核对原件。",
+      "original_source_date": "2026-12-14"
     },
     {
       "id": "atogepant",
@@ -12350,7 +12789,20 @@
         "参比身份"
       ],
       "us_rld": true,
-      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600079/YPSW202600079.pdf",
+          "name": "贝组替凡片",
+          "brand": "维利瑞",
+          "holder": "MERCK SHARP & DOHME (UK) LIMITED",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20240135"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "us_213931",
@@ -12474,6 +12926,16 @@
           ],
           "registration": "化学药品4类",
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf"
+        },
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600060/YPSW202600060.pdf",
+          "name": "依折麦布阿托伐他汀钙片（I）",
+          "brand": "阿托欣",
+          "holder": "江苏万高药业股份有限公司",
+          "registration": "化学药品4类",
+          "numbers": [
+            "H20255334"
+          ]
         }
       ],
       "cn_checked": "2026-12-14"
@@ -12548,7 +13010,8 @@
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf"
         }
       ],
-      "cn_checked": "2026-12-14"
+      "cn_checked": "2026-12-14",
+      "source_warning": "部分来源复查未能访问，请核对原件。"
     },
     {
       "id": "cn_fruq",
@@ -12604,6 +13067,861 @@
           ],
           "registration": "化学药品5.1类",
           "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_053",
+      "generic": "盐酸溴己新颗粒",
+      "forms": [
+        "颗粒"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600053/YPSW202600053.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600053/YPSW202600053.pdf",
+          "name": "盐酸溴己新颗粒",
+          "brand": "",
+          "holder": "江西亿友药业有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20223655"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_056",
+      "generic": "依巴斯汀口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600056/YPSW202600056.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600056/YPSW202600056.pdf",
+          "name": "依巴斯汀口服溶液",
+          "brand": "",
+          "holder": "江苏联环药业股份有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20243410"
+          ]
+        },
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600061/YPSW202600061.pdf",
+          "name": "依巴斯汀口服溶液",
+          "brand": "金圃汀",
+          "holder": "湖南金圃医药科技有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20249219"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_063",
+      "generic": "比拉斯汀片",
+      "forms": [
+        "片"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600063/YPSW202600063.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600063/YPSW202600063.pdf",
+          "name": "比拉斯汀片",
+          "brand": "",
+          "holder": "江苏华阳制药有限公司",
+          "registration": "化药4类",
+          "numbers": [
+            "H20249275"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_112",
+      "generic": "肾上腺素鼻喷雾剂",
+      "forms": [
+        "鼻喷雾剂"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600112/YPSW202600112.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600112/YPSW202600112.pdf",
+          "name": "肾上腺素鼻喷雾剂",
+          "brand": "优敏速",
+          "holder": "ARS Pharmaceuticals Operations, Inc.",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20250152"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_152",
+      "generic": "特泽利尤单抗注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "呼吸与抗过敏",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600152/YPSW202600152.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600152/YPSW202600152.pdf",
+          "name": "特泽利尤单抗注射液",
+          "brand": "泰适卓",
+          "holder": "AstraZeneca AB",
+          "registration": "治疗用生物制品3.1类/2.2类",
+          "numbers": [
+            "SJ20260022"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_057",
+      "generic": "厄贝沙坦氨氯地平片（Ⅰ）",
+      "forms": [
+        "片"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600057/YPSW202600057.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600057/YPSW202600057.pdf",
+          "name": "厄贝沙坦氨氯地平片（Ⅰ）",
+          "brand": "",
+          "holder": "康哲（湖南）制药有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20244379"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_122",
+      "generic": "利伐沙班颗粒",
+      "forms": [
+        "颗粒"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600122/YPSW202600122.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600122/YPSW202600122.pdf",
+          "name": "利伐沙班颗粒",
+          "brand": "沙瑞伐",
+          "holder": "南京海纳制药有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20254065",
+            "H20255762"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_141",
+      "generic": "氯维地平乳状注射液",
+      "forms": [
+        "乳状注射液"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600141/YPSW202600141.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600141/YPSW202600141.pdf",
+          "name": "氯维地平乳状注射液",
+          "brand": "",
+          "holder": "南京力博维制药有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20244045"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14",
+      "source_warning": "部分来源复查未能访问，请核对原件。"
+    },
+    {
+      "id": "cn_ypsw26_058",
+      "generic": "左氧氟沙星口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "抗感染",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf",
+          "name": "左氧氟沙星口服溶液",
+          "brand": "",
+          "holder": "湖北欣泽霏药业有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20244312"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_064",
+      "generic": "他氟噻吗滴眼液",
+      "forms": [
+        "滴眼液"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
+          "name": "他氟噻吗滴眼液",
+          "brand": "泰浦康",
+          "holder": "Santen Oy",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20250033"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14",
+      "source_warning": "部分来源复查未能访问，请核对原件。"
+    },
+    {
+      "id": "cn_ypsw26_065",
+      "generic": "利非司特滴眼液",
+      "forms": [
+        "滴眼液"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600065/YPSW202600065.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600065/YPSW202600065.pdf",
+          "name": "利非司特滴眼液",
+          "brand": "",
+          "holder": "山东博士伦福瑞达制药有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20263179"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_067",
+      "generic": "尼卡利单抗注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600067/YPSW202600067.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600067/YPSW202600067.pdf",
+          "name": "尼卡利单抗注射液",
+          "brand": "安力威",
+          "holder": "Janssen-Cilag International NV",
+          "registration": "治疗用生物制品1类",
+          "numbers": [
+            "SJ20260033",
+            "SJ20260034"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_071",
+      "generic": "重酒石酸利斯的明口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600071/YPSW202600071.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600071/YPSW202600071.pdf",
+          "name": "重酒石酸利斯的明口服溶液",
+          "brand": "",
+          "holder": "吉林省西点药业科技发展股份有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20244273"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_135",
+      "generic": "司替戊醇胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600135/YPSW202600135.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600135/YPSW202600135.pdf",
+          "name": "司替戊醇胶囊",
+          "brand": "Diacomit",
+          "holder": "Biocodex",
+          "registration": "化学药品5.1",
+          "numbers": [
+            "HJ20260042",
+            "HJ20260043"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_070",
+      "generic": "马塔西单抗注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "血液系统",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600070/YPSW202600070.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600070/YPSW202600070.pdf",
+          "name": "马塔西单抗注射液",
+          "brand": "友瑞宁",
+          "holder": "Pfizer Inc.",
+          "registration": "1类治疗用生物制品",
+          "numbers": [
+            "SJ20250026"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_128",
+      "generic": "盐酸阿那格雷胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "血液系统",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600128/YPSW202600128.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600128/YPSW202600128.pdf",
+          "name": "盐酸阿那格雷胶囊",
+          "brand": "安泽宁",
+          "holder": "黑龙江天宏药业股份有限公司",
+          "registration": "化药3类",
+          "numbers": [
+            "H20243209"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_073",
+      "generic": "埃诺格鲁肽注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "糖尿病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600073/YPSW202600073.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600073/YPSW202600073.pdf",
+          "name": "埃诺格鲁肽注射液",
+          "brand": "先颐达",
+          "holder": "杭州先为达生物科技股份有限公司",
+          "registration": "1类治疗用生物制品",
+          "numbers": [
+            "S20260008"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_074",
+      "generic": "注射用奥加伊妥珠单抗",
+      "forms": [
+        "注射用制剂"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600074/YPSW202600074.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600074/YPSW202600074.pdf",
+          "name": "注射用奥加伊妥珠单抗",
+          "brand": "贝博萨",
+          "holder": "Wyeth Pharmaceuticals LLC",
+          "registration": "治疗用生物制品",
+          "numbers": [
+            "SJ20210033"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_081",
+      "generic": "泽美妥司他片",
+      "forms": [
+        "片"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600081/YPSW202600081.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600081/YPSW202600081.pdf",
+          "name": "泽美妥司他片",
+          "brand": "艾瑞璟",
+          "holder": "江苏恒瑞医药股份有限公司",
+          "registration": "化药1类",
+          "numbers": [
+            "H20250057"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_127",
+      "generic": "泊那替尼片",
+      "forms": [
+        "片"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600127/YPSW202600127.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600127/YPSW202600127.pdf",
+          "name": "泊那替尼片",
+          "brand": "英可欣",
+          "holder": "Otsuka Pharmaceutical Co., Ltd.",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20240090"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_130",
+      "generic": "米托坦片",
+      "forms": [
+        "片"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600130/YPSW202600130.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600130/YPSW202600130.pdf",
+          "name": "米托坦片",
+          "brand": "利舒仁/LYSODREN",
+          "holder": "Esteve Pharmaceuticals S.A.",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20230105"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_159",
+      "generic": "佐来曲替尼片",
+      "forms": [
+        "片"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600159/YPSW202600159.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600159/YPSW202600159.pdf",
+          "name": "佐来曲替尼片",
+          "brand": "宜诺欣®",
+          "holder": "北京诺诚健华医药科技有限公司",
+          "registration": "化药1类",
+          "numbers": [
+            "H20250071"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_089",
+      "generic": "醋酸钙口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "肾脏疾病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600089/YPSW202600089.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600089/YPSW202600089.pdf",
+          "name": "醋酸钙口服溶液",
+          "brand": "",
+          "holder": "北京远方通达医药技术有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20264290"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_145",
+      "generic": "德昔度司他片",
+      "forms": [
+        "片"
+      ],
+      "category": "肾脏疾病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600145/YPSW202600145.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600145/YPSW202600145.pdf",
+          "name": "德昔度司他片",
+          "brand": "",
+          "holder": "康哲（湖南）制药有限公司",
+          "registration": "本品按照化学药品3类路径申报",
+          "numbers": [
+            "H20263542"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_090",
+      "generic": "洛索洛芬钠口服溶液",
+      "forms": [
+        "口服溶液"
+      ],
+      "category": "解热镇痛抗炎",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600090/YPSW202600090.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600090/YPSW202600090.pdf",
+          "name": "洛索洛芬钠口服溶液",
+          "brand": "",
+          "holder": "北京远方通达医药技术有限公司",
+          "registration": "化学药品3类",
+          "numbers": [
+            "H20263632"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_124",
+      "generic": "盐酸曲恩汀胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "罕见病",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600124/YPSW202600124.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600124/YPSW202600124.pdf",
+          "name": "盐酸曲恩汀胶囊",
+          "brand": "舒芮宁",
+          "holder": "Navinta LLC",
+          "registration": "化学药品5.2类",
+          "numbers": [
+            "HJ20240087"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_155",
+      "generic": "磷酸萘坦司韦胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "抗病毒",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600155/YPSW202600155.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600155/YPSW202600155.pdf",
+          "name": "磷酸萘坦司韦胶囊",
+          "brand": "东卫卓®",
+          "holder": "宜昌东阳光长江药业股份有限公司",
+          "registration": "化学药品1类",
+          "numbers": [
+            "H20250007"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_156",
+      "generic": "艾考磷布韦片",
+      "forms": [
+        "片"
+      ],
+      "category": "抗病毒",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600156/YPSW202600156.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600156/YPSW202600156.pdf",
+          "name": "艾考磷布韦片",
+          "brand": "东英贺®",
+          "holder": "宜昌东阳光长江药业股份有限公司",
+          "registration": "化学药品1类",
+          "numbers": [
+            "H20250010"
+          ]
         }
       ],
       "cn_checked": "2026-12-14"

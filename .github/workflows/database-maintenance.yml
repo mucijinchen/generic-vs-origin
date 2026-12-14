@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -27,8 +29,18 @@ jobs:
         with:
           name: source-check
           path: source-check.json
-      - if: github.event_name == 'push'
+      - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        id: live
         run: python scripts/online.py
+      - if: always() && github.event_name != 'pull_request'
+        env:
+          BASE_SHA: ${{ github.event_name == 'push' && github.event.before || github.sha }}
+          TIP_SHA: ${{ github.sha }}
+          RESULT: ${{ job.status }}
+          ONLINE: ${{ steps.live.outcome }}
+        run: |
+          git cat-file -e "$BASE_SHA^{commit}" || git fetch origin "$BASE_SHA"
+          python scripts/report.py >> "$GITHUB_STEP_SUMMARY"
   publish-reviewed:
     if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
     runs-on: ubuntu-latest
@@ -44,6 +56,8 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - run: which pdftotext || sudo apt-get install -y poppler-utils
+      - run: pip install openpyxl==3.1.5
       - name: Validate baseline and apply approved records only
         run: |
           python scripts/build.py --check
@@ -74,4 +88,21 @@ jobs:
           test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$(git rev-parse HEAD)"
           gh api --method POST repos/$GITHUB_REPOSITORY/pages/builds
       - if: steps.changes.outputs.ready == 'yes'
+        id: deployed
         run: python scripts/online.py
+      - name: Record actually pushed changes
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESULT: ${{ job.status }}
+          BASE_SHA: ${{ github.sha }}
+          ONLINE: ${{ steps.deployed.outcome }}
+        run: |
+          TIP_SHA=$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)
+          if [ "$TIP_SHA" != "$(git rev-parse HEAD)" ]; then
+            echo '远端与工作区不一致，未确认本轮写入，请复核。' >> "$GITHUB_STEP_SUMMARY"
+            TIP_SHA="$BASE_SHA"
+          fi
+          export TIP_SHA
+          unset GH_TOKEN
+          python scripts/report.py >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "unavailable_after_retry": [
+    "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-401/BP000000153529.html",
+    "https://www.3m.com/3M/en_US/p/d/b5005604163/",
+    "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra",
+    "https://www.ema.europa.eu/en/medicines/human/EPAR/sotyktu",
+    "https://www.ema.europa.eu/en/medicines/human/EPAR/toviaz",
+    "https://www.fluke.com/en-gb/learn/blog/electrical/part-1-electrical-testing-safety-preparing-for-absence-of-voltage-testing",
+    "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+    "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf",
+    "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600141/YPSW202600141.pdf"
+  ],
+  "notes": [
+    "单次失败不等于来源撤回，未据此认定撤市。",
+    "企业申报记录仅核对基本信息。申请、批准、实际生产、过评与销售口径互不替代。",
+    "新增左氧氟沙星口服溶液、利伐沙班颗粒、洛索洛芬钠口服溶液、依巴斯汀口服溶液与已有剂型分列。"
+  ],
+  "quarantine": {
+    "YPSW202600097": "注册文号无法可靠提取，未纳入",
+    "YPSW202600268": "申报企业与文号关系待查，不纳入",
+    "ilaprazole": "口服品牌和注射剂归属疑问，隐藏争议字段"
+  }
+}

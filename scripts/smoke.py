@@ -9,10 +9,12 @@ with sync_playwright() as p:
   page.set_default_timeout(3500)
   errors=[]
   page.on('pageerror',lambda e:errors.append(str(e)))
-  for name,queries in [('drug',[('Feburic','Adenuric'),('H20244251','帝乐通'),('江西施美','施达津'),('可申达','非奈利酮'),('Prograf','他克莫司'),('Aristada','阿立哌唑月桂酰'),('拉坦噻吗','拉坦前列素'),('Journavx','Suzetrigine')]),('tools',[('MJDDLSD003QW','电动精密螺丝刀'),('MJCQB06QW','轮胎充气泵'),('护目镜','带侧护的防护眼镜'),('AX3000T','双频 Wi-Fi 6')])]:
+  for name,queries in [('drug',[('H20243410','金圃汀'),('SJ20260022','泰适卓'),('Adlarity','停止销售清单'),('Feburic','Adenuric'),('H20244251','帝乐通'),('江西施美','施达津'),('可申达','非奈利酮'),('Prograf','他克莫司'),('Aristada','阿立哌唑月桂酰'),('拉坦噻吗','拉坦前列素'),('Journavx','Suzetrigine')]),('tools',[('XMTYY03FMG','智能投影机'),('FR-301','电动吸锡器'),('MJDDLSD003QW','电动精密螺丝刀'),('MJCQB06QW','轮胎充气泵'),('护目镜','带侧护的防护眼镜'),('AX3000T','双频 Wi-Fi 6')])]:
    page.goto('http://localhost/index.html')
    page.click(f'a[href="{name}.html"]')
    if name=='drug' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).drugs.some(x=>x.id==='cn_ciclo_eye')") and ('HJ20220043','Santen Oy') not in queries: queries.append(('HJ20220043','Santen Oy'))
+   if name=='drug' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).drugs.some(x=>x.id==='cn_ypsw26_154')"):
+    queries.append(('HJ20260028','洛替拉纳滴眼液'))
    for q,expected in queries:
     print(q,flush=True)
     page.fill('#q',q)

@@ -1,3 +1,4 @@
+from evidence import download,check_snapshot
 import csv, json, io, zipfile, urllib.request, concurrent.futures, datetime, re
 from pathlib import Path
 
@@ -9,11 +10,7 @@ def products(content):
 
 def get(url):
     try:
-        assert url.startswith('https://')
-        with urllib.request.urlopen(url,timeout=20) as response:
-            data=response.read(15000000)
-        if len(data)<500: return None
-        return data
+        return download(url)
     except Exception:
         return None
 
@@ -24,6 +21,8 @@ if __name__=='__main__':
     urls.update(p['url'] for r in drugs for p in r.get('cn',[]))
     urls.update(r['category_url'] for r in drugs if r.get('category_url'))
     urls.update(r["pmda_url"] for r in drugs if r.get("pmda_url"))
+    logs={page:json.load(open('audit/'+page+'.json')) for page in ('drug','tools')}
+    urls.update(u for log in logs.values() for e in log.values() for u in e.get('proof',{}))
     urls.add("https://www.tp-link.com/us/home-networking/wifi-router/")
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         pages=dict(zip(sorted(urls),pool.map(get,sorted(urls))))
@@ -48,11 +47,20 @@ if __name__=='__main__':
     import hashlib
     report['changed_evidence']=[]
     for page in ('drug','tools'):
-        for k,e in json.load(open('audit/'+page+'.json')).items():
+        for k,e in logs[page].items():
+            for url,snap in e.get('proof',{}).items():
+                try:
+                    good=check_snapshot(url,pages[url],snap)
+                except Exception:
+                    good=False
+                if not good:report['changed_evidence'].append([k,url])
             for field,proof in e.get('field_evidence',{}).items():
+                if proof['url'] in e.get('proof',{}):continue
                 body=pages.get(proof['url'])
                 if not body or hashlib.sha256(body).hexdigest()!=proof['sha256']:
                     report['changed_evidence'].append([k,field])
+    # Never promote differences to a verification decision.
+    report['review_queue']=[{'id':k,'field_or_source':f,'decision':'manual_review'} for k,f in report['changed_evidence']]
     from discover import discover,norm
     report['channels']=discover(get,{norm(x) for r in drugs+tools for x in [r.get('generic',''),r.get('origin_brand_en',''),r.get('item',''),*r['aliases']]})
     report['overdue']=[r['id'] for r in drugs+tools if not r.get('verified_on') or (datetime.date.today()-datetime.date.fromisoformat(r['verified_on'])).days>=90]

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产 vs 原厂 · 工具耗材",
-    "count": 285,
+    "count": 308,
     "updated": "2026-12-14",
     "disclaimer": "本库提供品类及品牌示例，不代表同产地产品性能一致。未附来源的性能比较及选购倾向尚待逐型号核验；以具体规格、技术数据表、安全数据表和同条件检测为准。"
   },
@@ -3391,7 +3391,8 @@
       "bar": [
         "Hakko 白光",
         "Weller 威乐",
-        "JBC"
+        "JBC",
+        "HAKKO FX-600 · 标称可调温度范围 200–500 °C。"
       ],
       "origin_company": "日本 Hakko / 美国 Weller / 西班牙 JBC",
       "origin_traits": "头子镀铁层厚，回温快、挂锡饱满，长时间高温使用后镀层不穿孔；温控型回温迅速，焊大焊盘时温度跌落小",
@@ -3411,7 +3412,9 @@
         "T12 烙铁头",
         "soldering iron"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "second_url": "https://www.hakko.com/english/products/hakko_fx600.html",
+      "verified_on": "2026-12-14"
     },
     {
       "id": "wire_bv_bvr",
@@ -5056,9 +5059,7 @@
       "domestic_traits": "国产电热水壶是全球主要产能，正规品牌（美的、苏泊尔、九阳等）性价比高、日常完全够用；风险集中在低价与礼品渠道：内胆用 201 甚至不锈铁冒充 304、壶盖内部与底盘用回收塑料，烧水带塑料味；温控用劣质双金属片，跳断温度不准、干烧保护不动作",
       "gap": "内胆钢号（304 与 201 成本差明显）、接触水的塑料件用料与温控器件品质：省钢材、省温控器是低价壶最主要的两个降本点",
       "domestic_examples": [
-        "美的 Midea",
-        "苏泊尔 SUPOR",
-        "九阳 Joyoung"
+        "Xiaomi Electric Kettle 2 · 额定功率 1800W · 容量 1.7L"
       ],
       "verdict": "domestic_ok",
       "verify": "看 CCC（3C）认证标志——液体加热器在强制性认证范围内；看内胆上的 304/SUS304 钢印，并确认壶嘴、滤网、内盖接触水的部位都是一体不锈钢；首次烧水闻有无塑料味；烧开后看是否准点跳断，倒水看壶嘴是否滴漏；连用一两周看壶底有无锈点（201 易点蚀）；壶内容量刻度与额定功率要与家里插座匹配",
@@ -5067,9 +5068,12 @@
         "电水壶",
         "烧水壶",
         "304 内胆",
-        "electric kettle"
+        "electric kettle",
+        "Xiaomi Electric Kettle 2"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-electric-kettle-2/specs/",
+      "verified_on": "2026-12-14"
     },
     {
       "id": "silicone_spatula",
@@ -7206,8 +7210,7 @@
       "domestic_traits": "国产强光手电两极分化：头部品牌已接近国际水平，但白牌普遍按 LED 理论值标流明、毫安时标电池，实测一档高亮撑不过几分钟；筒壁薄、螺纹毛刺，跌落即接触不良；防水多只做纸面标注",
       "gap": "驱动与温控电路、LED 分档与光杯加工精度；参数虚标（流明、续航、防水等级）是最主要的风险点",
       "domestic_examples": [
-        "国产照明品牌（广东深圳、中山产）",
-        "电商白牌（浙江、广东产）"
+        "Xiaomi Multi Function Flashlight · 型号 MJSDT001QW · 尺寸 188 × 40.5 × 36mm"
       ],
       "verdict": "depends",
       "verify": "高亮连开 10 分钟看亮度曲线是否断崖式下降；摸筒身温度是否烫手（无温控的会烫到不敢握）；拧开尾盖看 O 圈是否在位、螺纹有无毛刺；照墙看光斑是否干净、有无明显偏心；把标称流明与电池容量换算一下（不合理即为虚标）；跌落一次（在软垫上）看是否仍正常点亮",
@@ -7215,9 +7218,12 @@
         "手电筒",
         "强光手电",
         "led手电",
-        "flashlight"
+        "flashlight",
+        "Xiaomi Multi Function Flashlight"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-multi-function-flashlight/specs/",
+      "verified_on": "2026-12-14"
     },
     {
       "id": "carabiner",
@@ -7799,6 +7805,550 @@
           "1296"
         ]
       }
+    },
+    {
+      "id": "model_2",
+      "item": "无刷充电手电钻",
+      "category": "电动工具耗材",
+      "bar": [
+        "Xiaomi 12V Max Brushless Cordless Drill"
+      ],
+      "origin_company": "",
+      "origin_traits": "额定电压 12V⎓ · 空载钻孔转速 0–1400rpm (electric drill speed)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-12v-max-brushless-cordless-drill/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_7",
+      "item": "加热料理机",
+      "category": "厨房用品",
+      "bar": [
+        "Xiaomi Smart Blender"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MPBJ001ACM-1A · 搅拌功率 1000W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-blender/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_9",
+      "item": "智能加湿器",
+      "category": "家装五金",
+      "bar": [
+        "Xiaomi Smart Humidifier 2"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJJSQ05DY · 标称加湿量 350 mL/h",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-humidifier-2/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_10",
+      "item": "电子体重秤",
+      "category": "精密测量工具",
+      "bar": [
+        "Xiaomi Smart Scale S200"
+      ],
+      "origin_company": "",
+      "origin_traits": "尺寸 280 x 280 x 24.5mm · 单位 kg/lb",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-scale-s200/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_11",
+      "item": "自动喂食器",
+      "category": "家庭用品",
+      "bar": [
+        "Xiaomi Smart Pet Food Feeder 2"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMWSQ02 · 额定功率 5.9W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-pet-food-feeder-2/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_12",
+      "item": "智能灯带",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi Smart Lightstrip Pro"
+      ],
+      "origin_company": "",
+      "origin_traits": "长度 2m · 额定频率 50/60Hz",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-lightstrip-pro/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_13",
+      "item": "无线智能插座",
+      "category": "电子电工",
+      "bar": [
+        "Xiaomi Smart Plug 2 (Wi-Fi)"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 ZNCZ302KK · 尺寸 74 x 52 x 76.6mm",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-plug-2-wi-fi/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_14",
+      "item": "室外网络摄像机",
+      "category": "网络设备",
+      "bar": [
+        "Xiaomi Outdoor Camera CW400"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MJSXJ04HL · 分辨率 2560 x 1440",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-outdoor-camera-cw400/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_15",
+      "item": "智能投影机",
+      "category": "摄影器材及耗材",
+      "bar": [
+        "Xiaomi Smart Projector L1"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMTYY03FMG · 显示技术 LCD",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-projector-l1/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_16",
+      "item": "便携照片打印机",
+      "category": "摄影器材及耗材",
+      "bar": [
+        "Xiaomi Portable Photo Printer 1S"
+      ],
+      "origin_company": "",
+      "origin_traits": "打印技术 Heat-sensitive (ZINK) · 相纸规格 2 x 3\" (50 x 76mm)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-portable-photo-printer-1s/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_17",
+      "item": "无线鼠标",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Wireless Mouse Lite 2"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 XMWXSB02YM · 尺寸 108.5 x 57.5 x 35.6mm",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-wireless-mouse-lite-2/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_18",
+      "item": "无线键鼠套装",
+      "category": "文具办公",
+      "bar": [
+        "Xiaomi Wireless Keyboard and Mouse Combo"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 WXJS01YM · 键盘及鼠标尺寸 436.5 x 127.5 x 27.5mm (keyboard)\n113 x 60 x 36mm (mouse)",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-wireless-keyboard-and-mouse-combo/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_20",
+      "item": "桌面显示器",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Monitor A24i"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 P24FBA-RAGL · 最高分辨率 1920 x 1080",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-monitor-a24i/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_21",
+      "item": "智能音箱",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi Smart Speaker IR Control"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 L05G · 重量 628g",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-speaker-ir-control/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_22",
+      "item": "无线吸尘器",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Vacuum Cleaner G20"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 D205 · 额定功率 460W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-vacuum-cleaner-g20/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_23",
+      "item": "扫地机器人",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Robot Vacuum S20"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 D106 · 额定功率 45W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-robot-vacuum-s20/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_24",
+      "item": "电吹风",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Water Ionic Hair Dryer H500"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 CMJ03LX · 额定功率 1800W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-water-ionic-hair-dryer-h500/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_27",
+      "item": "数字温湿度计",
+      "category": "精密测量工具",
+      "bar": [
+        "Xiaomi Smart Temperature and Humidity Monitor 3"
+      ],
+      "origin_company": "",
+      "origin_traits": "尺寸 79.6 x 70.2 x 14.5mm · 温度分辨率 0.1°C",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-temperature-and-humidity-monitor-3/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_28",
+      "item": "电动牙刷",
+      "category": "清洁洗护",
+      "bar": [
+        "Xiaomi Electric Toothbrush T302"
+      ],
+      "origin_company": "",
+      "origin_traits": "型号 MES608 · 功率 2W",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [
+        "小米"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-toothbrush-t302/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_switch",
+      "item": "五口千兆交换机",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link TL-SG105"
+      ],
+      "origin_company": "",
+      "origin_traits": "5 个 10/100/1000 Mbps 端口。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/business-networking/soho-switch-unmanaged/tl-sg105/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_wifi",
+      "item": "无线信号扩展器",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link RE315"
+      ],
+      "origin_company": "",
+      "origin_traits": "AC1200 Mesh Wi-Fi 扩展器。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/range-extender/re315/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_usb",
+      "item": "无线 USB 网卡",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link Archer T3U"
+      ],
+      "origin_company": "",
+      "origin_traits": "AC1300 Mini 无线 MU-MIMO 网卡。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-adapter/archer-t3u/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
+    },
+    {
+      "id": "model_hp",
+      "item": "电动吸锡器",
+      "category": "焊接工具",
+      "bar": [
+        "HAKKO FR-301"
+      ],
+      "origin_company": "",
+      "origin_traits": "适配 N61 系列吸锡嘴。",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "核对当地型号与说明书，标称值不代表实际工况。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.hakko.com/english/products/hakko_fr301.html",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号及列明规格"
+      ]
     }
   ]
 }
