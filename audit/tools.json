@@ -7207,5 +7207,277 @@
         "型号及列明规格"
       ]
     }
+  },
+  "tplink_archer_tx3000e": {
+    "status": "spec",
+    "sha256": "a885b3ba9b62fd3d2a37ee3e842904cbd9a8b19ce86a514ff1098f5f3c99c04e",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "bd6e710fcfb473b9ae49e2645d3807ad2dc5df48c4adecd02519bd01a997de1d"
+        },
+        "sha256": "466ecd71e313f9736792350df25228f17a9cdceebdc9f7b2e1cde6e25b7e506b",
+        "excerpt": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_archer_tx3000e",
+      "item": "PCIe 无线蓝牙双模网卡",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link Archer TX3000E"
+      ],
+      "origin_company": "",
+      "origin_traits": "AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "tplink_tl_pa7017_kit": {
+    "status": "spec",
+    "sha256": "8500cac5ecfe77fbd887b58c20a545837728951a9a53e025bf1e2917cc63826d",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "TL-PA7017 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "TL-PA7017 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "fee68d6c25f3ae562363e404f6bd7c80091bb22ffaa67d6682613875c88ba81f"
+        },
+        "sha256": "642733786ff76a3da4da7d96b43afb7bf84fab6e00e66121bd1b4fe3a1e56164",
+        "excerpt": "TL-PA7017 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_tl_pa7017_kit",
+      "item": "千兆电力线网络套装",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link TL-PA7017 KIT"
+      ],
+      "origin_company": "",
+      "origin_traits": "AV1000 Gigabit Powerline Starter Kit",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "tplink_ub500": {
+    "status": "spec",
+    "sha256": "a062722de7765fc22fb43491a740f8d05816ea11c9e709ab7f34832bcc76d13d",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "UB500 | Bluetooth 5.4 Nano USB Adapter | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "UB500 | Bluetooth 5.4 Nano USB Adapter | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "e6e08fa968275c401a5f553c3663f298dfb59b3f7b68f15575bf7e70c8315140"
+        },
+        "sha256": "6f69c9e513368a1c9294bcba5d084f16ee7570dc481b651b08b84d4f9a99b0fc",
+        "excerpt": "UB500 | Bluetooth 5.4 Nano USB Adapter | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_ub500",
+      "item": "迷你 USB 蓝牙适配器",
+      "category": "数码配件",
+      "bar": [
+        "TP-Link UB500"
+      ],
+      "origin_company": "",
+      "origin_traits": "Bluetooth 5.4 Nano USB Adapter",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "tplink_uh700": {
+    "status": "spec",
+    "sha256": "4927a5fd581acd8ce6c8ac5bd2f5e7a02414c5fa5a151ead38277df722a2bff5",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/usb-hub/uh700/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "UH700 | USB 3.0 7-Port Hub | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/usb-hub/uh700/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "UH700 | USB 3.0 7-Port Hub | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "4cceb0e58406755643bc75fcc728cdff143748d93393befe288e7bfc7f753a27"
+        },
+        "sha256": "8fab34558c95d3b3ac71a592045765d4ddd52dcc01eb8361cca1b77b462a2f98",
+        "excerpt": "UH700 | USB 3.0 7-Port Hub | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_uh700",
+      "item": "七口 USB 集线器",
+      "category": "数码配件",
+      "bar": [
+        "TP-Link UH700"
+      ],
+      "origin_company": "",
+      "origin_traits": "USB 3.0 7-Port Hub",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-hub/uh700/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
   }
 }

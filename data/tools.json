@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产 vs 原厂 · 工具耗材",
-    "count": 308,
+    "count": 312,
     "updated": "2026-12-14",
     "disclaimer": "本库提供品类及品牌示例，不代表同产地产品性能一致。未附来源的性能比较及选购倾向尚待逐型号核验；以具体规格、技术数据表、安全数据表和同条件检测为准。"
   },
@@ -8348,6 +8348,94 @@
       "verified_on": "2026-12-14",
       "audit_scope": [
         "型号及列明规格"
+      ]
+    },
+    {
+      "id": "tplink_archer_tx3000e",
+      "item": "PCIe 无线蓝牙双模网卡",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link Archer TX3000E"
+      ],
+      "origin_company": "",
+      "origin_traits": "AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    {
+      "id": "tplink_tl_pa7017_kit",
+      "item": "千兆电力线网络套装",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link TL-PA7017 KIT"
+      ],
+      "origin_company": "",
+      "origin_traits": "AV1000 Gigabit Powerline Starter Kit",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    {
+      "id": "tplink_ub500",
+      "item": "迷你 USB 蓝牙适配器",
+      "category": "数码配件",
+      "bar": [
+        "TP-Link UB500"
+      ],
+      "origin_company": "",
+      "origin_traits": "Bluetooth 5.4 Nano USB Adapter",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    {
+      "id": "tplink_uh700",
+      "item": "七口 USB 集线器",
+      "category": "数码配件",
+      "bar": [
+        "TP-Link UH700"
+      ],
+      "origin_company": "",
+      "origin_traits": "USB 3.0 7-Port Hub",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-hub/uh700/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
       ]
     }
   ]
