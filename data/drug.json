@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 659,
+    "count": 660,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -13921,6 +13921,36 @@
           "registration": "化学药品1类",
           "numbers": [
             "H20250010"
+          ]
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_ypsw26_154",
+      "generic": "洛替拉纳滴眼液",
+      "forms": [
+        "滴眼液"
+      ],
+      "category": "眼科",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf",
+          "name": "洛替拉纳滴眼液",
+          "brand": "",
+          "holder": "Tarsus Pharmaceuticals, Inc.",
+          "registration": "化学药品5.1类",
+          "numbers": [
+            "HJ20260028"
           ]
         }
       ],
