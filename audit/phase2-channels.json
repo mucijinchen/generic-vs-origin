@@ -1,0 +1,114 @@
+{
+  "五金工具": {
+    "source": "https://www.knipex.com/products",
+    "error": "ValueError"
+  },
+  "胶粘密封": {
+    "source": "https://www.3m.com/3M/en_US/p/c/tapes/",
+    "error": "ValueError"
+  },
+  "电子电工": {
+    "source": "https://www.fluke.com/en-us/products/electrical-testing/digital-multimeters",
+    "error": "ValueError"
+  },
+  "家装五金": {
+    "source": "https://www.blum.com/us/en/products/hingesystems/overview/",
+    "count": 60
+  },
+  "NMPA": {
+    "source": "https://www.nmpa.gov.cn/yaopin/ypggtg/index.html",
+    "error": "ValueError"
+  },
+  "汽车养护": {
+    "source": "https://www.michelinman.com/auto/tires",
+    "error": "ValueError"
+  },
+  "电动工具耗材": {
+    "source": "https://www.bosch-professional.com/gb/en/accessories-171701-ocs-c/",
+    "error": "ValueError"
+  },
+  "EMA": {
+    "source": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+    "count": 1448
+  },
+  "NMPA英文": {
+    "source": "https://english.nmpa.gov.cn/drugs.html",
+    "count": 19
+  },
+  "厨房用品": {
+    "source": "https://www.zwilling.com/us/knives/",
+    "count": 42
+  },
+  "CDE": {
+    "source": "https://www.cde.org.cn/",
+    "count": 81
+  },
+  "清洁洗护": {
+    "source": "https://www.kaercher.com/int/home-garden.html",
+    "count": 7
+  },
+  "劳保与安全防护": {
+    "source": "https://www.3m.com/3M/en_US/p/c/ppe/",
+    "error": "ValueError"
+  },
+  "文具办公": {
+    "source": "https://www.staedtler.com/intl/en/products/pencils-and-accessories/",
+    "count": 54
+  },
+  "网络设备": {
+    "source": "https://www.tp-link.com/us/home-networking/wifi-router/",
+    "count": 19
+  },
+  "工业制造耗材": {
+    "source": "https://www.3m.com/3M/en_US/p/c/abrasives/",
+    "error": "ValueError"
+  },
+  "焊接工具": {
+    "source": "https://www.hakko.com/english/products/",
+    "count": 13
+  },
+  "户外运动": {
+    "source": "https://www.petzl.com/INT/en/Sport/Headlamps",
+    "count": 183
+  },
+  "CNC加工工具": {
+    "source": "https://www.sandvik.coromant.com/en-us/tools",
+    "count": 0
+  },
+  "磨削与抛光耗材": {
+    "source": "https://www.nortonabrasives.com/en-us/products",
+    "error": "ValueError"
+  },
+  "数码配件": {
+    "source": "https://www.mi.com/global/product-list/smart-device/",
+    "count": 37
+  },
+  "精密测量工具": {
+    "source": "https://www.mitutoyo.com/products/",
+    "count": 64
+  },
+  "医保公示": {
+    "source": "https://www.nhsa.gov.cn/art/2026/6/29/art_152_21132.html",
+    "count": 742
+  },
+  "摄影器材及耗材": {
+    "source": "https://www.dji.com/products/camera-drones",
+    "count": 66
+  },
+  "家庭维修工具": {
+    "source": "https://www.ifixit.com/Tools",
+    "count": 49
+  },
+  "PMDA": {
+    "source": "https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html",
+    "count": 1
+  },
+  "国产电动工具": {
+    "source": "https://www.worx.com/power-tools.html",
+    "count": 24
+  },
+  "国产仪表": {
+    "source": "https://www.uni-trend.com/",
+    "count": 15
+  }
+}

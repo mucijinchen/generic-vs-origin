@@ -1,0 +1,66 @@
+{
+  "tacrolimus": [
+    "tacrolimus",
+    "tacrolimus_ointment"
+  ],
+  "他克莫司": [
+    "tacrolimus",
+    "tacrolimus_ointment"
+  ],
+  "cyclosporine": [
+    "cyclosporine",
+    "cyclosporine_oral"
+  ],
+  "neoral": [
+    "cyclosporine",
+    "cyclosporine_oral"
+  ],
+  "febuxostat": [
+    "febuxostat",
+    "febuxostat_tab"
+  ],
+  "非布司他": [
+    "febuxostat",
+    "febuxostat_tab"
+  ],
+  "玻璃酸钠": [
+    "hyaluronic_acid_inj",
+    "sodium_hyaluronate_eye"
+  ],
+  "mometasonefuroate": [
+    "mometasone",
+    "mometasone_cream"
+  ],
+  "枸橼酸西地那非": [
+    "sildenafil",
+    "sildenafil_odt"
+  ],
+  "西地那非": [
+    "sildenafil",
+    "sildenafil_odt"
+  ],
+  "奥氮平": [
+    "olanzapine",
+    "olanzapine_odt"
+  ],
+  "帕利哌酮": [
+    "paliperidone",
+    "paliperidone_palmitate"
+  ],
+  "普瑞巴林": [
+    "pregabalin",
+    "cn_preg_odt"
+  ],
+  "盐酸安非他酮": [
+    "bupropion",
+    "bupropion_sr"
+  ],
+  "酒石酸唑吡坦": [
+    "zolpidem",
+    "zolpidem_cr"
+  ],
+  "aripiprazole": [
+    "aripiprazole",
+    "aripiprazole_lauryl"
+  ]
+}

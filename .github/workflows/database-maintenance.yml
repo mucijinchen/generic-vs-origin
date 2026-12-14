@@ -21,11 +21,57 @@ jobs:
       - run: pip install playwright && python -m playwright install --with-deps chromium
       - run: python scripts/smoke.py
       - if: github.event_name != 'pull_request'
-        run: python scripts/sources.py
+        run: pip install openpyxl==3.1.5 && sudo apt-get install -y poppler-utils && python scripts/sources.py
       - uses: actions/upload-artifact@v4
         if: github.event_name != 'pull_request'
         with:
           name: source-check
           path: source-check.json
-      - if: github.event_name != 'pull_request'
+      - if: github.event_name == 'push'
+        run: python scripts/online.py
+  publish-reviewed:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: reviewed-main
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate baseline and apply approved records only
+        run: |
+          python scripts/build.py --check
+          python scripts/test_release.py
+          python scripts/release.py
+          python scripts/build.py
+          python scripts/build.py --check
+          git diff --check
+      - id: changes
+        run: |
+          if ! git diff --quiet -- data audit; then echo 'ready=yes' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.changes.outputs.ready == 'yes'
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          python scripts/smoke.py
+      - name: Fast-forward main and request a Pages build
+        if: steps.changes.outputs.ready == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$GITHUB_SHA"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/drug.json data/tools.json audit/drug.json audit/tools.json audit/pending.json audit/possible-duplicates.json index.html drug.html tools.html CHANGELOG.md
+          git commit -m 'Publish reviewed catalogue records after source and UI checks'
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:main
+          test "$(gh api repos/$GITHUB_REPOSITORY/commits/main --jq .sha)" = "$(git rev-parse HEAD)"
+          gh api --method POST repos/$GITHUB_REPOSITORY/pages/builds
+      - if: steps.changes.outputs.ready == 'yes'
         run: python scripts/online.py

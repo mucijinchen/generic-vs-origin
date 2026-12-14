@@ -21,6 +21,8 @@ if __name__=='__main__':
     drugs=json.load(open('data/drug.json'))['drugs']
     tools=json.load(open('data/tools.json'))['items']
     urls={url for r in drugs+tools for url in [r.get('source_url'),r.get('second_url')] if url}
+    urls.update(p['url'] for r in drugs for p in r.get('cn',[]))
+    urls.update(r['category_url'] for r in drugs if r.get('category_url'))
     urls.add("https://www.tp-link.com/us/home-networking/wifi-router/")
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         pages=dict(zip(sorted(urls),pool.map(get,sorted(urls))))
@@ -37,10 +39,21 @@ if __name__=='__main__':
             body=(pages.get(url) or b'').decode(errors='ignore').lower()
             if not all(t.lower() in body for t in terms):report['review'].append(r['id'])
         if r.get('us_record') and r['us_record'] not in rows:report['review'].append(r['id'])
-    report['drug_candidates']=sorted({r['Trade_Name'] for r in rows if r['Type']=='RX' and r['Trade_Name'] not in current and '2026' in r['Approval_Date']})
+    report['drug_candidates']=sorted({r['Trade_Name'] for r in rows if r['Type']=='RX' and r['Trade_Name'] not in current})
     known=json.dumps(tools).lower()
     for url,body in pages.items():
         if body and 'tp-link.com/' in url:
             report["tool_candidates"]=sorted(set(report["tool_candidates"]) | {m for m in re.findall(r'Archer [A-Z]+[0-9]+[A-Z]*',body.decode(errors='ignore')) if m.lower() not in known})
+    import hashlib
+    report['changed_evidence']=[]
+    for page in ('drug','tools'):
+        for k,e in json.load(open('audit/'+page+'.json')).items():
+            for field,proof in e.get('field_evidence',{}).items():
+                body=pages.get(proof['url'])
+                if not body or hashlib.sha256(body).hexdigest()!=proof['sha256']:
+                    report['changed_evidence'].append([k,field])
+    from discover import discover,norm
+    report['channels']=discover(get,{norm(x) for r in drugs+tools for x in [r.get('generic',''),r.get('origin_brand_en',''),r.get('item',''),*r['aliases']]})
+    report['overdue']=[r['id'] for r in drugs+tools if not r.get('verified_on') or (datetime.date.today()-datetime.date.fromisoformat(r['verified_on'])).days>=90]
     Path('source-check.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(len(urls),len(report['unavailable']),report['review'],len(report['drug_candidates']),len(report['tool_candidates']))

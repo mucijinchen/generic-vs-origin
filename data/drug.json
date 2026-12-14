@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 627,
+    "count": 631,
     "updated": "2026-12-14",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -50,7 +50,8 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true
     },
     {
       "id": "etanercept",
@@ -232,7 +233,8 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true
     },
     {
       "id": "cyclosporine_oral",
@@ -278,7 +280,8 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true
     },
     {
       "id": "methotrexate",
@@ -6537,7 +6540,8 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true
     },
     {
       "id": "tafluprost",
@@ -7503,20 +7507,38 @@
     },
     {
       "id": "brexpiprazole",
-      "generic": "依匹哌唑",
-      "origin_brand": "依匹哌唑片",
-      "origin_brand_en": "Rexulti",
-      "origin_company": "大冢制药/灵北",
+      "generic": "布瑞哌唑片",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
         "片剂"
       ],
-      "note": "非典型抗精神病药，原研日本大冢制药与丹麦灵北，商品名Rexulti，国内上市品种有限。",
+      "note": "",
       "aliases": [
+        "依匹哌唑",
         "Brexpiprazole"
       ],
-      "audit_status": "pending"
+      "audit_status": "cn_scope",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+      "verified_on": "2026-12-14",
+      "cn": [
+        {
+          "name": "布瑞哌唑片",
+          "brand": "锐思定",
+          "holder": "Otsuka Pharmaceutical Co., Ltd.",
+          "numbers": [
+            "HJ20240049",
+            "HJ20240050",
+            "HJ20240051"
+          ],
+          "registration": "化药5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "etomidate",
@@ -9689,7 +9711,8 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true
     },
     {
       "id": "aripiprazole_lauryl",
@@ -9735,7 +9758,8 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true
     },
     {
       "id": "rasagiline",
@@ -10844,20 +10868,33 @@
     {
       "id": "osimertinib",
       "generic": "甲磺酸奥希替尼",
-      "origin_brand": "泰瑞沙",
-      "origin_brand_en": "Tagrisso",
-      "origin_company": "阿斯利康",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "肿瘤靶向",
       "forms": [
         "片剂"
       ],
-      "note": "第三代EGFR酪氨酸激酶抑制剂，原研阿斯利康",
+      "note": "",
       "aliases": [
         "Osimertinib",
         "奥希替尼"
       ],
-      "audit_status": "pending"
+      "audit_status": "cn_scope",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+      "verified_on": "2026-12-14",
+      "cn": [
+        {
+          "name": "甲磺酸奥希替尼片",
+          "brand": "泰瑞沙",
+          "holder": "AstraZeneca AB",
+          "numbers": [],
+          "registration": "化学药品5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "sorafenib",
@@ -11409,7 +11446,8 @@
       "note": "欧盟批准日期：2022-02-16。本条仅核验欧盟品牌、成分、剂型、持证商及批准日期；原开发企业、中国批准、参比制剂、在售和仿制厂家尚待核实。",
       "aliases": [
         "Finerenone",
-        "finerenone"
+        "finerenone",
+        "非奈利酮片"
       ],
       "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
       "verified_on": "2026-12-14",
@@ -11420,7 +11458,18 @@
         "dosage form",
         "EU marketing authorisation holder",
         "EU initial authorisation date"
-      ]
+      ],
+      "cn": [
+        {
+          "name": "非奈利酮片",
+          "brand": "可申达",
+          "holder": "Bayer AG",
+          "numbers": [],
+          "registration": "化药1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "resmetirom",
@@ -11561,7 +11610,7 @@
       "origin_brand_en": "Airsupra",
       "origin_company": "美国申请人：ASTRAZENECA PHARMACEUTICALS LP",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "呼吸与抗过敏",
       "forms": [
         "AEROSOL, METERED"
       ],
@@ -11598,7 +11647,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1"
     },
     {
       "id": "us_206192",
@@ -11607,7 +11658,7 @@
       "origin_brand_en": "Cotellic",
       "origin_company": "美国申请人：GENENTECH INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "肿瘤靶向",
       "forms": [
         "TABLET"
       ],
@@ -11644,7 +11695,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
     },
     {
       "id": "us_217026",
@@ -11653,7 +11706,7 @@
       "origin_brand_en": "Daybue",
       "origin_company": "美国申请人：ACADIA PHARMACEUTICALS INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "神经精神",
       "forms": [
         "SOLUTION"
       ],
@@ -11690,7 +11743,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
     },
     {
       "id": "us_218276",
@@ -11699,7 +11754,7 @@
       "origin_brand_en": "Fabhalta",
       "origin_company": "美国申请人：NOVARTIS PHARMACEUTICALS CORP",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "血液系统",
       "forms": [
         "CAPSULE"
       ],
@@ -11736,7 +11791,20 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "cn": [
+        {
+          "name": "盐酸伊普可泮胶囊",
+          "brand": "飞赫达",
+          "holder": "Novartis Pharma Schweiz AG",
+          "numbers": [],
+          "registration": "化学药品1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "us_216403",
@@ -11745,7 +11813,7 @@
       "origin_brand_en": "Filspari",
       "origin_company": "美国申请人：TRAVERE THERAPEUTICS INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "肾脏疾病",
       "forms": [
         "TABLET"
       ],
@@ -11782,7 +11850,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1"
     },
     {
       "id": "us_219209",
@@ -11791,7 +11861,7 @@
       "origin_brand_en": "Journavx",
       "origin_company": "美国申请人：VERTEX PHARMACEUTICALS INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "解热镇痛抗炎",
       "forms": [
         "TABLET"
       ],
@@ -11828,7 +11898,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1"
     },
     {
       "id": "us_214662",
@@ -11837,7 +11909,7 @@
       "origin_brand_en": "Livmarli",
       "origin_company": "美国申请人：MIRUM PHARMACEUTICALS INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "消化系统",
       "forms": [
         "SOLUTION"
       ],
@@ -11874,7 +11946,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
     },
     {
       "id": "us_213972",
@@ -11883,7 +11957,7 @@
       "origin_brand_en": "Orlynvah",
       "origin_company": "美国申请人：ITERUM THERAPEUTICS US LTD",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "抗感染",
       "forms": [
         "TABLET"
       ],
@@ -11920,7 +11994,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1"
     },
     {
       "id": "us_215887",
@@ -11929,7 +12005,7 @@
       "origin_brand_en": "Qalsody",
       "origin_company": "美国申请人：BIOGEN MA INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "神经精神",
       "forms": [
         "SOLUTION"
       ],
@@ -11966,7 +12042,22 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1",
+      "cn": [
+        {
+          "name": "托夫生注射液",
+          "brand": "凯盛迪",
+          "holder": "Biogen MA Inc.",
+          "numbers": [
+            "HJ20240102"
+          ],
+          "registration": "化学药品5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
     },
     {
       "id": "us_214783",
@@ -11975,7 +12066,7 @@
       "origin_brand_en": "Rezurock",
       "origin_company": "美国申请人：SANOFI-AVENTIS US LLC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "免疫与风湿",
       "forms": [
         "TABLET"
       ],
@@ -12012,7 +12103,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
     },
     {
       "id": "us_217686",
@@ -12021,7 +12114,7 @@
       "origin_brand_en": "Tryvio",
       "origin_company": "美国申请人：IDORSIA PHARMACEUTICALS LTD",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "心血管",
       "forms": [
         "TABLET"
       ],
@@ -12058,7 +12151,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1"
     },
     {
       "id": "us_216993",
@@ -12067,7 +12162,7 @@
       "origin_brand_en": "Vanflyta",
       "origin_company": "美国申请人：DAIICHI SANKYO INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "肿瘤靶向",
       "forms": [
         "TABLET"
       ],
@@ -12104,7 +12199,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
     },
     {
       "id": "us_218784",
@@ -12113,7 +12210,7 @@
       "origin_brand_en": "Voranigo",
       "origin_company": "美国申请人：SERVIER PHARMACEUTICALS LLC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "肿瘤靶向",
       "forms": [
         "TABLET"
       ],
@@ -12150,7 +12247,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
     },
     {
       "id": "us_209195",
@@ -12159,7 +12258,7 @@
       "origin_brand_en": "Vosevi",
       "origin_company": "美国申请人：GILEAD SCIENCES INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "抗病毒",
       "forms": [
         "TABLET"
       ],
@@ -12196,7 +12295,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
     },
     {
       "id": "us_215383",
@@ -12205,7 +12306,7 @@
       "origin_brand_en": "Welireg",
       "origin_company": "美国申请人：MERCK SHARP AND DOHME CORP A SUB OF MERCK AND CO INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "肿瘤靶向",
       "forms": [
         "TABLET"
       ],
@@ -12242,7 +12343,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
     },
     {
       "id": "us_213931",
@@ -12251,7 +12354,7 @@
       "origin_brand_en": "Xphozah",
       "origin_company": "美国申请人：ARDELYX INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "肾脏疾病",
       "forms": [
         "TABLET"
       ],
@@ -12288,7 +12391,9 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1"
     },
     {
       "id": "us_213969",
@@ -12297,7 +12402,7 @@
       "origin_brand_en": "Zokinvy",
       "origin_company": "美国申请人：SENTYNL THERAPEUTICS INC",
       "domestic_examples": [],
-      "category": "美国参比制剂",
+      "category": "罕见病",
       "forms": [
         "CAPSULE"
       ],
@@ -12334,7 +12439,139 @@
         "所列规格",
         "申请人",
         "参比身份"
-      ]
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1"
+    },
+    {
+      "id": "cn_eze_ator",
+      "generic": "依折麦布阿托伐他汀钙片（Ⅰ）",
+      "forms": [
+        "片剂"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "依折麦布阿托伐他汀钙片（Ⅰ）",
+          "brand": "通尔宁",
+          "holder": "浙江花园药业有限公司",
+          "numbers": [
+            "H20264319"
+          ],
+          "registration": "化学药品4类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_preg_odt",
+      "generic": "普瑞巴林口崩片",
+      "forms": [
+        "口崩片"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "普瑞巴林口崩片",
+          "brand": "帝乐通",
+          "holder": "广州帝奇医药技术有限公司",
+          "numbers": [
+            "H20244251",
+            "H20269072",
+            "H20269071"
+          ],
+          "registration": "化药3类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf"
+        },
+        {
+          "name": "普瑞巴林口崩片",
+          "brand": "施达津",
+          "holder": "江西施美药业股份有限公司",
+          "numbers": [
+            "H20258299",
+            "H20253134",
+            "H20253135"
+          ],
+          "registration": "化药3类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_dupi",
+      "generic": "度普利尤单抗注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "免疫与风湿",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "度普利尤单抗注射液",
+          "brand": "达必妥",
+          "holder": "Sanofi Winthrop Industrie",
+          "numbers": [],
+          "registration": "治疗用生物制品3.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "cn_fruq",
+      "generic": "呋喹替尼胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "呋喹替尼胶囊",
+          "brand": "爱优特",
+          "holder": "和记黄埔医药（上海）有限公司",
+          "numbers": [],
+          "registration": "化药1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
     }
   ]
 }

@@ -3846,19 +3846,103 @@
     }
   },
   "tire_inflator": {
-    "status": "pending",
-    "sha256": "516fee1263eab9655e340b1a3f46b1099ee9d4751d656f2758638370e4fce3d3",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
+    "status": "partial_pending",
+    "sha256": "3652579a2a1bef0740188e857f45e01818a349d9a5381ee1eaf451431b18ff47",
+    "fields": [
+      "model_specs"
+    ],
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/": [
+        "MJCQB06QW",
+        "Type-C",
+        "Lithium-ion"
+      ]
+    },
+    "source": "小米官方规格页",
     "pending": "产地与实测差异待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
+      "id": "tire_inflator",
+      "item": "轮胎充气泵（车载打气泵）",
+      "category": "汽车养护",
+      "bar": [
+        "Viair",
+        "ARB",
+        "Michelin 米其林（授权）"
+      ],
+      "origin_company": "美国 Viair / 澳大利亚 ARB",
+      "origin_traits": "气缸与电机做工扎实，连续给四个轮胎补气不烫停，表压误差小，气管与接头耐压不漏气，打气速度快",
+      "domestic_traits": "国产打气泵（小米、倍思、绿联及大量车载品牌）成熟好用，数显预设胎压的便携款日常补气完全够；低价脚踏式或单缸小泵打气慢、表压偏差大，充气时噪音与震动明显",
+      "gap": "差距主要在气缸体积与压力传感器精度，属于用量与做工差异；日常补气（每次差 0.2–0.5bar）国产数显款足够，越野放气后大补气才需要专业泵",
+      "domestic_examples": [
+        "小米米家充气宝",
+        "倍思 Baseus",
+        "电商白牌打气泵"
+      ],
+      "verdict": "domestic_ok",
+      "verify": "用同一胎压表交叉核对表压误差（偏差超过约 0.1–0.2bar 就不可信）；看是否支持预设胎压自动停机；连续打两个轮胎看机身温度与速度；检查气管接头是否漏气",
+      "aliases": [
+        "打气泵",
+        "充气泵",
+        "车载充气泵",
+        "胎压泵",
+        "tire inflator"
+      ],
       "audit_status": "pending"
-    }
+    },
+    "after": {
+      "id": "tire_inflator",
+      "item": "轮胎充气泵（车载打气泵）",
+      "category": "汽车养护",
+      "bar": [
+        "Viair",
+        "ARB",
+        "Michelin 米其林（授权）"
+      ],
+      "origin_company": "美国 Viair / 澳大利亚 ARB",
+      "origin_traits": "气缸与电机做工扎实，连续给四个轮胎补气不烫停，表压误差小，气管与接头耐压不漏气，打气速度快",
+      "domestic_traits": "国产打气泵（小米、倍思、绿联及大量车载品牌）成熟好用，数显预设胎压的便携款日常补气完全够；低价脚踏式或单缸小泵打气慢、表压偏差大，充气时噪音与震动明显",
+      "gap": "差距主要在气缸体积与压力传感器精度，属于用量与做工差异；日常补气（每次差 0.2–0.5bar）国产数显款足够，越野放气后大补气才需要专业泵",
+      "domestic_examples": [
+        "小米 MJCQB06QW · 小米充气宝 2，Type-C 充电接口，锂离子电池。"
+      ],
+      "verdict": "domestic_ok",
+      "verify": "用同一胎压表交叉核对表压误差（偏差超过约 0.1–0.2bar 就不可信）；看是否支持预设胎压自动停机；连续打两个轮胎看机身温度与速度；检查气管接头是否漏气",
+      "aliases": [
+        "打气泵",
+        "充气泵",
+        "车载充气泵",
+        "胎压泵",
+        "tire inflator"
+      ],
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/",
+      "verified_on": "2026-12-14",
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/": [
+          "MJCQB06QW",
+          "Type-C",
+          "Lithium-ion"
+        ]
+      }
+    },
+    "field_evidence": {
+      "model_specs": {
+        "url": "https://www.mi.com/global/product/xiaomi-portable-electric-air-compressor-2/specs/",
+        "excerpt": [
+          "MJCQB06QW",
+          "Type-C",
+          "Lithium-ion"
+        ],
+        "date": "2026-12-14",
+        "sha256": "91ef5709e3bb47f8edc6e4a88ea10e1ef51ff57f68c1b0b38191d70280b71c88"
+      }
+    },
+    "prior_commit": "08445c4"
   },
   "portable_stove": {
     "status": "pending",
@@ -4177,20 +4261,94 @@
   },
   "laser_distance_meter": {
     "status": "partial_pending",
-    "sha256": "5c968a7b43e16dd486f6d054bc583c74a291d1c6770ce4a6793354137cb6b2a5",
-    "fields": [],
-    "urls": [
-      "https://www.bosch-professional.com/gb/en/service/downloads/user-manuals/200572998/en-GB/19662489099.html"
+    "sha256": "5baf23a7e468f0223fe4e3e602e25a2767aeefd52ed3f4419dd23d605d248cd3",
+    "fields": [
+      "model_specs"
     ],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
+    "urls": [
+      "https://www.bosch-professional.com/gb/en/service/downloads/user-manuals/200572998/en-GB/19662489099.html",
+      "https://www.mi.com/global/product/xiaomi-smart-laser-measure/specs/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "https://www.mi.com/global/product/xiaomi-smart-laser-measure/specs/": [
+        "MJJGCJYD001QW",
+        "0.05",
+        "40m"
+      ]
+    },
+    "source": "小米官方规格页",
     "pending": "产地与实测差异待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
+      "id": "laser_distance_meter",
+      "item": "激光测距仪",
+      "category": "五金工具",
+      "bar": [
+        "Bosch GLM 40-31"
+      ],
+      "origin_company": "Bosch Professional",
+      "origin_traits": "厂家手册：有利条件下量程0.05–40米，测量精度±1.5毫米，另计距离相关偏差；不利条件下量程0.05–20米、精度±3毫米。",
+      "domestic_traits": "国产具体型号规格及同条件对照尚待核验。",
+      "gap": "量程、精度及其测试条件，不以品牌产地判断。",
+      "domestic_examples": [],
+      "verdict": "depends",
+      "verify": "核对具体型号技术手册、反射条件和距离相关误差；勿将激光指向眼睛。",
+      "aliases": [
+        "激光测距",
+        "laser distance meter",
+        "GLM 40-31"
+      ],
+      "source_url": "https://www.bosch-professional.com/gb/en/service/downloads/user-manuals/200572998/en-GB/19662489099.html",
+      "verified_on": "2026-12-14",
       "audit_status": "partial_pending"
-    }
+    },
+    "after": {
+      "id": "laser_distance_meter",
+      "item": "激光测距仪",
+      "category": "五金工具",
+      "bar": [
+        "Bosch GLM 40-31"
+      ],
+      "origin_company": "Bosch Professional",
+      "origin_traits": "厂家手册：有利条件下量程0.05–40米，测量精度±1.5毫米，另计距离相关偏差；不利条件下量程0.05–20米、精度±3毫米。",
+      "domestic_traits": "国产具体型号规格及同条件对照尚待核验。",
+      "gap": "量程、精度及其测试条件，不以品牌产地判断。",
+      "domestic_examples": [
+        "小米 MJJGCJYD001QW · 小米智能激光测距仪，厂家标称 0.05–40 m，起测条件见规格页。"
+      ],
+      "verdict": "depends",
+      "verify": "核对具体型号技术手册、反射条件和距离相关误差；勿将激光指向眼睛。",
+      "aliases": [
+        "激光测距",
+        "laser distance meter",
+        "GLM 40-31"
+      ],
+      "source_url": "https://www.bosch-professional.com/gb/en/service/downloads/user-manuals/200572998/en-GB/19662489099.html",
+      "verified_on": "2026-12-14",
+      "audit_status": "partial_pending",
+      "second_url": "https://www.mi.com/global/product/xiaomi-smart-laser-measure/specs/",
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-smart-laser-measure/specs/": [
+          "MJJGCJYD001QW",
+          "0.05",
+          "40m"
+        ]
+      }
+    },
+    "field_evidence": {
+      "model_specs": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-laser-measure/specs/",
+        "excerpt": [
+          "MJJGCJYD001QW",
+          "0.05",
+          "40m"
+        ],
+        "date": "2026-12-14",
+        "sha256": "1023947d581e74861cf21b600d6a5871c6811904e13a8ff779054ba90a8fb282"
+      }
+    },
+    "prior_commit": "08445c4"
   },
   "ax_router": {
     "status": "spec",
@@ -4417,6 +4575,138 @@
       },
       "audit_scope": [
         "侧护要求"
+      ]
+    }
+  },
+  "electric_precision": {
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/"
+    ],
+    "fields": [
+      "model_specs"
+    ],
+    "pending": "生产地、在售及未列字段待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "model_specs": {
+        "url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
+        "excerpt": [
+          "MJDDLSD003QW",
+          "0.05Nm",
+          "0.2Nm"
+        ],
+        "date": "2026-12-14",
+        "sha256": "f8ced6f4673a925a826ba023fe6d281afeba65db04d16b00a71e8313b09742a9"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "spec",
+    "sha256": "338a0929a6c387b57385735b3133159448072e0cf823532b19a7a225e4be7e8b",
+    "before": null,
+    "after": {
+      "id": "electric_precision",
+      "item": "电动精密螺丝刀",
+      "category": "五金工具",
+      "bar": [
+        "Xiaomi MJDDLSD003QW"
+      ],
+      "origin_company": "",
+      "origin_traits": "一档最大扭矩 0.05 Nm，二档 0.2 Nm。",
+      "domestic_traits": "暂无同条件对照。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "按具体型号核对规格和使用限制。",
+      "aliases": [
+        "小米",
+        "MJDDLSD003QW"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号与规格"
+      ],
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/": [
+          "MJDDLSD003QW",
+          "0.05Nm",
+          "0.2Nm"
+        ]
+      }
+    },
+    "source": "小米官方规格页",
+    "summary": {
+      "https://www.mi.com/global/product/xiaomi-electric-precision-screwdriver/specs/": [
+        "MJDDLSD003QW",
+        "0.05Nm",
+        "0.2Nm"
+      ]
+    }
+  },
+  "smart_camera_c300": {
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/"
+    ],
+    "fields": [
+      "model_specs"
+    ],
+    "pending": "生产地、在售及未列字段待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "model_specs": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+        "excerpt": [
+          "XMC01",
+          "2304",
+          "1296"
+        ],
+        "date": "2026-12-14",
+        "sha256": "cb3ffdcaa3feca5e2de0eca95145bdfe6fec8de3f26ee5c8692e358b0099de7d"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "spec",
+    "sha256": "0d854f8983487e0fc5400a55a81cb66e11b17c12a0552ce5b9277c7624d23669",
+    "before": null,
+    "after": {
+      "id": "smart_camera_c300",
+      "item": "室内智能摄像机",
+      "category": "数码配件",
+      "bar": [
+        "Xiaomi XMC01"
+      ],
+      "origin_company": "",
+      "origin_traits": "Xiaomi Smart Camera C300，分辨率 2304 × 1296。",
+      "domestic_traits": "暂无同条件对照。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "按具体型号核对规格和使用限制。",
+      "aliases": [
+        "小米",
+        "XMC01"
+      ],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "型号与规格"
+      ],
+      "markers": {
+        "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/": [
+          "XMC01",
+          "2304",
+          "1296"
+        ]
+      }
+    },
+    "source": "小米官方规格页",
+    "summary": {
+      "https://www.mi.com/global/product/xiaomi-smart-camera-c300/specs/": [
+        "XMC01",
+        "2304",
+        "1296"
       ]
     }
   }

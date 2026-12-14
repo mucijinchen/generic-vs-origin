@@ -22,7 +22,7 @@ def validate(r):
     for field in ['source_url','second_url']:
         if field in r: assert re.fullmatch(r'https://[^\s"<>]+',r[field])
     status=r['audit_status']
-    assert status in ['pending','partial_pending','scope_verified','us_scope','spec','stale','conflict','verified']
+    assert status in ['pending','partial_pending','scope_verified','us_scope','spec','stale','conflict','cn_scope','verified']
     if status in ['scope_verified','us_scope','spec','verified']:
         assert r['source_url'] and datetime.date.fromisoformat(r['verified_on'])<=datetime.date.today()
         assert r.get('markers') or r.get('audit_scope')
@@ -43,12 +43,22 @@ for page,key,title in [('drug','drugs','generic'),('tools','items','item')]:
     assert d['meta']['count']==len(rows)
     for field in ['id',title]:
         assert len({r[field].strip().casefold() for r in rows if r[field].strip()})==len(rows),field
+    if page=="drug":
+        from identity import scan
+        archive("audit/possible-duplicates.json",scan(rows))
     evidence=json.load(open('audit/'+page+'.json'))
     assert set(evidence)=={r['id'] for r in rows}
     for r in rows:
+        if r.get('us_record'):
+            assert r.get('us_rld') is True and r['category']!='美国参比制剂'
+        if r.get('cn'):
+            assert all(re.fullmatch(r'https://www[.]nhsa[.]gov[.]cn/attach/[^<> ]+[.]pdf',p['url']) for p in r['cn'])
         validate(r)
         e=evidence[r['id']]
         assert e['sha256']==fingerprint(r) and e['status']==r['audit_status'],r['id']
+        if r.get("cn"):
+            assert all(p["url"] in e["urls"] and p["name"] and p["holder"] for p in r["cn"])
+            assert e["field_evidence"] and e["date"]
         if r['audit_status'] in ('verified','spec','us_scope'):
             assert e['summary'] and e['urls'] and e['fields'] and e['date']
     pending[page]=[r['id'] for r in rows if r['audit_status'] not in ('verified','spec','us_scope','scope_verified')]

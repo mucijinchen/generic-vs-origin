@@ -1,7 +1,7 @@
 {
   "tacrolimus": {
     "status": "us_scope",
-    "sha256": "659621d9d126c5cb29c80e1ff5c8e85bd398e6de17f30250f548af308d3c42c8",
+    "sha256": "942711325e94f5af968620e1e837d3c6df9ff215d067de18741554d5419d57fa",
     "fields": [
       "美国商品名",
       "成分",
@@ -35,25 +35,13 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "origin_brand": "普乐可复",
-      "origin_company": "安斯泰来",
-      "domestic_examples": [
-        "他克莫司胶囊（杭州中美华东制药）"
-      ],
-      "forms": [
-        "胶囊",
-        "软膏"
-      ],
-      "note": "钙调磷酸酶抑制剂，原研日本藤泽、后归安斯泰来",
-      "aliases": [
-        "Tacrolimus"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
+      "id": "tacrolimus",
+      "generic": "他克莫司",
       "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Prograf",
       "origin_company": "美国申请人：ASTELLAS PHARMA US INC",
       "domestic_examples": [],
+      "category": "免疫与风湿",
       "forms": [
         "CAPSULE"
       ],
@@ -91,7 +79,55 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "tacrolimus",
+      "generic": "他克莫司",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Prograf",
+      "origin_company": "美国申请人：ASTELLAS PHARMA US INC",
+      "domestic_examples": [],
+      "category": "免疫与风湿",
+      "forms": [
+        "CAPSULE"
+      ],
+      "aliases": [
+        "Tacrolimus",
+        "Prograf",
+        "050708"
+      ],
+      "note": "Tacrolimus · ORAL · 规格示例 EQ 0.5MG BASE · NDA 050708。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "TACROLIMUS",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "PROGRAF",
+        "Applicant": "ASTELLAS",
+        "Strength": "EQ 0.5MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "050708",
+        "Product_No": "003",
+        "TE_Code": "AB",
+        "Approval_Date": "Aug 24, 1998",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ASTELLAS PHARMA US INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true
+    },
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "etanercept": {
     "status": "pending",
@@ -201,7 +237,7 @@
   },
   "cyclosporine": {
     "status": "us_scope",
-    "sha256": "440198bbd5b01efd76056d757e967c777a44e799f086644cc6b1894b14a8adbd",
+    "sha256": "84fc103aba903011a7312002f289c0ca926f81c2ea3c2679508446748772d306",
     "fields": [
       "美国商品名",
       "成分",
@@ -235,29 +271,13 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "origin_brand": "新山地明",
-      "origin_company": "诺华",
-      "domestic_examples": [
-        "环孢素软胶囊（华东医药）",
-        "环孢素口服溶液（国内多家）",
-        "环孢素滴眼液（沈阳兴齐眼药）",
-        "环孢素眼用乳剂（厂家待核实）"
-      ],
-      "forms": [
-        "胶囊",
-        "滴眼液",
-        "眼用乳剂"
-      ],
-      "note": "钙调磷酸酶抑制剂，原研诺华",
-      "aliases": [
-        "Ciclosporin"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
+      "id": "cyclosporine",
+      "generic": "环孢素",
       "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Neoral",
       "origin_company": "美国申请人：NOVARTIS PHARMACEUTICALS CORP",
       "domestic_examples": [],
+      "category": "免疫与风湿",
       "forms": [
         "CAPSULE"
       ],
@@ -295,11 +315,59 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "cyclosporine",
+      "generic": "环孢素",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Neoral",
+      "origin_company": "美国申请人：NOVARTIS PHARMACEUTICALS CORP",
+      "domestic_examples": [],
+      "category": "免疫与风湿",
+      "forms": [
+        "CAPSULE"
+      ],
+      "aliases": [
+        "Cyclosporine",
+        "Neoral",
+        "050715"
+      ],
+      "note": "Cyclosporine · ORAL · 规格示例 25MG · NDA 050715。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "CYCLOSPORINE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "NEORAL",
+        "Applicant": "NOVARTIS",
+        "Strength": "25MG",
+        "Appl_Type": "N",
+        "Appl_No": "050715",
+        "Product_No": "001",
+        "TE_Code": "AB1",
+        "Approval_Date": "Jul 14, 1995",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true
+    },
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "cyclosporine_oral": {
     "status": "us_scope",
-    "sha256": "5d6e8b7c103f8f251864b19c1cf18de446bb02f7da46fad155e0f553c78aff83",
+    "sha256": "47b7093c55cbb08d36c1eb5d448a72ddf0bedc9943f70606a6cf1b4a3efe2581",
     "fields": [
       "美国商品名",
       "成分",
@@ -333,26 +401,13 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "origin_brand": "新山地明",
-      "origin_company": "诺华",
-      "domestic_examples": [
-        "环孢素口服溶液（杭州中美华东制药）",
-        "环孢素软胶囊（浙江海正药业）"
-      ],
-      "forms": [
-        "口服溶液",
-        "软胶囊"
-      ],
-      "note": "钙调神经磷酸酶抑制剂类免疫抑制剂，原研诺华商品名Neoral（微乳化剂型）。",
-      "aliases": [
-        "Cyclosporine"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
+      "id": "cyclosporine_oral",
+      "generic": "环孢素口服溶液",
       "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Neoral",
       "origin_company": "美国申请人：NOVARTIS PHARMACEUTICALS CORP",
       "domestic_examples": [],
+      "category": "免疫与风湿",
       "forms": [
         "SOLUTION"
       ],
@@ -390,7 +445,55 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "cyclosporine_oral",
+      "generic": "环孢素口服溶液",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Neoral",
+      "origin_company": "美国申请人：NOVARTIS PHARMACEUTICALS CORP",
+      "domestic_examples": [],
+      "category": "免疫与风湿",
+      "forms": [
+        "SOLUTION"
+      ],
+      "aliases": [
+        "Cyclosporine",
+        "Neoral",
+        "050716"
+      ],
+      "note": "Cyclosporine · ORAL · 规格示例 100MG/ML · NDA 050716。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "CYCLOSPORINE",
+        "DF;Route": "SOLUTION;ORAL",
+        "Trade_Name": "NEORAL",
+        "Applicant": "NOVARTIS",
+        "Strength": "100MG/ML",
+        "Appl_Type": "N",
+        "Appl_No": "050716",
+        "Product_No": "001",
+        "TE_Code": "AB1",
+        "Approval_Date": "Jul 14, 1995",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true
+    },
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "methotrexate": {
     "status": "pending",
@@ -6030,7 +6133,7 @@
   },
   "tacrolimus_ointment": {
     "status": "us_scope",
-    "sha256": "778dd10055bfad7fba73fa9c786f549feed31395a2b0aead00cf1c60fb60894c",
+    "sha256": "3ae077c9c468c6fe02f79918836e174e84a41644bb7a49787c4fa8161fdc3540",
     "fields": [
       "美国商品名",
       "成分",
@@ -6064,24 +6167,13 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "origin_brand": "普特彼",
-      "origin_company": "安斯泰来",
-      "domestic_examples": [
-        "他克莫司软膏（国内多家仿制）"
-      ],
-      "forms": [
-        "软膏"
-      ],
-      "note": "外用钙调磷酸酶抑制剂，原研安斯泰来",
-      "aliases": [
-        "Tacrolimus"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
+      "id": "tacrolimus_ointment",
+      "generic": "他克莫司软膏",
       "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Protopic",
       "origin_company": "美国申请人：LEO PHARMA AS",
       "domestic_examples": [],
+      "category": "眼科与皮肤",
       "forms": [
         "OINTMENT"
       ],
@@ -6119,7 +6211,55 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "tacrolimus_ointment",
+      "generic": "他克莫司软膏",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Protopic",
+      "origin_company": "美国申请人：LEO PHARMA AS",
+      "domestic_examples": [],
+      "category": "眼科与皮肤",
+      "forms": [
+        "OINTMENT"
+      ],
+      "aliases": [
+        "Tacrolimus",
+        "Protopic",
+        "050777"
+      ],
+      "note": "Tacrolimus · TOPICAL · 规格示例 0.03% · NDA 050777。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "TACROLIMUS",
+        "DF;Route": "OINTMENT;TOPICAL",
+        "Trade_Name": "PROTOPIC",
+        "Applicant": "LEO PHARMA AS",
+        "Strength": "0.03%",
+        "Appl_Type": "N",
+        "Appl_No": "050777",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Dec 8, 2000",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "LEO PHARMA AS"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true
+    },
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "tafluprost": {
     "status": "pending",
@@ -7099,23 +7239,119 @@
     }
   },
   "brexpiprazole": {
-    "status": "pending",
-    "sha256": "c4a090ce150be09c9ae417775e3dcd2781b8361cea5bcd1dd83f77b946ebeeea",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "cn_scope",
+    "sha256": "31f3a54d2aad4928e26785b676178de0d31eb6318bd73437ebd27871578a6439",
+    "fields": [
+      "YPSW202600052.name",
+      "YPSW202600052.brand",
+      "YPSW202600052.holder",
+      "YPSW202600052.numbers",
+      "YPSW202600052.registration",
+      "YPSW202600052.area"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf"
+    ],
+    "date": "2026-12-14",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对",
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "依匹哌唑片（国内多家仿制）"
-      ]
+      "id": "brexpiprazole",
+      "generic": "依匹哌唑",
+      "origin_brand": "依匹哌唑片",
+      "origin_brand_en": "Rexulti",
+      "origin_company": "大冢制药/灵北",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "片剂"
+      ],
+      "note": "非典型抗精神病药，原研日本大冢制药与丹麦灵北，商品名Rexulti，国内上市品种有限。",
+      "aliases": [
+        "Brexpiprazole"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
-    }
+      "id": "brexpiprazole",
+      "generic": "布瑞哌唑片",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "片剂"
+      ],
+      "note": "",
+      "aliases": [
+        "依匹哌唑",
+        "Brexpiprazole"
+      ],
+      "audit_status": "cn_scope",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+      "verified_on": "2026-12-14",
+      "cn": [
+        {
+          "name": "布瑞哌唑片",
+          "brand": "锐思定",
+          "holder": "Otsuka Pharmaceutical Co., Ltd.",
+          "numbers": [
+            "HJ20240049",
+            "HJ20240050",
+            "HJ20240051"
+          ],
+          "registration": "化药5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "field_evidence": {
+      "YPSW202600052.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+        "excerpt": "布瑞哌唑片",
+        "date": "2026-12-14",
+        "sha256": "ce53894871a5831dd77b52d4b92df0bfc7b6903ab39613d27e8366f6be2b3442"
+      },
+      "YPSW202600052.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+        "excerpt": "锐思定",
+        "date": "2026-12-14",
+        "sha256": "ce53894871a5831dd77b52d4b92df0bfc7b6903ab39613d27e8366f6be2b3442"
+      },
+      "YPSW202600052.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+        "excerpt": "Otsuka Pharmaceutical Co., Ltd.",
+        "date": "2026-12-14",
+        "sha256": "ce53894871a5831dd77b52d4b92df0bfc7b6903ab39613d27e8366f6be2b3442"
+      },
+      "YPSW202600052.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+        "excerpt": [
+          "HJ20240049",
+          "HJ20240050",
+          "HJ20240051"
+        ],
+        "date": "2026-12-14",
+        "sha256": "ce53894871a5831dd77b52d4b92df0bfc7b6903ab39613d27e8366f6be2b3442"
+      },
+      "YPSW202600052.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+        "excerpt": "化药5.1类",
+        "date": "2026-12-14",
+        "sha256": "ce53894871a5831dd77b52d4b92df0bfc7b6903ab39613d27e8366f6be2b3442"
+      },
+      "YPSW202600052.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf",
+        "excerpt": "精神分裂症",
+        "date": "2026-12-14",
+        "sha256": "ce53894871a5831dd77b52d4b92df0bfc7b6903ab39613d27e8366f6be2b3442"
+      }
+    },
+    "prior_commit": "08445c4"
   },
   "etomidate": {
     "status": "pending",
@@ -9104,7 +9340,7 @@
   },
   "aripiprazole_lauroxil": {
     "status": "us_scope",
-    "sha256": "c37644a159ef6da148951873c5c95d9388259c86d43063cbae8fdb9ea05b88ac",
+    "sha256": "2cc72cd347f9bcd918eb59b35a9c51df2e99eb0245e705655bebcdc37467e931",
     "fields": [
       "美国商品名",
       "成分",
@@ -9138,26 +9374,13 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "origin_brand": "",
-      "origin_brand_en": "Abilify Maintena",
-      "origin_company": "大冢 / 灵北",
-      "domestic_examples": [
-        "阿立哌唑长效注射剂（多家国内药企）"
-      ],
-      "forms": [
-        "注射剂"
-      ],
-      "note": "长效注射用抗精神病药，原研由大冢与灵北合作开发；原研商品名不统一；国内仿制/类似药进展待核",
-      "aliases": [
-        "Aripiprazole lauroxil"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
+      "id": "aripiprazole_lauroxil",
+      "generic": "阿立哌唑月桂酰",
       "origin_brand": "美国参比制剂",
       "origin_brand_en": "Aristada",
       "origin_company": "美国申请人：ALKERMES INC",
       "domestic_examples": [],
+      "category": "神经精神",
       "forms": [
         "SUSPENSION, EXTENDED RELEASE"
       ],
@@ -9195,11 +9418,59 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "aripiprazole_lauroxil",
+      "generic": "阿立哌唑月桂酰",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Aristada",
+      "origin_company": "美国申请人：ALKERMES INC",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "SUSPENSION, EXTENDED RELEASE"
+      ],
+      "aliases": [
+        "Aripiprazole lauroxil",
+        "Aristada",
+        "207533"
+      ],
+      "note": "Aripiprazole lauroxil · INTRAMUSCULAR · 规格示例 441MG/1.6ML (275.63MG/ML) · NDA 207533。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "ARIPIPRAZOLE LAUROXIL",
+        "DF;Route": "SUSPENSION, EXTENDED RELEASE;INTRAMUSCULAR",
+        "Trade_Name": "ARISTADA",
+        "Applicant": "ALKERMES INC",
+        "Strength": "441MG/1.6ML (275.63MG/ML)",
+        "Appl_Type": "N",
+        "Appl_No": "207533",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Oct 5, 2015",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ALKERMES INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true
+    },
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "aripiprazole_lauryl": {
     "status": "us_scope",
-    "sha256": "7ce758b46bdce793dddaedd0c5efbff3118c6efc022670888b945bb80593563b",
+    "sha256": "c83e16a732dffd34a8221e0d70cd257ed8cdc9430264e229351d21bf416a8132",
     "fields": [
       "美国商品名",
       "成分",
@@ -9233,26 +9504,13 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "origin_brand": "安律凡",
-      "origin_brand_en": "Abilify Maintena",
-      "origin_company": "大冢制药",
-      "domestic_examples": [
-        "阿立哌唑长效注射剂（国内多家仿制）"
-      ],
-      "forms": [
-        "缓释注射液"
-      ],
-      "note": "阿立哌唑的长效注射剂型，原研大冢制药，国内另有口服仿制版本。",
-      "aliases": [
-        "Aripiprazole long-acting"
-      ],
-      "audit_status": "pending"
-    },
-    "after": {
+      "id": "aripiprazole_lauryl",
+      "generic": "阿立哌唑长效注射剂",
       "origin_brand": "美国参比制剂",
       "origin_brand_en": "Abilify Maintena Kit",
       "origin_company": "美国申请人：OTSUKA PHARMACEUTICAL CO LTD",
       "domestic_examples": [],
+      "category": "神经精神",
       "forms": [
         "FOR SUSPENSION, EXTENDED RELEASE"
       ],
@@ -9290,7 +9548,55 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "aripiprazole_lauryl",
+      "generic": "阿立哌唑长效注射剂",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Abilify Maintena Kit",
+      "origin_company": "美国申请人：OTSUKA PHARMACEUTICAL CO LTD",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "FOR SUSPENSION, EXTENDED RELEASE"
+      ],
+      "aliases": [
+        "Aripiprazole",
+        "Abilify Maintena Kit",
+        "202971"
+      ],
+      "note": "Aripiprazole · INTRAMUSCULAR · 规格示例 300MG/VIAL · NDA 202971。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "ARIPIPRAZOLE",
+        "DF;Route": "FOR SUSPENSION, EXTENDED RELEASE;INTRAMUSCULAR",
+        "Trade_Name": "ABILIFY MAINTENA KIT",
+        "Applicant": "OTSUKA PHARM CO LTD",
+        "Strength": "300MG/VIAL",
+        "Appl_Type": "N",
+        "Appl_No": "202971",
+        "Product_No": "001",
+        "TE_Code": "AB",
+        "Approval_Date": "Feb 28, 2013",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "OTSUKA PHARMACEUTICAL CO LTD"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true
+    },
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "rasagiline": {
     "status": "pending",
@@ -10299,23 +10605,105 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "osimertinib": {
-    "status": "pending",
-    "sha256": "cdbef79b2df9204767797608e05e887b6a9685960910db06a9b7d700a664189e",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "cn_scope",
+    "sha256": "2a5d0d4be59cf5a8918ccabffb3887f84bb71ab9e38690c85f920545bd54ba8c",
+    "fields": [
+      "YPSN202600106.name",
+      "YPSN202600106.brand",
+      "YPSN202600106.holder",
+      "YPSN202600106.registration",
+      "YPSN202600106.area"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf"
+    ],
+    "date": "2026-12-14",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对",
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "甲磺酸奥希替尼片（国内多家仿制）"
-      ]
+      "id": "osimertinib",
+      "generic": "甲磺酸奥希替尼",
+      "origin_brand": "泰瑞沙",
+      "origin_brand_en": "Tagrisso",
+      "origin_company": "阿斯利康",
+      "domestic_examples": [],
+      "category": "肿瘤靶向",
+      "forms": [
+        "片剂"
+      ],
+      "note": "第三代EGFR酪氨酸激酶抑制剂，原研阿斯利康",
+      "aliases": [
+        "Osimertinib",
+        "奥希替尼"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
-    }
+      "id": "osimertinib",
+      "generic": "甲磺酸奥希替尼",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "肿瘤靶向",
+      "forms": [
+        "片剂"
+      ],
+      "note": "",
+      "aliases": [
+        "Osimertinib",
+        "奥希替尼"
+      ],
+      "audit_status": "cn_scope",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+      "verified_on": "2026-12-14",
+      "cn": [
+        {
+          "name": "甲磺酸奥希替尼片",
+          "brand": "泰瑞沙",
+          "holder": "AstraZeneca AB",
+          "numbers": [],
+          "registration": "化学药品5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "field_evidence": {
+      "YPSN202600106.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+        "excerpt": "甲磺酸奥希替尼片",
+        "date": "2026-12-14",
+        "sha256": "37b19de8afa8cf2ec737685631e604c4236c5b489457f1696ff66caa025f53e8"
+      },
+      "YPSN202600106.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+        "excerpt": "泰瑞沙",
+        "date": "2026-12-14",
+        "sha256": "37b19de8afa8cf2ec737685631e604c4236c5b489457f1696ff66caa025f53e8"
+      },
+      "YPSN202600106.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+        "excerpt": "AstraZeneca AB",
+        "date": "2026-12-14",
+        "sha256": "37b19de8afa8cf2ec737685631e604c4236c5b489457f1696ff66caa025f53e8"
+      },
+      "YPSN202600106.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+        "excerpt": "化学药品5.1类",
+        "date": "2026-12-14",
+        "sha256": "37b19de8afa8cf2ec737685631e604c4236c5b489457f1696ff66caa025f53e8"
+      },
+      "YPSN202600106.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf",
+        "excerpt": "非小细胞肺癌",
+        "date": "2026-12-14",
+        "sha256": "37b19de8afa8cf2ec737685631e604c4236c5b489457f1696ff66caa025f53e8"
+      }
+    },
+    "prior_commit": "08445c4"
   },
   "sorafenib": {
     "status": "pending",
@@ -10788,28 +11176,127 @@
   },
   "finerenone": {
     "status": "stale",
-    "sha256": "c8e6d79428f158d36ef4e7ebe4170971a0f4005f309e6f41108cc3773d42eeb9",
+    "sha256": "3aad12d93aafb2d88ce1cf67a55a440c74c146f89b85d87af96e9cb5f9071791",
     "fields": [
       "EU active substance",
       "EU brand",
       "dosage form",
       "EU marketing authorisation holder",
-      "EU initial authorisation date"
+      "EU initial authorisation date",
+      "YPSN202600188.name",
+      "YPSN202600188.brand",
+      "YPSN202600188.holder",
+      "YPSN202600188.registration",
+      "YPSN202600188.area"
     ],
     "urls": [
-      "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia"
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf"
     ],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "date": "2026-12-14",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对",
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "audit_status": "scope_verified"
+      "id": "finerenone",
+      "generic": "非奈利酮",
+      "origin_brand": "Kerendia（欧盟）",
+      "origin_brand_en": "Kerendia",
+      "origin_company": "欧盟上市许可持有人：Bayer AG",
+      "domestic_examples": [],
+      "category": "心血管",
+      "forms": [
+        "片剂"
+      ],
+      "note": "欧盟批准日期：2022-02-16。本条仅核验欧盟品牌、成分、剂型、持证商及批准日期；原开发企业、中国批准、参比制剂、在售和仿制厂家尚待核实。",
+      "aliases": [
+        "Finerenone",
+        "finerenone"
+      ],
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+      "verified_on": "2026-12-14",
+      "audit_status": "stale",
+      "audit_scope": [
+        "EU active substance",
+        "EU brand",
+        "dosage form",
+        "EU marketing authorisation holder",
+        "EU initial authorisation date"
+      ]
     },
     "after": {
-      "audit_status": "stale"
-    }
+      "id": "finerenone",
+      "generic": "非奈利酮",
+      "origin_brand": "Kerendia（欧盟）",
+      "origin_brand_en": "Kerendia",
+      "origin_company": "欧盟上市许可持有人：Bayer AG",
+      "domestic_examples": [],
+      "category": "心血管",
+      "forms": [
+        "片剂"
+      ],
+      "note": "欧盟批准日期：2022-02-16。本条仅核验欧盟品牌、成分、剂型、持证商及批准日期；原开发企业、中国批准、参比制剂、在售和仿制厂家尚待核实。",
+      "aliases": [
+        "Finerenone",
+        "finerenone",
+        "非奈利酮片"
+      ],
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+      "verified_on": "2026-12-14",
+      "audit_status": "stale",
+      "audit_scope": [
+        "EU active substance",
+        "EU brand",
+        "dosage form",
+        "EU marketing authorisation holder",
+        "EU initial authorisation date"
+      ],
+      "cn": [
+        {
+          "name": "非奈利酮片",
+          "brand": "可申达",
+          "holder": "Bayer AG",
+          "numbers": [],
+          "registration": "化药1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "field_evidence": {
+      "YPSN202600188.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf",
+        "excerpt": "非奈利酮片",
+        "date": "2026-12-14",
+        "sha256": "f6624d15f8ad66a7379b45adf76a868fa46660fb9e05820b69a7fd164da0465c"
+      },
+      "YPSN202600188.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf",
+        "excerpt": "可申达",
+        "date": "2026-12-14",
+        "sha256": "f6624d15f8ad66a7379b45adf76a868fa46660fb9e05820b69a7fd164da0465c"
+      },
+      "YPSN202600188.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf",
+        "excerpt": "Bayer AG",
+        "date": "2026-12-14",
+        "sha256": "f6624d15f8ad66a7379b45adf76a868fa46660fb9e05820b69a7fd164da0465c"
+      },
+      "YPSN202600188.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf",
+        "excerpt": "化药1类",
+        "date": "2026-12-14",
+        "sha256": "f6624d15f8ad66a7379b45adf76a868fa46660fb9e05820b69a7fd164da0465c"
+      },
+      "YPSN202600188.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf",
+        "excerpt": "慢性肾脏病",
+        "date": "2026-12-14",
+        "sha256": "f6624d15f8ad66a7379b45adf76a868fa46660fb9e05820b69a7fd164da0465c"
+      }
+    },
+    "prior_commit": "08445c4"
   },
   "resmetirom": {
     "status": "scope_verified",
@@ -10914,7 +11401,7 @@
   },
   "us_214070": {
     "status": "us_scope",
-    "sha256": "fba171a6a65784aadaf1e453940ff6ebffc37f2cd358ffde706d559f0aa195d4",
+    "sha256": "592e50b31bb558eca356c75066ddf4383e928d140a644e95002855c311557423",
     "fields": [
       "美国商品名",
       "成分",
@@ -10922,10 +11409,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -10947,8 +11436,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_214070",
       "generic": "Albuterol sulfate; budesonide",
       "origin_brand": "美国参比制剂",
@@ -10993,11 +11481,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_214070",
+      "generic": "Albuterol sulfate; budesonide",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Airsupra",
+      "origin_company": "美国申请人：ASTRAZENECA PHARMACEUTICALS LP",
+      "domestic_examples": [],
+      "category": "呼吸与抗过敏",
+      "forms": [
+        "AEROSOL, METERED"
+      ],
+      "aliases": [
+        "Albuterol sulfate; budesonide",
+        "Airsupra",
+        "214070"
+      ],
+      "note": "Albuterol sulfate; budesonide · INHALATION · 规格示例 EQ 0.09MG BASE/INH;0.08MG/INH · NDA 214070。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "ALBUTEROL SULFATE; BUDESONIDE",
+        "DF;Route": "AEROSOL, METERED;INHALATION",
+        "Trade_Name": "AIRSUPRA",
+        "Applicant": "ASTRAZENECA",
+        "Strength": "EQ 0.09MG BASE/INH;0.08MG/INH",
+        "Appl_Type": "N",
+        "Appl_No": "214070",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jan 10, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ASTRAZENECA PHARMACEUTICALS LP"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE AIRSUPRA is indicated for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of exacerbations in patients with asthma 18 years of age and older. AIRSUPRA is a combination of albuterol, a beta 2 -adrenergic agonist and budesonide, a corticosteroid, indicated for the as-needed treatment or prevention of bronc",
+        "date": "2026-12-14",
+        "sha256": "589a4dc055b34a903fb914b026c7691159dfe417a71f5d2bfbe79f8fc7a0491a"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_206192": {
     "status": "us_scope",
-    "sha256": "f9dfca5234018962d40a010fd09d27625b97a5646f02f83f089203c692c4e85c",
+    "sha256": "1aa1d044049fc8d1097c550ef4c5b5e4f0253d4f522a17b3360aab1d49c012f0",
     "fields": [
       "美国商品名",
       "成分",
@@ -11005,10 +11551,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11030,8 +11578,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_206192",
       "generic": "Cobimetinib fumarate",
       "origin_brand": "美国参比制剂",
@@ -11076,11 +11623,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_206192",
+      "generic": "Cobimetinib fumarate",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Cotellic",
+      "origin_company": "美国申请人：GENENTECH INC",
+      "domestic_examples": [],
+      "category": "肿瘤靶向",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Cobimetinib fumarate",
+        "Cotellic",
+        "206192"
+      ],
+      "note": "Cobimetinib fumarate · ORAL · 规格示例 EQ 20MG BASE · NDA 206192。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "COBIMETINIB FUMARATE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "COTELLIC",
+        "Applicant": "GENENTECH INC",
+        "Strength": "EQ 20MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "206192",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Nov 10, 2015",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "GENENTECH INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE COTELLIC ® is a kinase inhibitor indicated: For the treatment of adult patients with unresectable or metastatic melanoma with a BRAF V600E or V600K mutation, in combination with vemurafenib. ( 1.1 , 14.1 ) As a single agent for the treatment of adult patients with histiocytic neoplasms. ( 1.2 , 14.2 ) 1.1 Unresectable or Metastatic Melanom",
+        "date": "2026-12-14",
+        "sha256": "decb506d1398656a6ee4e1bb9b91a7123a55c439f92f3f1a656ae0fa05b60fbb"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_217026": {
     "status": "us_scope",
-    "sha256": "1a49867922e58d873ab84b0ea42b4e3797bfe240ccf522d95a2f8cedffd62992",
+    "sha256": "b1ac6eda7ae5f9596d0f2e7a292ff0bb4f69adb560cddbf36e93be59fe4be29b",
     "fields": [
       "美国商品名",
       "成分",
@@ -11088,10 +11693,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11113,8 +11720,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_217026",
       "generic": "Trofinetide",
       "origin_brand": "美国参比制剂",
@@ -11159,11 +11765,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_217026",
+      "generic": "Trofinetide",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Daybue",
+      "origin_company": "美国申请人：ACADIA PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "SOLUTION"
+      ],
+      "aliases": [
+        "Trofinetide",
+        "Daybue",
+        "217026"
+      ],
+      "note": "Trofinetide · ORAL · 规格示例 200MG/ML · NDA 217026。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "TROFINETIDE",
+        "DF;Route": "SOLUTION;ORAL",
+        "Trade_Name": "DAYBUE",
+        "Applicant": "ACADIA PHARMS INC",
+        "Strength": "200MG/ML",
+        "Appl_Type": "N",
+        "Appl_No": "217026",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Mar 10, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ACADIA PHARMACEUTICALS INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE DAYBUE and DAYBUE STIX are indicated for the treatment of Rett syndrome in adults and pediatric patients 2 years of age and older. DAYBUE and DAYBUE STIX are indicated for the treatment of Rett syndrome in adults and pediatric patients 2 years of age and older. ( 1 )",
+        "date": "2026-12-14",
+        "sha256": "80db7ab2ee1c2d951e38dc13ab6b4d2076481021b5444028f66b9bb7d57fe39e"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_218276": {
     "status": "us_scope",
-    "sha256": "ef70f3b773a2f980a5382eabdd7ecd0ca080fa575f2157280ea4945d8f27e7d3",
+    "sha256": "620986fdb8b618dc869a3d925aab7a368e481f6c66269b92b66b5f02a975856e",
     "fields": [
       "美国商品名",
       "成分",
@@ -11171,10 +11835,18 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category",
+      "YPSN202600270.name",
+      "YPSN202600270.brand",
+      "YPSN202600270.holder",
+      "YPSN202600270.registration",
+      "YPSN202600270.area"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11193,11 +11865,10 @@
       "Type": "RX",
       "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP"
     },
-    "source": "FDA Orange Book products.txt",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_218276",
       "generic": "Iptacopan hydrochloride",
       "origin_brand": "美国参比制剂",
@@ -11242,11 +11913,110 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_218276",
+      "generic": "Iptacopan hydrochloride",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Fabhalta",
+      "origin_company": "美国申请人：NOVARTIS PHARMACEUTICALS CORP",
+      "domestic_examples": [],
+      "category": "血液系统",
+      "forms": [
+        "CAPSULE"
+      ],
+      "aliases": [
+        "Iptacopan hydrochloride",
+        "Fabhalta",
+        "218276"
+      ],
+      "note": "Iptacopan hydrochloride · ORAL · 规格示例 EQ 200MG BASE · NDA 218276。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "IPTACOPAN HYDROCHLORIDE",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "FABHALTA",
+        "Applicant": "NOVARTIS",
+        "Strength": "EQ 200MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "218276",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Dec 5, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "cn": [
+        {
+          "name": "盐酸伊普可泮胶囊",
+          "brand": "飞赫达",
+          "holder": "Novartis Pharma Schweiz AG",
+          "numbers": [],
+          "registration": "化学药品1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "excerpt": "Fabhalta · Hemoglobinuria, Paroxysmal",
+        "date": "2026-12-14",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      },
+      "YPSN202600270.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf",
+        "excerpt": "盐酸伊普可泮胶囊",
+        "date": "2026-12-14",
+        "sha256": "c23a2de3494d135bd8cdd99c75f13e3e7db5c254994fe925674dea25fe62e838"
+      },
+      "YPSN202600270.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf",
+        "excerpt": "飞赫达",
+        "date": "2026-12-14",
+        "sha256": "c23a2de3494d135bd8cdd99c75f13e3e7db5c254994fe925674dea25fe62e838"
+      },
+      "YPSN202600270.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf",
+        "excerpt": "Novartis Pharma Schweiz AG",
+        "date": "2026-12-14",
+        "sha256": "c23a2de3494d135bd8cdd99c75f13e3e7db5c254994fe925674dea25fe62e838"
+      },
+      "YPSN202600270.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf",
+        "excerpt": "化学药品1类",
+        "date": "2026-12-14",
+        "sha256": "c23a2de3494d135bd8cdd99c75f13e3e7db5c254994fe925674dea25fe62e838"
+      },
+      "YPSN202600270.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf",
+        "excerpt": "阵发性睡眠性血红蛋白尿症",
+        "date": "2026-12-14",
+        "sha256": "c23a2de3494d135bd8cdd99c75f13e3e7db5c254994fe925674dea25fe62e838"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_216403": {
     "status": "us_scope",
-    "sha256": "bb947ec9006c4db4792e47030722e63fe580e440a9f1eb35bf7d51c4a5a80289",
+    "sha256": "192ad5496d3f8dafc588707ed178e4a460e5264079a4b7169f6d62ccaf1ad0f0",
     "fields": [
       "美国商品名",
       "成分",
@@ -11254,10 +12024,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11279,8 +12051,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_216403",
       "generic": "Sparsentan",
       "origin_brand": "美国参比制剂",
@@ -11325,11 +12096,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_216403",
+      "generic": "Sparsentan",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Filspari",
+      "origin_company": "美国申请人：TRAVERE THERAPEUTICS INC",
+      "domestic_examples": [],
+      "category": "肾脏疾病",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Sparsentan",
+        "Filspari",
+        "216403"
+      ],
+      "note": "Sparsentan · ORAL · 规格示例 200MG · NDA 216403。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "SPARSENTAN",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "FILSPARI",
+        "Applicant": "TRAVERE",
+        "Strength": "200MG",
+        "Appl_Type": "N",
+        "Appl_No": "216403",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Feb 17, 2023",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "TRAVERE THERAPEUTICS INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE FILSPARI is an endothelin and angiotensin II receptor antagonist indicated: • To slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression ( 1.1 , 12.1 , 14.1 ). • To reduce proteinuria in adult and pediatric patients aged 8 years and older with focal segmental glomerulo",
+        "date": "2026-12-14",
+        "sha256": "f5dbb5ef278d9cd709717342ff6ec6560d670ac768ea11a4eaa7433d87edde5b"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_219209": {
     "status": "us_scope",
-    "sha256": "4d8a11bdccff053450b8b0e91d0687808a36e30af5abdb23aa4cc91967242379",
+    "sha256": "d4c3ad38a6ff6c342982e20bb8570b816f0f7359f3ec90b98ae50ddae4f98936",
     "fields": [
       "美国商品名",
       "成分",
@@ -11337,10 +12166,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11362,8 +12193,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_219209",
       "generic": "Suzetrigine",
       "origin_brand": "美国参比制剂",
@@ -11408,11 +12238,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_219209",
+      "generic": "Suzetrigine",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Journavx",
+      "origin_company": "美国申请人：VERTEX PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "category": "解热镇痛抗炎",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Suzetrigine",
+        "Journavx",
+        "219209"
+      ],
+      "note": "Suzetrigine · ORAL · 规格示例 50MG · NDA 219209。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "SUZETRIGINE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "JOURNAVX",
+        "Applicant": "VERTEX PHARMS INC",
+        "Strength": "50MG",
+        "Appl_Type": "N",
+        "Appl_No": "219209",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jan 30, 2025",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "VERTEX PHARMACEUTICALS INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE JOURNAVX is indicated for the treatment of moderate to severe acute pain, including postoperative pain, in adults. JOURNAVX is a sodium channel blocker indicated for the treatment of moderate to severe acute pain, including postoperative pain, in adults. ( 1 )",
+        "date": "2026-12-14",
+        "sha256": "e74e8fefb40748f00df8e587def9630011515e6b1aaa8ce78deaccf639ff763c"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_214662": {
     "status": "us_scope",
-    "sha256": "799ff414a1a947234df5ef881e1c9941094887f4ec98a8c8a214f151e0e0b96c",
+    "sha256": "df9dda5994d9deca86129929f4e41d28d2f464f74ffa8393e8d84fae05a8fd07",
     "fields": [
       "美国商品名",
       "成分",
@@ -11420,10 +12308,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11445,8 +12335,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_214662",
       "generic": "Maralixibat chloride",
       "origin_brand": "美国参比制剂",
@@ -11491,11 +12380,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_214662",
+      "generic": "Maralixibat chloride",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Livmarli",
+      "origin_company": "美国申请人：MIRUM PHARMACEUTICALS INC",
+      "domestic_examples": [],
+      "category": "消化系统",
+      "forms": [
+        "SOLUTION"
+      ],
+      "aliases": [
+        "Maralixibat chloride",
+        "Livmarli",
+        "214662"
+      ],
+      "note": "Maralixibat chloride · ORAL · 规格示例 EQ 9.5MG BASE/ML · NDA 214662。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "MARALIXIBAT CHLORIDE",
+        "DF;Route": "SOLUTION;ORAL",
+        "Trade_Name": "LIVMARLI",
+        "Applicant": "MIRUM",
+        "Strength": "EQ 9.5MG BASE/ML",
+        "Appl_Type": "N",
+        "Appl_No": "214662",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Sep 29, 2021",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "MIRUM PHARMACEUTICALS INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE LIVMARLI is an ileal bile acid transporter (IBAT) inhibitor indicated for: • the treatment of cholestatic pruritus in patients 3 months of age and older with Alagille syndrome (ALGS). ( 1.1 ) • the treatment of cholestatic pruritus in patients 12 months of age and older with progressive familial intrahepatic cholestasis (PFIC). ( 1.2 ) o L",
+        "date": "2026-12-14",
+        "sha256": "5dcb82e8040670b9b2d53c669fdae3c021a9911ff591933e400238ed2f234675"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_213972": {
     "status": "us_scope",
-    "sha256": "e3d7e5f847ecfa7de14fa922df18b6c5a9940d95d4e05d28f109092e6d50cd13",
+    "sha256": "24d48b87744cd4a116ddb6c431cce18c06c6322108a51a90d2903294f4a22ddd",
     "fields": [
       "美国商品名",
       "成分",
@@ -11503,10 +12450,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11528,8 +12477,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_213972",
       "generic": "Probenecid; sulopenem etzadroxil",
       "origin_brand": "美国参比制剂",
@@ -11574,11 +12522,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_213972",
+      "generic": "Probenecid; sulopenem etzadroxil",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Orlynvah",
+      "origin_company": "美国申请人：ITERUM THERAPEUTICS US LTD",
+      "domestic_examples": [],
+      "category": "抗感染",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Probenecid; sulopenem etzadroxil",
+        "Orlynvah",
+        "213972"
+      ],
+      "note": "Probenecid; sulopenem etzadroxil · ORAL · 规格示例 500MG;500MG · NDA 213972。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "PROBENECID; SULOPENEM ETZADROXIL",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "ORLYNVAH",
+        "Applicant": "ITERUM THERAP",
+        "Strength": "500MG;500MG",
+        "Appl_Type": "N",
+        "Appl_No": "213972",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Oct 25, 2024",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "ITERUM THERAPEUTICS US LTD"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE ORLYNVAH, a combination of sulopenem etzadroxil, a penem antibacterial, and probenecid, a renal tubular transport inhibitor, is indicated for the treatment of uncomplicated urinary tract infections (uUTI) caused by the designated microorganisms Escherichia coli, Klebsiella pneumoniae, or Proteus mirabilis in adult women who have limited or",
+        "date": "2026-12-14",
+        "sha256": "6f9704d8f7c10deeb7ee2bc26d8ff864ced78bc1b469dd47a94916eaab505172"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_215887": {
     "status": "us_scope",
-    "sha256": "059521f756b745291a21b283b41d45615878da0e365d84a4cead8db83eed8082",
+    "sha256": "34f0fb6e13f1602b33f33e196a324bb9078611084761f384dc7a38176e0ae803",
     "fields": [
       "美国商品名",
       "成分",
@@ -11586,10 +12592,19 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category",
+      "YPSW202600227.name",
+      "YPSW202600227.brand",
+      "YPSW202600227.holder",
+      "YPSW202600227.numbers",
+      "YPSW202600227.registration",
+      "YPSW202600227.area"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1",
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11608,11 +12623,10 @@
       "Type": "RX",
       "Applicant_Full_Name": "BIOGEN MA INC"
     },
-    "source": "FDA Orange Book products.txt",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_215887",
       "generic": "Tofersen",
       "origin_brand": "美国参比制剂",
@@ -11657,11 +12671,120 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_215887",
+      "generic": "Tofersen",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Qalsody",
+      "origin_company": "美国申请人：BIOGEN MA INC",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "SOLUTION"
+      ],
+      "aliases": [
+        "Tofersen",
+        "Qalsody",
+        "215887"
+      ],
+      "note": "Tofersen · INTRATHECAL · 规格示例 100MG/15ML (6.7MG/ML) · NDA 215887。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "TOFERSEN",
+        "DF;Route": "SOLUTION;INTRATHECAL",
+        "Trade_Name": "QALSODY",
+        "Applicant": "BIOGEN MA",
+        "Strength": "100MG/15ML (6.7MG/ML)",
+        "Appl_Type": "N",
+        "Appl_No": "215887",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Apr 25, 2023",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "BIOGEN MA INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1",
+      "cn": [
+        {
+          "name": "托夫生注射液",
+          "brand": "凯盛迪",
+          "holder": "Biogen MA Inc.",
+          "numbers": [
+            "HJ20240102"
+          ],
+          "registration": "化学药品5.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE QALSODY is indicated for the treatment of amyotrophic lateral sclerosis (ALS) in adults who have a mutation in the superoxide dismutase 1 ( SOD1 ) gene. This indication is approved under accelerated approval based on reduction in plasma neurofilament light chain (NfL) observed in patients treated with QALSODY [see Clinical Studies ( 14 )] ",
+        "date": "2026-12-14",
+        "sha256": "cf10e368983af6681824ba8412de493b117dbdee0098217ff73d4478ada5791a"
+      },
+      "YPSW202600227.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf",
+        "excerpt": "托夫生注射液",
+        "date": "2026-12-14",
+        "sha256": "17edad5be059d2005ee955e707586a884e5ca4c5f40e18051a2e2f6d986fb8af"
+      },
+      "YPSW202600227.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf",
+        "excerpt": "凯盛迪",
+        "date": "2026-12-14",
+        "sha256": "17edad5be059d2005ee955e707586a884e5ca4c5f40e18051a2e2f6d986fb8af"
+      },
+      "YPSW202600227.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf",
+        "excerpt": "Biogen MA Inc.",
+        "date": "2026-12-14",
+        "sha256": "17edad5be059d2005ee955e707586a884e5ca4c5f40e18051a2e2f6d986fb8af"
+      },
+      "YPSW202600227.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf",
+        "excerpt": [
+          "HJ20240102"
+        ],
+        "date": "2026-12-14",
+        "sha256": "17edad5be059d2005ee955e707586a884e5ca4c5f40e18051a2e2f6d986fb8af"
+      },
+      "YPSW202600227.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf",
+        "excerpt": "化学药品5.1类",
+        "date": "2026-12-14",
+        "sha256": "17edad5be059d2005ee955e707586a884e5ca4c5f40e18051a2e2f6d986fb8af"
+      },
+      "YPSW202600227.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf",
+        "excerpt": "肌萎缩侧索硬化",
+        "date": "2026-12-14",
+        "sha256": "17edad5be059d2005ee955e707586a884e5ca4c5f40e18051a2e2f6d986fb8af"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_214783": {
     "status": "us_scope",
-    "sha256": "b9dbbf5007f6dc4e1c0810bad315c6f45085e973f30af2c8b83d8607d9b0d30a",
+    "sha256": "9f9627fbfef95e475934ba7439568699a40a37795f21367bf5b800681c2d215c",
     "fields": [
       "美国商品名",
       "成分",
@@ -11669,10 +12792,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11694,8 +12819,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_214783",
       "generic": "Belumosudil mesylate",
       "origin_brand": "美国参比制剂",
@@ -11740,11 +12864,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_214783",
+      "generic": "Belumosudil mesylate",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Rezurock",
+      "origin_company": "美国申请人：SANOFI-AVENTIS US LLC",
+      "domestic_examples": [],
+      "category": "免疫与风湿",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Belumosudil mesylate",
+        "Rezurock",
+        "214783"
+      ],
+      "note": "Belumosudil mesylate · ORAL · 规格示例 EQ 200MG BASE · NDA 214783。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "BELUMOSUDIL MESYLATE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "REZUROCK",
+        "Applicant": "SANOFI-AVENTIS",
+        "Strength": "EQ 200MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "214783",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jul 16, 2021",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "SANOFI-AVENTIS US LLC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE REZUROCK is indicated for the treatment of adult and pediatric patients 12 years and older with chronic graft-versus-host disease (chronic GVHD) after failure of at least two prior lines of systemic therapy. REZUROCK is a kinase inhibitor indicated for the treatment of adult and pediatric patients 12 years and older with chronic graft-vers",
+        "date": "2026-12-14",
+        "sha256": "68753e475f4853c64b0f57a00d8552263667b4b6ddadbe3298020f8e80dddecf"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_217686": {
     "status": "us_scope",
-    "sha256": "cbea797931dca3a88a88264bb2674e2fc6092272f6ca01b987676be03d43f288",
+    "sha256": "02f73b66042cecfa076f6164f9fda0b90dd4cc082969fed9bd3a21f2124c9385",
     "fields": [
       "美国商品名",
       "成分",
@@ -11752,10 +12934,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11777,8 +12961,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_217686",
       "generic": "Aprocitentan",
       "origin_brand": "美国参比制剂",
@@ -11823,11 +13006,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_217686",
+      "generic": "Aprocitentan",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Tryvio",
+      "origin_company": "美国申请人：IDORSIA PHARMACEUTICALS LTD",
+      "domestic_examples": [],
+      "category": "心血管",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Aprocitentan",
+        "Tryvio",
+        "217686"
+      ],
+      "note": "Aprocitentan · ORAL · 规格示例 12.5MG · NDA 217686。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "APROCITENTAN",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "TRYVIO",
+        "Applicant": "IDORSIA",
+        "Strength": "12.5MG",
+        "Appl_Type": "N",
+        "Appl_No": "217686",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Mar 19, 2024",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "IDORSIA PHARMACEUTICALS LTD"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE TRYVIO, in combination with other antihypertensive drugs, is indicated for the treatment of hypertension, to lower blood pressure (BP) in adult patients who are not adequately controlled on other drugs. Lowering BP reduces the risk of fatal and non-fatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits ha",
+        "date": "2026-12-14",
+        "sha256": "1aff8c947c3ead3d8d65ee9ced787ff0c13eb5440918d760b5dd1dc36d20b421"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_216993": {
     "status": "us_scope",
-    "sha256": "aab5e30175811416cf31b0c676d668b33a54567662e347ff1a5114c3e7278c50",
+    "sha256": "eeb9a3151e734b7f139d0ae736c9d08cc63b4afd72eb6feb3138c6425861a539",
     "fields": [
       "美国商品名",
       "成分",
@@ -11835,10 +13076,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11860,8 +13103,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_216993",
       "generic": "Quizartinib dihydrochloride",
       "origin_brand": "美国参比制剂",
@@ -11906,11 +13148,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_216993",
+      "generic": "Quizartinib dihydrochloride",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Vanflyta",
+      "origin_company": "美国申请人：DAIICHI SANKYO INC",
+      "domestic_examples": [],
+      "category": "肿瘤靶向",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Quizartinib dihydrochloride",
+        "Vanflyta",
+        "216993"
+      ],
+      "note": "Quizartinib dihydrochloride · ORAL · 规格示例 EQ 17.7MG BASE · NDA 216993。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "QUIZARTINIB DIHYDROCHLORIDE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "VANFLYTA",
+        "Applicant": "DAIICHI SANKYO INC",
+        "Strength": "EQ 17.7MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "216993",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jul 20, 2023",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "DAIICHI SANKYO INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE VANFLYTA is indicated in combination with standard cytarabine and anthracycline induction and cytarabine consolidation, and as maintenance monotherapy following consolidation chemotherapy, for the treatment of adult patients with newly diagnosed acute myeloid leukemia (AML) that is FLT3 internal tandem duplication (ITD)-positive as detecte",
+        "date": "2026-12-14",
+        "sha256": "35a33c949acab5d890f88dbdec307f4b02dc4b29bf51f51af6ab732f8e42267b"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_218784": {
     "status": "us_scope",
-    "sha256": "df5a8bb7eee3e18d5d8a16e7a795e94f9e9659e2eea65988579d46a639a88780",
+    "sha256": "20db454dead21f468c999fd19840af25e3671525ecd3cc8698761f277ebcf55b",
     "fields": [
       "美国商品名",
       "成分",
@@ -11918,10 +13218,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -11943,8 +13245,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_218784",
       "generic": "Vorasidenib",
       "origin_brand": "美国参比制剂",
@@ -11989,11 +13290,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_218784",
+      "generic": "Vorasidenib",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Voranigo",
+      "origin_company": "美国申请人：SERVIER PHARMACEUTICALS LLC",
+      "domestic_examples": [],
+      "category": "肿瘤靶向",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Vorasidenib",
+        "Voranigo",
+        "218784"
+      ],
+      "note": "Vorasidenib · ORAL · 规格示例 10MG · NDA 218784。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "VORASIDENIB",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "VORANIGO",
+        "Applicant": "SERVIER",
+        "Strength": "10MG",
+        "Appl_Type": "N",
+        "Appl_No": "218784",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Aug 6, 2024",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "SERVIER PHARMACEUTICALS LLC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE VORANIGO is indicated for the treatment of adult and pediatric patients 12 years and older with Grade 2 astrocytoma or oligodendroglioma with a susceptible isocitrate dehydrogenase-1 (IDH1) or isocitrate dehydrogenase-2 (IDH2) mutation, as detected by an FDA-approved test, following surgery including biopsy, sub-total resection, or gross t",
+        "date": "2026-12-14",
+        "sha256": "28c81c96345573c5a07b83e283c558ad14c60c362a269ce42adcbc0a6259b193"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_209195": {
     "status": "us_scope",
-    "sha256": "321b0c52cf357ae9df81ec598b0e5efa3238529fc2df7d2ae9a78ef8f8c378fc",
+    "sha256": "f5c384bb2c7d0b78628465dde3ef65376354e02e886ded3eb6c7d282f567c6fc",
     "fields": [
       "美国商品名",
       "成分",
@@ -12001,10 +13360,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -12026,8 +13387,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_209195",
       "generic": "Sofosbuvir; velpatasvir; voxilaprevir",
       "origin_brand": "美国参比制剂",
@@ -12072,11 +13432,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_209195",
+      "generic": "Sofosbuvir; velpatasvir; voxilaprevir",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Vosevi",
+      "origin_company": "美国申请人：GILEAD SCIENCES INC",
+      "domestic_examples": [],
+      "category": "抗病毒",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Sofosbuvir; velpatasvir; voxilaprevir",
+        "Vosevi",
+        "209195"
+      ],
+      "note": "Sofosbuvir; velpatasvir; voxilaprevir · ORAL · 规格示例 400MG;100MG;100MG · NDA 209195。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "SOFOSBUVIR; VELPATASVIR; VOXILAPREVIR",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "VOSEVI",
+        "Applicant": "GILEAD SCIENCES INC",
+        "Strength": "400MG;100MG;100MG",
+        "Appl_Type": "N",
+        "Appl_No": "209195",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Jul 18, 2017",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "GILEAD SCIENCES INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE VOSEVI is indicated for the treatment of adult patients with chronic hepatitis C virus (HCV) infection without cirrhosis or with compensated cirrhosis (Child-Pugh A) who have [see Dosage and Administration (2.2) and Clinical Studies (14) ]: genotype 1, 2, 3, 4, 5, or 6 infection and have previously been treated with an HCV regimen containi",
+        "date": "2026-12-14",
+        "sha256": "8853c447eb33286edea1f4452241a73bc65e5006940187359209beaa70ec644c"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_215383": {
     "status": "us_scope",
-    "sha256": "d238fe0d1afd5a082ce1c3d61592da7f965a8a88e59477447870b711c1252102",
+    "sha256": "77c785b0bd9fc5c6a195ff5034facbe0f46a1faf10bd182886e9a7cad04af43a",
     "fields": [
       "美国商品名",
       "成分",
@@ -12084,10 +13502,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -12109,8 +13529,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_215383",
       "generic": "Belzutifan",
       "origin_brand": "美国参比制剂",
@@ -12155,11 +13574,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_215383",
+      "generic": "Belzutifan",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Welireg",
+      "origin_company": "美国申请人：MERCK SHARP AND DOHME CORP A SUB OF MERCK AND CO INC",
+      "domestic_examples": [],
+      "category": "肿瘤靶向",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Belzutifan",
+        "Welireg",
+        "215383"
+      ],
+      "note": "Belzutifan · ORAL · 规格示例 40MG · NDA 215383。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "BELZUTIFAN",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "WELIREG",
+        "Applicant": "MERCK SHARP DOHME",
+        "Strength": "40MG",
+        "Appl_Type": "N",
+        "Appl_No": "215383",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Aug 13, 2021",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "MERCK SHARP AND DOHME CORP A SUB OF MERCK AND CO INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "excerpt": "Welireg · Carcinoma, Renal Cell;von Hippel-Lindau Disease",
+        "date": "2026-12-14",
+        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_213931": {
     "status": "us_scope",
-    "sha256": "0780ef7efe31187b1b3968513c9def026e922db6483513ed054e75e491770180",
+    "sha256": "ccd18e135de41f65e7f62d1909f3b4a3230e40bfccdf8a8c3d3a54b201425eb6",
     "fields": [
       "美国商品名",
       "成分",
@@ -12167,10 +13644,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -12192,8 +13671,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_213931",
       "generic": "Tenapanor hydrochloride",
       "origin_brand": "美国参比制剂",
@@ -12238,11 +13716,69 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_213931",
+      "generic": "Tenapanor hydrochloride",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Xphozah",
+      "origin_company": "美国申请人：ARDELYX INC",
+      "domestic_examples": [],
+      "category": "肾脏疾病",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Tenapanor hydrochloride",
+        "Xphozah",
+        "213931"
+      ],
+      "note": "Tenapanor hydrochloride · ORAL · 规格示例 EQ 20MG BASE · NDA 213931。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "TENAPANOR HYDROCHLORIDE",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "XPHOZAH",
+        "Applicant": "ARDELYX INC",
+        "Strength": "EQ 20MG BASE",
+        "Appl_Type": "N",
+        "Appl_No": "213931",
+        "Product_No": "002",
+        "TE_Code": "",
+        "Approval_Date": "Oct 17, 2023",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "ARDELYX INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE XPHOZAH is indicated to reduce serum phosphorus in adults with chronic kidney disease (CKD) on dialysis as add-on therapy in patients who have an inadequate response to phosphate binders or who are intolerant of any dose of phosphate binder therapy. XPHOZAH is a sodium hydrogen exchanger 3 (NHE3) inhibitor indicated to reduce serum phospho",
+        "date": "2026-12-14",
+        "sha256": "e5946950511cd32bfea33e90ed0948de5e6f4d17056a33003e70fffd248c8dea"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
   },
   "us_213969": {
     "status": "us_scope",
-    "sha256": "254803b53e60fa89b3bde0a111364999e086c63f85a4e27be87dcbdd8db33039",
+    "sha256": "0d7cf5cabc1a5a60387d03652fd259caf244ae006f4baedf8557e6f7f9317f2c",
     "fields": [
       "美国商品名",
       "成分",
@@ -12250,10 +13786,12 @@
       "途径",
       "所列规格",
       "申请人",
-      "参比身份"
+      "参比身份",
+      "category"
     ],
     "urls": [
-      "https://www.fda.gov/media/76860/download"
+      "https://www.fda.gov/media/76860/download",
+      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1"
     ],
     "date": "2026-12-14",
     "summary": {
@@ -12275,8 +13813,7 @@
     "source": "FDA Orange Book products.txt",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
-    "before": {},
-    "after": {
+    "before": {
       "id": "us_213969",
       "generic": "Lonafarnib",
       "origin_brand": "美国参比制剂",
@@ -12321,6 +13858,469 @@
         "申请人",
         "参比身份"
       ]
-    }
+    },
+    "after": {
+      "id": "us_213969",
+      "generic": "Lonafarnib",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Zokinvy",
+      "origin_company": "美国申请人：SENTYNL THERAPEUTICS INC",
+      "domestic_examples": [],
+      "category": "罕见病",
+      "forms": [
+        "CAPSULE"
+      ],
+      "aliases": [
+        "Lonafarnib",
+        "Zokinvy",
+        "213969"
+      ],
+      "note": "Lonafarnib · ORAL · 规格示例 50MG · NDA 213969。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "LONAFARNIB",
+        "DF;Route": "CAPSULE;ORAL",
+        "Trade_Name": "ZOKINVY",
+        "Applicant": "SENTYNL THERAPS INC",
+        "Strength": "50MG",
+        "Appl_Type": "N",
+        "Appl_No": "213969",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Nov 20, 2020",
+        "RLD": "Yes",
+        "RS": "No",
+        "Type": "RX",
+        "Applicant_Full_Name": "SENTYNL THERAPEUTICS INC"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1"
+    },
+    "field_evidence": {
+      "category": {
+        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1",
+        "excerpt": "1 INDICATIONS AND USAGE ZOKINVY is indicated in patients 12 months of age and older with a body surface area (BSA) of 0.39 m 2 and above: To reduce the risk of mortality in Hutchinson-Gilford Progeria Syndrome (HGPS) For the treatment of processing-deficient Progeroid Laminopathies with either: Heterozygous LMNA mutation with progerin-like protein accumulation Ho",
+        "date": "2026-12-14",
+        "sha256": "ecf99d1a51bbea81edad348bf072cda71be095a316467c5053aa5867180b1370"
+      }
+    },
+    "prior_commit": "08445c4",
+    "field_evidence_us": "us_record.RLD = Yes"
+  },
+  "cn_eze_ator": {
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf"
+    ],
+    "fields": [
+      "YPSW202600050.name",
+      "YPSW202600050.brand",
+      "YPSW202600050.holder",
+      "YPSW202600050.numbers",
+      "YPSW202600050.registration",
+      "YPSW202600050.area"
+    ],
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "YPSW202600050.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "excerpt": "依折麦布阿托伐他汀钙片（Ⅰ）",
+        "date": "2026-12-14",
+        "sha256": "22d44d81ea6ac0d74b20635d509756a86f54e189202f9e8402d3bd15ee475293"
+      },
+      "YPSW202600050.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "excerpt": "通尔宁",
+        "date": "2026-12-14",
+        "sha256": "22d44d81ea6ac0d74b20635d509756a86f54e189202f9e8402d3bd15ee475293"
+      },
+      "YPSW202600050.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "excerpt": "浙江花园药业有限公司",
+        "date": "2026-12-14",
+        "sha256": "22d44d81ea6ac0d74b20635d509756a86f54e189202f9e8402d3bd15ee475293"
+      },
+      "YPSW202600050.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "excerpt": [
+          "H20264319"
+        ],
+        "date": "2026-12-14",
+        "sha256": "22d44d81ea6ac0d74b20635d509756a86f54e189202f9e8402d3bd15ee475293"
+      },
+      "YPSW202600050.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "excerpt": "化学药品4类",
+        "date": "2026-12-14",
+        "sha256": "22d44d81ea6ac0d74b20635d509756a86f54e189202f9e8402d3bd15ee475293"
+      },
+      "YPSW202600050.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "excerpt": "高胆固醇血症",
+        "date": "2026-12-14",
+        "sha256": "22d44d81ea6ac0d74b20635d509756a86f54e189202f9e8402d3bd15ee475293"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "cn_scope",
+    "sha256": "84b3ebad6604d23f2e2f66e512b253f1121a102ce8872479d7bf02dc9f6e93bd",
+    "before": null,
+    "after": {
+      "id": "cn_eze_ator",
+      "generic": "依折麦布阿托伐他汀钙片（Ⅰ）",
+      "forms": [
+        "片剂"
+      ],
+      "category": "心血管",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "依折麦布阿托伐他汀钙片（Ⅰ）",
+          "brand": "通尔宁",
+          "holder": "浙江花园药业有限公司",
+          "numbers": [
+            "H20264319"
+          ],
+          "registration": "化学药品4类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对"
+  },
+  "cn_preg_odt": {
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf"
+    ],
+    "fields": [
+      "YPSW202600419.name",
+      "YPSW202600419.brand",
+      "YPSW202600419.holder",
+      "YPSW202600419.numbers",
+      "YPSW202600419.registration",
+      "YPSW202600419.area",
+      "YPSW202600539.name",
+      "YPSW202600539.brand",
+      "YPSW202600539.holder",
+      "YPSW202600539.numbers",
+      "YPSW202600539.registration",
+      "YPSW202600539.area"
+    ],
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "YPSW202600419.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "excerpt": "普瑞巴林口崩片",
+        "date": "2026-12-14",
+        "sha256": "188c5d768dfc9b72132f282dbd3d088c64e9383db3190a06d699042cafb6f44c"
+      },
+      "YPSW202600419.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "excerpt": "帝乐通",
+        "date": "2026-12-14",
+        "sha256": "188c5d768dfc9b72132f282dbd3d088c64e9383db3190a06d699042cafb6f44c"
+      },
+      "YPSW202600419.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "excerpt": "广州帝奇医药技术有限公司",
+        "date": "2026-12-14",
+        "sha256": "188c5d768dfc9b72132f282dbd3d088c64e9383db3190a06d699042cafb6f44c"
+      },
+      "YPSW202600419.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "excerpt": [
+          "H20244251",
+          "H20269072",
+          "H20269071"
+        ],
+        "date": "2026-12-14",
+        "sha256": "188c5d768dfc9b72132f282dbd3d088c64e9383db3190a06d699042cafb6f44c"
+      },
+      "YPSW202600419.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "excerpt": "化药3类",
+        "date": "2026-12-14",
+        "sha256": "188c5d768dfc9b72132f282dbd3d088c64e9383db3190a06d699042cafb6f44c"
+      },
+      "YPSW202600419.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "excerpt": "带状疱疹后神经痛",
+        "date": "2026-12-14",
+        "sha256": "188c5d768dfc9b72132f282dbd3d088c64e9383db3190a06d699042cafb6f44c"
+      },
+      "YPSW202600539.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf",
+        "excerpt": "普瑞巴林口崩片",
+        "date": "2026-12-14",
+        "sha256": "f88011f9fd6e2c82febedd4f69cd988da080fb56ab075d11335501b5053999b4"
+      },
+      "YPSW202600539.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf",
+        "excerpt": "施达津",
+        "date": "2026-12-14",
+        "sha256": "f88011f9fd6e2c82febedd4f69cd988da080fb56ab075d11335501b5053999b4"
+      },
+      "YPSW202600539.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf",
+        "excerpt": "江西施美药业股份有限公司",
+        "date": "2026-12-14",
+        "sha256": "f88011f9fd6e2c82febedd4f69cd988da080fb56ab075d11335501b5053999b4"
+      },
+      "YPSW202600539.numbers": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf",
+        "excerpt": [
+          "H20258299",
+          "H20253134",
+          "H20253135"
+        ],
+        "date": "2026-12-14",
+        "sha256": "f88011f9fd6e2c82febedd4f69cd988da080fb56ab075d11335501b5053999b4"
+      },
+      "YPSW202600539.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf",
+        "excerpt": "化药3类",
+        "date": "2026-12-14",
+        "sha256": "f88011f9fd6e2c82febedd4f69cd988da080fb56ab075d11335501b5053999b4"
+      },
+      "YPSW202600539.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf",
+        "excerpt": "带状疱疹后神经痛",
+        "date": "2026-12-14",
+        "sha256": "f88011f9fd6e2c82febedd4f69cd988da080fb56ab075d11335501b5053999b4"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "cn_scope",
+    "sha256": "8f0b97c87740849a645eb9b2b2504a3fb272eefbf4958868981539153bca2adf",
+    "before": null,
+    "after": {
+      "id": "cn_preg_odt",
+      "generic": "普瑞巴林口崩片",
+      "forms": [
+        "口崩片"
+      ],
+      "category": "神经精神",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "普瑞巴林口崩片",
+          "brand": "帝乐通",
+          "holder": "广州帝奇医药技术有限公司",
+          "numbers": [
+            "H20244251",
+            "H20269072",
+            "H20269071"
+          ],
+          "registration": "化药3类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf"
+        },
+        {
+          "name": "普瑞巴林口崩片",
+          "brand": "施达津",
+          "holder": "江西施美药业股份有限公司",
+          "numbers": [
+            "H20258299",
+            "H20253134",
+            "H20253135"
+          ],
+          "registration": "化药3类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对"
+  },
+  "cn_dupi": {
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf"
+    ],
+    "fields": [
+      "YPSN202600175.name",
+      "YPSN202600175.brand",
+      "YPSN202600175.holder",
+      "YPSN202600175.registration",
+      "YPSN202600175.area"
+    ],
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "YPSN202600175.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+        "excerpt": "度普利尤单抗注射液",
+        "date": "2026-12-14",
+        "sha256": "0eae21e4ae61fdd82b654cd4a4ad92f93ac7b7ea8e8d4bfa5629a2369cd92142"
+      },
+      "YPSN202600175.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+        "excerpt": "达必妥",
+        "date": "2026-12-14",
+        "sha256": "0eae21e4ae61fdd82b654cd4a4ad92f93ac7b7ea8e8d4bfa5629a2369cd92142"
+      },
+      "YPSN202600175.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+        "excerpt": "Sanofi Winthrop Industrie",
+        "date": "2026-12-14",
+        "sha256": "0eae21e4ae61fdd82b654cd4a4ad92f93ac7b7ea8e8d4bfa5629a2369cd92142"
+      },
+      "YPSN202600175.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+        "excerpt": "治疗用生物制品3.1类",
+        "date": "2026-12-14",
+        "sha256": "0eae21e4ae61fdd82b654cd4a4ad92f93ac7b7ea8e8d4bfa5629a2369cd92142"
+      },
+      "YPSN202600175.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+        "excerpt": "特应性皮炎",
+        "date": "2026-12-14",
+        "sha256": "0eae21e4ae61fdd82b654cd4a4ad92f93ac7b7ea8e8d4bfa5629a2369cd92142"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "cn_scope",
+    "sha256": "0aa363a01a216930ab79378bb34ff878af3558198cd28979c6a7a85ef82010d9",
+    "before": null,
+    "after": {
+      "id": "cn_dupi",
+      "generic": "度普利尤单抗注射液",
+      "forms": [
+        "注射液"
+      ],
+      "category": "免疫与风湿",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "度普利尤单抗注射液",
+          "brand": "达必妥",
+          "holder": "Sanofi Winthrop Industrie",
+          "numbers": [],
+          "registration": "治疗用生物制品3.1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对"
+  },
+  "cn_fruq": {
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf"
+    ],
+    "fields": [
+      "YPSN202600184.name",
+      "YPSN202600184.brand",
+      "YPSN202600184.holder",
+      "YPSN202600184.registration",
+      "YPSN202600184.area"
+    ],
+    "pending": "实际生产商、原研归属、参比、在售、一致性评价与当前批准状态待核",
+    "review": "来源变化或90日",
+    "field_evidence": {
+      "YPSN202600184.name": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+        "excerpt": "呋喹替尼胶囊",
+        "date": "2026-12-14",
+        "sha256": "ee17e1ba4118445f9a7f0c5b60e6989da2319e2966f5a4f3b8957da3ed59e0d7"
+      },
+      "YPSN202600184.brand": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+        "excerpt": "爱优特",
+        "date": "2026-12-14",
+        "sha256": "ee17e1ba4118445f9a7f0c5b60e6989da2319e2966f5a4f3b8957da3ed59e0d7"
+      },
+      "YPSN202600184.holder": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+        "excerpt": "和记黄埔医药（上海）有限公司",
+        "date": "2026-12-14",
+        "sha256": "ee17e1ba4118445f9a7f0c5b60e6989da2319e2966f5a4f3b8957da3ed59e0d7"
+      },
+      "YPSN202600184.registration": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+        "excerpt": "化药1类",
+        "date": "2026-12-14",
+        "sha256": "ee17e1ba4118445f9a7f0c5b60e6989da2319e2966f5a4f3b8957da3ed59e0d7"
+      },
+      "YPSN202600184.area": {
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+        "excerpt": "转移性结直肠癌",
+        "date": "2026-12-14",
+        "sha256": "ee17e1ba4118445f9a7f0c5b60e6989da2319e2966f5a4f3b8957da3ed59e0d7"
+      }
+    },
+    "date": "2026-12-14",
+    "status": "cn_scope",
+    "sha256": "c3b47194cd379b4c6c8acd5b9183b81fc001ef706b57310cc55f8c254a1f6bb5",
+    "before": null,
+    "after": {
+      "id": "cn_fruq",
+      "generic": "呋喹替尼胶囊",
+      "forms": [
+        "胶囊"
+      ],
+      "category": "肿瘤靶向",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "aliases": [],
+      "note": "",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf",
+      "verified_on": "2026-12-14",
+      "audit_status": "cn_scope",
+      "cn": [
+        {
+          "name": "呋喹替尼胶囊",
+          "brand": "爱优特",
+          "holder": "和记黄埔医药（上海）有限公司",
+          "numbers": [],
+          "registration": "化药1类",
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf"
+        }
+      ],
+      "cn_checked": "2026-12-14"
+    },
+    "source": "国家医保局公示 · 企业申报材料（及已有境外资料）",
+    "summary": "见 field_evidence，按企业申报基本信息逐项核对"
   }
 }
