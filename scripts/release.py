@@ -1,5 +1,6 @@
 """Apply only individually reviewed, pinned changes from trusted main, never discovery output."""
-import datetime, hashlib, json, sys
+import datetime, hashlib, json, sys, socket, time
+from urllib.error import HTTPError, URLError
 from pathlib import Path
 if not __debug__: raise RuntimeError("Optimized mode disables release checks")
 from identity import scan
@@ -10,6 +11,18 @@ def digest(obj):
 
 def write(path,obj):
     Path(path).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+
+def fetch_proof(url,allowed):
+    try:
+        return download(url,allowed)
+    except HTTPError as err:
+        if err.code not in (408,429,500,502,503,504): raise
+        reason='HTTP '+str(err.code)
+    except (TimeoutError,socket.gaierror,ConnectionError,URLError) as err:
+        reason=type(err).__name__
+    print('::notice::Retrying source once after '+reason)
+    time.sleep(3)
+    return download(url,allowed)
 
 def verify(p, fetch, *, as_of=None):
     row=p['row']
@@ -27,7 +40,7 @@ def verify(p, fetch, *, as_of=None):
         assert proof['kind'] and proof['fragments']==fragments(proof['values'])
         supported.update(proof['fields'])
         if fetch:
-            assert check_snapshot(url,download(url,allowed),proof), 'material evidence change'
+            assert check_snapshot(url,fetch_proof(url,allowed),proof), 'material evidence change'
     assert set(evidence['fields'])<=supported
     if 'generic' in row:
         if row['audit_status']=='us_scope':us_gate(row,evidence)
@@ -36,6 +49,13 @@ def verify(p, fetch, *, as_of=None):
         for field,detail in evidence['field_evidence'].items():
             assert detail['url'] in evidence['proof'] and detail['excerpt']
             assert detail['sha256']==evidence['proof'][detail['url']]['sha256']
+    else:
+        assert row['audit_status']=='spec' and row['verified_on']==evidence['date']
+        for url,proof in evidence['proof'].items():
+            if proof['kind']=='title':
+                assert host(url)=='www.tp-link.com'
+                model,spec,maker=map(str.strip,proof['values']['model_spec'].split('|'))
+                assert maker=='TP-Link' and row['bar']==[maker+' '+model] and row['origin_traits']==spec
     assert row['source_url'] in evidence['urls']
     changed={k for k in row if k not in ['id','audit_status','verified_on','audit_scope','markers','source_url','second_url'] and row[k]}
     assert changed<=supported, changed-supported
@@ -68,8 +88,11 @@ def run():
                 else:
                     assert len({r['item'].casefold() for r in proposed.values()})==len(proposed)
             except Exception as err:
-                results.append([k,'skipped',type(err).__name__])
-                print('Skipped',file,type(err).__name__)
+                reason=type(err).__name__
+                if isinstance(err,HTTPError):reason+=' '+str(err.code)
+                if str(err)=='material evidence change':reason='evidence changed, review required'
+                results.append([k,'skipped',reason])
+                print('::warning::Skipped',file.name,reason)
                 continue
             results.append([k,'updated' if k in rows else 'added'])
             rows=proposed

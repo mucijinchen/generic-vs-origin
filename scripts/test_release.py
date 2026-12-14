@@ -57,6 +57,18 @@ class Gate(unittest.TestCase):
         self.assertTrue(check_snapshot(url,b'<nav>menu</nav>'+body,spec))
         self.assertFalse(check_snapshot(url,body.replace(b'100W',b'90W'),spec))
 
+    def test_retry(self):
+        from release import fetch_proof
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        with patch('release.time.sleep'),patch('release.download',side_effect=[TimeoutError(),b'ok']) as mock:
+            self.assertEqual(fetch_proof('url',set()),b'ok')
+            self.assertEqual(mock.call_count,2)
+        for err in (HTTPError('url',403,'denied',{},None),ValueError('untrusted URL')):
+            with patch('release.download',side_effect=err) as mock:
+                with self.assertRaises(type(err)): fetch_proof('url',set())
+                self.assertEqual(mock.call_count,1)
+
     def test_names(self):
         from identity import norm
         self.assertEqual(norm('2.0 毫克'),norm('2 mg'))

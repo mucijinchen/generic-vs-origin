@@ -1,0 +1,95 @@
+{
+  "row": {
+    "id": "tplink_uh700",
+    "item": "七口 USB 集线器",
+    "category": "数码配件",
+    "bar": [
+      "TP-Link UH700"
+    ],
+    "origin_company": "",
+    "origin_traits": "USB 3.0 7-Port Hub",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+    "aliases": [],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.tp-link.com/us/home-networking/usb-hub/uh700/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国站型号与标题标称规格"
+    ]
+  },
+  "evidence": {
+    "status": "spec",
+    "sha256": "4927a5fd581acd8ce6c8ac5bd2f5e7a02414c5fa5a151ead38277df722a2bff5",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/usb-hub/uh700/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "UH700 | USB 3.0 7-Port Hub | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/usb-hub/uh700/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "UH700 | USB 3.0 7-Port Hub | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "4cceb0e58406755643bc75fcc728cdff143748d93393befe288e7bfc7f753a27"
+        },
+        "sha256": "8fab34558c95d3b3ac71a592045765d4ddd52dcc01eb8361cca1b77b462a2f98",
+        "excerpt": "UH700 | USB 3.0 7-Port Hub | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_uh700",
+      "item": "七口 USB 集线器",
+      "category": "数码配件",
+      "bar": [
+        "TP-Link UH700"
+      ],
+      "origin_company": "",
+      "origin_traits": "USB 3.0 7-Port Hub",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-hub/uh700/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "decision": "approved",
+  "base": null,
+  "reviewed_hash": "add94ab9e6e5156e5fc34e8d3994d8403a8bcc770601fa12beb1bb1d2db41de0"
+}

@@ -1,0 +1,95 @@
+{
+  "row": {
+    "id": "tplink_ub500",
+    "item": "迷你 USB 蓝牙适配器",
+    "category": "数码配件",
+    "bar": [
+      "TP-Link UB500"
+    ],
+    "origin_company": "",
+    "origin_traits": "Bluetooth 5.4 Nano USB Adapter",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+    "aliases": [],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国站型号与标题标称规格"
+    ]
+  },
+  "evidence": {
+    "status": "spec",
+    "sha256": "a062722de7765fc22fb43491a740f8d05816ea11c9e709ab7f34832bcc76d13d",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "UB500 | Bluetooth 5.4 Nano USB Adapter | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "UB500 | Bluetooth 5.4 Nano USB Adapter | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "e6e08fa968275c401a5f553c3663f298dfb59b3f7b68f15575bf7e70c8315140"
+        },
+        "sha256": "6f69c9e513368a1c9294bcba5d084f16ee7570dc481b651b08b84d4f9a99b0fc",
+        "excerpt": "UB500 | Bluetooth 5.4 Nano USB Adapter | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_ub500",
+      "item": "迷你 USB 蓝牙适配器",
+      "category": "数码配件",
+      "bar": [
+        "TP-Link UB500"
+      ],
+      "origin_company": "",
+      "origin_traits": "Bluetooth 5.4 Nano USB Adapter",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/usb-adapter/ub500/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "decision": "approved",
+  "base": null,
+  "reviewed_hash": "281817953e4a06acc2f03b7330f517673d151cd5791982e290334e8ffb35caec"
+}

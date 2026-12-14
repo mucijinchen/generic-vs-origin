@@ -90,6 +90,11 @@ jobs:
       - if: steps.changes.outputs.ready == 'yes'
         id: deployed
         run: python scripts/online.py
+      - uses: actions/upload-artifact@v6
+        if: always() && hashFiles('release-result.json') != ''
+        with:
+          name: review-decisions
+          path: release-result.json
       - name: Record actually pushed changes
         if: always()
         env:

@@ -154,6 +154,7 @@ def clinical_gate(row,e):
 
 def us_gate(row,e):
     from sources import FDA
+    require(set(e['proof'])=={FDA} and e['proof'][FDA]['kind']=='fda_ob','expected Orange Book product')
     x=e['proof'][FDA]['values']
     require(x['RLD']=='Yes' and x['Appl_Type']=='N' and row['us_record']==x,'FDA record mismatch')
     require(row['origin_brand_en'].upper()==x['Trade_Name'] and row['forms']==[x['DF;Route'].split(';')[0]],'wrong brand/form')

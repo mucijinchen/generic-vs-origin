@@ -33,7 +33,10 @@ def output():
         if filename=='source-check.json':
             print('\n候选名称（未核验）',len(report['drug_candidates']),len(report['tool_candidates']),
                   '访问失败',len(report['unavailable']),'证据变化或不可读',len(report['changed_evidence']))
-        else:print('\n预审处理（非上线结果）',report)
+        else:
+            print('\n预审处理（非上线结果）',dict(Counter(r[1] for r in report)))
+            for row in report:
+                if row[1]=='skipped':print('\n未发布',row[0],row[2])
     print('\n页面状态',os.environ.get('ONLINE','另查部署运行与线上比对结果'))
 
 if __name__=='__main__':output()

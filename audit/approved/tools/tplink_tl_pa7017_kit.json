@@ -1,0 +1,95 @@
+{
+  "row": {
+    "id": "tplink_tl_pa7017_kit",
+    "item": "千兆电力线网络套装",
+    "category": "网络设备",
+    "bar": [
+      "TP-Link TL-PA7017 KIT"
+    ],
+    "origin_company": "",
+    "origin_traits": "AV1000 Gigabit Powerline Starter Kit",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+    "aliases": [],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国站型号与标题标称规格"
+    ]
+  },
+  "evidence": {
+    "status": "spec",
+    "sha256": "8500cac5ecfe77fbd887b58c20a545837728951a9a53e025bf1e2917cc63826d",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "TL-PA7017 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "TL-PA7017 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "fee68d6c25f3ae562363e404f6bd7c80091bb22ffaa67d6682613875c88ba81f"
+        },
+        "sha256": "642733786ff76a3da4da7d96b43afb7bf84fab6e00e66121bd1b4fe3a1e56164",
+        "excerpt": "TL-PA7017 KIT | AV1000 Gigabit Powerline Starter Kit | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_tl_pa7017_kit",
+      "item": "千兆电力线网络套装",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link TL-PA7017 KIT"
+      ],
+      "origin_company": "",
+      "origin_traits": "AV1000 Gigabit Powerline Starter Kit",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/powerline/tl-pa7017-kit/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "decision": "approved",
+  "base": null,
+  "reviewed_hash": "c07c2b5aea76b88d39b52cc4485c022b15f2d6354405de947888b7f17be0f55c"
+}

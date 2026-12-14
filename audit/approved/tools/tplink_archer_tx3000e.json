@@ -1,0 +1,95 @@
+{
+  "row": {
+    "id": "tplink_archer_tx3000e",
+    "item": "PCIe 无线蓝牙双模网卡",
+    "category": "网络设备",
+    "bar": [
+      "TP-Link Archer TX3000E"
+    ],
+    "origin_company": "",
+    "origin_traits": "AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+    "domestic_traits": "同条件实测差异待核。",
+    "domestic_examples": [],
+    "gap": "",
+    "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+    "aliases": [],
+    "verdict": "depends",
+    "audit_status": "spec",
+    "source_url": "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/",
+    "verified_on": "2026-12-14",
+    "audit_scope": [
+      "美国站型号与标题标称规格"
+    ]
+  },
+  "evidence": {
+    "status": "spec",
+    "sha256": "a885b3ba9b62fd3d2a37ee3e842904cbd9a8b19ce86a514ff1098f5f3c99c04e",
+    "fields": [
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "verify",
+      "verdict"
+    ],
+    "urls": [
+      "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/"
+    ],
+    "date": "2026-12-14",
+    "summary": {
+      "model_spec": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter | TP-Link"
+    },
+    "proof": {
+      "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/": {
+        "kind": "title",
+        "values": {
+          "model_spec": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter | TP-Link"
+        },
+        "fragments": {
+          "model_spec": "bd6e710fcfb473b9ae49e2645d3807ad2dc5df48c4adecd02519bd01a997de1d"
+        },
+        "sha256": "466ecd71e313f9736792350df25228f17a9cdceebdc9f7b2e1cde6e25b7e506b",
+        "excerpt": "Archer TX3000E | AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter | TP-Link",
+        "fields": [
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "verify",
+          "verdict"
+        ]
+      }
+    },
+    "before": null,
+    "after": {
+      "id": "tplink_archer_tx3000e",
+      "item": "PCIe 无线蓝牙双模网卡",
+      "category": "网络设备",
+      "bar": [
+        "TP-Link Archer TX3000E"
+      ],
+      "origin_company": "",
+      "origin_traits": "AX3000 Wi-Fi 6 Bluetooth 5.3 PCIe Adapter",
+      "domestic_traits": "同条件实测差异待核。",
+      "domestic_examples": [],
+      "gap": "",
+      "verify": "美国站所列版本。购买前核对当地硬件版本、兼容性和安全说明。",
+      "aliases": [],
+      "verdict": "depends",
+      "audit_status": "spec",
+      "source_url": "https://www.tp-link.com/us/home-networking/pci-adapter/archer-tx3000e/",
+      "verified_on": "2026-12-14",
+      "audit_scope": [
+        "美国站型号与标题标称规格"
+      ]
+    },
+    "source": "TP-Link US 产品页标题",
+    "pending": "实际制造地、地区版本差异和同条件性能未核实",
+    "review_due": "标题变化或满90天"
+  },
+  "decision": "approved",
+  "base": null,
+  "reviewed_hash": "0f2c2cc057fec7bd1264a449cd73a3f7fb4415b34f7a1e13bc77aa576cd8f1da"
+}
