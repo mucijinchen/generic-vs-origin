@@ -1,0 +1,1264 @@
+{
+  "sources": {
+    "FDA": {
+      "url": "https://www.fda.gov/media/76860/download",
+      "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da"
+    },
+    "EMA": {
+      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "sha256": "5bdf98b49c346125d92cf60a1eb67727da4d11744ab2462b9e5a04c5d25e364a"
+    },
+    "PMDA": {
+      "url": "https://www.pmda.go.jp/files/000281190.pdf",
+      "sha256": "e1771f98c653699d0e4fc893650f27af047c5a60406013243786c8944c14e272"
+    },
+    "NHSA": {
+      "url": "https://www.nhsa.gov.cn/art/2026/6/29/art_152_21132.html",
+      "sha256": "3a9984f1b14a13357ab8e8e3accae12e9ff0ba828d97320734055e5f7a30779f"
+    }
+  },
+  "records": [
+    {
+      "id": "loperamide",
+      "generic": "洛哌丁胺",
+      "brand": "Imodium",
+      "aliases": [
+        "Loperamide"
+      ],
+      "FDA": {
+        "Ingredient": "LOPERAMIDE HYDROCHLORIDE",
+        "Trade_Name": "IMODIUM",
+        "Appl_No": "017694",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "2MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "JOHNSON AND JOHNSON CONSUMER INC MCNEIL CONSUMER HEALTHCARE DIV",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "b90425bf8e919af9e5f9b0422f1fcf216a01b73b14aef0fc62f79848ce13a1db",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "ursodeoxycholic_acid",
+      "generic": "熊去氧胆酸",
+      "brand": "Ursofalk",
+      "aliases": [
+        "Ursodeoxycholic Acid"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "094870e089b25c11b49fa8a7829503561cf02af58fe06241a97ac0cd60a3eac3",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "rebamipide",
+      "generic": "瑞巴派特",
+      "brand": "Mucosta",
+      "aliases": [
+        "Rebamipide"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          155,
+          "6-1 Sep. 26, 2011 80 Mucosta Ophthalmic Solution UD 2% Approval Rebamipide A drug with a new route of administration indicated"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "c6312dc9950c1df6a09158864ea348573c47078d8bf1a1432c47442a3b0cc709",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "somatostatin",
+      "generic": "生长抑素",
+      "brand": "Stilamin",
+      "aliases": [
+        "Somatostatin"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          55,
+          "(Fujifilm Toyama Chemical Co., Ltd.) oxodotreotide the treatment of somatostatin receptor-positive"
+        ],
+        [
+          115,
+          "pharmaceutic somatostatin receptor scintigraphy."
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "c5b92d4391e596fb48966fdd6a2dc00feb78fde5336f480b95d38f8f44f0d12f",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "itopride",
+      "generic": "盐酸伊托必利",
+      "brand": "Ganaton",
+      "aliases": [
+        "Itopride",
+        "伊托必利"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "05aa9d3d03e45c0e9e30987c793d0278dc31ffdc96dd0f3d6a4491a1b29c6cd1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "aluminum_phosphate",
+      "generic": "磷酸铝凝胶",
+      "brand": "",
+      "aliases": [
+        "Aluminum phosphate gel",
+        "铝凝胶"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "59644ba3c9f765cab0423abaf706d9bde9825db1ea814e6e384238c49d399d1a",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "mesalazine",
+      "generic": "美沙拉嗪",
+      "brand": "Salofalk",
+      "aliases": [
+        "Mesalazine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          4,
+          "1 Jun. 24, 2025 6 (1) Lialda Tab. 600 mg Approval Mesalazine (1) A drug with a new dosage in an additional dosage"
+        ],
+        [
+          91,
+          "1 May 18, 2017 1 Asacol Tablets 400 mg Change Mesalazine A drug with a new dosage indicated for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "94485cf7fc164d8e86af73e805d6f40b13302cd344b172bb90435cc6280096ad",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "polyethylene_glycol",
+      "generic": "聚乙二醇",
+      "brand": "Forlax",
+      "aliases": [
+        "Macrogol",
+        "复方聚乙二醇电解质散"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          82,
+          "1 Sep. 21, 2018 4 Movicol Combination Oral Solution Approval Macrogol 4000/Sodium A new combination drug indicated for the treatment"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600116",
+          "复方聚乙二醇(3350)电解质维C散",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600116/YPSW202600116.pdf"
+        ],
+        [
+          "YPSW202600173",
+          "复方聚乙二醇(3350)电解质散(Ⅱ)",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600173/YPSW202600173.pdf"
+        ],
+        [
+          "YPSW202600174",
+          "复方聚乙二醇(3350)电解质维C散",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600174/YPSW202600174.pdf"
+        ],
+        [
+          "YPSW202600504",
+          "复方聚乙二醇(3350)电解质维C散",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600504/YPSW202600504.pdf"
+        ],
+        [
+          "YPSW202600505",
+          "复方聚乙二醇(3350)电解质口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600505/YPSW202600505.pdf"
+        ],
+        [
+          "YPSN202600284",
+          "聚乙二醇洛塞那肽注射液 ",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600284/YPSN202600284.pdf"
+        ]
+      ],
+      "baseline_sha256": "d0421cc65b77c5c836399625a920b8768513e236a40fc64e9b787b83d12a744e",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "ilaprazole",
+      "generic": "艾普拉唑",
+      "brand": "Noltec（韩国片剂）",
+      "aliases": [
+        "Ilaprazole",
+        "艾普拉唑"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "11a70fe4d1cbfa9491380a62abbd29107fa475bf05ad23010d07c1e85aef2c84",
+      "accepted": [
+        "origin-rechecks.json#ilaprazole"
+      ],
+      "conclusion": "仅复现原有证据，范围见异常复查表",
+      "status": "部分核验"
+    },
+    {
+      "id": "diosmectite",
+      "generic": "蒙脱石",
+      "brand": "Smecta",
+      "aliases": [
+        "Diosmectite",
+        "蒙脱石散"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "be364b6f43cdc9c070bf9360b46d8ce8c9d76188b371d12214075e543cf4bd72",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "clostridium_butyricum",
+      "generic": "酪酸梭菌活菌",
+      "brand": "Miyarisan",
+      "aliases": [
+        "Clostridium butyricum"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "01d33843cd9f0f4c5396915f094db759411fada9a28aca397c2b7ffe13d43916",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "hydrotalcite",
+      "generic": "铝碳酸镁",
+      "brand": "Talcid",
+      "aliases": [
+        "Hydrotalcite",
+        "铝碳酸"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "31d84e5c9b665d31f8618a320f2a36b4498fb4a463d184dfeee38f9ed3c66ab7",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "ornithine_aspartate",
+      "generic": "门冬氨酸鸟氨酸",
+      "brand": "Hepa-Merz",
+      "aliases": [
+        "Ornithine aspartate"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "9e1619d0bcde3c963ba05981245f72f62fb728b71a37cbb31457f414275178d0",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "rabeprazole",
+      "generic": "雷贝拉唑钠",
+      "brand": "Pariet",
+      "aliases": [
+        "Rabeprazole",
+        "雷贝拉唑"
+      ],
+      "FDA": {
+        "Ingredient": "RABEPRAZOLE SODIUM",
+        "Trade_Name": "ACIPHEX",
+        "Appl_No": "020973",
+        "Product_No": "002",
+        "DF;Route": "TABLET, DELAYED RELEASE;ORAL",
+        "Strength": "20MG",
+        "Applicant_Full_Name": "WAYLIS THERAPEUTICS LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          91,
+          "1 Sep. 22, 2017 8 Pariet Tablets 5 mg Change Rabeprazole sodium Drugs with a new dosage indicated for the"
+        ],
+        [
+          119,
+          "1 Dec. 26, 2014 5 Pariet Tablets 5 mg Approval Rabeprazole sodium A drug with a new additional indication and a new"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "eeaa3af8a103a89fb95dab40bc105a711348f05f8719a305e9ee6d5e91295503",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "trimebutine",
+      "generic": "马来酸曲美布汀",
+      "brand": "Cerekinon",
+      "aliases": [
+        "Trimebutine",
+        "曲美布汀"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "07f3ab0387e7a1542f13a86eb02da9c5c51203997062947d469a8cf6c9644441",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "fluticasone_cream",
+      "generic": "丙酸氟替卡松乳膏",
+      "brand": "Cutivate",
+      "aliases": [
+        "Fluticasone propionate cream"
+      ],
+      "FDA": {
+        "Ingredient": "FLUTICASONE PROPIONATE",
+        "Trade_Name": "CUTIVATE",
+        "Appl_No": "019958",
+        "Product_No": "001",
+        "DF;Route": "CREAM;TOPICAL",
+        "Strength": "0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "FOUGERA PHARMACEUTICALS LLC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "e7306f8f249cc352ea3dc6bab3c05135907b8aee3d8daaf6be64fdca8bad25ca",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "clobetasol",
+      "generic": "丙酸氯倍他索",
+      "brand": "Dermovate",
+      "aliases": [
+        "Clobetasol propionate"
+      ],
+      "FDA": {
+        "Ingredient": "CLOBETASOL PROPIONATE",
+        "Trade_Name": "IMPOYZ",
+        "Appl_No": "209483",
+        "Product_No": "001",
+        "DF;Route": "CREAM;TOPICAL",
+        "Strength": "0.025%",
+        "Applicant_Full_Name": "PRIMUS PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          60,
+          "1 Feb. 24, 2021 11 Comclo Shampoo 0.05% Change Clobetasol propionate A drug with a new indication for the treatment of"
+        ],
+        [
+          102,
+          "1 Mar. 30, 2017 15 Comclo Shampoo 0.05% Approval Clobetasol propionate A drug in a new dosage form indicated for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "ae082a497e8d6f960d09800b2938a6399c63fa21122e05d6a65238fbb72c948b",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "tafluprost",
+      "generic": "他氟前列素",
+      "brand": "Taflotan / Zioptan",
+      "aliases": [
+        "Tafluprost"
+      ],
+      "FDA": {
+        "Ingredient": "TAFLUPROST",
+        "Trade_Name": "ZIOPTAN",
+        "Appl_No": "202514",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "0.0015%",
+        "Applicant_Full_Name": "THEA PHARMA INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          131,
+          "3-2 Sep. 20, 2013 51 Tapcom Combination Ophthalmic Solution Approval (1) Tafluprost A new combination drug indicated for the treatment"
+        ],
+        [
+          177,
+          "3 Oct. 16, 2008 25 Tapros Ophthalmic Solution 0.0015％ Approval Tafluprost A drug containing a new active ingredient"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "145114ec1f7056de2f45ba72911ecb66a7a6eb8148d6f051248a6403260181b7",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "clindamycin_gel",
+      "generic": "克林霉素凝胶",
+      "brand": "Cleocin T",
+      "aliases": [
+        "Clindamycin gel"
+      ],
+      "FDA": {
+        "Ingredient": "CLINDAMYCIN PHOSPHATE",
+        "Trade_Name": "CLEOCIN T",
+        "Appl_No": "050615",
+        "Product_No": "001",
+        "DF;Route": "GEL;TOPICAL",
+        "Strength": "EQ 1% BASE",
+        "Applicant_Full_Name": "PFIZER INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          122,
+          "4 Mar. 26, 2015 41 Duac Combination Gel Approval Clindamycin A new combination drug with a new active"
+        ],
+        [
+          132,
+          "4 Feb. 21, 2014 66 Dalacin S Injection 300 mg Change Clindamycin Drugs with a new additional indication for cellulitis"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "4c536c0199832ae2da5448a3bc1864b14bcaffa413b0eb974f2e10e4bef4a310",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "calcipotriol",
+      "generic": "卡泊三醇",
+      "brand": "Daivonex",
+      "aliases": [
+        "Calcipotriol",
+        "卡泊三醇软膏"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          119,
+          "1 Jul. 4, 2014 1 Dovobet Ointment Approval (1) Calcipotriol A new combination drug indicated for the treatment"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600394",
+          "卡泊三醇倍他米松泡沫剂",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600394/YPSW202600394.pdf"
+        ]
+      ],
+      "baseline_sha256": "193e8a5cc58fcbf5a299a8abd7ecf05e2f21f6482031adc2e11e5405109e210b",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "calcipotriol_betamethasone",
+      "generic": "卡泊三醇倍他米松",
+      "brand": "Daivobet / Dovobet",
+      "aliases": [
+        "Calcipotriol/Betamethasone"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600394",
+          "卡泊三醇倍他米松泡沫剂",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600394/YPSW202600394.pdf"
+        ]
+      ],
+      "baseline_sha256": "0af47aa5a09b6db6071b028430a5cef8fc568f733ad18b8c400cb6b55b3cf6cb",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "rupatadine",
+      "generic": "卢帕他定",
+      "brand": "Rupafin",
+      "aliases": [
+        "Rupatadine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          96,
+          "6-1 Sep. 27, 2017 50 Rupafin Tablets 10 mg Approval Rupatadine fumarate A drug with a new active ingredient indicated for"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "92fa5af0ba4038ebf6fd26613ff63bb183278be2f4e059126908a7546af473b4",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "halometasone",
+      "generic": "卤米松",
+      "brand": "Sicorten",
+      "aliases": [
+        "Halometasone"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "d6605cdb444f7252cddff3d80134eb466c0123851ae6422688dda86cfaf7f847",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "mizolastine",
+      "generic": "咪唑斯汀",
+      "brand": "Mizollen",
+      "aliases": [
+        "Mizolastine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "2956c5d200c146746eaf7b88658d269abdfd35405dd7e27db333704dfed1da85",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "diquafosol",
+      "generic": "地夸磷索钠",
+      "brand": "Diquas",
+      "aliases": [
+        "Diquafosol sodium",
+        "地夸磷索"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "b61cb5aef29bb4440f34d5c8778a1464e5e83f0c00e1dc22f122f20c1c5bf3f6",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "tropicamide",
+      "generic": "复方托吡卡胺",
+      "brand": "Mydrin-P",
+      "aliases": [
+        "Tropicamide",
+        "托吡卡胺滴眼液"
+      ],
+      "FDA": {
+        "Ingredient": "TROPICAMIDE",
+        "Trade_Name": "MYDRIACYL",
+        "Appl_No": "012111",
+        "Product_No": "002",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "0.5% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "ALCON LABORATORIES INC",
+        "RLD": "No",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "242eee212de771e2b99e93200d6a6004a449527c71468944394df6968f824dc2",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "fusidic_acid",
+      "generic": "夫西地酸",
+      "brand": "Fucidin",
+      "aliases": [
+        "Fusidic Acid",
+        "夫西地酸乳膏"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "abca0aa60e56bcd4999000ad2181e060e45463031c68df5090a33206676655ef",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "tobramycin_dexamethasone",
+      "generic": "妥布霉素地塞米松",
+      "brand": "TobraDex",
+      "aliases": [
+        "Tobramycin/dexamethasone"
+      ],
+      "FDA": {
+        "Ingredient": "DEXAMETHASONE; TOBRAMYCIN",
+        "Trade_Name": "TOBRADEX",
+        "Appl_No": "050616",
+        "Product_No": "001",
+        "DF;Route": "OINTMENT;OPHTHALMIC",
+        "Strength": "0.1%;0.3%",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "40a31c1519ee0af5bb0b623474adde998d3b14d093b80ac7b1384d2d64f94ff9",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "conbercept",
+      "generic": "康柏西普",
+      "brand": "—",
+      "aliases": [
+        "Conbercept"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "f46f8de0ab257ce64fc23dd6d544834e07b222b7d2ab24c7a556cfaf3f0eec06",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "isotretinoin",
+      "generic": "异维A酸",
+      "brand": "Roaccutane / Accutane",
+      "aliases": [
+        "Isotretinoin"
+      ],
+      "FDA": {
+        "Ingredient": "ISOTRETINOIN",
+        "Trade_Name": "ACCUTANE",
+        "Appl_No": "018662",
+        "Product_No": "002",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "HOFFMANN LA ROCHE INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "1f2394de489e554c51dcd50f231eaa3c563d877e8bb3831b5623f79276aaf7c1",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "latanoprost_timolol",
+      "generic": "拉坦前列素噻吗洛尔",
+      "brand": "Xalacom",
+      "aliases": [
+        "Latanoprost/timolol",
+        "Latanoprost/Timolol",
+        "拉坦噻吗"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          170,
+          "3-2 Jan. 20, 2010 28 Xalacom Combination Eye Drops Approval Latanoprost/timolol A new combination drug indicated for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "2d8bf35884948c2280c629de0dfc4af14a0ba0cb51b899fac1b5a394e337f48d",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "hydroquinone",
+      "generic": "氢醌",
+      "brand": "",
+      "aliases": [
+        "Hydroquinone",
+        "对苯二酚"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "0424d9555d90b4313f125865532a0fbdec3520a89d65d3e38ad07d9a63fd2d46",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "zinc_oxide",
+      "generic": "氧化锌软膏",
+      "brand": "",
+      "aliases": [
+        "Zinc oxide"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "4c2692133bb91677f08f21908d40cdbf54dbd32f883585c83f1216a111cb4df0",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "ofloxacin_eye",
+      "generic": "氧氟沙星滴眼液",
+      "brand": "Tarivid",
+      "aliases": [
+        "Ofloxacin"
+      ],
+      "FDA": {
+        "Ingredient": "OFLOXACIN",
+        "Trade_Name": "OCUFLOX",
+        "Appl_No": "019921",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "0.3%",
+        "Applicant_Full_Name": "ALLERGAN INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600058",
+          "左氧氟沙星口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
+        ],
+        [
+          "YPSW202600140",
+          "左氧氟沙星口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600140/YPSW202600140.pdf"
+        ]
+      ],
+      "baseline_sha256": "49c062850248de3bbf548e7962d72d776600e7f9007f75c507cd047680528c5d",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "dapsone_gel",
+      "generic": "氨苯砜凝胶",
+      "brand": "Aczone",
+      "aliases": [
+        "Dapsone gel"
+      ],
+      "FDA": {
+        "Ingredient": "DAPSONE",
+        "Trade_Name": "ACZONE",
+        "Appl_No": "021794",
+        "Product_No": "001",
+        "DF;Route": "GEL;TOPICAL",
+        "Strength": "5%",
+        "Applicant_Full_Name": "ALMIRALL LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "3321d0ee3026e722f969f487913cccfb7bfb40bec931112a98d4f5d2209de03b",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "bromfenac",
+      "generic": "溴芬酸钠",
+      "brand": "Xibrom",
+      "aliases": [
+        "Bromfenac"
+      ],
+      "FDA": {
+        "Ingredient": "BROMFENAC SODIUM",
+        "Trade_Name": "XIBROM",
+        "Appl_No": "021664",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "EQ 0.09% ACID **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "BAUSCH AND LOMB INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": {
+        "brand": "Yellox",
+        "number": "EMEA/H/C/001198",
+        "active": "bromfenac sodium sesquihydrate",
+        "status": "Authorised",
+        "holder": "Bausch + Lomb Ireland Limited"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "c7a976faa206e942158a8307b4626b549a8c433c35da03107b5eb63580857973",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "brimonidine",
+      "generic": "溴莫尼定",
+      "brand": "Alphagan",
+      "aliases": [
+        "Brimonidine"
+      ],
+      "FDA": {
+        "Ingredient": "BRIMONIDINE TARTRATE",
+        "Trade_Name": "ALPHAGAN",
+        "Appl_No": "020613",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "0.2% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "ALLERGAN INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": {
+        "brand": "Mirvaso",
+        "number": "EMEA/H/C/002642",
+        "active": "brimonidine tartrate",
+        "status": "Authorised",
+        "holder": "Galderma S.A. (Netherlands Branch)"
+      },
+      "PMDA": [
+        [
+          41,
+          "(Kowa Company, Ltd.) hydrate, Brimonidine glaucoma and ocular hypertension in patients who have"
+        ],
+        [
+          75,
+          "3-2 Sep. 20, 2019 50 Aibeta Combination Ophthalmic Solution Approval Brimonidine tartrate/Timolol A new combination drug indicated for the treatment"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "3c8c3b6d8e12919b1ba0d23e958060c0c39311a5d7ea4883357a77678f9163be",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "sodium_hyaluronate_eye",
+      "generic": "玻璃酸钠滴眼液",
+      "brand": "Hylo-Comod",
+      "aliases": [
+        "Sodium hyaluronate eye drops"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          164,
+          "6-1 Jul. 23, 2010 62 Synvisc Intraarticular Injection 2 mL Approval Sodium hyaluronate A drug with a new active ingredient indicated for"
+        ],
+        [
+          170,
+          "3-2 Aug. 20, 2009 26 DisCoVisc 1.0 Ophthalmic Viscoelastic Substance Approval Sodium hyaluronate, A drug in a new dosage form indicated for"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "2c06f130e28f382d4c0c1cb69d104d860b42d017f46421f1782db4a33e58ebe4",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "azelastine_eye",
+      "generic": "盐酸氮卓斯汀滴眼液",
+      "brand": "Optivar",
+      "aliases": [
+        "Azelastine"
+      ],
+      "FDA": {
+        "Ingredient": "AZELASTINE HYDROCHLORIDE",
+        "Trade_Name": "OPTIVAR",
+        "Appl_No": "021127",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "RISING PHARMA HOLDINGS INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "e99853dd3d432bd0664ef153327d32dab6a138df72f8f7b619b7b15f2f8d63df",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "miconazole_nitrate",
+      "generic": "硝酸咪康唑",
+      "brand": "Daktarin",
+      "aliases": [
+        "Miconazole nitrate"
+      ],
+      "FDA": {
+        "Ingredient": "MICONAZOLE NITRATE",
+        "Trade_Name": "MONISTAT 1 COMBINATION PACK",
+        "Appl_No": "021308",
+        "Product_No": "001",
+        "DF;Route": "CREAM, INSERT;TOPICAL, VAGINAL",
+        "Strength": "2%,1.2GM",
+        "Applicant_Full_Name": "MEDTECH PRODUCTS INC",
+        "RLD": "Yes",
+        "Type": "OTC"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "2cc3981a5ace54c3b66dcd722aafca2a6984999c2c7b3fcb44be2653a7430f2e",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "polyvinyl_alcohol_eye",
+      "generic": "聚乙烯醇滴眼液",
+      "brand": "Liquifilm",
+      "aliases": [
+        "Polyvinyl alcohol eye drops"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "b70eb552dc3b75265d58c471add5112b6f074d6aa2d6234b841d76c8ccfd3b43",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "mupirocin_nasal",
+      "generic": "莫匹罗星鼻用软膏",
+      "brand": "Bactroban",
+      "aliases": [
+        "Mupirocin nasal ointment"
+      ],
+      "FDA": {
+        "Ingredient": "MUPIROCIN CALCIUM",
+        "Trade_Name": "BACTROBAN",
+        "Appl_No": "050746",
+        "Product_No": "001",
+        "DF;Route": "CREAM;TOPICAL",
+        "Strength": "EQ 2% BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "GLAXOSMITHKLINE",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "cef6730be2a16b468a88c4b4e315fb9c87ab569d28413e0a8881445be8cc1cd5",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "benzoyl_peroxide",
+      "generic": "过氧苯甲酰",
+      "brand": "Benzac",
+      "aliases": [
+        "Benzoyl peroxide"
+      ],
+      "FDA": {
+        "Ingredient": "BENZOYL PEROXIDE",
+        "Trade_Name": "EPSOLAY",
+        "Appl_No": "214510",
+        "Product_No": "001",
+        "DF;Route": "CREAM;TOPICAL",
+        "Strength": "5%",
+        "Applicant_Full_Name": "MAYNE PHARMA LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          15,
+          "1 Mar. 27, 2025 14 Bepio Wash Gel 5% Approval Benzoyl peroxide A drug with a new dosage in an additional dosage form"
+        ],
+        [
+          119,
+          "1 Dec. 26, 2014 8 Bepio Gel 2.5% Approval Benzoyl peroxide A drug with a new active ingredient indicated for"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "adee3411fbc037ddcf88e0f6e81f9a1172ca44a8fa3de06da764742a2a5097e7",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "ketorolac_eye",
+      "generic": "酮咯酸氨丁三醇滴眼液",
+      "brand": "Acular",
+      "aliases": [
+        "Ketorolac"
+      ],
+      "FDA": {
+        "Ingredient": "KETOROLAC TROMETHAMINE",
+        "Trade_Name": "ACULAR",
+        "Appl_No": "019700",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "0.5%",
+        "Applicant_Full_Name": "ABBVIE INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "e17d2403b49c8bbb9e47f9157497b37fea16abb860020d61f06246708e6ee3d8",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "acitretin",
+      "generic": "阿维A",
+      "brand": "Neotigason",
+      "aliases": [
+        "Acitretin"
+      ],
+      "FDA": {
+        "Ingredient": "ACITRETIN",
+        "Trade_Name": "SORIATANE",
+        "Appl_No": "019821",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "STIEFEL LABORATORIES INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "c8c5eb8344dbe77d94f493f61b83620e00017868c5c88ce5cf01905a9e06de39",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "timolol",
+      "generic": "马来酸噻吗洛尔",
+      "brand": "Timoptic",
+      "aliases": [
+        "Timolol"
+      ],
+      "FDA": {
+        "Ingredient": "TIMOLOL MALEATE",
+        "Trade_Name": "TIMOPTIC",
+        "Appl_No": "018086",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION/DROPS;OPHTHALMIC",
+        "Strength": "EQ 0.25% BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "BAUSCH AND LOMB INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          75,
+          "3-2 Sep. 20, 2019 50 Aibeta Combination Ophthalmic Solution Approval Brimonidine tartrate/Timolol A new combination drug indicated for the treatment"
+        ],
+        [
+          131,
+          "(Santen Pharmaceutical Co., Ltd.) (2) Timolol maleate of glaucoma and ocular hypertension."
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600571",
+          "马来酸噻吗洛尔凝胶",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600571/YPSW202600571.pdf"
+        ]
+      ],
+      "baseline_sha256": "d283a134b229963d2d4256d10c4e22741c0dce3a9fffbab977fac89799e4ba9b",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "podophyllotoxin",
+      "generic": "鬼臼毒素",
+      "brand": "Wartec / Condyline",
+      "aliases": [
+        "Podophyllotoxin"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "d1b07da325c1445d2f16bcd94e1324fd4a3ad596cab1a18c3c2dfa96dd887160",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "butylphthalide",
+      "generic": "丁苯酞",
+      "brand": "—",
+      "aliases": [
+        "Butylphthalide"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSN202600087",
+          "丁苯酞软胶囊",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600087/YPSN202600087.pdf"
+        ],
+        [
+          "YPSN202600089",
+          "丁苯酞氯化钠注射液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600089/YPSN202600089.pdf"
+        ]
+      ],
+      "baseline_sha256": "3dd8591a0e8cd7825ff96d6dd99fc15be6c9fa706426c783c2b24d6c02d5e298",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "valproate_magnesium",
+      "generic": "丙戊酸镁",
+      "brand": "Depakine",
+      "aliases": [
+        "Magnesium valproate"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "026f018aed54bafa7f43643803df82bb82b79bf7bf76eac1d89f8a5b19839d5c",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "penfluridol",
+      "generic": "五氟利多",
+      "brand": "Semap",
+      "aliases": [
+        "Penfluridol"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "fdbc2bc0f09bc21f15cb956381d863fbd41bec30127851bf92c04c74f2154cb1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    }
+  ],
+  "date": "2026-12-15",
+  "baseline": "4a0539c",
+  "scope": "境外品牌与成分仅限所列市场。FDA 与 EMA 各保留一个检索候选，PMDA 为页码与关键词行，NHSA 为公示线索。仅 accepted 所列来源支持结论，其他命中不得推定对应。"
+}
