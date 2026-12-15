@@ -25335,7 +25335,7 @@
   },
   "us_217686": {
     "status": "us_scope",
-    "sha256": "02f73b66042cecfa076f6164f9fda0b90dd4cc082969fed9bd3a21f2124c9385",
+    "sha256": "4f07a9f410932eab608e373c75fea4377c4a27dee55af99a5363fe876cacf50c",
     "fields": [
       "美国商品名",
       "成分",
@@ -25348,9 +25348,9 @@
     ],
     "urls": [
       "https://www.fda.gov/media/76860/download",
-      "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1"
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6"
     ],
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "summary": {
       "Ingredient": "APROCITENTAN",
       "DF;Route": "TABLET;ORAL",
@@ -25371,52 +25371,6 @@
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "id": "us_217686",
-      "generic": "Aprocitentan",
-      "origin_brand": "美国参比制剂",
-      "origin_brand_en": "Tryvio",
-      "origin_company": "美国申请人：IDORSIA PHARMACEUTICALS LTD",
-      "domestic_examples": [],
-      "category": "美国参比制剂",
-      "forms": [
-        "TABLET"
-      ],
-      "aliases": [
-        "Aprocitentan",
-        "Tryvio",
-        "217686"
-      ],
-      "note": "Aprocitentan · ORAL · 规格示例 12.5MG · NDA 217686。仅列美国记录，中国批准、在售及原研归属待核。",
-      "source_url": "https://www.fda.gov/media/76860/download",
-      "verified_on": "2026-12-14",
-      "audit_status": "us_scope",
-      "us_record": {
-        "Ingredient": "APROCITENTAN",
-        "DF;Route": "TABLET;ORAL",
-        "Trade_Name": "TRYVIO",
-        "Applicant": "IDORSIA",
-        "Strength": "12.5MG",
-        "Appl_Type": "N",
-        "Appl_No": "217686",
-        "Product_No": "001",
-        "TE_Code": "",
-        "Approval_Date": "Mar 19, 2024",
-        "RLD": "Yes",
-        "RS": "Yes",
-        "Type": "RX",
-        "Applicant_Full_Name": "IDORSIA PHARMACEUTICALS LTD"
-      },
-      "audit_scope": [
-        "美国商品名",
-        "成分",
-        "剂型",
-        "途径",
-        "所列规格",
-        "申请人",
-        "参比身份"
-      ]
-    },
-    "after": {
       "id": "us_217686",
       "generic": "Aprocitentan",
       "origin_brand": "美国参比制剂",
@@ -25464,12 +25418,60 @@
       "us_rld": true,
       "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1"
     },
+    "after": {
+      "id": "us_217686",
+      "generic": "Aprocitentan",
+      "origin_brand": "美国参比制剂",
+      "origin_brand_en": "Tryvio",
+      "origin_company": "美国申请人：IDORSIA PHARMACEUTICALS LTD",
+      "domestic_examples": [],
+      "category": "心血管",
+      "forms": [
+        "TABLET"
+      ],
+      "aliases": [
+        "Aprocitentan",
+        "Tryvio",
+        "217686"
+      ],
+      "note": "Aprocitentan · ORAL · 规格示例 12.5MG · NDA 217686。仅列美国记录，中国批准、在售及原研归属待核。",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-14",
+      "audit_status": "us_scope",
+      "us_record": {
+        "Ingredient": "APROCITENTAN",
+        "DF;Route": "TABLET;ORAL",
+        "Trade_Name": "TRYVIO",
+        "Applicant": "IDORSIA",
+        "Strength": "12.5MG",
+        "Appl_Type": "N",
+        "Appl_No": "217686",
+        "Product_No": "001",
+        "TE_Code": "",
+        "Approval_Date": "Mar 19, 2024",
+        "RLD": "Yes",
+        "RS": "Yes",
+        "Type": "RX",
+        "Applicant_Full_Name": "IDORSIA PHARMACEUTICALS LTD"
+      },
+      "audit_scope": [
+        "美国商品名",
+        "成分",
+        "剂型",
+        "途径",
+        "所列规格",
+        "申请人",
+        "参比身份"
+      ],
+      "us_rld": true,
+      "category_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6"
+    },
     "field_evidence": {
       "category": {
-        "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1",
-        "excerpt": "1 INDICATIONS AND USAGE TRYVIO, in combination with other antihypertensive drugs, is indicated for the treatment of hypertension, to lower blood pressure (BP) in adult patients who are not adequately controlled on other drugs. Lowering BP reduces the risk of fatal and non-fatal cardiovascular events, primarily strokes and myocardial infarctions. These benefits ha",
-        "date": "2026-12-14",
-        "sha256": "1aff8c947c3ead3d8d65ee9ced787ff0c13eb5440918d760b5dd1dc36d20b421"
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6",
+        "excerpt": "TRYVIO is an endothelin receptor antagonist indicated for the treatment of hypertension",
+        "date": "2026-12-15",
+        "sha256": "a3b9bf968715ed2241b21a00fa3e6a06fbca014aa3d62e783ad1350dc347cda5"
       }
     },
     "prior_commit": "08445c4",

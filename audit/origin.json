@@ -1,0 +1,6530 @@
+{
+  "date": "2026-12-15",
+  "records": {
+    "tacrolimus": {
+      "status": "部分核验",
+      "sha256": "942711325e94f5af968620e1e837d3c6df9ff215d067de18741554d5419d57fa",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "tacrolimus",
+        "他克莫司"
+      ]
+    },
+    "etanercept": {
+      "status": "部分核验",
+      "sha256": "78d110268c9bf99cb687c93d47734a2bf8d9eb0146203196c3da4292ee121cf8",
+      "matched": [
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/enbrel"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enbrel",
+        "sha256": "97d18c39ece3f372b59ff4af55aa4c1f4fe31b627058546b5874596dbcf5e96a",
+        "number": "EMEA/H/C/000262",
+        "brand": "Enbrel",
+        "active": "etanercept"
+      }
+    },
+    "allopurinol": {
+      "status": "部分核验",
+      "sha256": "70c7cbdb07bf5f4e359e0de1d9d50437ecdabad3514601d6172376497c28317e",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mycophenolate": {
+      "status": "部分核验",
+      "sha256": "e077b76fc422be75c4e1bf2a2f93c364e2974d250b2882d810f7ef65d03c4b38",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/cellcept",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cellcept",
+        "sha256": "488c19002544cfdb2b01db7def998ec8e41765aa8b8e7bcef58c7de4b9959cd6",
+        "number": "EMEA/H/C/000082",
+        "brand": "CellCept",
+        "active": "mycophenolate mofetil"
+      }
+    },
+    "zoledronic_acid": {
+      "status": "部分核验",
+      "sha256": "37afa571804040d358f3c5dd156ab55f909520926b64f75e680431b734e089aa",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/aclasta"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aclasta",
+        "sha256": "4af0a952b14a0a7cf3f3443c66b4e4323fda1670b40acadfd87925792fbb877b",
+        "number": "EMEA/H/C/000595",
+        "brand": "Aclasta",
+        "active": "zoledronic acid"
+      }
+    },
+    "tocilizumab": {
+      "status": "待核验",
+      "sha256": "c2a56f272b9d51444259c466ec9efce367d69af36c61aaae795134dd5f2bc22d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "leflunomide": {
+      "status": "部分核验",
+      "sha256": "1d0b7326f0a208c6fde25289121891fce6f04b01e8d367b549bcc9288e11c504",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/arava",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/arava",
+        "sha256": "9cd840f5c38e6eda769a1c561ef7dd14f73b0ea115f1665e88ae0ea93694c17f",
+        "number": "EMEA/H/C/000235",
+        "brand": "Arava",
+        "active": "leflunomide"
+      }
+    },
+    "teriparatide": {
+      "status": "部分核验",
+      "sha256": "0a4cf8a66313894368b727e7c3e977ba518be75f7c771f5d18a2bb897f48ac41",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cyclosporine": {
+      "status": "部分核验",
+      "sha256": "84fc103aba903011a7312002f289c0ca926f81c2ea3c2679508446748772d306",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "cyclosporine",
+        "neoral",
+        "环孢素"
+      ]
+    },
+    "cyclosporine_oral": {
+      "status": "部分核验",
+      "sha256": "47b7093c55cbb08d36c1eb5d448a72ddf0bedc9943f70606a6cf1b4a3efe2581",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "cyclosporine",
+        "neoral",
+        "环孢素"
+      ]
+    },
+    "methotrexate": {
+      "status": "待核验",
+      "sha256": "cb290ce2aa4d4a20695de4a3bc5ea968db8cd05dd34b7a0ed63ee6afd73917cd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "azathioprine": {
+      "status": "部分核验",
+      "sha256": "5d920c6bff2fbaf248f2e80701e2fbba9bcd45e677f8be32fccf8a98603d1ea7",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "hydroxychloroquine": {
+      "status": "部分核验",
+      "sha256": "a87f4d7de02555677ceba8f87839752b19899baa1b001cad3d067706d0513a0c",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "colchicine": {
+      "status": "待核验",
+      "sha256": "54b6a546e9b275aced083144274e6a6ff6073feba0479382a5a7fb8d8e25628e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "iguratimod": {
+      "status": "待核验",
+      "sha256": "30d9069378597da4194dcf7aff75cd2a02968a066046a415ad9cfa60a9e9e1b0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "benzbromarone": {
+      "status": "待核验",
+      "sha256": "9cce7f924414667d5c9dbd9e6d4786db5bba4516cf2596eb5238199c107cf997",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "infliximab": {
+      "status": "部分核验",
+      "sha256": "dc04b1001f408ef267937b15ebe906743d00a35fecfad90366ec6e4a84f19cdc",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/remicade",
+        "sha256": "284dc5a1e37fb26bb76e7f82a169bdf01ae1b0f63f37b3427efb40f8e122067d",
+        "number": "EMEA/H/C/000240",
+        "brand": "Remicade",
+        "active": "infliximab"
+      }
+    },
+    "sirolimus": {
+      "status": "部分核验",
+      "sha256": "7d0a5feffa0fb2ce4b522e99bf49a58227f03c6c6c975b0acce9b42b9528db8c",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/rapamune"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rapamune",
+        "sha256": "dccf2ce49f2566013c6950c899fe2fd30018a7c4028d279170331f324757a9ee",
+        "number": "EMEA/H/C/000273",
+        "brand": "Rapamune",
+        "active": "sirolimus"
+      }
+    },
+    "alendronate": {
+      "status": "部分核验",
+      "sha256": "f3308f69ea19559b01fbf469c0308c18b8a42ed1bc86179d26eb3b52e17d6b49",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "adalimumab": {
+      "status": "部分核验",
+      "sha256": "684cdbecff0b7cd18cbea2d23c0e1ab99fbcc59cd6302dc74a1953b3f865e607",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/humira"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/humira",
+        "sha256": "d75b746fbf90109cf5152dbf4c7fcaefae158def8d1de38cbe74ac36c7e38ccf",
+        "number": "EMEA/H/C/000481",
+        "brand": "Humira",
+        "active": "adalimumab"
+      }
+    },
+    "tripterygium": {
+      "status": "待核验",
+      "sha256": "4982437c6f8377b1eddee0229def7c3dbf8d7e3b324d0e36961a05651c1db8f1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "penicillamine": {
+      "status": "待核验",
+      "sha256": "c903a302254012320145f5beb417f57254c81a4e16555bbf6165f9ff549c367c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "febuxostat": {
+      "status": "部分核验",
+      "sha256": "34d3eb7ef92cfa898dff530ae660811c440f498ea9ed2ce6e32772382831b230",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.pmda.go.jp/files/000281190.pdf"
+      ],
+      "review": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "calcitriol": {
+      "status": "部分核验",
+      "sha256": "b3ad9bdb77f693b9ae55acd9a974bad33ae628d12b64ed9c013c1edc5a841d4c",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ibandronate": {
+      "status": "待核验",
+      "sha256": "cf68dbe246faad06a502d8573b3c6fc34dfbe39682d84d92027ee4091b084f00",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "edetic_calcium": {
+      "status": "待核验",
+      "sha256": "9abb88f82b6aa8e5a94b1baf2bba586ccc706eabb2a059064477c8b96a292bd1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "risedronate": {
+      "status": "部分核验",
+      "sha256": "97f98feed274a0e412b0388ac2174be5c2ccc6e718b3240a427f28581512c900",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "deferoxamine": {
+      "status": "部分核验",
+      "sha256": "563297ab4e08675d9c15dc96062ed16e6bf67e12713f0e86de9b5af33ff06207",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "folic_acid": {
+      "status": "待核验",
+      "sha256": "aa0cde9aac2425f67e61ffa107cbea67a7226e31d6cf5c7c4b8fbac7288a184d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "deferasirox": {
+      "status": "待核验",
+      "sha256": "085c6d7575deb6bbc96df6e3df7e61adee3c6b150170ba3d6181514aa5ee12a8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "denosumab": {
+      "status": "部分核验",
+      "sha256": "62e6d83c7ca05155463ca44919272fb363d33ee36238859775b73837bb80d730",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/prolia",
+        "sha256": "e71d715927cdbce931bcdb476eb9d310342a34089bf2132b2685621f63dee5e8",
+        "number": "EMEA/H/C/001120",
+        "brand": "Prolia",
+        "active": "denosumab"
+      }
+    },
+    "polysaccharide_iron": {
+      "status": "待核验",
+      "sha256": "31b92f983935c05e8667a9151bf95b7d3514471e6a1e50f00bf01f8c8264c8eb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levocarnitine": {
+      "status": "部分核验",
+      "sha256": "4fb74fc86e90a9d38b96b8d44679280355dcdb5a94b7a89c25841d129a4f921c",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "patiromer": {
+      "status": "部分核验",
+      "sha256": "6b02d4897d2d5a89754c288bfad44a1853412bd53773b7d83f4609aaad3fe6dd",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/veltassa",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veltassa",
+        "sha256": "eab9249924b8f5c4e69f63e076d983e46653e85868a19b2d5baf22b9184a5442",
+        "number": "EMEA/H/C/004180",
+        "brand": "Veltassa",
+        "active": "patiromer sorbitex calcium"
+      }
+    },
+    "glucosamine": {
+      "status": "待核验",
+      "sha256": "e96b3fd30ebe0e0509906f5e464568cca28fc60d2286711357103896b42d6e7e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tranexamic_acid": {
+      "status": "待核验",
+      "sha256": "938b291ceeda6d517d90894f4ffe4c6a5e8b90a640fda65bfa3ac654a27bd65d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "potassium_chloride_sr": {
+      "status": "待核验",
+      "sha256": "43bb5187c9a3f17e38b3e0e09f6ca23fdba0a6917f1403cea9d9e49bc29e7415",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "hyaluronic_acid_inj": {
+      "status": "待核验",
+      "sha256": "999ac0dfd959fdf26e811cf81202058124046edcdc085e882b65bd5f421b1a1f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "玻璃酸钠"
+      ]
+    },
+    "ferrous_succinate": {
+      "status": "待核验",
+      "sha256": "9aee85ef717037a7acba0063e61f83d6a806c3b20e059da0d72a362f4cb9cbb0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cyanocobalamin": {
+      "status": "待核验",
+      "sha256": "4f7ec6162cdf96a646c202785a6787cbf2184b2976c921ce695efb90861548d4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sevelamer": {
+      "status": "待核验",
+      "sha256": "c3e848da72584ac2673030ec1394ad49a16357defb8cca9261b0f78c1369f6da",
+      "matched": [],
+      "review": [
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/renagel",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "sodium_bicarbonate": {
+      "status": "待核验",
+      "sha256": "7787f06565465280d41622d9b100783277d8f8496a6c2d01b5bf03f16ff28014",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vitamin_b1": {
+      "status": "待核验",
+      "sha256": "1df4a1cddc399bcb730d1aeba3914ef5c3f7fd62522659dace24b5eca66a6948",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vitamin_b6": {
+      "status": "待核验",
+      "sha256": "155ce29367f8ce7c9a76bb74566687d77efa6eebcdef3c9c5185981dac318fe1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vitamin_c": {
+      "status": "待核验",
+      "sha256": "77b6d0d52cedb25a52108b8ddd34fd4b5bfb8f80f0692a0278eda6d7cf1a0723",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "polystyrene_sulfonate": {
+      "status": "待核验",
+      "sha256": "74b44fc9f62d28f0a9fe5a978e3ab03e611c037ca4414a2b89bc9ce4899e8a38",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "adenine_phosphate": {
+      "status": "待核验",
+      "sha256": "f62bef18c0edd4913fb985ca4d3535e6c394f5697960ddca892417aeb0107ac8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "adenosylcobalamin": {
+      "status": "待核验",
+      "sha256": "1dd01fb006a27a73127b6db12de9a0d51b4d0ade9465dcd795f1d809008e2c4d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "iron_sucrose_inj": {
+      "status": "待核验",
+      "sha256": "1d41262282d15cbee7bacf62517bc3cdb47e70be5e80763cf00d534f63b8f0e9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cinacalcet": {
+      "status": "待核验",
+      "sha256": "b073d2d2168940dfb5eabb5036701b0748bdd6bf72a4df2be34addb93d720b35",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mouse_ngf": {
+      "status": "待核验",
+      "sha256": "2f54d746948fa57d51f1e8eedffc9c5caac7cb96748c719740da16a9a4272a9d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluticasone": {
+      "status": "待核验",
+      "sha256": "860d9d68833666e9499dce1f46ac6cdc663d86f453b0f85f2a72612f346731de",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "umeclidinium_vilanterol": {
+      "status": "待核验",
+      "sha256": "c2f6f83c0d87bee8fded92843dd96743bacee5c450f62b111fcc86f22f5d2fdb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "acetylcysteine": {
+      "status": "待核验",
+      "sha256": "5fb043646e01b226e3d0a22200126bb38d1cf529b8c70df25a1d902a651f0af3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "乙酰半胱氨酸"
+      ]
+    },
+    "ebastine": {
+      "status": "待核验",
+      "sha256": "bd25d5eea444a6d6a4337f0e080695ed4bf9f826cfa254ac7b9bc700a1ad49a5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "依巴斯汀"
+      ]
+    },
+    "beclomethasone": {
+      "status": "待核验",
+      "sha256": "8f4c4561a755845ef0616d86e1a90df158d2e226b7d4d2f6addfa6d116788db7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cezemyq_sipu": {
+      "status": "待核验",
+      "sha256": "dc17fa0ebe32a6dc7cfbaca0cab7593edb203c90a6dafb167691fe1de3afaa26",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "budesonide_nebule": {
+      "status": "待核验",
+      "sha256": "37cfe2963a8189a7e9f46fd9b7cffec8d9ca4ad1c66612202a85552209ad03e1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tiotropium": {
+      "status": "待核验",
+      "sha256": "bd45957662e48cc35207848790f23beba6e1e21edb16081d04914419ef2cca5c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "desloratadine": {
+      "status": "部分核验",
+      "sha256": "300dc0f068e117e6d46f4568333841fbbac52e1d3fc272a7b2dae886121264b5",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/aerius"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aerius",
+        "sha256": "8016981d9edfef8dd81874f6f3f6e40ac86564bf8891260596eff14377761be6",
+        "number": "EMEA/H/C/000313",
+        "brand": "Aerius",
+        "active": "desloratadine"
+      }
+    },
+    "ipratropium_salbutamol": {
+      "status": "待核验",
+      "sha256": "2811ba1fffe740207855ce0303ce6e6fb4d60bc3c3c20bb64db42e99d322f142",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "olopatadine": {
+      "status": "待核验",
+      "sha256": "f86b8a20d7461c278c683dc5f60e924ac474f27a32706e0b06c24c0ad97190bc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "omalizumab": {
+      "status": "部分核验",
+      "sha256": "323a20e460d62f0aca483fae05c3af2b95e19e4df64d54e34c12e0543b85fb7d",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/xolair"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xolair",
+        "sha256": "c225de3bd825fc4ef73eba6e57e03bd8a31db750daea6cc9313b27650abc0f18",
+        "number": "EMEA/H/C/000606",
+        "brand": "Xolair",
+        "active": "omalizumab"
+      }
+    },
+    "montelukast": {
+      "status": "待核验",
+      "sha256": "ad109c5e0b1c683bdb56f1cfb936e3c34d2ed84930735679e76a7c7bc6abe339",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "formoterol": {
+      "status": "待核验",
+      "sha256": "08f0847cacc68d5d2f2e69efe998c1ad511fecbb9e6050ab33a04840e66c603f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levocetirizine": {
+      "status": "待核验",
+      "sha256": "f4e546e3dcc87194989377d9225b5d658a92d5c4c202c2c77d26cd7fa23bb171",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "budesonide": {
+      "status": "待核验",
+      "sha256": "47110762004601d22a48fc94e8f076ecb07f969f53d3f3aa187b9ffcc197e1a9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "budesonide_glycopyrronium_formoterol": {
+      "status": "待核验",
+      "sha256": "3a7cb54aa390b0e22a3a8d42d69e03350cf98d6c47d688457fc2b6e9370fa85b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "budesonide_formoterol": {
+      "status": "待核验",
+      "sha256": "39df99b0f0cf0fc3748f14e5cf1d7d172a3bdcda8e470ee8accd0d434c3a4345",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ipratropium": {
+      "status": "待核验",
+      "sha256": "c37f32b961be8b60a61fccd44f0e8303759aacaaf3a77d3458b7b909bfc1e0cb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "salmeterol": {
+      "status": "待核验",
+      "sha256": "540c5b1058902859a112e2e9f864e7cfb09a125155522500177e5fcb5ed12a67",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "benralizumab": {
+      "status": "部分核验",
+      "sha256": "dde98e6a44e2cae368f5110f228589216d7e18f53335ca40085137b5e73253ec",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/fasenra"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/fasenra",
+        "sha256": "7ff627d4646d78d03bb2c2936e0c0d5f28e6a911efe35d01e6547be6f7383ca7",
+        "number": "EMEA/H/C/004433",
+        "brand": "Fasenra",
+        "active": "Benralizumab"
+      }
+    },
+    "eucalyptol_limonene_pinene": {
+      "status": "待核验",
+      "sha256": "e8f9318188cd24c57258711310675baa22e8825d38cd60c2a18865150eb62962",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluticasone_vilanterol": {
+      "status": "待核验",
+      "sha256": "d5a3d36efa869399a41dd04cafc020b83cc9f90d6daad8c26b6ae002e938e2d3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "loratadine": {
+      "status": "待核验",
+      "sha256": "ceb5de1882bab5ee044c805d40ea4bed0d099f563c045e0bf67b779b688a0884",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "salbutamol": {
+      "status": "待核验",
+      "sha256": "e54937a84fdc7e61c3e913b38afb4d6a2bbad6925d8c90e88b5222a521f3a962",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "salmeterol_fluticasone": {
+      "status": "待核验",
+      "sha256": "44403c45558eed621048bdfc443183a1eb6a45e0c9db057dd0930eb48befac30",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "terbutaline": {
+      "status": "待核验",
+      "sha256": "54ed0f73bb3813a46b47980ba83dd47bf59129c8860c3bf344e3d21131d91985",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bambuterol": {
+      "status": "待核验",
+      "sha256": "d3e0e7f928b9db822c84c46311eb050db210c1f29bc165a79b20e5e40670cb6d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "procaterol": {
+      "status": "待核验",
+      "sha256": "a64fbbbd016218cb7a5307e4c5305ea193c1af8dad03e2c38b56f468ff89ecc2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ambroxol": {
+      "status": "待核验",
+      "sha256": "eaef0072b4a35bd8aa09a024ee0b09e7848843f4105b7b51cff068df50c4ede4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mometasone": {
+      "status": "待核验",
+      "sha256": "53b206ae333a19791cd3cc992a536422be2b9a933a1f72dcdc33ca511a2187c6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "mometasonefuroate"
+      ]
+    },
+    "roflumilast": {
+      "status": "待核验",
+      "sha256": "d1feca4cd5ca9321431d3b18fce2e1cedbb388c992c5e6dc7b11ae90bdb6d9e9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mepolizumab": {
+      "status": "部分核验",
+      "sha256": "7c403b721e2fe9058fe686823954104c277f25f9af8b0d97f3a76b732e9dd5b6",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/nucala"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nucala",
+        "sha256": "7d0663ff21648148ade70b6ce91544aa523e06e6a3344905badd6afb240d5cc5",
+        "number": "EMEA/H/C/003860",
+        "brand": "Nucala",
+        "active": "Mepolizumab"
+      }
+    },
+    "xylometazoline": {
+      "status": "待核验",
+      "sha256": "e5e839f6fef91b4a80309f976bb0599279cd572a836320cbc397c14df96ff05c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "carbocisteine": {
+      "status": "待核验",
+      "sha256": "8533abe8ea31ac7a9f69ad41494fad4d37ba7568d0443a8e500e7835e936022c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sodium_cromoglicate": {
+      "status": "待核验",
+      "sha256": "7056bc13a831a70fb6456443127768e8d0aa1c3a31be6028c6b7d74a8bb4d505",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "indacaterol_glycopyrronium": {
+      "status": "待核验",
+      "sha256": "d5c0b30c7247efd2202510b3d90b707c1d949a7be7853ab5ba27a44f45639075",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "theophylline_sr": {
+      "status": "待核验",
+      "sha256": "64df4484dd6bdb3f2d46ead03880b7443acc23cc457b626bd285ad2a5e22a4da",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cetirizine": {
+      "status": "待核验",
+      "sha256": "f1bd5c3278b7ab81ffc287394c0f5d0b9b9e4b8eccbea5c396a5a722f8881488",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cyproheptadine": {
+      "status": "待核验",
+      "sha256": "36a8951201a1b3e42ad24d9d380f6fe4fe38d1868a90187d7372c307c9ed8666",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ketotifen": {
+      "status": "待核验",
+      "sha256": "0f17a1920a86a672ced4c7618f707f1edfc2e045260d8631f773f688b6e4e229",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fexofenadine": {
+      "status": "待核验",
+      "sha256": "e3ab2aea0bcf93250f2a68f648a0c6e12bb1bdaf29b3f26a923a3382e476651f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "chlorpheniramine": {
+      "status": "待核验",
+      "sha256": "6d6723a37a03f64d38f706ef034878bc2668c383710e6cac3261d52baf8e4081",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clotrimazole_vaginal": {
+      "status": "待核验",
+      "sha256": "4920acf593cd3a4e3e36092888e71ddcd102948398b66aeb65e4e1309b7852ca",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cabergoline": {
+      "status": "待核验",
+      "sha256": "7efc879821e9f6f67f03f897e5cc7293acb1b61cb978bf14946128a75d07ef1c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dydrogesterone": {
+      "status": "待核验",
+      "sha256": "008f2c3b0cd0ba278a08527f431f9752866ddac8cc0be8c812e7718f9cf66337",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dinoprostone": {
+      "status": "待核验",
+      "sha256": "5e9ad99c5fbca3d89e380ee775808970bf083216ea3226a653f3a28c6b04b050",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dienogest": {
+      "status": "待核验",
+      "sha256": "0a477cbf395b2f070d76254bbcab70592187ff6e3200d0dc5faf11cbf6cfaea0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "gestrinone": {
+      "status": "待核验",
+      "sha256": "2a3d5fca6cdfe941611fac1dcd8449dd0fe6160b898e08835515c245f47f1a3c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "drospirenone_ethinylestradiol": {
+      "status": "待核验",
+      "sha256": "6d768a675d2b8f78849317dc04ebabd4e25825d14739a7faaf2a8ff3e7db65ba",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levonorgestrel_ec": {
+      "status": "待核验",
+      "sha256": "f599917bf6555bd70920c1cf2b58207dab5f3efd8c01f9027129048fe789f28b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levonorgestrel_ius": {
+      "status": "待核验",
+      "sha256": "8ffde4a5ce13d102bacaa808267bcc202a7cb5e2cee1f35a0bac516b4312fea9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levonorgestrel_emergency": {
+      "status": "待核验",
+      "sha256": "5cf2e3b710ae199c05e42222a5c366dbf4c14613ecc8265a5d5c8623f574d099",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levothyroxine": {
+      "status": "待核验",
+      "sha256": "c198c8f1c75aa9ca54ad6f5b645ae90fdadc9738e0f7fe3d272c63703e6c00ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "estradiol_valerate": {
+      "status": "待核验",
+      "sha256": "873df0d6509749754455f4f97ae21223253ce56a56d89951c4f0eeef4f27bea6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "estradiol_valerate_cyproterone": {
+      "status": "待核验",
+      "sha256": "2119db59bac9bde346052088cdf5a7506fa788b4bd12066c92256614cd1575f7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tibolone": {
+      "status": "待核验",
+      "sha256": "680d46fb4b7cf7d86b173f7508da8244aa8ed41ad78ae60b951dfa8bfe900ed3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bromocriptine": {
+      "status": "待核验",
+      "sha256": "65de40224e7e3b1bfc1bf06cfa2242a82ddb2daaaff13733d1b35c4d59bd9cf1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ethinylestradiol_cyproterone": {
+      "status": "待核验",
+      "sha256": "134b6e7c39023a85e4a0801089869ac1538b07410bda5fa8102cf5638a7e4be1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "thiamazole": {
+      "status": "待核验",
+      "sha256": "d7b59fb68bde3420088176c7a206a2a0e340a6a5991f2518e679ca0ede92ec94",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "raloxifene": {
+      "status": "部分核验",
+      "sha256": "329ca7466b89d4ce89599ef2aad26d0884db76848dd6cd2031e95565c7156d98",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/evista"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evista",
+        "sha256": "4218dfe60707d80a54e7f416e9b048c9c53d7aab8736d13fe1b4c4cb6df5bb92",
+        "number": "EMEA/H/C/000184",
+        "brand": "Evista",
+        "active": "raloxifene hydrochloride"
+      }
+    },
+    "nifuratel_nystatin": {
+      "status": "待核验",
+      "sha256": "f72399bd35bbb5b2d135555aa86a8190e7d57ba2654567a33c108341548cd39b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "misoprostol": {
+      "status": "待核验",
+      "sha256": "524d9424a8a23378f06d3065c9c6aa39247f824cae93059ebc82de6ba3dacc44",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mifepristone": {
+      "status": "待核验",
+      "sha256": "27804362cf6b11e23f2091cae1fd7565b72d9e27a0f2611cdc030daa87ec682a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "hydroxyprogesterone": {
+      "status": "待核验",
+      "sha256": "2df4ef763a5476b6ad16d448398438bca57d79563c174cf806ec2d61f93f3015",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ulipristal": {
+      "status": "待核验",
+      "sha256": "e47c6488e59c2f924786845bd25f2691a9b4110c109d88af5ccdf92fdb8f3803",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "medroxyprogesterone": {
+      "status": "待核验",
+      "sha256": "6ffdb7b28f2c78774c03e68b9e10e5082f18077688640f7db43f65c201101e8c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "estradiol_gel": {
+      "status": "待核验",
+      "sha256": "16864a52d7041deda584e13912d86ae34de1ea057edbb881ea7551c828aafd8e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "estradiol_dydrogesterone": {
+      "status": "待核验",
+      "sha256": "9ffd63d1424a49a3359d3a707f26eab3792b3c3ea8d6ac960aa7bec2f95929c4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "micronized_progesterone": {
+      "status": "待核验",
+      "sha256": "9d2dc821af25602d55230b2293f8dc8325843aeddb31a19b05abbcb532bc3c93",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "progesterone_gel": {
+      "status": "待核验",
+      "sha256": "3cd082a83c5b02f6541007a52373da5b88085c44e181a2c45f259d9495e7b029",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ivabradine": {
+      "status": "待核验",
+      "sha256": "1f65daaed02e89ad68f17ec3dab2b5888a1606a1e0ee186b5cff550f323fe12f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ezetimibe": {
+      "status": "待核验",
+      "sha256": "444acf8439cddaf551f5253b0133938ddc697c1ce81bda3361a8c09a33b3e8b4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "eplerenone": {
+      "status": "待核验",
+      "sha256": "c38eea3aa4a5dc06cf672ffbf19e6eac6b6d5531414a2b2a6ddb49073716ad7a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "evolocumab": {
+      "status": "部分核验",
+      "sha256": "6fd6aee334bae0154b591186c1624237fe43e49646a1ef8c32c63297a4f7a5ff",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/repatha",
+        "sha256": "66312014c903196eb833b18c72d78f301b132c81ab275b1aedbb814a36d293ff",
+        "number": "EMEA/H/C/003766",
+        "brand": "Repatha",
+        "active": "Evolocumab"
+      }
+    },
+    "rivaroxaban": {
+      "status": "部分核验",
+      "sha256": "02e8d5d7263d739294b955092c46f08f0dfa1e822b6b6f6d62110bb9c9f15071",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "利伐沙班"
+      ],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xarelto",
+        "sha256": "f0b388c4e146e74abffe11764452af1af3cc7a4cd8c8a2d24e17f3df113f036d",
+        "number": "EMEA/H/C/000944",
+        "brand": "Xarelto",
+        "active": "rivaroxaban"
+      }
+    },
+    "pitavastatin": {
+      "status": "待核验",
+      "sha256": "cca68232e9d0aed67d941566af245e29710547a21e3a04047c2796d63dd377f4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "warfarin": {
+      "status": "待核验",
+      "sha256": "84483ecef70a35596be976e9a17fe176e922f3f56aa7a827ad9a7fff29f51047",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "isosorbide_mononitrate": {
+      "status": "待核验",
+      "sha256": "3d67f46b38002624d9525c89833f70be3c44423d12b6c8fa3d74cf2bb33d3fcc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "carvedilol": {
+      "status": "待核验",
+      "sha256": "0d9777580c8ee1bfed15449c3c2e72c935811e2ffc6386d51c852d97a0c6ade9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "irbesartan": {
+      "status": "部分核验",
+      "sha256": "468eb6fc26357c0b29c938ac29da7d8c5fcba899943a7d34887f59beb067ad3e",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/aprovel"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aprovel",
+        "sha256": "50ba42d241e20a91f9d1e78fac4c34483ee624f3a72e3f88ac54c1e5bbfcc1bc",
+        "number": "EMEA/H/C/000141",
+        "brand": "Aprovel",
+        "active": "irbesartan"
+      }
+    },
+    "irbesartan_hctz": {
+      "status": "待核验",
+      "sha256": "8315f7cf07ef993b43fe92112a05b39e27cfe4dfb1598b25f6e80051c0498356",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "indobufen": {
+      "status": "待核验",
+      "sha256": "dd7b4ede1b71453ac298c1361be8d7669eac08d378b5dbf3e6ef26c9416e2312",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "indapamide": {
+      "status": "待核验",
+      "sha256": "196b112abdc30ad1f3f195a7dec6326e8997d740dddff7de4ee0a8c1eda54e8b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "furosemide": {
+      "status": "待核验",
+      "sha256": "b6ee251e97d7420b2ead39fdf414c1b5bcda5b1bc8ce4a66416c18564d3fe25c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "digoxin": {
+      "status": "待核验",
+      "sha256": "d8a73624915b887eba32dc8e1ce6e66dfe2eb0210e0d61ad563c369c50202d3a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "candesartan": {
+      "status": "待核验",
+      "sha256": "5506c9a18131c433f86532f64ce075dada77c7024318fda26d14c741a51f0c5c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "perindopril": {
+      "status": "待核验",
+      "sha256": "81c3f20eff81a4e2dffb5292358afb8b8c87cca5e0b4e945cebe6f8398dc301c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amiloride_compound": {
+      "status": "待核验",
+      "sha256": "c81a06c2e9c95b745556fbf047f82a5bca80d0f037cc80706e119ef1424c11f0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nebivolol": {
+      "status": "待核验",
+      "sha256": "ec427a2709448a27d45bec5423166b91c87ff630a42011a776212e168da12bcc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "olmesartan": {
+      "status": "待核验",
+      "sha256": "64d1b3bfaf401f82abe5623cdb79fe218a4b35841e39deb6b2c884251a9ccc3c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "olmesartan_hctz": {
+      "status": "待核验",
+      "sha256": "824f31e23c28cc3161639d9ac51274796e45d96bc1055e9a50f47a0cfcdd93ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nicorandil": {
+      "status": "待核验",
+      "sha256": "d3052f4664eb0fd5e5359b2ea71d9e4851ff3aa05c76458e3d3869fd1368fbca",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nitrendipine": {
+      "status": "待核验",
+      "sha256": "c7593f3d31923d34b76d1ca43a935eb5da70444db23397dbbb4d6fd7423462c6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levamlodipine": {
+      "status": "待核验",
+      "sha256": "b932a24b7415382dafc98719e7194cdd1aaf79c841be7b5b656bd27b671158d1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bumetanide": {
+      "status": "待核验",
+      "sha256": "e4ebe6ffc474feaba80f8d67e4fe4703716af528ed47b9d6ba7ccf6912861a42",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "torsemide": {
+      "status": "待核验",
+      "sha256": "467174d1bd3c7e7addd37fa70f35936bc64e2a094836d8f35f8e37b84d27219b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lacidipine": {
+      "status": "待核验",
+      "sha256": "0953817f4ca67068c1775061c1e9d72429fd4aa2f91ca878aaf583dd4f9baa6d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pravastatin": {
+      "status": "待核验",
+      "sha256": "1e40004e69db691f3b68bf8ad6f70215b0481ef34a34bc13381f99b14638c049",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "trimetazidine": {
+      "status": "待核验",
+      "sha256": "35a72cb76b4b5ee9135023bb90acab6b6c116eb7886a98264567b1890abd2181",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ticagrelor": {
+      "status": "待核验",
+      "sha256": "49b9c8b51a24bd44fc69b30f13cb1c787c7ea0637ba7065c8df8c6d540e79533",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "telmisartan": {
+      "status": "部分核验",
+      "sha256": "e2bac6f5ae366666db2a19c0e35719e2a1e014d499ce1c076ae0126d5ab7170f",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/micardis"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/micardis",
+        "sha256": "72e701240cf0de1cf022b58217252c9c19d9e9c1536645f9224e74454aca2d80",
+        "number": "EMEA/H/C/000209",
+        "brand": "Micardis",
+        "active": "telmisartan"
+      }
+    },
+    "telmisartan_hctz": {
+      "status": "待核验",
+      "sha256": "8868ba409049bda6733396cfe7adee4b2ec9661fd1b7ad9fc67674b3ee646092",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bisoprolol": {
+      "status": "待核验",
+      "sha256": "d7cc70f53facb1182f0ab824da0011f0bd451a819bb69c2138f953ba9b521799",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluvastatin": {
+      "status": "待核验",
+      "sha256": "1bc4a0a0f8c6ac82c0bb3b002010172032b47c54017bfeea2751244af9cd09dd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "hydrochlorothiazide": {
+      "status": "待核验",
+      "sha256": "19ff8ce9951fa92e260bd6904d7fa1258b2dd9f752cf32a4e719db427ab3b417",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "losartan": {
+      "status": "部分核验",
+      "sha256": "595429beca797b627f7c8a5b35586ac79751779aa99723171de7c9e592cff31e",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "losartan_hctz": {
+      "status": "待核验",
+      "sha256": "bd4649a16cf4bf97b39f579c501784d1911de3be14df0e1215c4001a74c78c0b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sacubitril_valsartan": {
+      "status": "待核验",
+      "sha256": "a3e39d9892a7eaa16525fab3311cc8364a495182eddd0a523b60bc1279f824fc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rosuvastatin": {
+      "status": "部分核验",
+      "sha256": "5e86b8e020713663895ac55bf8e1c9f71b0258c3493892dc8c28b798e1f0f57c",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rosuvastatin_ezetimibe": {
+      "status": "待核验",
+      "sha256": "f6b2a67e2eca02ae6e8ff5ddca3def269738cf56f024215fc3d734be83b97bc1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "edoxaban": {
+      "status": "待核验",
+      "sha256": "a86d49e61913e69fbede38943083234945603d1ca2e8e49d2b0c6e4428dd7ce1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lercanidipine": {
+      "status": "待核验",
+      "sha256": "40746c1274858cd79e8847a5219b1fc6e6ccab967d5d77d19df3e57bfd832597",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "labetalol": {
+      "status": "待核验",
+      "sha256": "746e57e8b70ce642cb76359c91537344055001c97b20d9017873309baef9947e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "propafenone": {
+      "status": "待核验",
+      "sha256": "0e16d92dd967d94797e61c9a6bd523a28a8db91471b24171248dd910a0d69a4a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tirofiban": {
+      "status": "待核验",
+      "sha256": "7313a25aa43c17b13ea41f814c829ed97a79bcc0939b747b9e7e8e6580ac83a6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sarpogrelate": {
+      "status": "待核验",
+      "sha256": "785942b0c5f9e8e385774ac335b8cb9b5b578fc652828cfe5c5e46b869d4c382",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sotalol": {
+      "status": "待核验",
+      "sha256": "92a9807adfb078c108a7816cd8fff5b6f183677e34ea08d43f70119577a12692",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mexiletine": {
+      "status": "待核验",
+      "sha256": "05555ee9019523bbbecf579e5fdece629c666659f2928e8ee2d2b31aeea00fc0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amiodarone": {
+      "status": "待核验",
+      "sha256": "7eef5b67d1d5214f6bdc18b109a8d625c743fb59ff967e03902c77168e6a41c8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "benidipine": {
+      "status": "待核验",
+      "sha256": "b3d629c2469915ecd3fc4654bea489643d21d20239ef32f2f2b1aaf18a0daf03",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "arotinolol": {
+      "status": "待核验",
+      "sha256": "fa730eb678704515caa831e28f57ed0d13a21ad4fc8e0ccba3150f90eb0d5055",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nifedipine": {
+      "status": "待核验",
+      "sha256": "9f170e67378994713a43ebd5e5f5df9fbeeb86d164c71a73bcd19068efe88c30",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "拜新同"
+      ]
+    },
+    "nifedipine_gits": {
+      "status": "待核验",
+      "sha256": "5796f8ae1fa2e4e2df6a45dfe3437c08c9d1cbb427fab56a70e6aaa49305898e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "拜新同"
+      ]
+    },
+    "clopidogrel": {
+      "status": "部分核验",
+      "sha256": "ab0b127778b7767b0f33da51783ae14d06529e7857e4d737209983205eada521",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/plavix",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/plavix",
+        "sha256": "8053ea5a2c3425d85cf8b3aaf4822da4f3fcb072ade57f84d124d31162732450",
+        "number": "EMEA/H/C/000174",
+        "brand": "Plavix",
+        "active": "clopidogrel hydrogen sulfate"
+      }
+    },
+    "fosinopril": {
+      "status": "待核验",
+      "sha256": "fbde6a071319da155d2ccf080aab7c59e7598bbbacd8c7d74c19ebb116d82e06",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "valsartan": {
+      "status": "待核验",
+      "sha256": "fedbad7681d1c4ebd740c0d461e106b73bd40d2cacdd34081c1686f733071397",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "valsartan_hctz": {
+      "status": "待核验",
+      "sha256": "8772e2f947ddf974b21a6ea8ec6062a94183415c80917bea4e70c781f934a9bc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amlodipine": {
+      "status": "部分核验",
+      "sha256": "024d0796db3f4902c5f3ca0a458e1b5a7bec26297bdb6e04cb53f1aada1a3e04",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "苯磺酸氨氯地平"
+      ]
+    },
+    "inclisiran": {
+      "status": "待核验",
+      "sha256": "ff4a5185f563a4d23d0d976d5d0fa290ef93f3796081295678467c9fcb3a1a7e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "spironolactone": {
+      "status": "待核验",
+      "sha256": "a0de7f80a4a5d3724ac43e52ebb50f97ce9fec0402c5ace0c85929d3fb154c8f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cilnidipine": {
+      "status": "待核验",
+      "sha256": "67e8cb82a604cb5ade07229ced60fdbde74d9855279fd0bcf188eb3e09958bc5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cilostazol": {
+      "status": "待核验",
+      "sha256": "a2925bea3dede4cadef9e3eca768b3b17206f187630396e9e13c03c74bdd48be",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "benazepril": {
+      "status": "待核验",
+      "sha256": "fb2fb2ecbf28578445abe1a5de50e7bdf3f3b27d03b193fb5a1a031ca27b76f6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "simvastatin": {
+      "status": "待核验",
+      "sha256": "05e5414c70adabaa93bbcb3e8b711e958fb37f5e1b20e439eddf85c986793f72",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "simvastatin_ezetimibe": {
+      "status": "待核验",
+      "sha256": "945acc3e97a58d041658f99778c6de8d8eae03e902b97a41ad6d311e3aacff02",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dabigatran": {
+      "status": "待核验",
+      "sha256": "68ea61d85ad2f104fb5f7d7bbb1e81636a91941f1dd3cfab2455e16dd9b0dcb8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "metoprolol": {
+      "status": "待核验",
+      "sha256": "6f1b30ed6bf4a8ce819c6e1591d9138d4a1a8e88bf7f7e0ccd7be5779060ae54",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ginkgo_biloba": {
+      "status": "待核验",
+      "sha256": "ad54d1d72889332ce76bc3bf8e4c70ddf48f16f26d0b10b722f0b41974440ef4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aliskiren": {
+      "status": "待核验",
+      "sha256": "273060946efa38f6bf7a4412c15f955b63a4d6adeff0dbba08f8b8d3fb9e4de5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "alirocumab": {
+      "status": "部分核验",
+      "sha256": "9c78de7651710a58eee33b1c87ca6c581df1592704faf29ae15a3a0004a339ca",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/praluent"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/praluent",
+        "sha256": "9ba150ab1da84b3acea58f776003b71282312ed00ad43b4950febcd4648ed946",
+        "number": "EMEA/H/C/003882",
+        "brand": "Praluent",
+        "active": "alirocumab"
+      }
+    },
+    "argatroban": {
+      "status": "待核验",
+      "sha256": "3338d66e39e7783d0a67352ef1b59ff52f92c2f5b5c0a8a7c3423ea056d5f0c0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aspirin": {
+      "status": "待核验",
+      "sha256": "5e23dc4a8cfb7efbe32e7277a90f37667eeb8a48ab681f957654c7ea32a75b2c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "apixaban": {
+      "status": "部分核验",
+      "sha256": "0f2747e6643c2a09018c7e0e8056e7dd18349db6d40f8d26c050aa5c3639ee98",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/eliquis"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/eliquis",
+        "sha256": "21531643cfc95b87e315443367b209e3be3b66d6931db0082dbc0bf109b77c1a",
+        "number": "EMEA/H/C/002148",
+        "brand": "Eliquis",
+        "active": "apixaban"
+      }
+    },
+    "atorvastatin": {
+      "status": "部分核验",
+      "sha256": "3d1efa27a593a01b1f783fd0436584922089175ac0bc2be250e740215f4b12f2",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "azelnidipine": {
+      "status": "待核验",
+      "sha256": "0cac2989e7dd4c0c43f672703e64953d7a0c7b2cab6dbb8a2edab46b734d38ca",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "atenolol": {
+      "status": "待核验",
+      "sha256": "b2cda947eb89e2494fdf8b48302a675cac3e29f98f060a1e74a7f7c35097b2d3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ramipril": {
+      "status": "待核验",
+      "sha256": "3a70b7b0d616e2293dfbec8c5c9ff445903e5ab6a963cd87a9d79b6099a1f2ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ranolazine": {
+      "status": "待核验",
+      "sha256": "ed207bbcd84c8fec81cf6b12fc1ae07d0ec080c93422fc3e0f471e675cc8887b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "felodipine": {
+      "status": "待核验",
+      "sha256": "3c55bdf349dff7347337336927fa6d6e3053c5af2b051cab54c1aaa5a70f8907",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fenofibrate": {
+      "status": "待核验",
+      "sha256": "11391259e338a774b517e6c98f21b059ec9ca1d5f175d80664c43f8b16709793",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "enalapril": {
+      "status": "待核验",
+      "sha256": "0f3676155139b14c5b34d3ca3ede9edb275265f037d567ae20e959ef6a7203ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "imipenem_cilastatin": {
+      "status": "待核验",
+      "sha256": "e0a6add20902f232e13908076eb1a062c5a2696bde76cc6b5351407d739a581a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "itraconazole": {
+      "status": "待核验",
+      "sha256": "104e7524020691cc74418d7e51d716802bc68e1be3a54aaa4a5d4c84ecd61337",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "voriconazole": {
+      "status": "部分核验",
+      "sha256": "727b342d2c83fc7a7b29b78dddaecfd9c2a8ef712bd7cadda7338e7cdf13be2a",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/vfend"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vfend",
+        "sha256": "26f06f62d71cf35b285e28e065f9510bd9f43bb1e2ac3f9f6f72aa4af7c9eb3a",
+        "number": "EMEA/H/C/000387",
+        "brand": "Vfend",
+        "active": "voriconazole"
+      }
+    },
+    "clarithromycin": {
+      "status": "待核验",
+      "sha256": "c84cc3d3dba0eb4d5f6962ba31bbc2637c653ceedbb2e28aa030f94df92594a8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "linezolid": {
+      "status": "待核验",
+      "sha256": "2e73a54f347b3d349af82e4f47a7e8d874343fd01e970580fbf575cb53174f0f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rifampicin": {
+      "status": "待核验",
+      "sha256": "183bd92ddc63c3ab85d400751480765966e462da48aaf60d36ba4973de13f110",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pyrazinamide": {
+      "status": "待核验",
+      "sha256": "89289ddd7dafa630606429a3fcfa6474be42e3480c7c3b2d2478160fe99f1ac4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "piperacillin_tazobactam": {
+      "status": "待核验",
+      "sha256": "86db7035ae7d5ca24e71700b133177a33ac64f9ce60ffd35ed83b18afa95c810",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "trimethoprim_sulfamethoxazole": {
+      "status": "待核验",
+      "sha256": "64bcdb4f19a6d9ee219d391bb297d33d9f25fe5ba312e903b61ef8cbb0b222e5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "colistin": {
+      "status": "待核验",
+      "sha256": "35aa4a9d6e2a25cd1c4f133ce7111415178d18a4d0462223f3774ff351a37826",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ceftazidime": {
+      "status": "待核验",
+      "sha256": "daa13dcd2fc73552313d101be452119bb7501706c43b9ffcd2bc74ea8480b385",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ceftazidime_avibactam": {
+      "status": "待核验",
+      "sha256": "1c62433b5e96dfae0d664ad69d65cd670c6fd483c3d02496917574cf151de4a1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefaclor": {
+      "status": "待核验",
+      "sha256": "e90233f946cdfccfe81c91744aec9ac484403f2be7de9b888ae47f15807baca5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefixime": {
+      "status": "待核验",
+      "sha256": "b5e407a6e6a58331cb7fdb72fe9789de4ad0a3dea1e7323209eceb3b795134ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefepime": {
+      "status": "待核验",
+      "sha256": "d70a3aab3feec4ab5dd3f54106b4fc443bbc7b18f93a542ed024d138e79201ec",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefuroxime": {
+      "status": "待核验",
+      "sha256": "b5066fcbe4a07ab7e7f30b31b11eae229242db20756018c49078a2e0b941a6ce",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefoperazone_sulbactam": {
+      "status": "待核验",
+      "sha256": "26f62cb13d0f54d0e16610090ab7e394a313c9f4f262f4a84d2988cdcf694c0c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefazolin": {
+      "status": "待核验",
+      "sha256": "50f8adc4d281f5b2e04cb856d5cd2f1e9c4a7d036336433b5f6335c27e398229",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ceftizoxime": {
+      "status": "待核验",
+      "sha256": "825197a3da4c73c28533ef801420ab877b14d24646c844e33eddb38ec18d52a0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefotaxime": {
+      "status": "待核验",
+      "sha256": "71e632ce8de37d20d733af3c1079bde4ccd5f99b580303014fd6d94e21300667",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefdinir": {
+      "status": "待核验",
+      "sha256": "23354e2f7e6aa03ce1aa05f89f771d147dee9eddcf59f0ac4d7fea8a21c414f7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ceftibuten": {
+      "status": "待核验",
+      "sha256": "0d2c85088ac610c6ed124576db903c5498dd55db414bad3db9b4f21de8ccc402",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefradine": {
+      "status": "待核验",
+      "sha256": "9bdc1119eac22d59a74a3e504844f54d386aaf225acd5384a82adb07a02f00c5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ceftriaxone": {
+      "status": "待核验",
+      "sha256": "d01286882c628787ee6e0672bd1b00c9f749b17a4cd8a92779245fe42a489c6a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefmetazole": {
+      "status": "待核验",
+      "sha256": "ef1668a93afc199cd60a3e7937c03864e55787500e92199d7d8d9703cd60eb85",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cefoxitin": {
+      "status": "待核验",
+      "sha256": "0de93bd4c70d6008e6b319f97700fb1f7fd7af39dee3596ed29f4201384ebef7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ornidazole": {
+      "status": "待核验",
+      "sha256": "cbb9d9c5151a043401ba8f3cc5af1749fda548be11b5b4613d448cf1be17c061",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levofloxacin": {
+      "status": "待核验",
+      "sha256": "e4d4661ccc68ed91aae34a6cfc18fbb6a4703890f9fb11d359ee7d95003071bb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "左氧氟沙星"
+      ]
+    },
+    "isoniazid": {
+      "status": "待核验",
+      "sha256": "aefec9313605b4ee2486fe4e061c9b0c8cfd6160e874f23b28113f0812271567",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "neomycin_bacitracin": {
+      "status": "待核验",
+      "sha256": "670f370858e77976a837a2e4ca0c55470b0890d66e038151721fd4d1d4bce02e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tigecycline": {
+      "status": "部分核验",
+      "sha256": "f47c6b92c78d4eb31ccb042cc25a0a4e601366cc3c08239e4e0b3ce828c7af76",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/tygacil"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tygacil",
+        "sha256": "c79c159de5e1e09234dd0ec285c896f5796a5242551dd8d383d8119f1375aa37",
+        "number": "EMEA/H/C/000644",
+        "brand": "Tygacil",
+        "active": "tigecycline"
+      }
+    },
+    "tinidazole": {
+      "status": "待核验",
+      "sha256": "05b274c101d54627fdf6bd1087b4b19ae40f9f30808e820fb58022bd716ab058",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluconazole": {
+      "status": "待核验",
+      "sha256": "ac3a74a17bf155bcc0acefe961924d41c9395afaa8542b989b539e9d4fb06a94",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ampicillin_sulbactam": {
+      "status": "待核验",
+      "sha256": "c8ebedd89ab0aea052748b919d096fc04e9415f7a2119faf0c048642545d984e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ciprofloxacin": {
+      "status": "待核验",
+      "sha256": "4fb6b73a3b94f85d6fa74340e94262f43711ae8020ba7aa74b50508529f55382",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "metronidazole": {
+      "status": "待核验",
+      "sha256": "0cfd6ecd7d9a77cf65c32e91b4676a06ac4c464e3255199c63859e3e2eeed77e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vancomycin": {
+      "status": "待核验",
+      "sha256": "0a2348d92f3cb74d47d38f836f93810a4cb029340945e14f5ecc908fbe2fa6cb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ethambutol": {
+      "status": "待核验",
+      "sha256": "bb1c623ca327615319323abbd65e307d1d41212014d642d21d67f4b4f516f2a1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "doxycycline": {
+      "status": "待核验",
+      "sha256": "801d34d2d5d7bde6b04dc882dcd19aaae99b179421c6488c7d4350a7146c9675",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "terbinafine": {
+      "status": "待核验",
+      "sha256": "ee813b6d54cbfd8c4779bbbbfdad12b4a5315cc38e6dba128e1f570c591e5cc7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "minocycline": {
+      "status": "待核验",
+      "sha256": "720d0c4fa03f8a0f6c316f357d02acbe4fbe438de27869ccc73284c76c5f6c9c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nifuratel": {
+      "status": "待核验",
+      "sha256": "4221065142eec08e76a10d17c883f02ecda95af1904e804fac4b4f767773a503",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "polymyxin_b": {
+      "status": "待核验",
+      "sha256": "3ee8121a6d047dae9d282a903dba915efa3206345d610ceebbcfa62571bc1410",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "gentamicin": {
+      "status": "待核验",
+      "sha256": "1b594f991d00a851ba37fcf5a1d5bb8da4f48be36884c5d81ab2343430ce3e64",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fosfomycin_trometamol": {
+      "status": "待核验",
+      "sha256": "91b09db60ea9f9dea7349fcbda126562104b076b4af6ff14b9ac9bf03e793b6b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "meropenem": {
+      "status": "待核验",
+      "sha256": "1edd1cca9b1c1b03ca70f4bf8370797f8b2f73b8eb107ba453af52e7276a98e6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "moxifloxacin": {
+      "status": "待核验",
+      "sha256": "a864a034127324e0b6c6f3e5d00df3dd5f74c0bfb0d2ae6791fabbf97c3c8666",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "azithromycin": {
+      "status": "待核验",
+      "sha256": "debbeb51fcbe2b66110afebf94ac263df080b8db5b15e8d262c4e0c5d8b40270",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "azlocillin": {
+      "status": "待核验",
+      "sha256": "484180000be4780c54f83b024c1421eddf7ecbe1ab54594675c9466a7929616b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amoxicillin": {
+      "status": "待核验",
+      "sha256": "761d3fbdc8d22730805f178a988ce301c9a1dc111dac92b9757552c257e6e748",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amoxicillin_clavulanate": {
+      "status": "待核验",
+      "sha256": "5e3b4fa576033aec3b6831fe93bd6730ad8b50920c0837fcfc1e6b64d42234c0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "efavirenz": {
+      "status": "待核验",
+      "sha256": "a3a07af4f3ac9fdca309aa55513286e06cac83ad374517756adab1d8857c3ffe",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "doravirine_taf": {
+      "status": "待核验",
+      "sha256": "51a4e8785a77526c4f8b834ba47f00cb99815b21a05c8a80897d0e9945298393",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dolutegravir": {
+      "status": "待核验",
+      "sha256": "a7289285d2fc574f9d3188547396dfb0bba749a054f78d3e1342d8f1bb65b9aa",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tenofovir_alafenamide": {
+      "status": "部分核验",
+      "sha256": "3a66b1b1d90684c7a200241425318cb85f5a7d719c48d8cef303c6aacf2787cd",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/vemlidy"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vemlidy",
+        "sha256": "2f64cda22213f3957f0faa2d3efc6508bb26b314c0bc29731cd904143f3fd402",
+        "number": "EMEA/H/C/004169",
+        "brand": "Vemlidy",
+        "active": "tenofovir alafenamide fumarate"
+      }
+    },
+    "tenofovir_df": {
+      "status": "部分核验",
+      "sha256": "2dc17741770b1e01e179fc76d31360cb3ff524cb4588a6a86281ffa2cdfd63e8",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/viread"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/viread",
+        "sha256": "c771357519e8f154cc2449acac9a655f0529e3f394b04483c4956773f303be46",
+        "number": "EMEA/H/C/000419",
+        "brand": "Viread",
+        "active": "tenofovir disoproxil fumarate"
+      }
+    },
+    "entecavir": {
+      "status": "部分核验",
+      "sha256": "5f1be005d1fcbd2b4d40a2f4e8a35127482ead93716cd297bbc451b296a66f37",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/baraclude"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/baraclude",
+        "sha256": "1135da3acdff8fb201ab4d246502410f0ac67de5730aa3f527d998333f2a3455",
+        "number": "EMEA/H/C/000623",
+        "brand": "Baraclude",
+        "active": "Entecavir"
+      }
+    },
+    "zanamivir": {
+      "status": "待核验",
+      "sha256": "9c911aa350e24a325e0d5019b8ac3bfe621e63e56d68af22a6244d1694e838f2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lamivudine": {
+      "status": "部分核验",
+      "sha256": "4cb599366518093d3490f3dd96defaf7a32e3ef93d85b2d89b9d87e712c14098",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/zeffix"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zeffix",
+        "sha256": "fe0913c7c9d8b0aa5dc96339915c6852e926495947f6a040851f87214caf5b6a",
+        "number": "EMEA/H/C/000242",
+        "brand": "Zeffix",
+        "active": "lamivudine"
+      }
+    },
+    "telbivudine": {
+      "status": "待核验",
+      "sha256": "d10cbe950671ed456f930881dc308db023204d4d78671405858f28059a7b403c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ledipasvir_sofosbuvir": {
+      "status": "待核验",
+      "sha256": "815dd4f18b92f270e0cd9bab5dbb1b411d75df27c91e5cfc02d7b963e2a204fd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bictegravir_taf": {
+      "status": "待核验",
+      "sha256": "942d0c8ac650cd454b2d5e3dd2fdde129f305ee8ec654559f37bdceaf898ef7e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "baloxavir": {
+      "status": "待核验",
+      "sha256": "b0938b6cde179ab7296bf47af2e13f251b7646ebdfe5610fea731e3e4016390a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "valaciclovir": {
+      "status": "待核验",
+      "sha256": "eda779032c50f3919350ec184bec4da7caa37d904fcbfa6f1f279057f1b64d31",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "oseltamivir": {
+      "status": "待核验",
+      "sha256": "80a8492015db333bb004a782c3ace3fa647062884322184c4a2365d0e157bf03",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sofosbuvir": {
+      "status": "待核验",
+      "sha256": "d9fbc8849ca1e2806e69d6bf0bb8c43d764763a294c61f24bb4ccba5930c2cdd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "peginterferon_alpha": {
+      "status": "待核验",
+      "sha256": "9b97e4592785bdbf1dc412370b9e4fcba5aa9017eac8f39efc54fdb8ad25b38a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "adefovir": {
+      "status": "待核验",
+      "sha256": "a8fc4ef1a4be805b377f61cc43ec0e37d598dad8e2ee5fae23719aaef4b75499",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tadalafil": {
+      "status": "待核验",
+      "sha256": "f3fcaa72317c9356929e863a06db9e3c996b6485a366837d47cb00c278ee84cf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "alprostadil": {
+      "status": "待核验",
+      "sha256": "90185e24c4f5514b67df4f5da0cd8dff5f7335c3cd8cf10f1343a9fe191c1c3f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "desmopressin": {
+      "status": "待核验",
+      "sha256": "f40a89a234a9cea0e33168ed35c67b95be08d7be3c4cb0aac1462a62a10a7ea8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tamsulosin_duodart": {
+      "status": "待核验",
+      "sha256": "80a0c58e75b49d0543b0f30e2cf95b971ac2b3eb199aa757301b6d77faded983",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "oxybutynin_er": {
+      "status": "待核验",
+      "sha256": "a9b37154edbda66c6aac5656f0b49b70e363922d87cc6ff80ea21c867ddc37ee",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fesoterodine": {
+      "status": "部分核验",
+      "sha256": "0ceb2399d1da2cf58bb5830184eb94736dde9c03d7540dc262d02bb6e2de48d6",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/toviaz",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/toviaz",
+        "sha256": "291d62643cd5265d35b99c4a23e15607159ec0eca6fe892fca82bef1d2e33875",
+        "number": "EMEA/H/C/000723",
+        "brand": "Toviaz",
+        "active": "fesoterodine fumarate"
+      }
+    },
+    "dutasteride": {
+      "status": "待核验",
+      "sha256": "42198eded7adfecd3c68b54dfc0c1abb14ffec40e0f01d6c0a9085dd0e716983",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dutasteride_tamsulosin": {
+      "status": "待核验",
+      "sha256": "45d95cf895697e6d52619b10f91aeeb6753a571e4bcb2796ed66fe7b416dc1ea",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tolvaptan": {
+      "status": "待核验",
+      "sha256": "04220b14638d43067dd99ff8db8fa4cea54fa6f198447b6b9757cdbf49e05b3a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tolterodine": {
+      "status": "待核验",
+      "sha256": "a268db3237ec14f51186c65544c914e880d24feb37398bef9405e1bca3130a3c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "potassium_citrate": {
+      "status": "待核验",
+      "sha256": "ad09c1b16a72a918ed3898c4488434d5844704a9b3fa8de5c56ce9c02d02bea6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sildenafil": {
+      "status": "部分核验",
+      "sha256": "5b92292058ce60fc1ba8440b58ac0c29e5408917527e02c309616a520ca4dd29",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600237/YPSW202600237.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "万艾可",
+        "枸橼酸西地那非",
+        "西地那非"
+      ]
+    },
+    "sildenafil_odt": {
+      "status": "待核验",
+      "sha256": "fc199d4c7c35fe91425c1a1620a16a179bf2972ceb54d12f50bc4edf6765d8fa",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "万艾可",
+        "枸橼酸西地那非",
+        "西地那非"
+      ]
+    },
+    "doxazosin": {
+      "status": "待核验",
+      "sha256": "b04442d96720a2a860d6d72367d685c2e0386eef12caa6228e2564711e46d769",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vardenafil": {
+      "status": "待核验",
+      "sha256": "9884d8d109e9cf640f09af7ddb39451a25fc5014c7118fd4d476d1595d170015",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tamsulosin": {
+      "status": "待核验",
+      "sha256": "c07cd8146dae436d1344206d8a90787f670572c0d6a3438c3aad5fafb0cfa825",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "terazosin": {
+      "status": "待核验",
+      "sha256": "3b90a6ba2bfbd7b02b085cf911d038729762ed3309ffecb65728de2fe4b392bf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "papaverine_inj": {
+      "status": "待核验",
+      "sha256": "238fa9167c1a4e02f88a404dae00cc442ec5b9c937426401b08656147bcee142",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dapoxetine": {
+      "status": "待核验",
+      "sha256": "d54e8f515a1f099af8f521a2598d92b299f6c0a05cb7d052a9c445d3e802dbe7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mirabegron": {
+      "status": "待核验",
+      "sha256": "6c924933e42f1988df6e98e43cc534a4a7ac530b739254e46715617622eee8e5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "minoxidil": {
+      "status": "待核验",
+      "sha256": "a79e764f77dc28b97ec40a24b6e73b158dca2051508dc01b90b12a7e51aa2ecb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "minoxidil_topical": {
+      "status": "待核验",
+      "sha256": "bc7c842bfa2f9b5ebae1bc387659aaf67bcd733eaec391c8b6ee1c7825fd5cf5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "solifenacin": {
+      "status": "待核验",
+      "sha256": "e03ff4309961cdccaf25f95b3ee00b63ad707c82d0a00ae90742d9c05c702f05",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "solifenacin_tamsulosin": {
+      "status": "待核验",
+      "sha256": "7a3d0d1ba8b0b7d6e11a9369c1c97910ea53d03203b4e5346f6b472d3490ec61",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "silodosin": {
+      "status": "待核验",
+      "sha256": "6c1c1146c47962f992059473a2ec3d8e562e7e978a7b0117ba8cf5414785bf44",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tolterodine_er": {
+      "status": "待核验",
+      "sha256": "3e4a43bff75f9724690343dafb11f241a35d6f9e5a2470c3096f28be7627adbb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "finasteride": {
+      "status": "待核验",
+      "sha256": "11eed0e190f41a98d5ab42df08e94ed097a99a3180bf628a72e50b5b95831d19",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "finasteride_1mg": {
+      "status": "待核验",
+      "sha256": "9b79b87561075192ab4222019c10fc0eecaefeffa126e2acde2079badce34148",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lactulose": {
+      "status": "待核验",
+      "sha256": "e336182749c7ac636c043276f761cbf14bbffdab232507c88ecb3678550be06e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lansoprazole": {
+      "status": "待核验",
+      "sha256": "7245636650289a8c166c9036e186506120753b3154d10502e41b1d68ad95c2d8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rifaximin": {
+      "status": "待核验",
+      "sha256": "c6504ad89933f5d2fcdc52a6ac26caebbb521aa892fc73883a2eba2220cd2f98",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pinaverium_bromide": {
+      "status": "待核验",
+      "sha256": "46519ca16f4e96e6fc3160406f0dc3b4ca740bfdb0b29aac30440e4fb066d267",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bifidobacterium_triple_powder": {
+      "status": "待核验",
+      "sha256": "007a70a4fb50a3180824b6a50dcf5bff7b1ccc77bc44696b9c6634d05b28a21f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bifidobacterium_quadruple": {
+      "status": "待核验",
+      "sha256": "8baa80a0d3cdaaed28d2b6e8013386f356577f37545693b354211fc81eadc10c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bicyclol": {
+      "status": "待核验",
+      "sha256": "b9cbad6c45908b85401715d8740e56187cef0317c884b1abdc628e9f72b7da20",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dexlansoprazole": {
+      "status": "待核验",
+      "sha256": "a6045f0bdedd2bceeaf819990e0d2c68e583316c53e142b2640531a45552bab2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bacillus_licheniformis": {
+      "status": "待核验",
+      "sha256": "0a0f7013839a057940701d1ae51cdd9a3681e2ab946a4c010e197ffc0d4b42af",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "esomeprazole": {
+      "status": "待核验",
+      "sha256": "1d71f0139e4b40e412690db459583f2f31baa902cbef411733f654e5bbdd4fe9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "nexium",
+        "耐信"
+      ]
+    },
+    "glycyrrhizin": {
+      "status": "待核验",
+      "sha256": "37906482348def6cef5495dfa6975fcfeae7a93c274216774a672fbd1763e5fc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "domperidone": {
+      "status": "待核验",
+      "sha256": "c930e123f880bdf87d7738fd4780efa3a1e627399b93ab6c6ce5fef06b67be61",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "octreotide": {
+      "status": "待核验",
+      "sha256": "ba6a8a8ee8c691704610637327dcf07b1e940ae3734a8a23388c250c4245db2c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "omeprazole": {
+      "status": "待核验",
+      "sha256": "b0c79693ae24188c9427c01e1bcf309e3573ac9e03f089035c830f18b7e2bdaf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "saccharomyces_boulardii": {
+      "status": "待核验",
+      "sha256": "75532cb2e9dcb9447ca670de35aa5bc1d07f324941eaf2fd909e6397052b13d9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tropisetron": {
+      "status": "待核验",
+      "sha256": "6c91f2fd72f384b9a66636304ea1d5b37008aa9738f1522cf715ff86a924d4ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lafutidine": {
+      "status": "待核验",
+      "sha256": "8733f1f8af4e76d2b3c34e70c366b0b505d3f5443245592bb2ed713bc8e1952b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ondansetron": {
+      "status": "待核验",
+      "sha256": "3a629604d09b8464246b1a243297a14605c5aa35dc2c25095697cc8629b2acf7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "teprenone": {
+      "status": "待核验",
+      "sha256": "3f6767d6b3885fad777085fa4c3d0fbcab3d5b559dbdfeb97b33e125d446f00d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mosapride": {
+      "status": "待核验",
+      "sha256": "ba0506d91847f87430a5c98ca1b9838fc3b863abb9a2202d7ee4d0b0033f3d58",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cinitapride": {
+      "status": "待核验",
+      "sha256": "980e72a09b5987f8d25a76f221a623ef6483d1049ea681610fb14289998d6b79",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bismuth_potassium_citrate": {
+      "status": "待核验",
+      "sha256": "451219da31668a0b9a63b57f18777eff76446b4d52a2faf498284165185e63d3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "granisetron": {
+      "status": "待核验",
+      "sha256": "8b4173438ed70c6de1743479f180aced619a82ae3eb8a1014434308b8532b264",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "famotidine": {
+      "status": "待核验",
+      "sha256": "e925bfcdd74e46d19c41fc185dca34185ecce6c5b5226a472358fd360f1bc578",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "esomeprazole_sodium": {
+      "status": "待核验",
+      "sha256": "ad5211b833aa7f4692806da673012995c747ea57dec2c0ed29bebe630d9d8abf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "nexium",
+        "耐信"
+      ]
+    },
+    "pantoprazole": {
+      "status": "待核验",
+      "sha256": "22588424e4e932ff70738f516f453d43c02c91c23b82d17a6337c9c024aed1df",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "loperamide": {
+      "status": "待核验",
+      "sha256": "b90425bf8e919af9e5f9b0422f1fcf216a01b73b14aef0fc62f79848ce13a1db",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ursodeoxycholic_acid": {
+      "status": "待核验",
+      "sha256": "094870e089b25c11b49fa8a7829503561cf02af58fe06241a97ac0cd60a3eac3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rebamipide": {
+      "status": "待核验",
+      "sha256": "c6312dc9950c1df6a09158864ea348573c47078d8bf1a1432c47442a3b0cc709",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "somatostatin": {
+      "status": "待核验",
+      "sha256": "c5b92d4391e596fb48966fdd6a2dc00feb78fde5336f480b95d38f8f44f0d12f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "itopride": {
+      "status": "待核验",
+      "sha256": "05aa9d3d03e45c0e9e30987c793d0278dc31ffdc96dd0f3d6a4491a1b29c6cd1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sucralfate": {
+      "status": "待核验",
+      "sha256": "c859a14ff9d1bbc61eca85bd3aa652ec63bbe56cb31eedb4ef4326ff1cc3f038",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aluminum_phosphate": {
+      "status": "待核验",
+      "sha256": "59644ba3c9f765cab0423abaf706d9bde9825db1ea814e6e384238c49d399d1a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mesalazine": {
+      "status": "待核验",
+      "sha256": "94485cf7fc164d8e86af73e805d6f40b13302cd344b172bb90435cc6280096ad",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "polyethylene_glycol": {
+      "status": "待核验",
+      "sha256": "d0421cc65b77c5c836399625a920b8768513e236a40fc64e9b787b83d12a744e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ilaprazole": {
+      "status": "待核验",
+      "sha256": "11a70fe4d1cbfa9491380a62abbd29107fa475bf05ad23010d07c1e85aef2c84",
+      "matched": [],
+      "review": [
+        "https://www.ilyang.co.kr/sub/rnd/pipeline?language=en"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "diosmectite": {
+      "status": "待核验",
+      "sha256": "be364b6f43cdc9c070bf9360b46d8ce8c9d76188b371d12214075e543cf4bd72",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cimetidine": {
+      "status": "待核验",
+      "sha256": "dba81fb1095d98906c1d814fda8279186bd02383358eae04ccbd74f673f9dc99",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clostridium_butyricum": {
+      "status": "待核验",
+      "sha256": "01d33843cd9f0f4c5396915f094db759411fada9a28aca397c2b7ffe13d43916",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "hydrotalcite": {
+      "status": "待核验",
+      "sha256": "31d84e5c9b665d31f8618a320f2a36b4498fb4a463d184dfeee38f9ed3c66ab7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ornithine_aspartate": {
+      "status": "待核验",
+      "sha256": "9e1619d0bcde3c963ba05981245f72f62fb728b71a37cbb31457f414275178d0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rabeprazole": {
+      "status": "待核验",
+      "sha256": "eeaa3af8a103a89fb95dab40bc105a711348f05f8719a305e9ee6d5e91295503",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "trimebutine": {
+      "status": "待核验",
+      "sha256": "07f3ab0387e7a1542f13a86eb02da9c5c51203997062947d469a8cf6c9644441",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluticasone_cream": {
+      "status": "待核验",
+      "sha256": "e7306f8f249cc352ea3dc6bab3c05135907b8aee3d8daaf6be64fdca8bad25ca",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clobetasol": {
+      "status": "待核验",
+      "sha256": "ae082a497e8d6f960d09800b2938a6399c63fa21122e05d6a65238fbb72c948b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tacrolimus_ointment": {
+      "status": "部分核验",
+      "sha256": "3ae077c9c468c6fe02f79918836e174e84a41644bb7a49787c4fa8161fdc3540",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "tacrolimus",
+        "他克莫司"
+      ]
+    },
+    "tafluprost": {
+      "status": "待核验",
+      "sha256": "145114ec1f7056de2f45ba72911ecb66a7a6eb8148d6f051248a6403260181b7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clindamycin_gel": {
+      "status": "待核验",
+      "sha256": "4c536c0199832ae2da5448a3bc1864b14bcaffa413b0eb974f2e10e4bef4a310",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "crisaborole": {
+      "status": "待核验",
+      "sha256": "2012fe0cf0bd90546375aeb8e37c1a5bc416382a0304b4bbc2d7b4f8e78111ae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "gatifloxacin_gel": {
+      "status": "待核验",
+      "sha256": "8e2c7aebcdb540dc489ed09e394d803cda746de027d859370ea33caa57392472",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "calcipotriol": {
+      "status": "待核验",
+      "sha256": "193e8a5cc58fcbf5a299a8abd7ecf05e2f21f6482031adc2e11e5405109e210b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "calcipotriol_betamethasone": {
+      "status": "待核验",
+      "sha256": "0af47aa5a09b6db6071b028430a5cef8fc568f733ad18b8c400cb6b55b3cf6cb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rupatadine": {
+      "status": "待核验",
+      "sha256": "92fa5af0ba4038ebf6fd26613ff63bb183278be2f4e059126908a7546af473b4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "halometasone": {
+      "status": "待核验",
+      "sha256": "d6605cdb444f7252cddff3d80134eb466c0123851ae6422688dda86cfaf7f847",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pimecrolimus": {
+      "status": "待核验",
+      "sha256": "f9944604cc15d25164de69d75b2bfa3862178b278a5eb4da88fda444c1244ba3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mizolastine": {
+      "status": "待核验",
+      "sha256": "2956c5d200c146746eaf7b88658d269abdfd35405dd7e27db333704dfed1da85",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "imiquimod": {
+      "status": "待核验",
+      "sha256": "a61854391dfe265a6b0c08b3ced954e9296487673fdea16ae180537097c8ae9b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "diquafosol": {
+      "status": "待核验",
+      "sha256": "b61cb5aef29bb4440f34d5c8778a1464e5e83f0c00e1dc22f122f20c1c5bf3f6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tropicamide": {
+      "status": "待核验",
+      "sha256": "242eee212de771e2b99e93200d6a6004a449527c71468944394df6968f824dc2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fusidic_acid": {
+      "status": "待核验",
+      "sha256": "abca0aa60e56bcd4999000ad2181e060e45463031c68df5090a33206676655ef",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nepafenac": {
+      "status": "待核验",
+      "sha256": "bf8943388f7a8308947d430e5d9df9d2d7b32cb11ee891e1c63d3e1fdfd2b473",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tobramycin_dexamethasone": {
+      "status": "待核验",
+      "sha256": "40a31c1519ee0af5bb0b623474adde998d3b14d093b80ac7b1384d2d64f94ff9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "brinzolamide": {
+      "status": "待核验",
+      "sha256": "82c186bc787d4eaf2f0e743b19d1d76b955750ca9596e2dec659843104d55f6e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "conbercept": {
+      "status": "待核验",
+      "sha256": "f46f8de0ab257ce64fc23dd6d544834e07b222b7d2ab24c7a556cfaf3f0eec06",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "isotretinoin": {
+      "status": "待核验",
+      "sha256": "1f2394de489e554c51dcd50f231eaa3c563d877e8bb3831b5623f79276aaf7c1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "latanoprost": {
+      "status": "待核验",
+      "sha256": "61a425a073be3d4108bed8182e8f86399d5aae22a3c9bdc5a43a5a3cd11d47d7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "latanoprost_timolol": {
+      "status": "待核验",
+      "sha256": "2d8bf35884948c2280c629de0dfc4af14a0ba0cb51b899fac1b5a394e337f48d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "travoprost": {
+      "status": "待核验",
+      "sha256": "500c0b2bc942a0ba29ec61d6ce81ee11911209594394f3ca33a90e1382e23252",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "hydroquinone": {
+      "status": "待核验",
+      "sha256": "0424d9555d90b4313f125865532a0fbdec3520a89d65d3e38ad07d9a63fd2d46",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "zinc_oxide": {
+      "status": "待核验",
+      "sha256": "4c2692133bb91677f08f21908d40cdbf54dbd32f883585c83f1216a111cb4df0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ofloxacin_eye": {
+      "status": "待核验",
+      "sha256": "49c062850248de3bbf548e7962d72d776600e7f9007f75c507cd047680528c5d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dapsone_gel": {
+      "status": "待核验",
+      "sha256": "3321d0ee3026e722f969f487913cccfb7bfb40bec931112a98d4f5d2209de03b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "loteprednol": {
+      "status": "待核验",
+      "sha256": "43af6c87fa783224da40ba3258d2edc1fa01099446cacf5b6d4dfeaea6d53918",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bromfenac": {
+      "status": "待核验",
+      "sha256": "c7a976faa206e942158a8307b4626b549a8c433c35da03107b5eb63580857973",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "brimonidine": {
+      "status": "待核验",
+      "sha256": "3c8c3b6d8e12919b1ba0d23e958060c0c39311a5d7ea4883357a77678f9163be",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sodium_hyaluronate_eye": {
+      "status": "待核验",
+      "sha256": "2c06f130e28f382d4c0c1cb69d104d860b42d017f46421f1782db4a33e58ebe4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "玻璃酸钠"
+      ]
+    },
+    "azelastine_eye": {
+      "status": "待核验",
+      "sha256": "e99853dd3d432bd0664ef153327d32dab6a138df72f8f7b619b7b15f2f8d63df",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "miconazole_nitrate": {
+      "status": "待核验",
+      "sha256": "2cc3981a5ace54c3b66dcd722aafca2a6984999c2c7b3fcb44be2653a7430f2e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mometasone_cream": {
+      "status": "待核验",
+      "sha256": "bb5fba9a1b06d21baa9f0ecbfeb2af5213db201e41b558b94685b0a1a66b0baa",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "mometasonefuroate"
+      ]
+    },
+    "tretinoin": {
+      "status": "待核验",
+      "sha256": "c6c877630cf6bf5ef69afef33ebe68c6bd718d9e068144a24f29eef66770d321",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "polyvinyl_alcohol_eye": {
+      "status": "待核验",
+      "sha256": "b70eb552dc3b75265d58c471add5112b6f074d6aa2d6234b841d76c8ccfd3b43",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mupirocin": {
+      "status": "待核验",
+      "sha256": "139490bf55b96ed7b71551326b78919b9d520916749dd1a4e31ed7503361d09a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "bactroban",
+        "百多邦"
+      ]
+    },
+    "mupirocin_nasal": {
+      "status": "待核验",
+      "sha256": "cef6730be2a16b468a88c4b4e315fb9c87ab569d28413e0a8881445be8cc1cd5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "bactroban",
+        "百多邦"
+      ]
+    },
+    "bimatoprost": {
+      "status": "待核验",
+      "sha256": "f13fd90dde09fd869e0f43780de3dafc0aa24f9a9d0fb1bd5cbdb754eef6eaa7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "benzoyl_peroxide": {
+      "status": "待核验",
+      "sha256": "adee3411fbc037ddcf88e0f6e81f9a1172ca44a8fa3de06da764742a2a5097e7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ketorolac_eye": {
+      "status": "待核验",
+      "sha256": "e17d2403b49c8bbb9e47f9157497b37fea16abb860020d61f06246708e6ee3d8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ketoconazole_cream": {
+      "status": "待核验",
+      "sha256": "db5e4554abc94752c078b76fdda9772481eb6758f965c99bfa64de8380d13f15",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aflibercept": {
+      "status": "待核验",
+      "sha256": "23926905d6430f0e32b2c80b59f2cc77e2efe25790938c0ba11f8b968ff65144",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "acitretin": {
+      "status": "待核验",
+      "sha256": "c8c5eb8344dbe77d94f493f61b83620e00017868c5c88ce5cf01905a9e06de39",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "adapalene": {
+      "status": "待核验",
+      "sha256": "103636e0bd2fd6db107ced0573c029e6a260280b8ff50f79f22741ec63d63476",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ranibizumab": {
+      "status": "待核验",
+      "sha256": "5775d82eec6f65a8f18ee3fc835e4058491f16a51f6011fc39dc89f2d5609c25",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "timolol": {
+      "status": "待核验",
+      "sha256": "d283a134b229963d2d4256d10c4e22741c0dce3a9fffbab977fac89799e4ba9b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "podophyllotoxin": {
+      "status": "待核验",
+      "sha256": "d1b07da325c1445d2f16bcd94e1324fd4a3ad596cab1a18c3c2dfa96dd887160",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "butylphthalide": {
+      "status": "待核验",
+      "sha256": "3dd8591a0e8cd7825ff96d6dd99fc15be6c9fa706426c783c2b24d6c02d5e298",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "valproate_magnesium": {
+      "status": "待核验",
+      "sha256": "026f018aed54bafa7f43643803df82bb82b79bf7bf76eac1d89f8a5b19839d5c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "propofol": {
+      "status": "待核验",
+      "sha256": "986bd40954f14eb857c3ea76aa8608cc1261e0135e4e6e920d81f7e643e51f0b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ethosuximide": {
+      "status": "待核验",
+      "sha256": "9801227e44be35d721bbc2f69c38fb8346caa3c5d4a428ce8ee30a0df608b755",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "penfluridol": {
+      "status": "待核验",
+      "sha256": "fdbc2bc0f09bc21f15cb956381d863fbd41bec30127851bf92c04c74f2154cb1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "zolmitriptan": {
+      "status": "待核验",
+      "sha256": "b681ac6033361dae552b01c9c6b9664c5e18e11c736e768966370d56128ecfad",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "brexpiprazole": {
+      "status": "部分核验",
+      "sha256": "31f3a54d2aad4928e26785b676178de0d31eb6318bd73437ebd27871578a6439",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600052/YPSW202600052.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "布瑞哌唑"
+      ]
+    },
+    "etomidate": {
+      "status": "待核验",
+      "sha256": "6f6a4b9445c71a18b66306d7b8450c4d75c858693fdb8dbc94bf9fd840bd77ca",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "eletriptan": {
+      "status": "部分核验",
+      "sha256": "1db4108d2f70fba48d19d1f564ab9f2e3ce1f5beb9836d42c686206f74ec2b00",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "edaravone": {
+      "status": "待核验",
+      "sha256": "68aa01a44d02d85d94bb34d0d44157f0ad06de0dfa3bdb98a3d106bffaed057e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "betahistine": {
+      "status": "待核验",
+      "sha256": "be7c0cddd2687f40e9d2d919558aca450cbaaa74492ed9e1a30a05d5af22ca61",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "risperidone": {
+      "status": "待核验",
+      "sha256": "28a5fe23716e8f2976e11105ac4ee85783618d65c7626d1e38323764d1e9f097",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "risperidone_la": {
+      "status": "待核验",
+      "sha256": "560131a52af198dc52c79f5ad629451e85b18959928a3fbb77412df9a73aaa6f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "善思达"
+      ]
+    },
+    "gabapentin": {
+      "status": "待核验",
+      "sha256": "87b653071a742f8fbb031dbc484a4ee447b8e7739791222c933538036582d850",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lorazepam": {
+      "status": "待核验",
+      "sha256": "b1d931d80e53e2ae254947c90d975391e93288ed93f7987dad5d6f0e0952b574",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cariprazine": {
+      "status": "部分核验",
+      "sha256": "cb9780d3737c40cff455206749ffe14ec351d24716756a1ebeea84fa41d6a50d",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600526/YPSW202600526.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rivastigmine": {
+      "status": "部分核验",
+      "sha256": "fe669fbc5bd22c624b8d6419e3efff6eb1a2dfc7eeb0bf3f137098688aab056c",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/exelon",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "艾斯能"
+      ],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exelon",
+        "sha256": "4af6946ebe23c03d672de43e439206c7eac1733a01af8a944487e380dd2a3a13",
+        "number": "EMEA/H/C/000169",
+        "brand": "Exelon",
+        "active": "rivastigmine"
+      }
+    },
+    "rivastigmine_2": {
+      "status": "待核验",
+      "sha256": "d8c7ef07c9d731546d3989889f9fffa89983aebab2cdf7f6b9be1cfdae15557b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "艾斯能"
+      ]
+    },
+    "carbamazepine": {
+      "status": "待核验",
+      "sha256": "f765f2a394be745fd7202d884f6ce5589999b790560f04cf969b4491d1e6fad5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clonidine": {
+      "status": "待核验",
+      "sha256": "e2d7d3ae97cedf8f36381d6bee255654d9409ff93d48fe195fe91bac18baf98f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "eszopiclone": {
+      "status": "待核验",
+      "sha256": "90a8549f5344b701cfd7e7f3d3714aa93beda07e5c969b4d5393fd4925785633",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dexmedetomidine": {
+      "status": "待核验",
+      "sha256": "83bb62d45b0337bcb3552c6dd1ad8418d722e4556aa20e9cddad9d8989961769",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "selegiline": {
+      "status": "待核验",
+      "sha256": "a6fda684c4e10398af9bb221d3f78db07e6d42140b0e740eab5c0c91635af0d1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "perampanel": {
+      "status": "待核验",
+      "sha256": "3af76d7c8d063ca98ea036d4e388bd82774c11861d521ee5571ad84e7892b443",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "midazolam": {
+      "status": "待核验",
+      "sha256": "9cace57ac5edb147075630b3904d71101ef42b4e2fb3c73ec73961c5034471ee",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pipotiazine": {
+      "status": "待核验",
+      "sha256": "0041b0e63a6d4658d87736d380c27b643feaa99644716f5d47f280dafadff412",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "methylphenidate": {
+      "status": "待核验",
+      "sha256": "1b0c5d494bda286040e81211997e16066c5c3e1465e2b3bc28e6897b9816d90c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "zonisamide": {
+      "status": "待核验",
+      "sha256": "3b60f4b4d9f07cabbf610f1c2a4ae95e0919656dde9b5d8d22d5d2a7d0db50f2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "quetiapine": {
+      "status": "待核验",
+      "sha256": "2cd97709863baa6b15bb093bc7e015076d226c86ddf7f4724847d6cd3fbb55cd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "diazepam": {
+      "status": "待核验",
+      "sha256": "9cf05a29903b1f1bd3f9a11133e25ccdbbf0cc898d50fc4e6366f7914fb2a56f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "donepezil": {
+      "status": "部分核验",
+      "sha256": "852cf9b2bfcd4e083097e3c9a76d2d7bf1b5086bf75efeffba6e99a2f032bd51",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "donepezil"
+      ]
+    },
+    "cannabidiol": {
+      "status": "待核验",
+      "sha256": "47d2ca7184480efebdf2659a734af8c6a879f0e9abb4e96d080a42f1113eb8ce",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "perphenazine": {
+      "status": "待核验",
+      "sha256": "e44d4edb27a33309c6173571874ef5359ff6856d5d2dfd16a1e7ba6abeda7a12",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "opicapone": {
+      "status": "待核验",
+      "sha256": "c92f0c9eea10a96af304385a5272974e66db976f1c7465185156e10f42fbeb5a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "oxcarbazepine": {
+      "status": "待核验",
+      "sha256": "e6ded6adc82b4f50e26b9dcd9830950e677901c376fe5848cbe25e0cd438eacf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ozagrel": {
+      "status": "待核验",
+      "sha256": "a9ad3068ca110e8a1a99d995d3695185d9b4a0a476f9fc9dec4de2eeb305cf17",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "olanzapine": {
+      "status": "部分核验",
+      "sha256": "3ce7007b5f0a03b9c006e2a3327d36202b7d5300895ae7198eecdb7f9157640a",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/zyprexa",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "再普乐",
+        "奥氮平"
+      ],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zyprexa",
+        "sha256": "81df28c37d98222af05646b6e108abaf19b84ae62ea73c5746402b2ca3e9d39e",
+        "number": "EMEA/H/C/000115",
+        "brand": "Zyprexa",
+        "active": "olanzapine"
+      }
+    },
+    "olanzapine_odt": {
+      "status": "待核验",
+      "sha256": "2235990cd29921aea050e59a2ea42c8994050a19eb201eb044863cc79190b674",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "再普乐",
+        "奥氮平"
+      ]
+    },
+    "oxazepam": {
+      "status": "待核验",
+      "sha256": "28c4afaeb7a963270dc636ea4772a84b57ce60f31db94c197c443ca1d73dbc78",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nimodipine": {
+      "status": "待核验",
+      "sha256": "633a6bc26bb52747dad919f794f507b454d1d9a7ad09d3fe08c845e93a381d09",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "levetiracetam": {
+      "status": "待核验",
+      "sha256": "582946b2ebd911fdc5b1161278814f2e440519c232cb9d6d2d187b4481275cc7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "blonanserin": {
+      "status": "待核验",
+      "sha256": "129949cd23bee74a60bb78bbea32f279e8cda5c69eeb615e3bb6648be7c754db",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "brivaracetam": {
+      "status": "待核验",
+      "sha256": "4427c61b09f9cf62649fddfe8b61cb9e4bf7b73cb317ca5ad6c55ed29c10760a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "paliperidone": {
+      "status": "待核验",
+      "sha256": "35535ba2c67a96433d813bee4f1c57ac81f43d0ea9c5f385e320e1663722423e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "帕利哌酮"
+      ]
+    },
+    "entacapone": {
+      "status": "待核验",
+      "sha256": "88ca8506bfddad7207faf223b996cdb52657a5d0f6118d6c652a6aff30776fc7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "zaleplon": {
+      "status": "待核验",
+      "sha256": "833743a969a7f1695044f8d63b3442027b89838d47c2b6b5fd5609b17505085e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "primidone": {
+      "status": "待核验",
+      "sha256": "1e70a5406d2451d86568349b8ecdf00578942c1f7e0c17cef39da7f2b530eb23",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "topiramate": {
+      "status": "待核验",
+      "sha256": "ac5a4ff69e6a51b68c060f2fa15594abc0053f56cb6436199b97550215692e96",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "atomoxetine_cap": {
+      "status": "待核验",
+      "sha256": "7e7920ad6b5cad4917b2bc2fbdbe74edcf45c7eac1e8f63fae1fba9258239c57",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lacosamide": {
+      "status": "待核验",
+      "sha256": "04fe20b9794e28723aa40321ea1a464b9393ab1ca1902bdfa007328e833fd7a3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "vimpat",
+        "拉考沙胺",
+        "维派特"
+      ]
+    },
+    "lacosamide_oral_solution": {
+      "status": "待核验",
+      "sha256": "fe7d4ec6b334b38d199405bac1bdef826c05d09e5bd142ab6293595a8c6b57f4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "vimpat",
+        "拉考沙胺",
+        "维派特"
+      ]
+    },
+    "lamotrigine": {
+      "status": "待核验",
+      "sha256": "283416988f45e905970b8c68748d5c71cdc5975a84f812278d716e41c6841fc2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pramipexole": {
+      "status": "待核验",
+      "sha256": "b725aa9c805e3e9214d1f3860c57a08dff240331a40f7d77484c1114f65433b4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pregabalin": {
+      "status": "部分核验",
+      "sha256": "02660a41eecae154ffe0db52999f3ebdecd33907b9daf6ea323ca999195362cf",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "普瑞巴林"
+      ],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyrica",
+        "sha256": "808913bc2eb964a99ec33320ee70bbe2e15dc54ddcd7ac20bfa270abf478169e",
+        "number": "EMEA/H/C/000546",
+        "brand": "Lyrica",
+        "active": "pregabalin"
+      }
+    },
+    "tandospirone": {
+      "status": "待核验",
+      "sha256": "729dce6afae35b742f70d884d4f55a5ff274a813d157f750d0eccf733922e7cd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "paliperidone_palmitate": {
+      "status": "待核验",
+      "sha256": "9188ee6897a0a620e688eb667cde36789202082d26de8327f40f3ab0d405e2bb",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "善思达",
+        "帕利哌酮"
+      ]
+    },
+    "biperiden": {
+      "status": "待核验",
+      "sha256": "af046d9df236df483e2c00e7b6868773f7e79cfcaaa0992dc7fc420592105c2e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "haloperidol": {
+      "status": "待核验",
+      "sha256": "3eb319dd5462d3d1012a25c411527796e894a287c650c78831d6013c2781c2fc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "flupentixol": {
+      "status": "待核验",
+      "sha256": "cfcdd6e2a84c109631c9d4a128284ca02220323d4699639f3d39b6cdae239eaa",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "flupentixol_melitracen": {
+      "status": "待核验",
+      "sha256": "34b78d351f569d57de9aff3fdd4914a259958851d8af8e79b060b7d298476613",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "flunarizine": {
+      "status": "待核验",
+      "sha256": "9faf6dbdc92c5fa197619efe362e114cd4579dd0b04bc0ccebff4ec7d26e3bfa",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "flurazepam": {
+      "status": "待核验",
+      "sha256": "fb3115da768dbd3909372b62e438ee5a94ca18684a944acd49edf3365e89cd72",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "galantamine": {
+      "status": "待核验",
+      "sha256": "db9e06160f88309c493e46455120a6052da9d2beb34e8ac9c49ee5662bf05b0b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "citalopram": {
+      "status": "待核验",
+      "sha256": "2bc420566a0d48872f6515ecbca45affb6cd72f8ae74503ff0a51bfcf4839908",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vigabatrin": {
+      "status": "待核验",
+      "sha256": "d4c2065838cde222427c384de36ff46d2b79de9d18e47ce7f17a1ec20fcbe8b2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amisulpride": {
+      "status": "待核验",
+      "sha256": "e13edafcb950042a3e3738193133ca40f4443bc47e6aa56f52edb90d3f2a47f8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clozapine": {
+      "status": "待核验",
+      "sha256": "9f55a86ce0a350bdd3d1d5f882d81a7ef5c5e18f24f284b8a2cc1263d3e4bd07",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vortioxetine": {
+      "status": "待核验",
+      "sha256": "dd78f5bab7b220d11d0a631533b9cde62d06babadd81c75b49704397b4d695bf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "safinamide": {
+      "status": "部分核验",
+      "sha256": "0dfeef1d7452180821791a71172a0a1725b4e6bce0181f9dd095aa68d668a711",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600531/YPSW202600531.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rimegepant": {
+      "status": "部分核验",
+      "sha256": "2444a9fd26ea79d584fa007a8c0c0b4f728843abb6746002c391a11ac65431c5",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600072/YPSW202600072.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "remifentanil": {
+      "status": "待核验",
+      "sha256": "80983a6aa2499fa8e0d0fc82fdc5a18a7576c9f17f08e5fd3cd42d2a20a4de42",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluphenazine": {
+      "status": "待核验",
+      "sha256": "49694d3dcb5de9fd026479593151d67a751149eeb8ba54b4d9fa91f421f0c0a7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "buspirone": {
+      "status": "待核验",
+      "sha256": "e68b3bc14776ff94e166cff5583ef8dbf780eba3397a7a87e6f0b57ea0dcb551",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nortriptyline": {
+      "status": "待核验",
+      "sha256": "6ca6f81a88e1ef8182d54c470b0d76a2b550f8bb9f3a5aa8511bda804eb889ba",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "doxepin": {
+      "status": "待核验",
+      "sha256": "aad6bee750f5aa022a404707afb4e7ad2d7a83b2f082a12e583ab30d8fa0d6aa",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "donepezil_2": {
+      "status": "部分核验",
+      "sha256": "a9d31110e83a8cc9ec94b15c6170160d4a2f6c5f0da56cecfa94386541bc4535",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "donepezil"
+      ]
+    },
+    "bupropion": {
+      "status": "待核验",
+      "sha256": "1b9524970c3489f3a5e090c2b347bf47e755a230301ac57c0bf31873dee4cb5b",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "安非他酮"
+      ]
+    },
+    "bupropion_sr": {
+      "status": "待核验",
+      "sha256": "59b3747063aa6833183cdcf1eb98ba2c8de75064948f84dbfef5b8709f45e8ce",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "安非他酮"
+      ]
+    },
+    "paroxetine": {
+      "status": "待核验",
+      "sha256": "97262d3ee0933d32977ee54f2441ecc54860f495a574abda4a631520eb5afe65",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "赛乐特"
+      ]
+    },
+    "paroxetine_cr": {
+      "status": "待核验",
+      "sha256": "39fb3bf63dab618bff913f52649e908d646f651d9e511e1ab1c5f180bbb1173d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "赛乐特"
+      ]
+    },
+    "duloxetine": {
+      "status": "待核验",
+      "sha256": "470164489c67a59c12d25491834ba515bd0514cbc0d049a45bc659d1660f42b6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "venlafaxine": {
+      "status": "待核验",
+      "sha256": "9a4436316be19855f56e81cac0c8ce80e4d2b98b58ad743f1308263288a49514",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "怡诺思"
+      ]
+    },
+    "venlafaxine_xr": {
+      "status": "待核验",
+      "sha256": "9d986b1e3aa2cd09afb48c41cd75fb481b8f915a97287c860603f239c5c1abc7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "怡诺思"
+      ]
+    },
+    "trazodone": {
+      "status": "待核验",
+      "sha256": "2ca1bb4d1952a8d1f0e295e219bee965be4548d01ca18f47dcaa345c8b54332c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluoxetine": {
+      "status": "待核验",
+      "sha256": "deb777f20678cfa99b15bd835ca73c52d72782c468e9014d7ca79cbd6003bd2d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "clomipramine": {
+      "status": "待核验",
+      "sha256": "514ad1e6abd919030c5a1ab028a6dcdd0735100aaaa1c9fe35d2df1ea23b3f5d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "memantine": {
+      "status": "待核验",
+      "sha256": "654bcbc6d9aa77bb6073593e8fb807abe3c9bacf267d1f6dc9a097600c4f32ab",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "memantine"
+      ]
+    },
+    "memantine_2": {
+      "status": "部分核验",
+      "sha256": "c945b8215c81073aa907ccef272328decd18a602cfa2fb977bbee27d630b5d7e",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "memantine"
+      ]
+    },
+    "sertraline": {
+      "status": "待核验",
+      "sha256": "f34e59d807373832e003ad7a9bd72c6b723f22f8015aa4f48ea7a8948cb8ff35",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "trihexyphenidyl": {
+      "status": "待核验",
+      "sha256": "2179933aedccdedacca7fa79aacb3486f1cadba6b2c977d6205e41b79a6598fe",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amantadine": {
+      "status": "待核验",
+      "sha256": "2cb6149c6ea1ecdded9a1f7242e04e596710a51ba76fd5cf88b93f50801ef409",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "amitriptyline": {
+      "status": "待核验",
+      "sha256": "61b9237a394bd5a3eaacf6e1c6391720fb22d7a2e56fa94570623a39f7e6bd8a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "maprotiline": {
+      "status": "待核验",
+      "sha256": "5fcd725f6c386f503d5285f39adda240d0119f08d89831f34a690f9b1f8e4a26",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lurasidone": {
+      "status": "待核验",
+      "sha256": "89242955fca6f777183ee5ad09b49c2622ce3da981354ccc93aa72bb88314629",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ziprasidone": {
+      "status": "待核验",
+      "sha256": "b543481cb7aee55a6c861af7e6a619053a153a804007576adaca3b61b957e8ef",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lithium_carbonate": {
+      "status": "待核验",
+      "sha256": "ecf3c13d459a688cb06370b69e423d2a9c22cf0b97e3f39877404523f52acdbc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mianserin": {
+      "status": "待核验",
+      "sha256": "c6971ca99847d6b805172d4f1741189f812f22899717314562a41dbc1d82bd49",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "mirtazapine": {
+      "status": "部分核验",
+      "sha256": "8c440fca5dccd461593d71e72a85d45c802951a44495e36dc3d90dfe9015e5bc",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "米氮平"
+      ]
+    },
+    "mirtazapine_odt": {
+      "status": "待核验",
+      "sha256": "1a3c128d1acff51a4a874f1d2293eef9b307cc2f4da331e9819df3d03180aa72",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "米氮平"
+      ]
+    },
+    "naltrexone_bupropion": {
+      "status": "待核验",
+      "sha256": "f6688d3faae9c670db4cc07e9b3bc3670e289ece8957fbecfcbcd7960f84bb5f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ropinirole": {
+      "status": "待核验",
+      "sha256": "3c953db55e35f459669a069abd5d28c82ec820b1b332465eae4cd4b063e8a912",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rotigotine": {
+      "status": "待核验",
+      "sha256": "952f2f9dbad4366f13c1e3e8114b4d8417b06623d156acba83a45b422aa3c1c6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "guanfacine": {
+      "status": "待核验",
+      "sha256": "c6b32ae9aff8dc9d3141ea59d910b341393d30691e2a96ffcdd9af44d14d798e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "citicoline": {
+      "status": "待核验",
+      "sha256": "b3559f6ce038edf29c971bd95caf0110f1bf233cb8cf6a1a31164b011da0a5ee",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cerebrolysin": {
+      "status": "待核验",
+      "sha256": "fa81d6290201d243127e6642b7c6b8077e9e0fc856f7f95e31bf9283b6a5cec3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sertindole": {
+      "status": "待核验",
+      "sha256": "7d494a9ae7963f01fed3b4e8d815d84cefed0c68aa96f76772bcc0a3ee9e7db4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sulpiride": {
+      "status": "待核验",
+      "sha256": "618b2713c0d59faef10f06fa90b6bab7b2515677a7825833a3b8cda10ebab2b1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sufentanil": {
+      "status": "待核验",
+      "sha256": "d63120fef86533bb8c85dbb6507119b21f12ff5baf212fab580342c6fb3d9fd1",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sumatriptan": {
+      "status": "待核验",
+      "sha256": "e883e028f808f6820998d95e4f90a29e02229050f39ee52afa5919fa66a61337",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "estazolam": {
+      "status": "待核验",
+      "sha256": "8f561c8778a3ac83bd3fbc13ee2d7d34704da0504f6fb34dd8b7f4aa70f947dc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "suvorexant": {
+      "status": "待核验",
+      "sha256": "7d0df80d937a797b7fec9cec93e276fe4b621431fb463b62a51345f1e6c097cf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "phenytoin": {
+      "status": "待核验",
+      "sha256": "a3a48564b4329fa5a0444cd36b08822462cd4ee5d432c147331dfa7e78ee5cfe",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "phenobarbital": {
+      "status": "待核验",
+      "sha256": "2c2faca1ef676605f9b9eff0692ca146ca9b7db2bd1fbd65808b3e5aa1ba1818",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rizatriptan": {
+      "status": "待核验",
+      "sha256": "dd8d2956a467fc8a807055157a3533bbddee8f29c1185bc2a2c42a62a46e3440",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "escitalopram": {
+      "status": "待核验",
+      "sha256": "8107c1dc4432d137693b17bedd6b2911aa9024aa9ed63c5e5a59f38728d84161",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "melatonin_pr": {
+      "status": "待核验",
+      "sha256": "12d2103d7de009c0134999df1868befb349a16895d3aee49349df0d7750d4e18",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "zolpidem": {
+      "status": "待核验",
+      "sha256": "6b564cb098571509d58b0d3b14ae337ae2024ca2d234c32d93b67545145c956d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "酒石酸唑吡坦"
+      ]
+    },
+    "zolpidem_cr": {
+      "status": "待核验",
+      "sha256": "3f9c6f0c7853a185912b05a6b028572a78255290f680aea33e109b526a52a434",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "酒石酸唑吡坦"
+      ]
+    },
+    "agomelatine": {
+      "status": "待核验",
+      "sha256": "a71cda96d10cf554139206bd2d182158ed58eb50348e099a3ebd05b9d93761e3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aripiprazole": {
+      "status": "待核验",
+      "sha256": "cb533079120b48631fac01a895c6a9fca3e6939f618f4a07fc342eb992ef9c3c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "aripiprazole"
+      ]
+    },
+    "aripiprazole_lauroxil": {
+      "status": "部分核验",
+      "sha256": "2cc72cd347f9bcd918eb59b35a9c51df2e99eb0245e705655bebcdc37467e931",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aripiprazole_lauryl": {
+      "status": "部分核验",
+      "sha256": "c83e16a732dffd34a8221e0d70cd257ed8cdc9430264e229351d21bf416a8132",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "aripiprazole"
+      ]
+    },
+    "rasagiline": {
+      "status": "待核验",
+      "sha256": "1213095a5fbae9bc5b6b0184f207e7b59d13a9f7c180ce7dd186a01ca5cfabaf",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ramelteon": {
+      "status": "待核验",
+      "sha256": "817fc6c517b7b42c23a26102ad80a4aebde41f343c4cb0673b411e7fe36cefc0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fluvoxamine": {
+      "status": "待核验",
+      "sha256": "e6ed736bfdb288d23c27095fa3802d37e06f29f73b4d2966d244230bcd4ad2b4",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "voglibose": {
+      "status": "待核验",
+      "sha256": "179745462eecff0658d1b360e0840f8075dc6e5abff2f460e7e6ebe0bc0f6239",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "liraglutide": {
+      "status": "待核验",
+      "sha256": "a0683fe6a5fb66f4fef3266618f20ee3b1f104cb628b95335591769cdfbed974",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "linagliptin": {
+      "status": "待核验",
+      "sha256": "fc2df08e922846a4e47beaa361603047e3c01938614db3dbcaa0763201954dc3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "linagliptin_metformin": {
+      "status": "待核验",
+      "sha256": "011714fb1e16afa0f91937bf465b6745e8e98fd3816a1db6995ef0c15779e343",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "canagliflozin": {
+      "status": "待核验",
+      "sha256": "e70e39c0feaf320adc56ad5594515d4c0b20c4b567ad11363e79de914a8660f5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "semaglutide": {
+      "status": "待核验",
+      "sha256": "c86af0c77c8ef6757657d37474485c41e8a5d247d557d55fb4b8c329051a5c43",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_detemir": {
+      "status": "待核验",
+      "sha256": "dcd8e903d351f2ec48218a4b913b697232d5fcd5b629234512ab589d5acf9d8a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dorzagliatin": {
+      "status": "待核验",
+      "sha256": "b928bbe89dfe6221e59c034b95fcea9e757bc50401f7c756a4c26ac9817a0a7a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dulaglutide": {
+      "status": "待核验",
+      "sha256": "61cdf82bd540c289edf3e11a96a6fb30098d83678ce5f1e493d4ec3f7c508dae",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_degludec": {
+      "status": "待核验",
+      "sha256": "32586fa97c660651b51fb7cac26be8d0b32c3d3af6265cd5ea8b16bdf7c46c30",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_degludec_aspart": {
+      "status": "待核验",
+      "sha256": "fc6eaf1566747df397a7e983a107cda4cc75f73ac0fead2237f0ab21e1a153a9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "empagliflozin": {
+      "status": "待核验",
+      "sha256": "ef8bd652269d15d146daf45b57c13af971cabc21033d548613b395e718882bc8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tirzepatide": {
+      "status": "待核验",
+      "sha256": "775b633d07996ac04c5b99a8e6a6026b3f09cdd8a44d8e338b8bf6a1ebe00a80",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "glipizide": {
+      "status": "待核验",
+      "sha256": "2423daf965f2e84919215166372104e5357bfeeee99d1c5242a8eb4e5ad0ec78",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "瑞易宁"
+      ]
+    },
+    "glipizide_er": {
+      "status": "待核验",
+      "sha256": "b8a60b99f796b0a5329c7fd10273644c1c79c18138ba8fe2a729f6df385a8aa5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "瑞易宁"
+      ]
+    },
+    "gliquidone": {
+      "status": "待核验",
+      "sha256": "67bd0ee4d860ffbfd036563e900f55c98088efeb7e2e25d8cce669a67b8a5cf9",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "glibenclamide": {
+      "status": "待核验",
+      "sha256": "9193d94e014b060c541b8ae230995e32681c2352685f9e839371fb7155067829",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "glimepiride": {
+      "status": "待核验",
+      "sha256": "15c4e788287706919502b26bf5bc84aa4086e2d1542e7549b120ceb803219753",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "gliclazide": {
+      "status": "待核验",
+      "sha256": "05a01057648edcda02322315ca867239942bfa94291586679d413850589c3cdd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "saxagliptin": {
+      "status": "待核验",
+      "sha256": "2e4a4f738dcaf873c1b4ac35f66c46cedcb555270cd55f12863122a4a87246b7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "saxagliptin_metformin": {
+      "status": "待核验",
+      "sha256": "aa9f8e210cd396b9d130730e7a280a6f1e033852c66f069e620b8e251114c793",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "repaglinide": {
+      "status": "待核验",
+      "sha256": "fe9cb1315ba2917622b102cac132c58d2cd11354fa2d1e6c281208487a974f6e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_glargine": {
+      "status": "待核验",
+      "sha256": "71ecd66a148198e80956effcccd44d9509f2de56709b2f76f484b990827cac61",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_glargine_u300": {
+      "status": "待核验",
+      "sha256": "fcf8889e9b88fa4c180803d86c737311c8a872f59c7e9f957ca79200a6ef4932",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "metformin": {
+      "status": "待核验",
+      "sha256": "d2af893961bfb340d8ae3be74566cc4d0f27350de57e8dff1a1b9c97296c1164",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "pioglitazone": {
+      "status": "部分核验",
+      "sha256": "8b965602a1eb954485dd018b6870319e86f71b33a07ce5e5f528ef5713eab4b7",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/actos",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/actos",
+        "sha256": "bf724434b86baa558971584a92fab28405998b1554f123f9712c488aa88e968a",
+        "number": "EMEA/H/C/000285",
+        "brand": "Actos",
+        "active": "pioglitazone hydrochloride"
+      }
+    },
+    "insulin_lispro_mix": {
+      "status": "待核验",
+      "sha256": "090ea96ad1b979da0885cee9905e5454192f36b79cfc73f89a943bcb2043adef",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vildagliptin": {
+      "status": "待核验",
+      "sha256": "7423313dfe6e063003b69d5e3e091ea30ee6b881c2d4cf539604471bda976948",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "vildagliptin_metformin": {
+      "status": "待核验",
+      "sha256": "bb5e861cf8a2e6161c9c3b8706ea2a61c8ccc34edbece3b9c91d8b8de01f0bfc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "exenatide": {
+      "status": "待核验",
+      "sha256": "2e55d52fce494f7a294b846bdbdd46ce124561e8aa68e319e7fa575c6f169ee3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "百泌达"
+      ]
+    },
+    "exenatide_weekly": {
+      "status": "待核验",
+      "sha256": "71ad89c01db969e4053c2a2bd9b0fd3b6301d825b3cc8ddd6750cc160871ccb2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "百泌达"
+      ]
+    },
+    "ertugliflozin": {
+      "status": "待核验",
+      "sha256": "3294f2c34a241187441d4d7c3760268fd25d1db36f2a6ab51f4c8f678f391d0a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "alogliptin_metformin": {
+      "status": "待核验",
+      "sha256": "4589a08112d72a1b826d0c4f4d2f2b2d20739761e88db9e0231b3f2d6b5f904e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sitagliptin": {
+      "status": "部分核验",
+      "sha256": "3c12df4ef42094607fb91a924f9151c426bfa4d6923ab09439824fc46690e6d4",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/januvia",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/januvia",
+        "sha256": "505e34a71cb949da3d085b968318134f6113752a0e99a9131999ebb580f95b42",
+        "number": "EMEA/H/C/000722",
+        "brand": "Januvia",
+        "active": "sitagliptin"
+      }
+    },
+    "sitagliptin_metformin": {
+      "status": "待核验",
+      "sha256": "7a5a6f51d0cca7104a554d5cfc9bfcacfb10e128f11c68df35268a31bbc0e2cd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sitagliptin_ertugliflozin": {
+      "status": "待核验",
+      "sha256": "5d875829798a78d244576f63633ed47b776fab49e109e1acef02d5d481ce564f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_glulisine": {
+      "status": "待核验",
+      "sha256": "7d415a36d6dadab6ea6dfc6ede5f9658818f0c0645f5f319b4f9124b7a47f3da",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bexagliflozin": {
+      "status": "部分核验",
+      "sha256": "a38c3ac5abcc658285c40f2cd007bad9d5d295123e445a0812025fae7980d34d",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600084/YPSW202600084.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_lispro": {
+      "status": "待核验",
+      "sha256": "ef6cfaff07152722245433ebe66f75af7dcc54bf83bd2094e5b8014348a62422",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "dapagliflozin": {
+      "status": "待核验",
+      "sha256": "a1b1ff71e72130cfd837880020ecb46379ae28856e6b45f3daf8e0ffb1d22262",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "nateglinide": {
+      "status": "待核验",
+      "sha256": "f1776634bf36fb33870d1432aa347b5e98d7dbea56dd779943d19762f179f769",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_aspart": {
+      "status": "待核验",
+      "sha256": "ff24459ee42a8764c4979c340dc21debad12d12b96add48faaeb6448dbd92252",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "insulin_aspart_mix": {
+      "status": "待核验",
+      "sha256": "52303197aa620f8f36ec43f18b89d2eb0e00ef764209acdd0e40f6b58cb4d661",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "acarbose": {
+      "status": "待核验",
+      "sha256": "2dc06394b86d021ef9472d29335fa7900afa410e045aa81d2184ac398eb0b972",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "alogliptin": {
+      "status": "待核验",
+      "sha256": "4ad1b3ba93f53c3689130930e28a47a0bb1f4fbd815326737011ce723434adda",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "rosiglitazone": {
+      "status": "待核验",
+      "sha256": "e367a386b6b2924a7ec4158de732cbb4caceccd7277778242c747413e3f275e0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lenvatinib": {
+      "status": "待核验",
+      "sha256": "134eb63eac6c9bd8c833a23292edc3ecafd39971a3ad24a91fd1cd6864defe4c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "exemestane": {
+      "status": "待核验",
+      "sha256": "d158f9234bb6614f8086a1991dad1e69923a8148ee46c80e2f79f8dc5410604f",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "capecitabine": {
+      "status": "待核验",
+      "sha256": "653b2861bfe0731c1bf19a9ce8e58179d3c1fd45ee4e523c56cdd6cf5a041776",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "gefitinib": {
+      "status": "待核验",
+      "sha256": "b1e5fa3b8e1004949d9cf25b944d8e38848fec3274683c808ab0c7a7d6b12633",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lapatinib": {
+      "status": "待核验",
+      "sha256": "cc24233b102abebfda85573a487abefeafaa85391a45730532aed5c1f15cb988",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tegafur_uracil": {
+      "status": "待核验",
+      "sha256": "d81341b639b8397cf23c9e6ec70f5bfd75029b65a09adcc99331474dce94e4a8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "temozolomide": {
+      "status": "待核验",
+      "sha256": "54f6b4571e4984f5f87939071ea158cd33489a14f409d1524f15de398bb0a2a6",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "letrozole": {
+      "status": "待核验",
+      "sha256": "67c0c7da4551ebdd73dc32b5d93653fe1ae767b982a2749b188ac6c2cda93fca",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lenalidomide": {
+      "status": "待核验",
+      "sha256": "0e130a0cf7f403f45ea7b20e52e01e4392c7e18c36c9ac10b47c08d1d3bb1406",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tamoxifen": {
+      "status": "待核验",
+      "sha256": "68ef88267df0bf09a8d1c2abab822e6640928477d8943445c85d783cbbff8e51",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bicalutamide": {
+      "status": "待核验",
+      "sha256": "c2cc59766613d412aebab0d6d9ad41a55506768cf9013d7ff29655b5a284cbf8",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "imatinib": {
+      "status": "待核验",
+      "sha256": "4169c3c88e2e15722df98f1422ea965178b2dfa0bc0950a6dbafac754472717e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "osimertinib": {
+      "status": "部分核验",
+      "sha256": "2a5d0d4be59cf5a8918ccabffb3887f84bb71ab9e38690c85f920545bd54ba8c",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600106/YPSN202600106.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sorafenib": {
+      "status": "待核验",
+      "sha256": "6e8387021920f15c28b85a59931dc1120be761607b49a4d7be3a33b2d3f2eb5e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "erlotinib": {
+      "status": "待核验",
+      "sha256": "e75b15502d50d59cd35887ae98d661e9910e885b83398159eab464c61c856ead",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "icotinib": {
+      "status": "待核验",
+      "sha256": "d929d763e73de5571bf9f45dd4b6ce17899e9f583ac98a3a4af31ce85038aaa5",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "anlotinib": {
+      "status": "待核验",
+      "sha256": "d0c873fa6654b1efb54b82558ed7aeb495610ae78c5894646c9f4f09d0e9b2d2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "melphalan": {
+      "status": "待核验",
+      "sha256": "12af54e3e8cc62cf84bff10fcffbe6c1b32a640f04f5463e76d79ed2e80dc403",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "sunitinib": {
+      "status": "待核验",
+      "sha256": "5f3e4394ade0479c7bb169d07248d1dfb92c68a89e03d5d1777b80124831b033",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "aprepitant": {
+      "status": "待核验",
+      "sha256": "4f922b6e6b3f57566946883278d363a657c72ca96e463c3a6308bf0675a0355d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "anastrozole": {
+      "status": "待核验",
+      "sha256": "9e40f775de0a1682262f0ed7631d9ad36572a81ac5105c240e06eb4eeef2a5a2",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "afatinib": {
+      "status": "待核验",
+      "sha256": "e5738a852b0c667eddb26d5468d0783d61fdad6e2e3510eb72a24d9e7a97099c",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tapentadol": {
+      "status": "待核验",
+      "sha256": "ae91b45be83cf268c56f0597cc0970e55bf5c1f272901a5dc9ce32e82394d7b7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "etodolac": {
+      "status": "待核验",
+      "sha256": "963626e7ff4e22a91f121e911869133e25b8530a42d33fc4c1e31a73a11011fc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "etoricoxib": {
+      "status": "待核验",
+      "sha256": "05967a1a3f8080866be11e263ac7099de0a903a5075a22972f9ac6116f0831d0",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lidocaine_patch": {
+      "status": "待核验",
+      "sha256": "ed8ae528dc92c7746141a9574f7db99a9fea092c5437241cf209170895907670",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "diclofenac_diethylamine": {
+      "status": "待核验",
+      "sha256": "0fbcaf7e6e78f075a1b63a328173cf53c8069cf89d642d595f924a4cbcf996c7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "扶他林"
+      ]
+    },
+    "diclofenac": {
+      "status": "待核验",
+      "sha256": "4ba3ff4f82ab9896775cf4dbfd4a74fc1bd8f87fedc8366aed5f2a4405ab366e",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "扶他林"
+      ]
+    },
+    "celecoxib": {
+      "status": "待核验",
+      "sha256": "16fa6f168e6f342e75e9862a4a5e178bd3041f20d5e5e895f94d0efe4c920bbd",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "acetaminophen": {
+      "status": "待核验",
+      "sha256": "e24d598e81237d3298b6c35ef0bd2e5a5e572106c790d9b579e4de58097d9145",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "ibuprofen": {
+      "status": "待核验",
+      "sha256": "8dfc4ad823d84d094472d04ec9a74e1d848e82c992aed7448afb407b282c7647",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "flurbiprofen_cataplasm": {
+      "status": "待核验",
+      "sha256": "db2050ae0e6dc7cc209fb5cde4afa9d330b3eb3745725b92b3a2ae1034cd734d",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "flurbiprofen_axetil": {
+      "status": "待核验",
+      "sha256": "091587ddbae7a166e41a6fc9f621d469e00bb4f2734c49c1e37ab541b93e53ad",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "lornoxicam": {
+      "status": "待核验",
+      "sha256": "de38596b627188a67c0cb9f42b1ceb97a5791821f82503d1640a265bfeb62343",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "loxoprofen": {
+      "status": "待核验",
+      "sha256": "c4bfacdf61502cadfa5da994884f6e542ef9591e39b33a42fbb3fe000277a0ee",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "洛索洛芬钠"
+      ]
+    },
+    "compound_codeine": {
+      "status": "待核验",
+      "sha256": "57e81ba6de3e2605de8c98601476698c54eefce6b58d6e98deb7b08115a894db",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "tramadol": {
+      "status": "待核验",
+      "sha256": "260bd2f944d77482f41c6fc57adbe4090fc0e4447349e0ff99bcd6e52c7f7d36",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "oxycodone_cr": {
+      "status": "待核验",
+      "sha256": "36ca7d9694bcba46211530465f582936f24c30ef8cf8234b49bb4cf70a1180f7",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "meloxicam": {
+      "status": "待核验",
+      "sha256": "88466c337d533c545bca38401b48fc9410696c9396778ee42555d77de863fde3",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "bempedoic_acid": {
+      "status": "部分核验",
+      "sha256": "366ce1dc2ce31336821fdef069c1aad6a2534310013b9172049a95ae1688e57e",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/nilemdo"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nilemdo",
+        "sha256": "4b3f99a3d1524fb80e3b4ef308db8d0ae4bbe04acf1e7def1e5be7375d638e71",
+        "number": "EMEA/H/C/004958",
+        "brand": "Nilemdo",
+        "active": "bempedoic acid"
+      }
+    },
+    "finerenone": {
+      "status": "部分核验",
+      "sha256": "fb59de97a14e6ae1bd829576fb51acecf1ad591dcb6b914ccf2a3b953c45ecbf",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600188/YPSN202600188.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kerendia",
+        "sha256": "5ef647f5e3fdb4c55f214bcb69371031f5f8cec6d9fc2fc382317ac16bb04cc9",
+        "number": "EMEA/H/C/005200",
+        "brand": "Kerendia",
+        "active": "finerenone"
+      }
+    },
+    "resmetirom": {
+      "status": "待核验",
+      "sha256": "914d94c1db9dcb4aefefc8db6511d3875248c9716e5878ab5db3945e2509dc4a",
+      "matched": [],
+      "review": [
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "vutrisiran": {
+      "status": "待核验",
+      "sha256": "6f44c897b2ea660d5f9c5c8f7f0224ac25c55edf0f89eb7104d9007ccfd33330",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "fezolinetant": {
+      "status": "待核验",
+      "sha256": "3b31a49f867b4c09500a2303dfecc1178e188bafc9e89293a929cd69c108dcfc",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "deucravacitinib": {
+      "status": "部分核验",
+      "sha256": "c96da8b15f1f79acdb0f9ef74e834db6472ed29b931ed514c01d522668423b18",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/sotyktu",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "epar": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sotyktu",
+        "sha256": "4342bedce64a1eb5cd8b51f415250ff54ad8d10781c71b258baf83233ae8753d",
+        "number": "EMEA/H/C/005755",
+        "brand": "Sotyktu",
+        "active": "deucravacitinib"
+      }
+    },
+    "atogepant": {
+      "status": "待核验",
+      "sha256": "7e922d50d4b719ce88d15e0a4f321637b3c7796319089ef48c72642114d28a6a",
+      "matched": [],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_214070": {
+      "status": "部分核验",
+      "sha256": "592e50b31bb558eca356c75066ddf4383e928d140a644e95002855c311557423",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_206192": {
+      "status": "部分核验",
+      "sha256": "1aa1d044049fc8d1097c550ef4c5b5e4f0253d4f522a17b3360aab1d49c012f0",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_217026": {
+      "status": "部分核验",
+      "sha256": "b1ac6eda7ae5f9596d0f2e7a292ff0bb4f69adb560cddbf36e93be59fe4be29b",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_218276": {
+      "status": "部分核验",
+      "sha256": "620986fdb8b618dc869a3d925aab7a368e481f6c66269b92b66b5f02a975856e",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf"
+      ],
+      "review": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_216403": {
+      "status": "部分核验",
+      "sha256": "192ad5496d3f8dafc588707ed178e4a460e5264079a4b7169f6d62ccaf1ad0f0",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_219209": {
+      "status": "部分核验",
+      "sha256": "d4c3ad38a6ff6c342982e20bb8570b816f0f7359f3ec90b98ae50ddae4f98936",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_214662": {
+      "status": "部分核验",
+      "sha256": "df9dda5994d9deca86129929f4e41d28d2f464f74ffa8393e8d84fae05a8fd07",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_213972": {
+      "status": "部分核验",
+      "sha256": "24d48b87744cd4a116ddb6c431cce18c06c6322108a51a90d2903294f4a22ddd",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_215887": {
+      "status": "部分核验",
+      "sha256": "34f0fb6e13f1602b33f33e196a324bb9078611084761f384dc7a38176e0ae803",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_214783": {
+      "status": "部分核验",
+      "sha256": "9f9627fbfef95e475934ba7439568699a40a37795f21367bf5b800681c2d215c",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_217686": {
+      "status": "部分核验",
+      "sha256": "4f07a9f410932eab608e373c75fea4377c4a27dee55af99a5363fe876cacf50c",
+      "matched": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6",
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_216993": {
+      "status": "部分核验",
+      "sha256": "eeb9a3151e734b7f139d0ae736c9d08cc63b4afd72eb6feb3138c6425861a539",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_218784": {
+      "status": "部分核验",
+      "sha256": "20db454dead21f468c999fd19840af25e3671525ecd3cc8698761f277ebcf55b",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_209195": {
+      "status": "部分核验",
+      "sha256": "f5c384bb2c7d0b78628465dde3ef65376354e02e886ded3eb6c7d282f567c6fc",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_215383": {
+      "status": "部分核验",
+      "sha256": "145331c35c9ffffea4cdc8d677cb4146acb237fbaf93d41c428cdd6d13fb5b7a",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600079/YPSW202600079.pdf"
+      ],
+      "review": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_213931": {
+      "status": "部分核验",
+      "sha256": "ccd18e135de41f65e7f62d1909f3b4a3230e40bfccdf8a8c3d3a54b201425eb6",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "us_213969": {
+      "status": "部分核验",
+      "sha256": "0d7cf5cabc1a5a60387d03652fd259caf244ae006f4baedf8557e6f7f9317f2c",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1"
+      ],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_eze_ator": {
+      "status": "部分核验",
+      "sha256": "b33d38c92cb9252cd9552b446b9986b61baf24727798ed440e38bcda1821c189",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600050/YPSW202600050.pdf",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600060/YPSW202600060.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_preg_odt": {
+      "status": "部分核验",
+      "sha256": "8f0b97c87740849a645eb9b2b2504a3fb272eefbf4958868981539153bca2adf",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600419/YPSW202600419.pdf",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600539/YPSW202600539.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "普瑞巴林"
+      ]
+    },
+    "cn_dupi": {
+      "status": "部分核验",
+      "sha256": "0aa363a01a216930ab79378bb34ff878af3558198cd28979c6a7a85ef82010d9",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600175/YPSN202600175.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_fruq": {
+      "status": "部分核验",
+      "sha256": "c3b47194cd379b4c6c8acd5b9183b81fc001ef706b57310cc55f8c254a1f6bb5",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600184/YPSN202600184.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ciclo_eye": {
+      "status": "部分核验",
+      "sha256": "a414fa135fee8eeb1046aaf4b1f4c8ca3a939bfd1033ab3c53d15eb6426401aa",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600046/YPSW202600046.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_053": {
+      "status": "部分核验",
+      "sha256": "ca9f566c970f2eebbf9665303fc0ea2b48595a75551b4e575bf1969fce15bd24",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600053/YPSW202600053.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_056": {
+      "status": "部分核验",
+      "sha256": "c3714f7232cfad73212803430a34daebb700d3f70a9ad6897cb5a82c88fd703f",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600056/YPSW202600056.pdf",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600061/YPSW202600061.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "依巴斯汀"
+      ]
+    },
+    "cn_ypsw26_063": {
+      "status": "部分核验",
+      "sha256": "48d656f72cfe6d7dc5190e516276dced3756f95dda80e478e230bd15840a8719",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600063/YPSW202600063.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_112": {
+      "status": "部分核验",
+      "sha256": "a7883e3db89beff5f479402c6fa24305c7161cf40d70c3e66094e14b1d987ead",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600112/YPSW202600112.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_152": {
+      "status": "部分核验",
+      "sha256": "5204be055faf919d7e30cd5634c26eb6406967c71b7e1d5cea9abb5c756b8da2",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600152/YPSW202600152.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_057": {
+      "status": "部分核验",
+      "sha256": "a19a260d4804dc5efce27f9d02d82e6942b6b6fafc2fabc0bbfeafc936f7e677",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600057/YPSW202600057.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_122": {
+      "status": "部分核验",
+      "sha256": "ac4becad4358f7f16aa0d23baa756687e20aa1896feda45b06a876c9fddcb547",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600122/YPSW202600122.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "利伐沙班"
+      ]
+    },
+    "cn_ypsw26_141": {
+      "status": "部分核验",
+      "sha256": "658dbf9b6a3b7e489814c3f1416f11a5f2ade9cc096855f40c310f3d74423a34",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600141/YPSW202600141.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_058": {
+      "status": "待核验",
+      "sha256": "ee8f830be996b245af13e223be148b2a4729a524cb806a79c4ed6db231ec367c",
+      "matched": [],
+      "review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
+      ],
+      "unavailable": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
+      ],
+      "related": [
+        "左氧氟沙星"
+      ]
+    },
+    "cn_ypsw26_064": {
+      "status": "部分核验",
+      "sha256": "0b3635546dd11cbae0e556b71ecbac38840a0e9e453ffb5d19ead1301a6f0f8e",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600064/YPSW202600064.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_065": {
+      "status": "部分核验",
+      "sha256": "943962afaebfe46efc29690b1ee00dc33ca9bc395546c35736ca73860e3deae3",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600065/YPSW202600065.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_067": {
+      "status": "部分核验",
+      "sha256": "3cd0202b8af5bcfc1f0140fdae6a2d6cd12c2b33db87b4f0e051e83b842e8fa6",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600067/YPSW202600067.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_071": {
+      "status": "部分核验",
+      "sha256": "9a7a5a57f1211e1eb7dbef7ed4fa30c693eb1564336b365725bd10cc9353ce69",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600071/YPSW202600071.pdf",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600229/YPSW202600229.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_135": {
+      "status": "部分核验",
+      "sha256": "1bd54c67a7e590f2d46ca090e522d24d6ac8fb8d31817b8fc836c9ad83b000ca",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600135/YPSW202600135.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_070": {
+      "status": "部分核验",
+      "sha256": "da9bc3aa2e9c5abde6291e2dc2092ac620a5ede4ebaffba6759bcc875c999617",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600070/YPSW202600070.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_128": {
+      "status": "部分核验",
+      "sha256": "6c4d3b8eb0610f0846b72cb68e46a8ce4a8026717206a7a0832b7d315ba44df7",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600128/YPSW202600128.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_073": {
+      "status": "部分核验",
+      "sha256": "eb6c5ca95694809e7ff1f29a54f25002af0aa3c86af01a1b92e18949f73ae6a6",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600073/YPSW202600073.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_074": {
+      "status": "部分核验",
+      "sha256": "5049bfb0dca264f7e1471ebd9c245ca4978f7f5a20b333a8c2de886f20e27afb",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600074/YPSW202600074.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_081": {
+      "status": "部分核验",
+      "sha256": "af98fd8106221eb8f3a5c6164cbe226c37f148505d86cc1be9d40ca911ef379a",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600081/YPSW202600081.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_127": {
+      "status": "部分核验",
+      "sha256": "b36df88903e86af38143b3e7c885f251a4e431588b77f0d997e6f6509e331f42",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600127/YPSW202600127.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_130": {
+      "status": "部分核验",
+      "sha256": "11050671fa86e6eb07d90b2a8af9160dd63b7ff72ba6286947d684b9ec7ab26a",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600130/YPSW202600130.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_159": {
+      "status": "部分核验",
+      "sha256": "cf8236f0401efac816eef60565073fddbfb1e24a550091ebe129f405e33085af",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600159/YPSW202600159.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_089": {
+      "status": "部分核验",
+      "sha256": "2175d90e95bd52f14d02c2aeea83295155ca5630d2ad4313dcf667c9941525b4",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600089/YPSW202600089.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_145": {
+      "status": "部分核验",
+      "sha256": "64f1dd66b4b07934ffd17189f3fcd6ee8dba911a2d4e107f30e6b8ad3092af1e",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600145/YPSW202600145.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_090": {
+      "status": "部分核验",
+      "sha256": "b6353147083962aa4faec430da59fe2d3e6e78e70eaf855e8b929cd0c79fd04a",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600090/YPSW202600090.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "洛索洛芬钠"
+      ]
+    },
+    "cn_ypsw26_124": {
+      "status": "部分核验",
+      "sha256": "10a179e6da22b4716ce0f717799d3eb42d76ed5f4663c483477bf7def02280c4",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600124/YPSW202600124.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_155": {
+      "status": "部分核验",
+      "sha256": "7911bc97b47966fb25eb4ba81c537b0d0b4ae9788e4268cd8459d5c3e0822304",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600155/YPSW202600155.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_156": {
+      "status": "部分核验",
+      "sha256": "582dc468ed5a6fda91a5a733d7272281d9c520e3f7f6526c4cfd9d9500fde2ba",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600156/YPSW202600156.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_154": {
+      "status": "部分核验",
+      "sha256": "75b3ddd25fcc914c508063ed99bb63f854a7b0c685dd71167d036efa0196b81d",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600154/YPSW202600154.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_203389": {
+      "status": "部分核验",
+      "sha256": "ec151ed9ec5bd036f42fb9532ba650234d5b96922d02d89416ddf8ae017068d9",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_204063": {
+      "status": "部分核验",
+      "sha256": "67136a7f5ea645d9c87c7e19c89d1b6d573c7d4b6486b49e9b104bbf48ee0097",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_211855": {
+      "status": "部分核验",
+      "sha256": "ae4b7a7afc27906130de998325d8aa466c71b7f3eaec6660c34a2acd851f0433",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_215498": {
+      "status": "部分核验",
+      "sha256": "9f4fad76eb24ea3fe97b0afd35739680cee66ac05169559104bcf8c06a3ac8bd",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_021814": {
+      "status": "部分核验",
+      "sha256": "4e3caf74689e7bc32ddb4de196a1fcbd41fc4431a63eec0906f44752925d3cb7",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_218213": {
+      "status": "部分核验",
+      "sha256": "98327d9214ece5736feb4cfb97a123261ed76ec6e79697581d29d128f4fcd32e",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_210496": {
+      "status": "部分核验",
+      "sha256": "5914cad183d1bd5d66521715e9681514fed46f7fa8535847dd5cda68d56dc111",
+      "matched": [
+        "https://www.fda.gov/media/76860/download",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600396/YPSW202600396.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_210259": {
+      "status": "部分核验",
+      "sha256": "d0ae24f7bd4e7112b88127c227347a2339894c0ff99ae135d34641b3b4c0ccd9",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_214998": {
+      "status": "部分核验",
+      "sha256": "bcfffc2240f46bcd73de506d9b25d34086fb68205242794a8c099bcf9a059101",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_205494": {
+      "status": "部分核验",
+      "sha256": "8d3b69e52d744980a3882b1faff6b8637342d16ab78435bf87c585a2c3d65fe7",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_207500": {
+      "status": "部分核验",
+      "sha256": "a7710e6c27f1d26a925f90b1573ec221dadb2f3e1ab71a58caafbd4ec5ee0e70",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_020193": {
+      "status": "部分核验",
+      "sha256": "bd94937c5d1e97b71a8a196b8bca8d9668dc2798e24557b06c546d990e2efcce",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_021500": {
+      "status": "部分核验",
+      "sha256": "d91f587c010366b8ec4af30ef30f0c45bb15afdd7329217afa5edfbd9e5b080e",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_203388": {
+      "status": "部分核验",
+      "sha256": "c93660b1bc738784a83f11961f7ad4d57d9513d239849247679e7b6ba6eaf2a0",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_022535": {
+      "status": "部分核验",
+      "sha256": "d6739a40ab97b90ff12ca83849428e05ad7b39b156be6746c4528ac2872a9744",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_212904": {
+      "status": "部分核验",
+      "sha256": "ae1a90b426b2a5a8708d5bc9236dfe416c9fc968f22b124b750193bda2f09538",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_208623": {
+      "status": "部分核验",
+      "sha256": "d58c96b28019d359596d7220f947e0939876f26bf8ec9d0f5365a75003101ec5",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_205677": {
+      "status": "部分核验",
+      "sha256": "dd247490409e616c4bcdc0724edb1b1202c1c87e6ffee85656f3638f2961d2ff",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_215830": {
+      "status": "部分核验",
+      "sha256": "e4b1c23a94d29127cebeb3060ca71d67c1ec769d6f21b116f328553689a41183",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "us_213716": {
+      "status": "部分核验",
+      "sha256": "411536016e6107ec99f2e9cd93cee49166d49e1fd19c7b6d7aea840d85bdf0d8",
+      "matched": [
+        "https://www.fda.gov/media/76860/download"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_230": {
+      "status": "部分核验",
+      "sha256": "b2d1405745ff2b516b932c0aa630d1163c5db42d66bcc20942cb92baecd41639",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600230/YPSW202600230.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_244": {
+      "status": "部分核验",
+      "sha256": "2cb42c57f928cc11e8ae1c53814fd5b8f8d1ab29bb11b50a6ed94ffa09afe715",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600244/YPSW202600244.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_253": {
+      "status": "待核验",
+      "sha256": "0393199de45895ee5e3238785f3becf4bdcc03a47397f4804d548d26b193fe6d",
+      "matched": [],
+      "review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf"
+      ],
+      "unavailable": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf"
+      ],
+      "related": []
+    },
+    "cn_ypsw26_254": {
+      "status": "待核验",
+      "sha256": "293764c846f7ea4282ee588dcca7401cfe57204a5287e607823938d55eae23e0",
+      "matched": [],
+      "review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf"
+      ],
+      "unavailable": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf"
+      ],
+      "related": []
+    },
+    "cn_ypsw26_175": {
+      "status": "部分核验",
+      "sha256": "b2d497ba4e11396986cd6f7e3e809f1feb4e40038dc4ccc4e8520715d4a8f080",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600175/YPSW202600175.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_601": {
+      "status": "部分核验",
+      "sha256": "417e07ddd1203bb185f8232455ee17e85e691b9e7eefd3fd57d8d4384c719d17",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600601/YPSW202600601.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_613": {
+      "status": "部分核验",
+      "sha256": "bcf861d45b6340075aa0735befffb7770906a9dcfc0b7a47469d87196742e533",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600613/YPSW202600613.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_069": {
+      "status": "部分核验",
+      "sha256": "753b4d2f8c62d6cc4b8e905de04775ed4503c6dc0cff021116e187e829037600",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600069/YPSW202600069.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_093": {
+      "status": "待核验",
+      "sha256": "7535ed2467816935aefd8a34a2eb8df96815af4014c3fe0b4c8f9e007431c6a4",
+      "matched": [],
+      "review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf"
+      ],
+      "unavailable": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf"
+      ],
+      "related": []
+    },
+    "cn_ypsw26_190": {
+      "status": "部分核验",
+      "sha256": "18bc340bdb029501c6190a7ffa434f49f88edf536fed6155065358cfeba07219",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600190/YPSW202600190.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "洛索洛芬钠"
+      ]
+    },
+    "cn_ypsw26_222": {
+      "status": "部分核验",
+      "sha256": "e44176349c5fef61e4d954c150b645eaf926effacc5abfd3a86a66a274593d00",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600222/YPSW202600222.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_267": {
+      "status": "部分核验",
+      "sha256": "fdaac03d38740c1bb2b95d49a0a95185a4a06341f5e7e856a7276056996290f4",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600267/YPSW202600267.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "苯磺酸氨氯地平"
+      ]
+    },
+    "cn_ypsw26_287": {
+      "status": "部分核验",
+      "sha256": "5d76c82bd1bbf3c8bffbe87198355afef614c6c624767576b3b34f6c3d52c802",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600287/YPSW202600287.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_326": {
+      "status": "部分核验",
+      "sha256": "589a309292c3e5764ff193ca054b14cc65e01b7cd69e259c2c6e6710d24802c9",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600326/YPSW202600326.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_341": {
+      "status": "部分核验",
+      "sha256": "9373059719db0994b9c0dbabbdbd2aa0a2cb59f381b5398af0c405f5a663aa2c",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600341/YPSW202600341.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_365": {
+      "status": "部分核验",
+      "sha256": "126968d17b5032deea179a7d7367648e4f1a379d65b29b57200936747105e61d",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600365/YPSW202600365.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_436": {
+      "status": "部分核验",
+      "sha256": "028dd108c584e8f2d37febd76466e1ebef187c2d63b69ee6c0f08c3dc5fd1f00",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600436/YPSW202600436.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_456": {
+      "status": "部分核验",
+      "sha256": "6f353db2ce4dd2c1215268505d1c5f336ea3e221a7f4f9cc981cab65830cf61f",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600456/YPSW202600456.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_481": {
+      "status": "部分核验",
+      "sha256": "892edf598b0514a8a58b41ac6e8f7e5fc190cbb653ab7cc183e7352c1ef0087b",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600481/YPSW202600481.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_502": {
+      "status": "部分核验",
+      "sha256": "c1a78127d34e9b69f8c77b3541ffdb20bed56a8c6c05ab1c3a1271748cf76c09",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600502/YPSW202600502.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_507": {
+      "status": "部分核验",
+      "sha256": "58e8c39fd114c185761983fd491ed1bc99dd195281fd838ecd389859eafca90f",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600236/YPSW202600236.pdf",
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600507/YPSW202600507.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_575": {
+      "status": "部分核验",
+      "sha256": "40dc728bd66bcc920705b16e6a28f642a8d8eae229dd6413f3ab6ea19a3d9ad1",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600575/YPSW202600575.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": [
+        "布瑞哌唑"
+      ]
+    },
+    "cn_ypsw26_584": {
+      "status": "部分核验",
+      "sha256": "248d320a9689555b561f6cdcea77e31810d5af0563ab5269bd5f6c1f5e02a3d3",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600584/YPSW202600584.pdf"
+      ],
+      "review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf"
+      ],
+      "unavailable": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf"
+      ],
+      "related": [
+        "乙酰半胱氨酸"
+      ]
+    },
+    "cn_ypsw26_588": {
+      "status": "部分核验",
+      "sha256": "eeaba76e51ee5f89c69fbc3f218aba10d3d8d508d8de7446b13a6ad95af6d5fd",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600588/YPSW202600588.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_616": {
+      "status": "部分核验",
+      "sha256": "13cedce48830cd32ef3684d05c0e5972c7b94ac3b87abf67efc86d199fb8cd90",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600616/YPSW202600616.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "cn_ypsw26_235": {
+      "status": "部分核验",
+      "sha256": "13d1294ae7f57dcf18135b35feb88b0a7bb24e5dfe1c43845072944b288333ef",
+      "matched": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600235/YPSW202600235.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "eu_secukinumab": {
+      "status": "部分核验",
+      "sha256": "ff2f68770aaf151054f529e9845e1855669210902805a243905a467edba9779c",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "eu_ustekinumab": {
+      "status": "部分核验",
+      "sha256": "0463d1f29e4cf8626324fd1c4b71643bdb2e38b2c005ac658c369b097c58951d",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    },
+    "eu_ixekizumab": {
+      "status": "部分核验",
+      "sha256": "91be70249159ee1679a599b5d4679b1a5a0c4f58282986cf23217c59dc1fd104",
+      "matched": [
+        "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf"
+      ],
+      "review": [],
+      "unavailable": [],
+      "related": []
+    }
+  }
+}
