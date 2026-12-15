@@ -1,0 +1,1388 @@
+{
+  "sources": {
+    "FDA": {
+      "url": "https://www.fda.gov/media/76860/download",
+      "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da"
+    },
+    "EMA": {
+      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "sha256": "5bdf98b49c346125d92cf60a1eb67727da4d11744ab2462b9e5a04c5d25e364a"
+    },
+    "PMDA": {
+      "url": "https://www.pmda.go.jp/files/000281190.pdf",
+      "sha256": "e1771f98c653699d0e4fc893650f27af047c5a60406013243786c8944c14e272"
+    },
+    "NHSA": {
+      "url": "https://www.nhsa.gov.cn/art/2026/6/29/art_152_21132.html",
+      "sha256": "3a9984f1b14a13357ab8e8e3accae12e9ff0ba828d97320734055e5f7a30779f"
+    }
+  },
+  "records": [
+    {
+      "id": "cabergoline",
+      "generic": "卡麦角林",
+      "brand": "Dostinex / Cabaser",
+      "aliases": [
+        "Cabergoline"
+      ],
+      "FDA": {
+        "Ingredient": "CABERGOLINE",
+        "Trade_Name": "DOSTINEX",
+        "Appl_No": "020664",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "0.5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "PFIZER INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          40,
+          "5 Sep. 16, 2022 38 Cabaser Tab. 0.25 mg Change Cabergoline A drug with a new indication and a new dosage for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "7efc879821e9f6f67f03f897e5cc7293acb1b61cb978bf14946128a75d07ef1c",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "dydrogesterone",
+      "generic": "地屈孕酮",
+      "brand": "Duphaston",
+      "aliases": [
+        "Dydrogesterone"
+      ],
+      "FDA": {
+        "Ingredient": "DYDROGESTERONE",
+        "Trade_Name": "GYNOREST",
+        "Appl_No": "017388",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "SOLVAY PHARMACEUTICALS",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          39,
+          "5 Sep. 16, 2022 32 Duphaston Tablets 5 mg Change Dydrogesterone A drug with a new indication and a new dosage"
+        ],
+        [
+          52,
+          "5 Mar. 11, 2022 59 Duphaston Tablets 5mg Change Dydrogesterone A drug with a new indication and a new dosage for"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "008f2c3b0cd0ba278a08527f431f9752866ddac8cc0be8c812e7718f9cf66337",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "dinoprostone",
+      "generic": "地诺前列酮",
+      "brand": "Cervidil/Propess",
+      "aliases": [
+        "Dinoprostone"
+      ],
+      "FDA": {
+        "Ingredient": "DINOPROSTONE",
+        "Trade_Name": "CERVIDIL",
+        "Appl_No": "020411",
+        "Product_No": "001",
+        "DF;Route": "INSERT, EXTENDED RELEASE;VAGINAL",
+        "Strength": "10MG",
+        "Applicant_Full_Name": "FERRING PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          74,
+          "5 Jan. 23, 2020 32 Propess Vaginal Inserts 10 mg Approval Dinoprostone A drug with a new route of administration indicated"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "5e9ad99c5fbca3d89e380ee775808970bf083216ea3226a653f3a28c6b04b050",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "dienogest",
+      "generic": "地诺孕素",
+      "brand": "Visanne",
+      "aliases": [
+        "Dienogest"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          74,
+          "5 Jan. 23, 2020 33 Dinagest Tablets 0.5 mg Approval Dienogest A drug with a new indication and a new dosage in"
+        ],
+        [
+          106,
+          "5 Dec. 2, 2016 57 Dinagest Tablets 1 mg Change Dienogest Drugs with a new additional indication for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "0a477cbf395b2f070d76254bbcab70592187ff6e3200d0dc5faf11cbf6cfaea0",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "gestrinone",
+      "generic": "孕三烯酮",
+      "brand": "Nemestran",
+      "aliases": [
+        "Gestrinone"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "2a3d5fca6cdfe941611fac1dcd8449dd0fe6160b898e08835515c245f47f1a3c",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "drospirenone_ethinylestradiol",
+      "generic": "屈螺酮炔雌醇",
+      "brand": "Yasmin",
+      "aliases": [
+        "Drospirenone/Ethinylestradiol"
+      ],
+      "FDA": {
+        "Ingredient": "DROSPIRENONE; ETHINYL ESTRADIOL",
+        "Trade_Name": "YASMIN",
+        "Appl_No": "021098",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL-28",
+        "Strength": "3MG;0.03MG",
+        "Applicant_Full_Name": "BAYER HEALTHCARE PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "6d768a675d2b8f78849317dc04ebabd4e25825d14739a7faaf2a8ff3e7db65ba",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "levonorgestrel_ius",
+      "generic": "左炔诺孕酮宫内节育系统",
+      "brand": "Mirena",
+      "aliases": [
+        "Levonorgestrel IUS"
+      ],
+      "FDA": {
+        "Ingredient": "LEVONORGESTREL",
+        "Trade_Name": "MIRENA",
+        "Appl_No": "021225",
+        "Product_No": "001",
+        "DF;Route": "SYSTEM;INTRAUTERINE",
+        "Strength": "52MG",
+        "Applicant_Full_Name": "BAYER HEALTHCARE PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "8ffde4a5ce13d102bacaa808267bcc202a7cb5e2cee1f35a0bac516b4312fea9",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "levonorgestrel_emergency",
+      "generic": "左炔诺孕酮片（紧急避孕）",
+      "brand": "Plan B One-Step",
+      "aliases": [
+        "Levonorgestrel emergency contraception"
+      ],
+      "FDA": {
+        "Ingredient": "LEVONORGESTREL",
+        "Trade_Name": "PLAN B ONE-STEP",
+        "Appl_No": "021998",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "1.5MG",
+        "Applicant_Full_Name": "FOUNDATION CONSUMER HEALTHCARE LLC",
+        "RLD": "Yes",
+        "Type": "OTC"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "5cf2e3b710ae199c05e42222a5c366dbf4c14613ecc8265a5d5c8623f574d099",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "estradiol_valerate",
+      "generic": "戊酸雌二醇",
+      "brand": "Progynova",
+      "aliases": [
+        "Estradiol Valerate",
+        "雌二醇"
+      ],
+      "FDA": {
+        "Ingredient": "ESTRADIOL VALERATE",
+        "Trade_Name": "DELESTROGEN",
+        "Appl_No": "009402",
+        "Product_No": "002",
+        "DF;Route": "INJECTABLE;INJECTION",
+        "Strength": "10MG/ML",
+        "Applicant_Full_Name": "PH HEALTH LTD",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "873df0d6509749754455f4f97ae21223253ce56a56d89951c4f0eeef4f27bea6",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "estradiol_valerate_cyproterone",
+      "generic": "戊酸雌二醇环丙孕酮",
+      "brand": "Climen",
+      "aliases": [
+        "Estradiol valerate/Cyproterone acetate"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "2119db59bac9bde346052088cdf5a7506fa788b4bd12066c92256614cd1575f7",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "tibolone",
+      "generic": "替勃龙",
+      "brand": "Livial",
+      "aliases": [
+        "Tibolone"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "680d46fb4b7cf7d86b173f7508da8244aa8ed41ad78ae60b951dfa8bfe900ed3",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "bromocriptine",
+      "generic": "溴隐亭",
+      "brand": "Parlodel",
+      "aliases": [
+        "Bromocriptine"
+      ],
+      "FDA": {
+        "Ingredient": "BROMOCRIPTINE MESYLATE",
+        "Trade_Name": "PARLODEL",
+        "Appl_No": "017962",
+        "Product_No": "002",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "EQ 5MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "ESJAY PHARMA LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "65de40224e7e3b1bfc1bf06cfa2242a82ddb2daaaff13733d1b35c4d59bd9cf1",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "ethinylestradiol_cyproterone",
+      "generic": "炔雌醇环丙孕酮",
+      "brand": "Diane-35",
+      "aliases": [
+        "Ethinylestradiol/Cyproterone",
+        "达英35"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "134b6e7c39023a85e4a0801089869ac1538b07410bda5fa8102cf5638a7e4be1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "nifuratel_nystatin",
+      "generic": "硝呋太尔制霉素",
+      "brand": "Macmiror Complex",
+      "aliases": [
+        "Nifuratel/Nystatin"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "f72399bd35bbb5b2d135555aa86a8190e7d57ba2654567a33c108341548cd39b",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "mifepristone",
+      "generic": "米非司酮",
+      "brand": "Mifegyne",
+      "aliases": [
+        "Mifepristone"
+      ],
+      "FDA": {
+        "Ingredient": "MIFEPRISTONE",
+        "Trade_Name": "KORLYM",
+        "Appl_No": "202107",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "300MG",
+        "Applicant_Full_Name": "CORCEPT THERAPEUTICS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Corluxin",
+        "number": "EMEA/H/C/002830",
+        "active": "mifepristone",
+        "status": "Application withdrawn",
+        "holder": "FGK Representative Service GmbH"
+      },
+      "PMDA": [
+        [
+          27,
+          "5 Apr. 28, 2023 33 Mefeego Pack Approval Mifepristone A drug with a new active ingredient and a new"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "27804362cf6b11e23f2091cae1fd7565b72d9e27a0f2611cdc030daa87ec682a",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "hydroxyprogesterone",
+      "generic": "羟孕酮",
+      "brand": "",
+      "aliases": [
+        "Hydroxyprogesterone"
+      ],
+      "FDA": {
+        "Ingredient": "HYDROXYPROGESTERONE CAPROATE",
+        "Trade_Name": "DELALUTIN",
+        "Appl_No": "010347",
+        "Product_No": "004",
+        "DF;Route": "SOLUTION;INTRAMUSCULAR",
+        "Strength": "125MG/ML (125MG/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "2df4ef763a5476b6ad16d448398438bca57d79563c174cf806ec2d61f93f3015",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "estradiol_gel",
+      "generic": "雌二醇凝胶",
+      "brand": "Estrogel",
+      "aliases": [
+        "Estradiol gel"
+      ],
+      "FDA": {
+        "Ingredient": "ESTRADIOL",
+        "Trade_Name": "ESTROGEL",
+        "Appl_No": "021166",
+        "Product_No": "002",
+        "DF;Route": "GEL, METERED;TRANSDERMAL",
+        "Strength": "0.06% (1.25GM/ACTIVATION)",
+        "Applicant_Full_Name": "ASCEND THERAPEUTICS US LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          51,
+          "5 Mar. 11, 2022 50 l'estrogel 0.06% Change Estradiol A drug with a new indication and a new dosage for"
+        ],
+        [
+          52,
+          "5 Mar. 11, 2022 53 (1) Estrana Tape 0.72 mg Change Estradiol (1) A drug with a new indication and a new dosage"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "16864a52d7041deda584e13912d86ae34de1ea057edbb881ea7551c828aafd8e",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "estradiol_dydrogesterone",
+      "generic": "雌二醇地屈孕酮",
+      "brand": "Femoston",
+      "aliases": [
+        "Estradiol/Dydrogesterone"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "9ffd63d1424a49a3359d3a707f26eab3792b3c3ea8d6ac960aa7bec2f95929c4",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "micronized_progesterone",
+      "generic": "黄体酮",
+      "brand": "Utrogestan",
+      "aliases": [
+        "Progesterone",
+        "黄体酮胶囊"
+      ],
+      "FDA": {
+        "Ingredient": "PROGESTERONE",
+        "Trade_Name": "PROMETRIUM",
+        "Appl_No": "019781",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "100MG",
+        "Applicant_Full_Name": "ACERTIS PHARMACEUTICALS LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          51,
+          "5 Sep. 27, 2021 45 F-meno Capsules 100 mg Approval Progesterone A drug with a new route of administration indicated"
+        ],
+        [
+          106,
+          "5 Jul. 4, 2016 54 Onecrinone 90mg Progesterone vaginal gel Approval Progesterone A drug with a new route of administration indicated"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "9d2dc821af25602d55230b2293f8dc8325843aeddb31a19b05abbcb532bc3c93",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "progesterone_gel",
+      "generic": "黄体酮阴道凝胶",
+      "brand": "Crinone",
+      "aliases": [
+        "Progesterone gel",
+        "Progesterone vaginal gel",
+        "黄体酮阴道缓释凝胶"
+      ],
+      "FDA": {
+        "Ingredient": "PROGESTERONE",
+        "Trade_Name": "CRINONE",
+        "Appl_No": "020701",
+        "Product_No": "002",
+        "DF;Route": "GEL;VAGINAL",
+        "Strength": "8%",
+        "Applicant_Full_Name": "ABBVIE INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          51,
+          "5 Sep. 27, 2021 45 F-meno Capsules 100 mg Approval Progesterone A drug with a new route of administration indicated"
+        ],
+        [
+          106,
+          "5 Jul. 4, 2016 54 Onecrinone 90mg Progesterone vaginal gel Approval Progesterone A drug with a new route of administration indicated"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "3cd082a83c5b02f6541007a52373da5b88085c44e181a2c45f259d9495e7b029",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "ivabradine",
+      "generic": "伊伐布雷定",
+      "brand": "Procoralan",
+      "aliases": [
+        "Ivabradine"
+      ],
+      "FDA": {
+        "Ingredient": "IVABRADINE",
+        "Trade_Name": "CORLANOR",
+        "Appl_No": "209964",
+        "Product_No": "001",
+        "DF;Route": "SOLUTION;ORAL",
+        "Strength": "5MG/5ML (1MG/ML)",
+        "Applicant_Full_Name": "AMGEN INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": {
+        "brand": "Procoralan",
+        "number": "EMEA/H/C/000597",
+        "active": "ivabradine hydrochloride",
+        "status": "Authorised",
+        "holder": "Les Laboratoires Servier"
+      },
+      "PMDA": [
+        [
+          73,
+          "2 Sep. 20, 2019 26 Coralan Tablets 2.5 mg Approval Ivabradine hydrochloride Drugs with a new active ingredient indicated for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "1f65daaed02e89ad68f17ec3dab2b5888a1606a1e0ee186b5cff550f323fe12f",
+      "accepted": [
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "pitavastatin",
+      "generic": "匹伐他汀钙",
+      "brand": "Livalo",
+      "aliases": [
+        "Pitavastatin",
+        "匹伐他汀"
+      ],
+      "FDA": {
+        "Ingredient": "PITAVASTATIN CALCIUM",
+        "Trade_Name": "LIVALO",
+        "Appl_No": "022363",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 1MG BASE",
+        "Applicant_Full_Name": "KOWA CO LTD",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          38,
+          "2 Sep. 26, 2022 21 Livazebe Combination Tablets LD Approval Pitavastatin calcium New combination drugs indicated for the treatment of"
+        ],
+        [
+          110,
+          "2 Jun. 26, 2015 10 Livalo Tablets 1 mg Change Pitavastatin calcium Drugs with a new additional pediatric dosage"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600506",
+          "匹伐他汀钙口崩片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600506/YPSW202600506.pdf"
+        ]
+      ],
+      "baseline_sha256": "cca68232e9d0aed67d941566af245e29710547a21e3a04047c2796d63dd377f4",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "warfarin",
+      "generic": "华法林钠",
+      "brand": "Coumadin",
+      "aliases": [
+        "Warfarin",
+        "华法林"
+      ],
+      "FDA": {
+        "Ingredient": "WARFARIN SODIUM",
+        "Trade_Name": "COUMADIN",
+        "Appl_No": "009218",
+        "Product_No": "022",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "1MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB PHARMA CO",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          161,
+          "2 Feb. 23, 2011 25 Warfarin Tablets 0.5 mg Change Warfarin potassium Drugs with new additional pediatric dosages."
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "84483ecef70a35596be976e9a17fe176e922f3f56aa7a827ad9a7fff29f51047",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "isosorbide_mononitrate",
+      "generic": "单硝酸异山梨酯",
+      "brand": "Elantan",
+      "aliases": [
+        "Isosorbide Mononitrate",
+        "5-单硝酸异山梨酯",
+        "单异山梨酯"
+      ],
+      "FDA": {
+        "Ingredient": "ISOSORBIDE MONONITRATE",
+        "Trade_Name": "MONOKET",
+        "Appl_No": "020215",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "10MG",
+        "Applicant_Full_Name": "OMNIVIUM PHARMACEUTICALS LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "3d67f46b38002624d9525c89833f70be3c44423d12b6c8fa3d74cf2bb33d3fcc",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "carvedilol",
+      "generic": "卡维地洛",
+      "brand": "Dilatrend",
+      "aliases": [
+        "Carvedilol"
+      ],
+      "FDA": {
+        "Ingredient": "CARVEDILOL",
+        "Trade_Name": "COREG",
+        "Appl_No": "020297",
+        "Product_No": "004",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "3.125MG",
+        "Applicant_Full_Name": "WAYLIS THERAPEUTICS LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          110,
+          "2 Aug. 24, 2015 13 Artist Tablets 2.5 mg Change Carvedilol Drugs with a new additional indication and a new"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "0d9777580c8ee1bfed15449c3c2e72c935811e2ffc6386d51c852d97a0c6ade9",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "irbesartan_hctz",
+      "generic": "厄贝沙坦氢氯噻嗪",
+      "brand": "CoAprovel / Avalide",
+      "aliases": [
+        "Irbesartan/HCTZ"
+      ],
+      "FDA": {
+        "Ingredient": "HYDROCHLOROTHIAZIDE; IRBESARTAN",
+        "Trade_Name": "AVALIDE",
+        "Appl_No": "020758",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "12.5MG;150MG",
+        "Applicant_Full_Name": "SANOFI AVENTIS US LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "CoAprovel",
+        "number": "EMEA/H/C/000222",
+        "active": "irbesartan;hydrochlorothiazide",
+        "status": "Authorised",
+        "holder": "Sanofi Winthrop Industrie"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "8315f7cf07ef993b43fe92112a05b39e27cfe4dfb1598b25f6e80051c0498356",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "indobufen",
+      "generic": "吲哚布芬",
+      "brand": "Ibustrin",
+      "aliases": [
+        "Indobufen"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "dd7b4ede1b71453ac298c1361be8d7669eac08d378b5dbf3e6ef26c9416e2312",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "indapamide",
+      "generic": "吲达帕胺",
+      "brand": "Natrilix",
+      "aliases": [
+        "Indapamide"
+      ],
+      "FDA": {
+        "Ingredient": "INDAPAMIDE",
+        "Trade_Name": "LOZOL",
+        "Appl_No": "018538",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "1.25MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "SANOFI AVENTIS US LLC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "196b112abdc30ad1f3f195a7dec6326e8997d740dddff7de4ee0a8c1eda54e8b",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "candesartan",
+      "generic": "坎地沙坦酯",
+      "brand": "Atacand",
+      "aliases": [
+        "Candesartan"
+      ],
+      "FDA": {
+        "Ingredient": "CANDESARTAN CILEXETIL",
+        "Trade_Name": "ATACAND",
+        "Appl_No": "020838",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "4MG",
+        "Applicant_Full_Name": "ANI PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          73,
+          "2 May 22, 2019 21 Blopress Tablets 2 Change Candesartan cilexetil Drugs with a new additional pediatric dosage"
+        ],
+        [
+          160,
+          "2 Apr. 16, 2010 13 Unisia Combination Tablets LD Approval Candesartan New combination drugs indicated for the treatment"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "5506c9a18131c433f86532f64ce075dada77c7024318fda26d14c741a51f0c5c",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "perindopril",
+      "generic": "培哚普利",
+      "brand": "Acertil",
+      "aliases": [
+        "Perindopril"
+      ],
+      "FDA": {
+        "Ingredient": "PERINDOPRIL ERBUMINE",
+        "Trade_Name": "ACEON",
+        "Appl_No": "020184",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "2MG",
+        "Applicant_Full_Name": "SYMPLMED PHARMACEUTICALS LLC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "81c3f20eff81a4e2dffb5292358afb8b8c87cca5e0b4e945cebe6f8398dc301c",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "amiloride_compound",
+      "generic": "复方盐酸阿米洛利",
+      "brand": "Moduretic",
+      "aliases": [
+        "Amiloride/HCTZ"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "c81a06c2e9c95b745556fbf047f82a5bca80d0f037cc80706e119ef1424c11f0",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "nebivolol",
+      "generic": "奈必洛尔",
+      "brand": "Nebilet",
+      "aliases": [
+        "Nebivolol"
+      ],
+      "FDA": {
+        "Ingredient": "NEBIVOLOL HYDROCHLORIDE",
+        "Trade_Name": "BYSTOLIC",
+        "Appl_No": "021742",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 2.5MG BASE",
+        "Applicant_Full_Name": "ALLERGAN SALES LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "ec427a2709448a27d45bec5423166b91c87ff630a42011a776212e168da12bcc",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "olmesartan",
+      "generic": "奥美沙坦酯",
+      "brand": "Benicar",
+      "aliases": [
+        "Olmesartan"
+      ],
+      "FDA": {
+        "Ingredient": "OLMESARTAN MEDOXOMIL",
+        "Trade_Name": "BENICAR",
+        "Appl_No": "021286",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "5MG",
+        "Applicant_Full_Name": "COSETTE PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          169,
+          "2 Jan. 20, 2010 15 Rezaltas Combination Tablets LD Approval Olmesartan medoxomil/ New combination drugs indicated for the"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600278",
+          "奥美沙坦酯口崩片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600278/YPSW202600278.pdf"
+        ],
+        [
+          "YPSW202600524",
+          "奥美沙坦酯口崩片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600524/YPSW202600524.pdf"
+        ],
+        [
+          "YPSW202600573",
+          "奥美沙坦酯口崩片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600573/YPSW202600573.pdf"
+        ]
+      ],
+      "baseline_sha256": "64d1b3bfaf401f82abe5623cdb79fe218a4b35841e39deb6b2c884251a9ccc3c",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "olmesartan_hctz",
+      "generic": "奥美沙坦酯氢氯噻嗪",
+      "brand": "Benicar HCT",
+      "aliases": [
+        "Olmesartan/HCTZ"
+      ],
+      "FDA": {
+        "Ingredient": "HYDROCHLOROTHIAZIDE; OLMESARTAN MEDOXOMIL",
+        "Trade_Name": "BENICAR HCT",
+        "Appl_No": "021532",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "12.5MG;20MG",
+        "Applicant_Full_Name": "COSETTE PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "824f31e23c28cc3161639d9ac51274796e45d96bc1055e9a50f47a0cfcdd93ae",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "nicorandil",
+      "generic": "尼可地尔",
+      "brand": "Sigmart / Ikorel",
+      "aliases": [
+        "Nicorandil"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          183,
+          "2 Oct. 19, 16 Sigmart Injection 2 mg Change Nicorandil Drugs with a new indication and dosage for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "d3052f4664eb0fd5e5359b2ea71d9e4851ff3aa05c76458e3d3869fd1368fbca",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "nitrendipine",
+      "generic": "尼群地平",
+      "brand": "Bayotensin",
+      "aliases": [
+        "Nitrendipine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "c7593f3d31923d34b76d1ca43a935eb5da70444db23397dbbb4d6fd7423462c6",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "levamlodipine",
+      "generic": "左旋氨氯地平",
+      "brand": "",
+      "aliases": [
+        "Levamlodipine"
+      ],
+      "FDA": {
+        "Ingredient": "LEVAMLODIPINE MALEATE",
+        "Trade_Name": "CONJUPRI",
+        "Appl_No": "212895",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 1.25MG BASE",
+        "Applicant_Full_Name": "CSPC OUYI PHARMACEUTICAL CO LTD",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "b932a24b7415382dafc98719e7194cdd1aaf79c841be7b5b656bd27b671158d1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "torsemide",
+      "generic": "托拉塞米",
+      "brand": "Demadex",
+      "aliases": [
+        "Torasemide"
+      ],
+      "FDA": {
+        "Ingredient": "TORSEMIDE",
+        "Trade_Name": "DEMADEX",
+        "Appl_No": "020137",
+        "Product_No": "002",
+        "DF;Route": "SOLUTION;INTRAVENOUS",
+        "Strength": "50MG/5ML (10MG/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "HOFFMANN LA ROCHE INC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "467174d1bd3c7e7addd37fa70f35936bc64e2a094836d8f35f8e37b84d27219b",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "lacidipine",
+      "generic": "拉西地平",
+      "brand": "Lacipil",
+      "aliases": [
+        "Lacidipine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "0953817f4ca67068c1775061c1e9d72429fd4aa2f91ca878aaf583dd4f9baa6d",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "pravastatin",
+      "generic": "普伐他汀钠",
+      "brand": "Pravachol",
+      "aliases": [
+        "Pravastatin",
+        "普伐他汀"
+      ],
+      "FDA": {
+        "Ingredient": "PRAVASTATIN SODIUM",
+        "Trade_Name": "PRAVACHOL",
+        "Appl_No": "019898",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "BRISTOL MYERS SQUIBB",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "1e40004e69db691f3b68bf8ad6f70215b0481ef34a34bc13381f99b14638c049",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "trimetazidine",
+      "generic": "曲美他嗪",
+      "brand": "Vastarel",
+      "aliases": [
+        "Trimetazidine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "35a72cb76b4b5ee9135023bb90acab6b6c116eb7886a98264567b1890abd2181",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "telmisartan_hctz",
+      "generic": "替米沙坦氢氯噻嗪",
+      "brand": "Micardis HCT",
+      "aliases": [
+        "Telmisartan/HCTZ"
+      ],
+      "FDA": {
+        "Ingredient": "HYDROCHLOROTHIAZIDE; TELMISARTAN",
+        "Trade_Name": "MICARDIS HCT",
+        "Appl_No": "021162",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "12.5MG;40MG",
+        "Applicant_Full_Name": "BOEHRINGER INGELHEIM",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "8868ba409049bda6733396cfe7adee4b2ec9661fd1b7ad9fc67674b3ee646092",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "fluvastatin",
+      "generic": "氟伐他汀钠",
+      "brand": "Lescol",
+      "aliases": [
+        "Fluvastatin",
+        "氟伐他汀"
+      ],
+      "FDA": {
+        "Ingredient": "FLUVASTATIN SODIUM",
+        "Trade_Name": "LESCOL",
+        "Appl_No": "020261",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "EQ 20MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "1bc4a0a0f8c6ac82c0bb3b002010172032b47c54017bfeea2751244af9cd09dd",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "rosuvastatin_ezetimibe",
+      "generic": "瑞舒伐他汀钙依折麦布",
+      "brand": "Rosuzet",
+      "aliases": [
+        "Rosuvastatin/Ezetimibe"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "f6b2a67e2eca02ae6e8ff5ddca3def269738cf56f024215fc3d734be83b97bc1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "edoxaban",
+      "generic": "甲苯磺酸依度沙班",
+      "brand": "Lixiana / Savaysa",
+      "aliases": [
+        "Edoxaban",
+        "依度沙班"
+      ],
+      "FDA": {
+        "Ingredient": "EDOXABAN TOSYLATE",
+        "Trade_Name": "SAVAYSA",
+        "Appl_No": "206316",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 15MG BASE",
+        "Applicant_Full_Name": "DAIICHI SANKYO INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Lixiana",
+        "number": "EMEA/H/C/002629",
+        "active": "edoxaban tosilate",
+        "status": "Authorised",
+        "holder": "Daiichi Sankyo Europe GmbH"
+      },
+      "PMDA": [
+        [
+          16,
+          "2 Feb. 20, 2025 29 Lixiana Tablets 15 mg Change Edoxaban tosilate Drugs with a new indication for the prevention of"
+        ],
+        [
+          50,
+          "2 Aug. 25, 2021 33 Lixiana Tablets 15 mg Change Edoxaban tosilate Drugs with a new dosage indicated for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "a86d49e61913e69fbede38943083234945603d1ca2e8e49d2b0c6e4428dd7ce1",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "lercanidipine",
+      "generic": "盐酸乐卡地平",
+      "brand": "Zanidip",
+      "aliases": [
+        "Lercanidipine",
+        "乐卡地平"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "40746c1274858cd79e8847a5219b1fc6e6ccab967d5d77d19df3e57bfd832597",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "labetalol",
+      "generic": "盐酸拉贝洛尔",
+      "brand": "Trandate",
+      "aliases": [
+        "Labetalol",
+        "拉贝洛尔"
+      ],
+      "FDA": {
+        "Ingredient": "LABETALOL HYDROCHLORIDE",
+        "Trade_Name": "TRANDATE",
+        "Appl_No": "019425",
+        "Product_No": "001",
+        "DF;Route": "INJECTABLE;INJECTION",
+        "Strength": "5MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "SEBELA IRELAND LTD",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "746e57e8b70ce642cb76359c91537344055001c97b20d9017873309baef9947e",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "propafenone",
+      "generic": "盐酸普罗帕酮",
+      "brand": "Rythmol",
+      "aliases": [
+        "Propafenone",
+        "普罗帕酮"
+      ],
+      "FDA": {
+        "Ingredient": "PROPAFENONE HYDROCHLORIDE",
+        "Trade_Name": "RYTHMOL",
+        "Appl_No": "019151",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "150MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "GLAXOSMITHKLINE LLC",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "0e16d92dd967d94797e61c9a6bd523a28a8db91471b24171248dd910a0d69a4a",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "tirofiban",
+      "generic": "盐酸替罗非班",
+      "brand": "Aggrastat",
+      "aliases": [
+        "Tirofiban",
+        "替罗非班"
+      ],
+      "FDA": {
+        "Ingredient": "TIROFIBAN HYDROCHLORIDE",
+        "Trade_Name": "AGGRASTAT",
+        "Appl_No": "020912",
+        "Product_No": "002",
+        "DF;Route": "SOLUTION;INJECTION",
+        "Strength": "EQ 3.75MG BASE/15ML (EQ 0.25MG BASE/ML)",
+        "Applicant_Full_Name": "MEDICURE INTERNATIONAL INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "7313a25aa43c17b13ea41f814c829ed97a79bcc0939b747b9e7e8e6580ac83a6",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "sarpogrelate",
+      "generic": "盐酸沙格雷酯",
+      "brand": "Anplag",
+      "aliases": [
+        "Sarpogrelate",
+        "沙格雷"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "785942b0c5f9e8e385774ac335b8cb9b5b578fc652828cfe5c5e46b869d4c382",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    }
+  ],
+  "date": "2026-12-15",
+  "baseline": "4a0539c",
+  "scope": "境外品牌与成分仅限所列市场。FDA 与 EMA 各保留一个检索候选，PMDA 为页码与关键词行，NHSA 为公示线索。仅 accepted 所列来源支持结论，其他命中不得推定对应。"
+}
