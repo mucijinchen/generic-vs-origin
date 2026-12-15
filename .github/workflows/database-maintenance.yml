@@ -22,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/test_release.py && python scripts/test_regulator.py && python scripts/build.py --check
+      - run: python scripts/field_progress.py
       - name: Preview reviewed submissions without write access
         if: github.event_name == 'pull_request'
         run: |
