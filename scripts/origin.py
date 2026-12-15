@@ -47,6 +47,13 @@ def review(pages):
         us = []
     duplicates = scan(rows)
     sources = epar_sources(logs)
+    from origin_names import compare, EMA
+    names = {}
+    if pages.get(FDA) and pages.get(EMA):
+        try:
+            names = compare(rows, pages[FDA], pages[EMA])
+        except Exception as exc:
+            names = {'error': type(exc).__name__}
     records = {}
     for row in rows:
         key = row['id']
@@ -75,11 +82,12 @@ def review(pages):
             if url not in log.get('proof', {}):
                 ok = sha(pages.get(url) or b'') == spec['sha256']
                 (matched if ok else unresolved).append(url)
-        status = '部分核验' if matched else '待核验'
+        exact = names.get('records', {}).get(key, {}).get('exact')
+        status = '部分核验' if matched or exact else '待核验'
         if log['status'] == 'conflict':
             status = '存在争议'
         records[key] = dict(status=status, sha256=log['sha256'],
                             matched=sorted(set(matched)), review=sorted(set(unresolved)),
                             unavailable=[u for u in urls[key] if not pages.get(u)],
                             related=[name for name, ids in duplicates.items() if key in ids])
-    return dict(date=str(datetime.date.today()), records=records)
+    return dict(date=str(datetime.date.today()), records=records, names=names)
