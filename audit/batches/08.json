@@ -1,0 +1,1415 @@
+{
+  "sources": {
+    "FDA": {
+      "url": "https://www.fda.gov/media/76860/download",
+      "sha256": "6fcd9fda20cbfde1f089722b80e90cb1b5ff57d772685205c68b16eef9f920da"
+    },
+    "EMA": {
+      "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+      "sha256": "5bdf98b49c346125d92cf60a1eb67727da4d11744ab2462b9e5a04c5d25e364a"
+    },
+    "PMDA": {
+      "url": "https://www.pmda.go.jp/files/000281190.pdf",
+      "sha256": "e1771f98c653699d0e4fc893650f27af047c5a60406013243786c8944c14e272"
+    },
+    "NHSA": {
+      "url": "https://www.nhsa.gov.cn/art/2026/6/29/art_152_21132.html",
+      "sha256": "3a9984f1b14a13357ab8e8e3accae12e9ff0ba828d97320734055e5f7a30779f"
+    }
+  },
+  "records": [
+    {
+      "id": "citicoline",
+      "generic": "胞磷胆碱",
+      "brand": "Somazina",
+      "aliases": [
+        "Citicoline",
+        "胞二磷胆碱"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "b3559f6ce038edf29c971bd95caf0110f1bf233cb8cf6a1a31164b011da0a5ee",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "cerebrolysin",
+      "generic": "脑蛋白水解物",
+      "brand": "Cerebrolysin",
+      "aliases": [
+        "Cerebrolysin"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "fa81d6290201d243127e6642b7c6b8077e9e0fc856f7f95e31bf9283b6a5cec3",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "sertindole",
+      "generic": "舍吲哚",
+      "brand": "Serdolect",
+      "aliases": [
+        "Sertindole"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "7d494a9ae7963f01fed3b4e8d815d84cefed0c68aa96f76772bcc0a3ee9e7db4",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "sulpiride",
+      "generic": "舒必利",
+      "brand": "Dogmatil",
+      "aliases": [
+        "Sulpiride"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "618b2713c0d59faef10f06fa90b6bab7b2515677a7825833a3b8cda10ebab2b1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "sufentanil",
+      "generic": "舒芬太尼",
+      "brand": "Sufenta",
+      "aliases": [
+        "Sufentanil"
+      ],
+      "FDA": {
+        "Ingredient": "SUFENTANIL CITRATE",
+        "Trade_Name": "SUFENTA PRESERVATIVE FREE",
+        "Appl_No": "019050",
+        "Product_No": "001",
+        "DF;Route": "INJECTABLE;INJECTION",
+        "Strength": "EQ 0.05MG BASE/ML",
+        "Applicant_Full_Name": "RISING PHARMA HOLDINGS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Zalviso",
+        "number": "EMEA/H/C/002784",
+        "active": "sufentanil",
+        "status": "Withdrawn",
+        "holder": "FGK Representative Service GmbH"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "d63120fef86533bb8c85dbb6507119b21f12ff5baf212fab580342c6fb3d9fd1",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "sumatriptan",
+      "generic": "舒马曲普坦",
+      "brand": "Imigran",
+      "aliases": [
+        "Sumatriptan"
+      ],
+      "FDA": {
+        "Ingredient": "SUMATRIPTAN",
+        "Trade_Name": "IMITREX",
+        "Appl_No": "020626",
+        "Product_No": "001",
+        "DF;Route": "SPRAY;NASAL",
+        "Strength": "5MG/SPRAY",
+        "Applicant_Full_Name": "GLAXOSMITHKLINE",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Sumatriptan Galpharm",
+        "number": "EMEA/H/C/002140",
+        "active": "sumatriptan succinate",
+        "status": "Refused",
+        "holder": "Galpharm Healthcare Ltd."
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "e883e028f808f6820998d95e4f90a29e02229050f39ee52afa5919fa66a61337",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "phenytoin",
+      "generic": "苯妥英钠",
+      "brand": "Dilantin",
+      "aliases": [
+        "Phenytoin",
+        "大仑丁"
+      ],
+      "FDA": {
+        "Ingredient": "PHENYTOIN SODIUM",
+        "Trade_Name": "DILANTIN",
+        "Appl_No": "010151",
+        "Product_No": "001",
+        "DF;Route": "INJECTABLE;INJECTION",
+        "Strength": "50MG/ML",
+        "Applicant_Full_Name": "PARKE DAVIS PHARMACEUTICAL RESEARCH DIV WARNER LAMBERT CO",
+        "RLD": "No",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          151,
+          "3. temporary substitution of oral phenytoin therapy"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "a3a48564b4329fa5a0444cd36b08822462cd4ee5d432c147331dfa7e78ee5cfe",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "phenobarbital",
+      "generic": "苯巴比妥",
+      "brand": "Luminal",
+      "aliases": [
+        "Phenobarbital",
+        "鲁米那"
+      ],
+      "FDA": {
+        "Ingredient": "PHENOBARBITAL SODIUM",
+        "Trade_Name": "SEZABY",
+        "Appl_No": "215910",
+        "Product_No": "001",
+        "DF;Route": "POWDER;INTRAVENOUS",
+        "Strength": "100MG/VIAL",
+        "Applicant_Full_Name": "SUN PHARMA ADVANCED RESEARCH CO LTD",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          177,
+          "3 Oct. 16, 2008 26 Noberbar 250 mg for Injection Approval Phenobarbital sodium A drug with a new route of administration"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "2c2faca1ef676605f9b9eff0692ca146ca9b7db2bd1fbd65808b3e5aa1ba1818",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "rizatriptan",
+      "generic": "苯甲酸利扎曲普坦",
+      "brand": "Maxalt",
+      "aliases": [
+        "Rizatriptan",
+        "利扎曲普坦"
+      ],
+      "FDA": {
+        "Ingredient": "RIZATRIPTAN BENZOATE",
+        "Trade_Name": "MAXALT",
+        "Appl_No": "020864",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 10MG BASE",
+        "Applicant_Full_Name": "ORGANON LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "dd8d2956a467fc8a807055157a3533bbddee8f29c1185bc2a2c42a62a46e3440",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "melatonin_pr",
+      "generic": "褪黑素缓释片",
+      "brand": "Circadin",
+      "aliases": [
+        "Prolonged-release melatonin"
+      ],
+      "FDA": null,
+      "EMA": {
+        "brand": "Circadin",
+        "number": "EMEA/H/C/000695",
+        "active": "melatonin",
+        "status": "Authorised",
+        "holder": "RAD Neurim Pharmaceuticals EEC SARL"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "12d2103d7de009c0134999df1868befb349a16895d3aee49349df0d7750d4e18",
+      "accepted": [
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "zolpidem",
+      "generic": "酒石酸唑吡坦",
+      "brand": "Stilnox",
+      "aliases": [
+        "Zolpidem",
+        "唑吡坦"
+      ],
+      "FDA": {
+        "Ingredient": "ZOLPIDEM TARTRATE",
+        "Trade_Name": "ZOLPIDEM TARTRATE",
+        "Appl_No": "215721",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "7.5MG",
+        "Applicant_Full_Name": "ALMATICA PHARMA INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "6b564cb098571509d58b0d3b14ae337ae2024ca2d234c32d93b67545145c956d",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "zolpidem_cr",
+      "generic": "酒石酸唑吡坦缓释片",
+      "brand": "Ambien CR",
+      "aliases": [
+        "Zolpidem CR"
+      ],
+      "FDA": {
+        "Ingredient": "ZOLPIDEM TARTRATE",
+        "Trade_Name": "AMBIEN CR",
+        "Appl_No": "021774",
+        "Product_No": "002",
+        "DF;Route": "TABLET, EXTENDED RELEASE;ORAL",
+        "Strength": "6.25MG",
+        "Applicant_Full_Name": "COSETTE PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "3f9c6f0c7853a185912b05a6b028572a78255290f680aea33e109b526a52a434",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "fluvoxamine",
+      "generic": "马来酸氟伏沙明",
+      "brand": "Luvox",
+      "aliases": [
+        "Fluvoxamine",
+        "氟伏沙明"
+      ],
+      "FDA": {
+        "Ingredient": "FLUVOXAMINE MALEATE",
+        "Trade_Name": "LUVOX",
+        "Appl_No": "021519",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "25MG",
+        "Applicant_Full_Name": "ANI PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          93,
+          "3-1 Jul. 3, 2017 24 Depromel Tablets 25 Change Fluvoxamine maleate Drugs with a new additional pediatric dosage"
+        ],
+        [
+          197,
+          "3 11-Oct-05 16 Luvox Tablets 25 Partial Fluvoxamine maleate A new indication for the treatment of “social anxiety disorder”"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "e6ed736bfdb288d23c27095fa3802d37e06f29f73b4d2966d244230bcd4ad2b4",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "voglibose",
+      "generic": "伏格列波糖",
+      "brand": "Basen",
+      "aliases": [
+        "Voglibose"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          155,
+          "(Kissei Pharmaceutical Co., Ltd.) hydrate/voglibose of type 2 diabetes mellitus (only when a"
+        ],
+        [
+          173,
+          "6-2 Oct. 16, 2009 69 Basen Tablets 0.2 Change Voglibose Drugs with a new additional indication and a new"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "179745462eecff0658d1b360e0840f8075dc6e5abff2f460e7e6ebe0bc0f6239",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "linagliptin_metformin",
+      "generic": "利格列汀二甲双胍",
+      "brand": "Jentadueto",
+      "aliases": [
+        "Linagliptin/Metformin"
+      ],
+      "FDA": {
+        "Ingredient": "LINAGLIPTIN; METFORMIN HYDROCHLORIDE",
+        "Trade_Name": "JENTADUETO",
+        "Appl_No": "201281",
+        "Product_No": "003",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "2.5MG;1GM",
+        "Applicant_Full_Name": "BOEHRINGER INGELHEIM PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Jentadueto",
+        "number": "EMEA/H/C/002279",
+        "active": "linagliptin;metformin",
+        "status": "Authorised",
+        "holder": "Boehringer Ingelheim International GmbH"
+      },
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600161",
+          "利格列汀二甲双胍缓释片(Ⅰ)",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600161/YPSW202600161.pdf"
+        ]
+      ],
+      "baseline_sha256": "011714fb1e16afa0f91937bf465b6745e8e98fd3816a1db6995ef0c15779e343",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "dorzagliatin",
+      "generic": "多格列艾汀",
+      "brand": "—",
+      "aliases": [
+        "Dorzagliatin"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "b928bbe89dfe6221e59c034b95fcea9e757bc50401f7c756a4c26ac9817a0a7a",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "insulin_degludec_aspart",
+      "generic": "德谷门冬双胰岛素",
+      "brand": "Ryzodeg",
+      "aliases": [
+        "Insulin degludec/aspart"
+      ],
+      "FDA": null,
+      "EMA": {
+        "brand": "Ryzodeg",
+        "number": "EMEA/H/C/002499",
+        "active": "insulin aspart;insulin degludec",
+        "status": "Authorised",
+        "holder": "Novo Nordisk A/S"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "fc6eaf1566747df397a7e983a107cda4cc75f73ac0fead2237f0ab21e1a153a9",
+      "accepted": [
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "gliquidone",
+      "generic": "格列喹酮",
+      "brand": "Glurenorm",
+      "aliases": [
+        "Gliquidone"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "67bd0ee4d860ffbfd036563e900f55c98088efeb7e2e25d8cce669a67b8a5cf9",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "saxagliptin_metformin",
+      "generic": "沙格列汀二甲双胍",
+      "brand": "Kombiglyze XR",
+      "aliases": [
+        "Saxagliptin/Metformin"
+      ],
+      "FDA": {
+        "Ingredient": "METFORMIN HYDROCHLORIDE; SAXAGLIPTIN HYDROCHLORIDE",
+        "Trade_Name": "KOMBIGLYZE XR",
+        "Appl_No": "200678",
+        "Product_No": "003",
+        "DF;Route": "TABLET, EXTENDED RELEASE;ORAL",
+        "Strength": "1GM;EQ 2.5MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "ASTRAZENECA AB",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "aa9f8e210cd396b9d130730e7a280a6f1e033852c66f069e620b8e251114c793",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "insulin_glargine_u300",
+      "generic": "甘精胰岛素300",
+      "brand": "Toujeo",
+      "aliases": [
+        "Insulin glargine U300"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "fcf8889e9b88fa4c180803d86c737311c8a872f59c7e9f957ca79200a6ef4932",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "insulin_lispro_mix",
+      "generic": "精蛋白锌重组赖脯胰岛素混合",
+      "brand": "Humalog Mix25",
+      "aliases": [
+        "Insulin lispro mix"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "090ea96ad1b979da0885cee9905e5454192f36b79cfc73f89a943bcb2043adef",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "vildagliptin_metformin",
+      "generic": "维格列汀二甲双胍",
+      "brand": "Eucreas / Galvus Met",
+      "aliases": [
+        "Vildagliptin/Metformin"
+      ],
+      "FDA": null,
+      "EMA": {
+        "brand": "Eucreas",
+        "number": "EMEA/H/C/000807",
+        "active": "vildagliptin;metformin hydrochloride",
+        "status": "Authorised",
+        "holder": "Novartis Europharm Limited"
+      },
+      "PMDA": [
+        [
+          115,
+          "6-2 Sep. 28, 2015 72 EquMet Combination Tablets LD Approval Vildagliptin/Metformin New combination drugs indicated for the treatment"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "bb5e861cf8a2e6161c9c3b8706ea2a61c8ccc34edbece3b9c91d8b8de01f0bfc",
+      "accepted": [
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "exenatide_weekly",
+      "generic": "艾塞那肽微球",
+      "brand": "Bydureon",
+      "aliases": [
+        "Exenatide once weekly"
+      ],
+      "FDA": {
+        "Ingredient": "EXENATIDE SYNTHETIC",
+        "Trade_Name": "BYDUREON",
+        "Appl_No": "022200",
+        "Product_No": "001",
+        "DF;Route": "FOR SUSPENSION, EXTENDED RELEASE;SUBCUTANEOUS",
+        "Strength": "2MG/VIAL",
+        "Applicant_Full_Name": "ASTRAZENECA AB",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": {
+        "brand": "Bydureon",
+        "number": "EMEA/H/C/002020",
+        "active": "exenatide",
+        "status": "Withdrawn",
+        "holder": "AstraZeneca AB"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "71ad89c01db969e4053c2a2bd9b0fd3b6301d825b3cc8ddd6750cc160871ccb2",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "alogliptin_metformin",
+      "generic": "苯甲酸阿格列汀二甲双胍",
+      "brand": "Vipdomet",
+      "aliases": [
+        "Alogliptin/Metformin",
+        "阿格列汀二甲双胍"
+      ],
+      "FDA": null,
+      "EMA": {
+        "brand": "Vipdomet",
+        "number": "EMEA/H/C/002654",
+        "active": "alogliptin benzoate;metformin hydrochloride",
+        "status": "Authorised",
+        "holder": "Takeda Pharma A/S"
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "4589a08112d72a1b826d0c4f4d2f2b2d20739761e88db9e0231b3f2d6b5f904e",
+      "accepted": [
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "sitagliptin_metformin",
+      "generic": "西格列汀二甲双胍",
+      "brand": "Janumet",
+      "aliases": [
+        "Sitagliptin/Metformin"
+      ],
+      "FDA": {
+        "Ingredient": "METFORMIN HYDROCHLORIDE; SITAGLIPTIN PHOSPHATE",
+        "Trade_Name": "JANUMET",
+        "Appl_No": "022044",
+        "Product_No": "002",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "1GM;EQ 50MG BASE",
+        "Applicant_Full_Name": "MERCK SHARP AND DOHME LLC A SUB OF MERCK AND CO INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Janumet",
+        "number": "EMEA/H/C/000861",
+        "active": "sitagliptin;metformin hydrochloride",
+        "status": "Authorised",
+        "holder": "Merck Sharp & Dohme B.V."
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "7a5a6f51d0cca7104a554d5cfc9bfcacfb10e128f11c68df35268a31bbc0e2cd",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "sitagliptin_ertugliflozin",
+      "generic": "西格列汀艾托格列净",
+      "brand": "Steglujan",
+      "aliases": [
+        "Sitagliptin/Ertugliflozin"
+      ],
+      "FDA": {
+        "Ingredient": "ERTUGLIFLOZIN; SITAGLIPTIN PHOSPHATE",
+        "Trade_Name": "STEGLUJAN",
+        "Appl_No": "209805",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "5MG;EQ 100MG BASE",
+        "Applicant_Full_Name": "MERCK SHARP AND DOHME LLC A SUB OF MERCK AND CO INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Steglujan",
+        "number": "EMEA/H/C/004313",
+        "active": "ertugliflozin l-pyroglutamic acid;sitagliptin phosphate monohydrate",
+        "status": "Authorised",
+        "holder": "Merck Sharp & Dohme B.V."
+      },
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "5d875829798a78d244576f63633ed47b776fab49e109e1acef02d5d481ce564f",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "insulin_aspart_mix",
+      "generic": "门冬胰岛素30",
+      "brand": "NovoMix 30",
+      "aliases": [
+        "Insulin aspart mix 30"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "52303197aa620f8f36ec43f18b89d2eb0e00ef764209acdd0e40f6b58cb4d661",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "alogliptin",
+      "generic": "阿格列汀",
+      "brand": "Nesina",
+      "aliases": [
+        "Alogliptin"
+      ],
+      "FDA": {
+        "Ingredient": "ALOGLIPTIN BENZOATE",
+        "Trade_Name": "NESINA",
+        "Appl_No": "022271",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 6.25MG BASE",
+        "Applicant_Full_Name": "TAKEDA PHARMACEUTICALS USA INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Vipidia",
+        "number": "EMEA/H/C/002182",
+        "active": "alogliptin",
+        "status": "Authorised",
+        "holder": "Takeda Pharma A/S"
+      },
+      "PMDA": [
+        [
+          107,
+          "6-2 Sep. 28, 2016 76 Inisync Combination Tablets Approval Alogliptin benzoate/ A new combination drug indicated for the treatment"
+        ],
+        [
+          124,
+          "6-2 May 23, 2014 63 Nesina Tablets 6.25 mg Change Alogliptin benzoate Drugs with a new indication for the treatment of"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "4ad1b3ba93f53c3689130930e28a47a0bb1f4fbd815326737011ce723434adda",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "lenvatinib",
+      "generic": "仑伐替尼",
+      "brand": "Lenvima",
+      "aliases": [
+        "Lenvatinib"
+      ],
+      "FDA": {
+        "Ingredient": "LENVATINIB MESYLATE",
+        "Trade_Name": "LENVIMA",
+        "Appl_No": "206947",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE;ORAL",
+        "Strength": "EQ 4MG BASE",
+        "Applicant_Full_Name": "EISAI INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Lenvima",
+        "number": "EMEA/H/C/003727",
+        "active": "lenvatinib mesilate",
+        "status": "Authorised",
+        "holder": "Eisai GmbH"
+      },
+      "PMDA": [
+        [
+          57,
+          "Oncology drugs Dec. 24, 2021 126 Lenvima Capsules 4 mg Change Lenvatinib mesilate Drugs with a new indication and a new dosage for"
+        ],
+        [
+          69,
+          "Oncology drugs Mar. 23, 2021 108 Lenvima Capsule 4 mg Change Lenvatinib mesilate Drugs with a new indication for the treatment of"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "134eb63eac6c9bd8c833a23292edc3ecafd39971a3ad24a91fd1cd6864defe4c",
+      "accepted": [
+        "FDA",
+        "EMA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "lapatinib",
+      "generic": "拉帕替尼",
+      "brand": "Tykerb",
+      "aliases": [
+        "Lapatinib"
+      ],
+      "FDA": {
+        "Ingredient": "LAPATINIB DITOSYLATE",
+        "Trade_Name": "TYKERB",
+        "Appl_No": "022059",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 250MG BASE",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Tyverb",
+        "number": "EMEA/H/C/000795",
+        "active": "lapatinib",
+        "status": "Authorised",
+        "holder": "Novartis Europharm Limited"
+      },
+      "PMDA": [
+        [
+          117,
+          "Oncology Nov. 20, 2015 95 Tykerb Tablets 250 mg Change Lapatinib tosilate A drug with new dosages indicated for the"
+        ],
+        [
+          173,
+          "Oncology Apr. 22, 2009 79 Tykerb Tablets 250 mg Approval Lapatinib tosilate hydrate A drug with a new active ingredient indicated for"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "cc24233b102abebfda85573a487abefeafaa85391a45730532aed5c1f15cb988",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "tegafur_uracil",
+      "generic": "替吉奥",
+      "brand": "TS-1",
+      "aliases": [
+        "Tegafur/Gimeracil/Oteracil"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "d81341b639b8397cf23c9e6ec70f5bfd75029b65a09adcc99331474dce94e4a8",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "tamoxifen",
+      "generic": "枸橼酸他莫昔芬",
+      "brand": "Nolvadex",
+      "aliases": [
+        "Tamoxifen",
+        "他莫昔芬"
+      ],
+      "FDA": {
+        "Ingredient": "TAMOXIFEN CITRATE",
+        "Trade_Name": "NOLVADEX",
+        "Appl_No": "017970",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 10MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+        "Applicant_Full_Name": "ASTRAZENECA PHARMACEUTICALS LP",
+        "RLD": "Yes",
+        "Type": "DISCN"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "68ef88267df0bf09a8d1c2abab822e6640928477d8943445c85d783cbbff8e51",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "imatinib",
+      "generic": "甲磺酸伊马替尼",
+      "brand": "Gleevec",
+      "aliases": [
+        "Imatinib",
+        "伊马替尼"
+      ],
+      "FDA": {
+        "Ingredient": "IMATINIB MESYLATE",
+        "Trade_Name": "GLEEVEC",
+        "Appl_No": "021588",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 100MG BASE",
+        "Applicant_Full_Name": "NOVARTIS PHARMACEUTICALS CORP",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Glivec",
+        "number": "EMEA/H/C/000406",
+        "active": "imatinib",
+        "status": "Authorised",
+        "holder": "Novartis Europharm Limited"
+      },
+      "PMDA": [
+        [
+          158,
+          "Oncology Feb. 22, 2012 117 Glivec Tablets 100 mg Change Imatinib mesilate A drug with new additional indications and a new"
+        ],
+        [
+          180,
+          "drugs (Pfizer Japan Inc.) indicated for the treatment of imatinib-resistant"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "4169c3c88e2e15722df98f1422ea965178b2dfa0bc0950a6dbafac754472717e",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "icotinib",
+      "generic": "盐酸埃克替尼",
+      "brand": "",
+      "aliases": [
+        "Icotinib",
+        "埃克替尼"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "d929d763e73de5571bf9f45dd4b6ce17899e9f583ac98a3a4af31ce85038aaa5",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "anlotinib",
+      "generic": "盐酸安罗替尼",
+      "brand": "",
+      "aliases": [
+        "Anlotinib",
+        "安罗替尼"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSN202600231",
+          "盐酸安罗替尼胶囊 ",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600231/YPSN202600231.pdf"
+        ]
+      ],
+      "baseline_sha256": "d0c873fa6654b1efb54b82558ed7aeb495610ae78c5894646c9f4f09d0e9b2d2",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "afatinib",
+      "generic": "马来酸阿法替尼",
+      "brand": "Gilotrif",
+      "aliases": [
+        "Afatinib",
+        "阿法替尼"
+      ],
+      "FDA": {
+        "Ingredient": "AFATINIB DIMALEATE",
+        "Trade_Name": "GILOTRIF",
+        "Appl_No": "201292",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 20MG BASE",
+        "Applicant_Full_Name": "BOEHRINGER INGELHEIM",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": {
+        "brand": "Giotrif",
+        "number": "EMEA/H/C/002280",
+        "active": "afatinib",
+        "status": "Authorised",
+        "holder": "Boehringer Ingelheim International GmbH"
+      },
+      "PMDA": [
+        [
+          135,
+          "Oncology Jan. 17, 2014 118 Giotrif Tablets 20 mg Approval Afatinib maleate Drugs with a new active ingredient indicated for the"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "e5738a852b0c667eddb26d5468d0783d61fdad6e2e3510eb72a24d9e7a97099c",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "tapentadol",
+      "generic": "他喷他多",
+      "brand": "Nucynta",
+      "aliases": [
+        "Tapentadol"
+      ],
+      "FDA": {
+        "Ingredient": "TAPENTADOL HYDROCHLORIDE",
+        "Trade_Name": "NUCYNTA",
+        "Appl_No": "022304",
+        "Product_No": "001",
+        "DF;Route": "TABLET;ORAL",
+        "Strength": "EQ 50MG BASE",
+        "Applicant_Full_Name": "COLLEGIUM PHARMACEUTICAL INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          131,
+          "3-2 Mar. 24, 2014 58 Tapenta Tablets 25 mg Approval Tapentadol Drugs with a new active ingredient indicated for"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600115",
+          "盐酸他喷他多片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600115/YPSW202600115.pdf"
+        ],
+        [
+          "YPSW202600389",
+          "盐酸他喷他多片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600389/YPSW202600389.pdf"
+        ]
+      ],
+      "baseline_sha256": "ae91b45be83cf268c56f0597cc0970e55bf5c1f272901a5dc9ce32e82394d7b7",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "lidocaine_patch",
+      "generic": "利多卡因凝胶贴膏",
+      "brand": "Lidoderm",
+      "aliases": [
+        "Lidocaine patch"
+      ],
+      "FDA": {
+        "Ingredient": "LIDOCAINE",
+        "Trade_Name": "LIDODERM",
+        "Appl_No": "020612",
+        "Product_No": "001",
+        "DF;Route": "PATCH;TOPICAL",
+        "Strength": "5%",
+        "Applicant_Full_Name": "TEIKOKU PHARMA USA INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSN202600183",
+          "利多卡因凝胶贴膏 ",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600183/YPSN202600183.pdf"
+        ]
+      ],
+      "baseline_sha256": "ed8ae528dc92c7746141a9574f7db99a9fea092c5437241cf209170895907670",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "diclofenac_diethylamine",
+      "generic": "双氯芬酸二乙胺乳胶剂",
+      "brand": "Voltaren Emulgel",
+      "aliases": [
+        "Diclofenac diethylamine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "0fbcaf7e6e78f075a1b63a328173cf53c8069cf89d642d595f924a4cbcf996c7",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "flurbiprofen_cataplasm",
+      "generic": "氟比洛芬凝胶贴膏",
+      "brand": "Adofeed（日本）",
+      "aliases": [
+        "Flurbiprofen cataplasm"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "db2050ae0e6dc7cc209fb5cde4afa9d330b3eb3745725b92b3a2ae1034cd734d",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "flurbiprofen_axetil",
+      "generic": "氟比洛芬酯",
+      "brand": "Ropion（氟比洛芬）",
+      "aliases": [
+        "Flurbiprofen axetil",
+        "氟比洛芬"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "091587ddbae7a166e41a6fc9f621d469e00bb4f2734c49c1e37ab541b93e53ad",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "lornoxicam",
+      "generic": "氯诺昔康",
+      "brand": "Xefo",
+      "aliases": [
+        "Lornoxicam"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "de38596b627188a67c0cb9f42b1ceb97a5791821f82503d1640a265bfeb62343",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "loxoprofen",
+      "generic": "洛索洛芬钠",
+      "brand": "Loxonin",
+      "aliases": [
+        "Loxoprofen",
+        "洛索洛芬"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [
+        [
+          198,
+          "6 22-Dec-05 41 Loxonin Tablets, Loxonin Fine Granules Partial Sodium loxoprofen A new indication for the treatment of “toothache”, the format of the"
+        ],
+        [
+          199,
+          "6 23-Jan-06 42 Loxonin Pap 100mg Approval Loxoprofen Sodium A drug with a new route of administration indicated for the"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600090",
+          "洛索洛芬钠口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600090/YPSW202600090.pdf"
+        ],
+        [
+          "YPSW202600259",
+          "洛索洛芬钠口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600259/YPSW202600259.pdf"
+        ],
+        [
+          "YPSW202600402",
+          "洛索洛芬钠口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600402/YPSW202600402.pdf"
+        ],
+        [
+          "YPSW202600414",
+          "洛索洛芬钠口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600414/YPSW202600414.pdf"
+        ],
+        [
+          "YPSW202600540",
+          "洛索洛芬钠口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600540/YPSW202600540.pdf"
+        ],
+        [
+          "YPSW202600569",
+          "洛索洛芬钠颗粒",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600569/YPSW202600569.pdf"
+        ],
+        [
+          "YPSW202600190",
+          "洛索洛芬钠滴眼液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600190/YPSW202600190.pdf"
+        ]
+      ],
+      "baseline_sha256": "c4bfacdf61502cadfa5da994884f6e542ef9591e39b33a42fbb3fe000277a0ee",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "compound_codeine",
+      "generic": "洛芬待因",
+      "brand": "",
+      "aliases": [
+        "Ibuprofen/Codeine"
+      ],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [],
+      "baseline_sha256": "57e81ba6de3e2605de8c98601476698c54eefce6b58d6e98deb7b08115a894db",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "tramadol",
+      "generic": "盐酸曲马多",
+      "brand": "Tramal",
+      "aliases": [
+        "Tramadol",
+        "曲马多"
+      ],
+      "FDA": {
+        "Ingredient": "TRAMADOL HYDROCHLORIDE",
+        "Trade_Name": "CONZIP",
+        "Appl_No": "022370",
+        "Product_No": "001",
+        "DF;Route": "CAPSULE, EXTENDED RELEASE;ORAL",
+        "Strength": "100MG",
+        "Applicant_Full_Name": "CIPHER PHARMACEUTICALS INC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          41,
+          "3-2 May 26, 2022 48 Twotram Tab. 50 mg Change Tramadol hydrochloride Drugs with a new indication for analgesia in various"
+        ],
+        [
+          64,
+          "3-2 Sep. 25, 2020 47 Twotram Tab. 50 mg Approval Tramadol hydrochloride Drugs in a new dosage form indicated for analgesia in"
+        ]
+      ],
+      "NHSA": [],
+      "baseline_sha256": "260bd2f944d77482f41c6fc57adbe4090fc0e4447349e0ff99bcd6e52c7f7d36",
+      "accepted": [],
+      "conclusion": "候选不足以对应具体产品",
+      "status": "待核验"
+    },
+    {
+      "id": "oxycodone_cr",
+      "generic": "盐酸羟考酮缓释片",
+      "brand": "OxyContin",
+      "aliases": [
+        "Oxycodone ER"
+      ],
+      "FDA": {
+        "Ingredient": "OXYCODONE HYDROCHLORIDE",
+        "Trade_Name": "OXYCONTIN",
+        "Appl_No": "022272",
+        "Product_No": "001",
+        "DF;Route": "TABLET, EXTENDED RELEASE;ORAL",
+        "Strength": "10MG",
+        "Applicant_Full_Name": "KNOA PHARMA LLC",
+        "RLD": "Yes",
+        "Type": "RX"
+      },
+      "EMA": null,
+      "PMDA": [
+        [
+          64,
+          "3-2 Oct. 29, 2020 48 Oxycontin TR Tablets 5 mg Change Oxycodone Drugs with a new indication and a new dosage for"
+        ],
+        [
+          152,
+          "3-2 Jan. 18, 2012 46 OxyFast Injection 10 mg Approval Oxycodone hydrochloride Drugs with a new route of administration indicated"
+        ]
+      ],
+      "NHSA": [
+        [
+          "YPSW202600545",
+          "氨酚羟考酮缓释片",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600545/YPSW202600545.pdf"
+        ]
+      ],
+      "baseline_sha256": "36ca7d9694bcba46211530465f582936f24c30ef8cf8234b49bb4cf70a1180f7",
+      "accepted": [
+        "FDA"
+      ],
+      "conclusion": "英文品牌与成分对应，仅限所列市场，剂型和中国注册另查",
+      "status": "部分核验"
+    },
+    {
+      "id": "cn_ypsw26_058",
+      "generic": "左氧氟沙星口服溶液",
+      "brand": "",
+      "aliases": [],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600058",
+          "左氧氟沙星口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
+        ],
+        [
+          "YPSW202600140",
+          "左氧氟沙星口服溶液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600140/YPSW202600140.pdf"
+        ]
+      ],
+      "baseline_sha256": "ee8f830be996b245af13e223be148b2a4729a524cb806a79c4ed6db231ec367c",
+      "accepted": [
+        "origin-rechecks.json#cn_ypsw26_058"
+      ],
+      "conclusion": "仅复现原有证据，范围见异常复查表",
+      "status": "部分核验"
+    },
+    {
+      "id": "cn_ypsw26_253",
+      "generic": "苯丁酸钠颗粒",
+      "brand": "",
+      "aliases": [],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600253",
+          "苯丁酸钠颗粒",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf"
+        ]
+      ],
+      "baseline_sha256": "0393199de45895ee5e3238785f3becf4bdcc03a47397f4804d548d26b193fe6d",
+      "accepted": [
+        "origin-rechecks.json#cn_ypsw26_253"
+      ],
+      "conclusion": "仅复现原有证据，范围见异常复查表",
+      "status": "部分核验"
+    },
+    {
+      "id": "cn_ypsw26_254",
+      "generic": "玛仕度肽注射液",
+      "brand": "",
+      "aliases": [],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600254",
+          "玛仕度肽注射液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf"
+        ]
+      ],
+      "baseline_sha256": "293764c846f7ea4282ee588dcca7401cfe57204a5287e607823938d55eae23e0",
+      "accepted": [
+        "origin-rechecks.json#cn_ypsw26_254"
+      ],
+      "conclusion": "仅复现原有证据，范围见异常复查表",
+      "status": "部分核验"
+    },
+    {
+      "id": "cn_ypsw26_093",
+      "generic": "斯鲁利单抗注射液",
+      "brand": "",
+      "aliases": [],
+      "FDA": null,
+      "EMA": null,
+      "PMDA": [],
+      "NHSA": [
+        [
+          "YPSW202600093",
+          "斯鲁利单抗注射液",
+          "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf"
+        ]
+      ],
+      "baseline_sha256": "7535ed2467816935aefd8a34a2eb8df96815af4014c3fe0b4c8f9e007431c6a4",
+      "accepted": [
+        "origin-rechecks.json#cn_ypsw26_093"
+      ],
+      "conclusion": "仅复现原有证据，范围见异常复查表",
+      "status": "部分核验"
+    }
+  ],
+  "date": "2026-12-15",
+  "baseline": "4a0539c",
+  "scope": "境外品牌与成分仅限所列市场。FDA 与 EMA 各保留一个检索候选，PMDA 为页码与关键词行，NHSA 为公示线索。仅 accepted 所列来源支持结论，其他命中不得推定对应。"
+}
