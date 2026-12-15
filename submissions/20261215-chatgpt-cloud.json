@@ -1,0 +1,20 @@
+[
+  {
+    "decision": "candidate",
+    "id": "eu_ixekizumab",
+    "kind": "ema_smpc",
+    "brand": "Taltz"
+  },
+  {
+    "decision": "candidate",
+    "id": "mi_smart_multifunctional_rice_cooker",
+    "kind": "mi_spec",
+    "slug": "xiaomi-smart-multifunctional-rice-cooker",
+    "labels": [
+      "Product model",
+      "Rated capacity of rice",
+      "Rated capacity of water",
+      "Rated power"
+    ]
+  }
+]
