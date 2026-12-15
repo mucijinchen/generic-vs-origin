@@ -75,4 +75,32 @@ class Gate(unittest.TestCase):
         self.assertEqual(norm('A HCl'),norm('a hydrochloride'))
         self.assertEqual(norm('甲口腔崩解片'),norm('甲口崩片'))
 
+    def test_intake_rejects_mismatched_review(self):
+        from intake import render
+        s=json.loads(Path('submissions/pr2.json').read_text())[1]
+        values={k:s[k] for k in ['brand','ingredient','indication','holder']}
+        values.update({'presentation_'+str(i):v for i,v in enumerate(s['presentations'])})
+        row=render(s,values,None,s['date'])
+        self.assertEqual(row['forms'],['130 mg 静脉输注用浓缩液','45 mg 皮下注射液'])
+        for diff in [dict(holder='unrelated'),dict(ingredient='other'),dict(decision='candidate'),dict(base='old')]:
+            with self.assertRaises(ValueError):render({**s,**diff},values,None,s['date'])
+        with self.assertRaises(ValueError):render(s,values,None,'2027-06-01')
+
+    def test_intake_boundaries(self):
+        from intake import url_for,extract_review,PIM
+        for s in [dict(kind='ema_smpc',brand='../bad'),dict(kind='mi_spec',slug='xiaomi-../../a'),dict(kind='nhsa_application',code='bad')]:
+            with self.assertRaises(ValueError):url_for(s)
+        with self.assertRaises(ValueError):extract_review(PIM,b'<tr><td>500-196-32</td></tr>',dict(kind='mitutoyo_row',model='500-196-32'))
+        s=json.loads(Path('submissions/pr2.json').read_text())[2]
+        with self.assertRaises(ValueError):extract_review(url_for(s),b'Benepali contains the active substance etanercept. Enbrel is mentioned.',s)
+
+    def test_cloud_preview(self):
+        from intake import inspect_candidate
+        from unittest.mock import patch
+        s=dict(id='mi_fixture',kind='mi_spec',slug='xiaomi-fixture',labels=['Power'],decision='candidate')
+        with patch('intake.fetch_proof',return_value=b'<span>Xiaomi Fixture</span><span>Power</span><span>10 W</span>'):
+            result=inspect_candidate(s,None)
+            self.assertEqual(result['values']['Power'],'10 W')
+            self.assertNotIn('decision',result)
+
 if __name__=='__main__':unittest.main()

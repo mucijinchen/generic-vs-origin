@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-14",
+  "baseline": "f7da52ea80998ee40419d5c37c4b84bdaba4d632",
+  "decision": "candidate_only",
+  "note": "Independent field review; not an approved release manifest. Raw-source hashes and project adapter validation are not available in this session. Do not auto-publish.",
+  "records": [
+    {
+      "id": "candidate_secukinumab",
+      "type": "new_drug",
+      "category": "免疫与风湿",
+      "fields": {
+        "ingredient": "secukinumab",
+        "eu_brand": "Cosentyx",
+        "eu_holder": "Novartis Europharm Limited",
+        "ema_product_number": "EMEA/H/C/003729",
+        "forms": [
+          "solution for injection",
+          "powder for solution for injection"
+        ]
+      },
+      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx",
+      "reviewed_fields": [
+        "ingredient",
+        "eu_brand",
+        "eu_holder",
+        "ema_product_number"
+      ],
+      "pending": [
+        "中国批准、参比、国产厂家",
+        "完整剂型核验",
+        "原件指纹及发布适配器"
+      ],
+      "additional_sources": [
+        "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "https://www.ema.europa.eu/en/medicines/human/variation/cosentyx"
+      ]
+    },
+    {
+      "id": "candidate_ustekinumab",
+      "type": "new_drug",
+      "category": "免疫与风湿",
+      "fields": {
+        "ingredient": "ustekinumab",
+        "eu_brand": "Stelara",
+        "routes": [
+          "皮下注射",
+          "静脉输注"
+        ],
+        "eu_holder": "Janssen-Cilag International NV",
+        "ema_product_number": "EMEA/H/C/000958"
+      },
+      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara",
+      "reviewed_fields": [
+        "ingredient",
+        "eu_brand",
+        "routes"
+      ],
+      "pending": [
+        "中国批准、参比、国产厂家",
+        "持证商、具体剂型及规格",
+        "原件指纹及发布适配器"
+      ],
+      "additional_sources": [
+        "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
+      ]
+    },
+    {
+      "id": "etanercept",
+      "type": "existing_drug",
+      "fields": {
+        "eu_biosimilar": "Benepali",
+        "eu_reference": "Enbrel",
+        "ingredient": "etanercept"
+      },
+      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "pending": [
+        "中国生物类似药及厂家",
+        "原件指纹及发布适配器"
+      ]
+    },
+    {
+      "id": "vernier_caliper",
+      "type": "existing_tool",
+      "fields": {
+        "model": "Mitutoyo 500-196-32",
+        "range_mm": "0–150",
+        "resolution_mm": 0.01,
+        "accuracy_mm": "±0.02",
+        "repeatability_mm": 0.01
+      },
+      "source": "https://www.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+      "recommendation": "Replace unsupported country-wide performance comparison with model-specific manufacturer specifications; no comparative superiority conclusion.",
+      "pending": [
+        "国产具体型号同条件对照",
+        "原件指纹及发布验证"
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "id": "sevelamer",
+      "reason": "Renvela EMA page now retrieved: carbonate, EMEA/H/C/000993, Sanofi Winthrop Industrie. Renagel not independently confirmed this run; raw fingerprints still unavailable.",
+      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela"
+    }
+  ],
+  "followup_review_date": "2026-12-14"
+}

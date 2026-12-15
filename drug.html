@@ -188,7 +188,7 @@ article{overflow-wrap:anywhere} a{color:var(--tint)}
     }catch(e){ return t; }
   }
   function hay(d){
-    return [d.us_record ? [d.us_record.Trade_Name,d.us_record.Ingredient,d.us_record.Appl_No].join(' ') : '',(d.cn||[]).map(function(x){return [x.name,x.brand,x.holder,x.registration,x.numbers.map(function(n){return '国药准字'+n;}).join(' ')].join(' ');}).join(' '),d.generic, (d.forms||[]).join(' '), d.origin_brand, d.origin_brand_en, d.origin_company, d.note,
+    return [d.eu_biosimilar||'',d.us_record ? [d.us_record.Trade_Name,d.us_record.Ingredient,d.us_record.Appl_No].join(' ') : '',(d.cn||[]).map(function(x){return [x.name,x.brand,x.holder,x.registration,x.numbers.map(function(n){return '国药准字'+n;}).join(' ')].join(' ');}).join(' '),d.generic, (d.forms||[]).join(' '), d.origin_brand, d.origin_brand_en, d.origin_company, d.note,
             (d.domestic_examples||[]).join(' '), (d.aliases||[]).join(' '), d.category].join(' ').toLowerCase();
   }
 
@@ -255,6 +255,7 @@ article{overflow-wrap:anywhere} a{color:var(--tint)}
         + '<div class="top"><h3 class="generic">'+hl(d.generic,kw)+'</h3><span class="cat">'+esc(d.category)+'</span></div>'
         + '<div class="meta"><b>核验状态：</b>'+ esc(labels[d.audit_status])+' · 中国正式批准待核 · 在售待核' + '</div>'
         + cn + usInfo
+        + (d.eu_biosimilar?'<div class="meta">欧盟生物类似药 '+hl(d.eu_biosimilar,kw)+' · 参照药 '+esc(d.origin_brand_en)+' · <a href="'+esc(d.second_url)+'">EMA 审评资料</a>。不代表中国参比或临床互换结论。</div>':'')
         + (d.source_warning?'<div class="meta">'+esc(d.source_warning)+'</div>':'')
         + (d.eu_summary?'<div class="meta"><b>欧盟目录 · </b>'+hl(d.eu_summary.brand,kw)+' · '+esc(d.eu_summary.active)+' · '+esc(d.eu_summary.status)+' · 授权日期（日/月/年）'+esc(d.eu_summary.date)+' · <a href="https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx">EMA '+esc(d.eu_summary.number)+'</a></div>':'')
         + (d.pmda_url?'<div class="meta"><a href="'+esc(d.pmda_url)+'">日本 PMDA 批准清单</a></div>':'')

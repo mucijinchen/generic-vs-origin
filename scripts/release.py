@@ -42,8 +42,13 @@ def verify(p, fetch, *, as_of=None):
         if fetch:
             assert check_snapshot(url,fetch_proof(url,allowed),proof), 'material evidence change'
     assert set(evidence['fields'])<=supported
+    if 'submission' in evidence:
+        from intake import gate
+        gate(row,evidence)
+        assert p['base']==evidence['submission']['base']
     if 'generic' in row:
-        if row['audit_status']=='us_scope':us_gate(row,evidence)
+        if 'submission' in evidence and row['audit_status']!='cn_scope':pass
+        elif row['audit_status']=='us_scope':us_gate(row,evidence)
         else:clinical_gate(row,evidence)
         assert evidence['field_evidence'] and row['verified_on']==evidence['date']
         for field,detail in evidence['field_evidence'].items():
@@ -58,6 +63,8 @@ def verify(p, fetch, *, as_of=None):
                 assert maker=='TP-Link' and row['bar']==[maker+' '+model] and row['origin_traits']==spec
     assert row['source_url'] in evidence['urls']
     changed={k for k in row if k not in ['id','audit_status','verified_on','audit_scope','markers','source_url','second_url'] and row[k]}
+    if 'submission' in evidence and evidence['before']:
+        changed={k for k in changed if evidence['before'].get(k)!=row[k]}
     assert changed<=supported, changed-supported
 
 def run():
@@ -73,6 +80,9 @@ def run():
             p=json.load(open(file))
             row=p['row']
             k=row['id']
+            if p['base'] is None and k in rows and rows[k]!=row:
+                results.append([k,'superseded'])
+                continue
             if rows.get(k)==row:
                 results.append([k,'unchanged'])
                 continue
@@ -86,6 +96,8 @@ def run():
                     conflicts=scan(proposed.values())
                     assert not any(k in ids for ids in conflicts.values()) or p.get('reviewed_conflicts')==digest(conflicts)
                 else:
+                    if 'submission' in p['evidence']:
+                        assert not any(other['id']!=k and (other.get('source_url')==row['source_url'] or set(other['bar']) & set(row['bar'])) for other in rows.values())
                     assert len({r['item'].casefold() for r in proposed.values()})==len(proposed)
             except Exception as err:
                 reason=type(err).__name__

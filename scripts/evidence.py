@@ -15,7 +15,7 @@ wbca.cde.org.cn www.nhsa.gov.cn www.fda.gov api.fda.gov www.accessdata.fda.gov
 dailymed.nlm.nih.gov www.pmda.go.jp www.ema.europa.eu
 """.split())
 SUPPLIERS = frozenset("""
-www.mi.com www.hakko.com www.tp-link.com www.osha.gov www.bosch-professional.com
+pim.mitutoyo.com www.mi.com www.hakko.com www.tp-link.com www.osha.gov www.bosch-professional.com
 www.fluke.com next.henkel-adhesives.com www.henkel-adhesives.com www.3m.com
 www.knipex.com www.blum.com www.michelinman.com www.zwilling.com www.staedtler.com
 www.petzl.com www.kaercher.com www.mitutoyo.com www.sandvik.coromant.com
@@ -77,8 +77,24 @@ def span_values(body):
     return [html.unescape(re.sub('<[^>]+>','',t)).strip()
             for t in re.findall('<span[^>]*>(.*?)</span>',body.decode(),re.S) if t.strip()]
 
+from functools import lru_cache
+
+@lru_cache(maxsize=1)
+def ema_rows(body):
+    # Cache only identical bytes within this process. Keep every duplicate for ambiguity checks.
+    import openpyxl,io
+    entries={}
+    rows=openpyxl.load_workbook(io.BytesIO(body),read_only=True).active.values
+    for row in rows:
+        if row[0]=='Human':
+            entries.setdefault(row[2],[]).append(row)
+    return entries
+
 def extract(url,body,spec):
     typ=spec['kind']
+    if typ in ("ema_smpc","ema_biosimilar","mitutoyo_row"):
+        from intake import extract_review
+        return extract_review(url,body,spec)
     if typ=='nhsa_application':
         require(host(url)=='www.nhsa.gov.cn','wrong jurisdiction')
         code=spec['code']
@@ -94,8 +110,7 @@ def extract(url,body,spec):
         return out
     if typ=='ema_medicine':
         require(host(url)=='www.ema.europa.eu','wrong agency')
-        import openpyxl,io
-        rows=openpyxl.load_workbook(io.BytesIO(body),read_only=True).active.values
+        rows=ema_rows(body).get(spec["number"],[])
         columns=(1,2,3,7,8,25,31)
         items=[dict(zip(('brand','number','status','active','area','listed_company','date'),
                         (r[i] for i in columns))) for r in rows if r[0]=='Human' and r[2]==spec['number']]
