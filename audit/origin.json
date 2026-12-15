@@ -4615,8 +4615,7 @@
         "拉考沙胺",
         "维派特"
       ],
-      "batch": "audit/batches/07.json",
-      "market_file": "markets.json"
+      "batch": "audit/batches/07.json"
     },
     "lamotrigine": {
       "status": "部分核验",

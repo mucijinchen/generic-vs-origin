@@ -17,6 +17,7 @@ def progress():
                for r in load(path)['records']}
     fields = collections.defaultdict(list)
     regions = collections.Counter()
+    seen_dins = {}
     stale = []
     records = {}
     for row in load('data/drug.json')['drugs']:
@@ -41,6 +42,8 @@ def progress():
                 if snapshot['names']['records'].get(key, {}).get('exact'):
                     evidence.update(['境外商品名','境外成分','境外登记号'])
         for product in m.get('CA', []):
+            if seen_dins.setdefault(product['DIN'], key) != key:
+                raise ValueError('DIN assigned to multiple records: ' + product['DIN'])
             assert len(product['DIN']) == 8 and product['DIN'].isdigit()
             assert product['ingredients'] and product['DIN_owner']
             evidence.update(['加拿大 DIN 持有者', '境外商品名', '境外成分', '境外登记号'])
