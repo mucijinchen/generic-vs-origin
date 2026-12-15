@@ -160,6 +160,7 @@ def inspect_candidate(s,old):
                 administration=t.partition('Method of administration')[2][:1200],
                 holder=t.partition('7. MARKETING AUTHORISATION HOLDER')[2][:250]))
         require(values,'no SmPC sections')
+        values={str(i):v for i,v in enumerate(values)}
     else:
         values=extract(u,body,s)
     return dict(id=s['id'],url=u,accessed=str(datetime.date.today()),sha256=sha(body),
