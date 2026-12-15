@@ -130,103 +130,97 @@
     "field_evidence_us": "us_record.RLD = Yes"
   },
   "etanercept": {
-    "status": "partial_pending",
-    "sha256": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
-    "fields": [
-      "eu_summary"
-    ],
-    "urls": [
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
-    ],
-    "date": "2026-12-14",
-    "summary": "仅核欧盟品牌、成分、授权状态和日期，不证明中国信息或历史国产示例",
-    "source": "EMA medicines report",
-    "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+    "submission": {
+      "id": "etanercept",
+      "decision": "reviewed",
+      "date": "2026-12-15",
+      "base": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+      "kind": "ema_biosimilar",
+      "brand": "Benepali",
+      "reference": "Enbrel",
+      "ingredient": "etanercept"
+    },
     "review": {
-      "kind": "仅核欧盟品牌、成分、授权状态和日期，不证明中国信息或历史国产示例"
+      "kind": "ema_biosimilar",
+      "category": "免疫与风湿"
     },
-    "field_evidence": {
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.brand": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "Enbrel",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251"
-      },
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.number": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "EMEA/H/C/000262",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "2eeecb24f75dd9d3375bd038652d6c4d4eba4740b402107a5e109b07ec54dd69"
-      },
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.status": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "Authorised",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "47cb1181a02129cffea7a8194a530909a569e4332219907a212c211c9f2b9191"
-      },
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.active": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "etanercept",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a"
-      },
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.area": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "310b9b2c3758daf5b34516abff7d01925324503a64c9c1e3db241082f13ea0bf"
-      },
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.listed_company": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "Pfizer Europe MA EEIG",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "ce8c0185a5e9243711c3b4a357ad1e7c816543d3bcbe308a785af1721b9fd13f"
-      },
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.date": {
-        "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-        "date": "2026-12-14",
-        "excerpt": "02/02/2000",
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
-        "fragment": "f3f7dec6a95ef576b59085c666cf9c52f22ccf4e800c5e2da0fbc697dbef6d2f"
-      }
-    },
-    "review_due": "90天或证据变化",
-    "prior_commit": "207d62a",
+    "status": "partial_pending",
+    "sha256": "78d110268c9bf99cb687c93d47734a2bf8d9eb0146203196c3da4292ee121cf8",
+    "urls": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali"
+    ],
     "proof": {
-      "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx": {
-        "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali": {
+        "id": "etanercept",
+        "decision": "reviewed",
+        "date": "2026-12-15",
+        "base": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+        "kind": "ema_biosimilar",
+        "brand": "Benepali",
+        "reference": "Enbrel",
+        "ingredient": "etanercept",
         "values": {
-          "brand": "Enbrel",
-          "number": "EMEA/H/C/000262",
-          "status": "Authorised",
-          "active": "etanercept",
-          "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
-          "listed_company": "Pfizer Europe MA EEIG",
-          "date": "02/02/2000"
+          "ingredient": "etanercept",
+          "reference": "Enbrel",
+          "brand": "Benepali",
+          "relationship": "Benepali contains the active substance etanercept and is a ‘biosimilar medicine’. This means that Benepali is highly similar to a biological medicine (also known as the ‘reference medicine’) that is already authorised in the European Union (EU). The reference medicine for Benepali is Enbrel."
         },
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
         "fragments": {
-          "brand": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
-          "number": "2eeecb24f75dd9d3375bd038652d6c4d4eba4740b402107a5e109b07ec54dd69",
-          "status": "47cb1181a02129cffea7a8194a530909a569e4332219907a212c211c9f2b9191",
-          "active": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
-          "area": "310b9b2c3758daf5b34516abff7d01925324503a64c9c1e3db241082f13ea0bf",
-          "listed_company": "ce8c0185a5e9243711c3b4a357ad1e7c816543d3bcbe308a785af1721b9fd13f",
-          "date": "f3f7dec6a95ef576b59085c666cf9c52f22ccf4e800c5e2da0fbc697dbef6d2f"
+          "ingredient": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
+          "reference": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
+          "brand": "8cad149600039ed8db1fcdfeea63f198603f16104b6c5a6b348c0e74d1e8d2e9",
+          "relationship": "f1aa9d1a54aadf85a7de49364b4d52ad88f598752219462dd030f02c25bc29fc"
         },
         "fields": [
-          "eu_summary"
+          "second_url",
+          "eu_biosimilar"
         ],
-        "excerpt": "EMA medicines report · EMEA/H/C/000262",
-        "kind": "ema_medicine",
-        "number": "EMEA/H/C/000262"
+        "excerpt": {
+          "ingredient": "etanercept",
+          "reference": "Enbrel",
+          "brand": "Benepali",
+          "relationship": "Benepali contains the active substance etanercept and is a ‘biosimilar medicine’. This means that Benepali is highly similar to a biological medicine (also known as the ‘reference medicine’) that is already authorised in the European Union (EU). The reference medicine for Benepali is Enbrel."
+        }
       }
     },
+    "date": "2026-12-15",
+    "fields": [
+      "second_url",
+      "eu_biosimilar"
+    ],
+    "field_evidence": {
+      "ingredient": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "etanercept",
+        "fragment": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
+        "date": "2026-12-15"
+      },
+      "reference": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "Enbrel",
+        "fragment": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
+        "date": "2026-12-15"
+      },
+      "brand": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "Benepali",
+        "fragment": "8cad149600039ed8db1fcdfeea63f198603f16104b6c5a6b348c0e74d1e8d2e9",
+        "date": "2026-12-15"
+      },
+      "relationship": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "Benepali contains the active substance etanercept and is a ‘biosimilar medicine’. This means that Benepali is highly similar to a biological medicine (also known as the ‘reference medicine’) that is already authorised in the European Union (EU). The reference medicine for Benepali is Enbrel.",
+        "fragment": "f1aa9d1a54aadf85a7de49364b4d52ad88f598752219462dd030f02c25bc29fc",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+    "summary": "ema_biosimilar",
     "before": {
       "id": "etanercept",
       "generic": "依那西普",
@@ -283,7 +277,169 @@
         "listed_company": "Pfizer Europe MA EEIG",
         "date": "02/02/2000"
       },
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "second_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "eu_biosimilar": "Benepali"
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日",
+    "previous_evidence": {
+      "status": "partial_pending",
+      "sha256": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+      "fields": [
+        "eu_summary"
+      ],
+      "urls": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ],
+      "date": "2026-12-14",
+      "summary": "仅核欧盟品牌、成分、授权状态和日期，不证明中国信息或历史国产示例",
+      "source": "EMA medicines report",
+      "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+      "review": {
+        "kind": "仅核欧盟品牌、成分、授权状态和日期，不证明中国信息或历史国产示例"
+      },
+      "field_evidence": {
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.brand": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Enbrel",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.number": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "EMEA/H/C/000262",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "2eeecb24f75dd9d3375bd038652d6c4d4eba4740b402107a5e109b07ec54dd69"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.status": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Authorised",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "47cb1181a02129cffea7a8194a530909a569e4332219907a212c211c9f2b9191"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.active": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "etanercept",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.area": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "310b9b2c3758daf5b34516abff7d01925324503a64c9c1e3db241082f13ea0bf"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.listed_company": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Pfizer Europe MA EEIG",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "ce8c0185a5e9243711c3b4a357ad1e7c816543d3bcbe308a785af1721b9fd13f"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.date": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "02/02/2000",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "f3f7dec6a95ef576b59085c666cf9c52f22ccf4e800c5e2da0fbc697dbef6d2f"
+        }
+      },
+      "review_due": "90天或证据变化",
+      "prior_commit": "207d62a",
+      "proof": {
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx": {
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "values": {
+            "brand": "Enbrel",
+            "number": "EMEA/H/C/000262",
+            "status": "Authorised",
+            "active": "etanercept",
+            "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+            "listed_company": "Pfizer Europe MA EEIG",
+            "date": "02/02/2000"
+          },
+          "fragments": {
+            "brand": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
+            "number": "2eeecb24f75dd9d3375bd038652d6c4d4eba4740b402107a5e109b07ec54dd69",
+            "status": "47cb1181a02129cffea7a8194a530909a569e4332219907a212c211c9f2b9191",
+            "active": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
+            "area": "310b9b2c3758daf5b34516abff7d01925324503a64c9c1e3db241082f13ea0bf",
+            "listed_company": "ce8c0185a5e9243711c3b4a357ad1e7c816543d3bcbe308a785af1721b9fd13f",
+            "date": "f3f7dec6a95ef576b59085c666cf9c52f22ccf4e800c5e2da0fbc697dbef6d2f"
+          },
+          "fields": [
+            "eu_summary"
+          ],
+          "excerpt": "EMA medicines report · EMEA/H/C/000262",
+          "kind": "ema_medicine",
+          "number": "EMEA/H/C/000262"
+        }
+      },
+      "before": {
+        "id": "etanercept",
+        "generic": "依那西普",
+        "origin_brand": "恩利",
+        "origin_brand_en": "Enbrel",
+        "origin_company": "辉瑞",
+        "domestic_examples": [
+          "注射用依那西普（三生制药）"
+        ],
+        "category": "免疫与风湿",
+        "forms": [
+          "注射液"
+        ],
+        "note": "TNF-α融合蛋白，原研安进",
+        "aliases": [
+          "Etanercept"
+        ],
+        "audit_status": "partial_pending",
+        "eu_summary": {
+          "brand": "Enbrel",
+          "number": "EMEA/H/C/000262",
+          "status": "Authorised",
+          "active": "etanercept",
+          "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+          "listed_company": "Pfizer Europe MA EEIG",
+          "date": "02/02/2000"
+        },
+        "verified_on": "2026-12-14"
+      },
+      "after": {
+        "id": "etanercept",
+        "generic": "依那西普",
+        "origin_brand": "恩利",
+        "origin_brand_en": "Enbrel",
+        "origin_company": "辉瑞",
+        "domestic_examples": [
+          "注射用依那西普（三生制药）"
+        ],
+        "category": "免疫与风湿",
+        "forms": [
+          "注射液"
+        ],
+        "note": "TNF-α融合蛋白，原研安进",
+        "aliases": [
+          "Etanercept"
+        ],
+        "audit_status": "partial_pending",
+        "eu_summary": {
+          "brand": "Enbrel",
+          "number": "EMEA/H/C/000262",
+          "status": "Authorised",
+          "active": "etanercept",
+          "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+          "listed_company": "Pfizer Europe MA EEIG",
+          "date": "02/02/2000"
+        },
+        "verified_on": "2026-12-14"
+      }
     }
   },
   "allopurinol": {
@@ -39095,5 +39251,411 @@
       ],
       "cn_checked": "2026-12-14"
     }
+  },
+  "eu_secukinumab": {
+    "submission": {
+      "id": "eu_secukinumab",
+      "decision": "reviewed",
+      "date": "2026-12-15",
+      "base": null,
+      "kind": "ema_smpc",
+      "brand": "Cosentyx",
+      "ingredient": "secukinumab",
+      "holder": "Novartis Europharm Limited",
+      "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+      "presentations": [
+        [
+          "Cosentyx 150 mg solution for injection in pre-filled syringe",
+          "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ],
+        [
+          "Cosentyx 150 mg powder for solution for injection",
+          "Each vial of powder contains 150 mg secukinumab.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ]
+      ]
+    },
+    "review": {
+      "kind": "ema_smpc",
+      "category": "免疫与风湿"
+    },
+    "status": "scope_verified",
+    "sha256": "ff2f68770aaf151054f529e9845e1855669210902805a243905a467edba9779c",
+    "urls": [
+      "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf"
+    ],
+    "proof": {
+      "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf": {
+        "id": "eu_secukinumab",
+        "decision": "reviewed",
+        "date": "2026-12-15",
+        "base": null,
+        "kind": "ema_smpc",
+        "brand": "Cosentyx",
+        "ingredient": "secukinumab",
+        "holder": "Novartis Europharm Limited",
+        "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+        "presentations": [
+          [
+            "Cosentyx 150 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ],
+          [
+            "Cosentyx 150 mg powder for solution for injection",
+            "Each vial of powder contains 150 mg secukinumab.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ]
+        ],
+        "values": {
+          "brand": "Cosentyx",
+          "ingredient": "secukinumab",
+          "holder": "Novartis Europharm Limited",
+          "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+          "presentation_0": [
+            "Cosentyx 150 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ],
+          "presentation_1": [
+            "Cosentyx 150 mg powder for solution for injection",
+            "Each vial of powder contains 150 mg secukinumab.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ]
+        },
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "fragments": {
+          "brand": "d98adc017d2ba66ab00218cb821aa78b3d32e8a8b6d530f45bf38e960b3ef64b",
+          "ingredient": "e72621d32ee0d4567730f8ddcf41b4f316342e44ad1c2764f0d329d0fb6cee3c",
+          "holder": "4b05ff023a7c3614cc7f32e6bdb45c65e2e11662aa8480bc75e7e390890c83d2",
+          "indication": "1a5941ee5cac0ff30ea51c9c3250d063624d0149a5d4598a013b4a6e738a3ac6",
+          "presentation_0": "e38434bdee274b438f3558eb19b735a81cef997c95007658427cc20b5143e780",
+          "presentation_1": "c860ee4822d150bed24fff066f09113eeb0328c9f6518f6d1cea59c4222ee5ea"
+        },
+        "fields": [
+          "aliases",
+          "domestic_examples",
+          "origin_company",
+          "origin_brand",
+          "origin_brand_en",
+          "note",
+          "generic",
+          "category",
+          "forms"
+        ],
+        "excerpt": {
+          "brand": "Cosentyx",
+          "ingredient": "secukinumab",
+          "holder": "Novartis Europharm Limited",
+          "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+          "presentation_0": [
+            "Cosentyx 150 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ],
+          "presentation_1": [
+            "Cosentyx 150 mg powder for solution for injection",
+            "Each vial of powder contains 150 mg secukinumab.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ]
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "aliases",
+      "domestic_examples",
+      "origin_company",
+      "origin_brand",
+      "origin_brand_en",
+      "note",
+      "generic",
+      "category",
+      "forms"
+    ],
+    "field_evidence": {
+      "brand": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "Cosentyx",
+        "fragment": "d98adc017d2ba66ab00218cb821aa78b3d32e8a8b6d530f45bf38e960b3ef64b",
+        "date": "2026-12-15"
+      },
+      "ingredient": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "secukinumab",
+        "fragment": "e72621d32ee0d4567730f8ddcf41b4f316342e44ad1c2764f0d329d0fb6cee3c",
+        "date": "2026-12-15"
+      },
+      "holder": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "Novartis Europharm Limited",
+        "fragment": "4b05ff023a7c3614cc7f32e6bdb45c65e2e11662aa8480bc75e7e390890c83d2",
+        "date": "2026-12-15"
+      },
+      "indication": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+        "fragment": "1a5941ee5cac0ff30ea51c9c3250d063624d0149a5d4598a013b4a6e738a3ac6",
+        "date": "2026-12-15"
+      },
+      "presentation_0": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": [
+          "Cosentyx 150 mg solution for injection in pre-filled syringe",
+          "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ],
+        "fragment": "e38434bdee274b438f3558eb19b735a81cef997c95007658427cc20b5143e780",
+        "date": "2026-12-15"
+      },
+      "presentation_1": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": [
+          "Cosentyx 150 mg powder for solution for injection",
+          "Each vial of powder contains 150 mg secukinumab.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ],
+        "fragment": "c860ee4822d150bed24fff066f09113eeb0328c9f6518f6d1cea59c4222ee5ea",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+    "summary": [
+      "欧盟品牌、成分、持有人和列明的制剂"
+    ],
+    "before": null,
+    "after": {
+      "id": "eu_secukinumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Novartis Europharm Limited",
+      "origin_brand": "Cosentyx（欧盟）",
+      "origin_brand_en": "Cosentyx",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Secukinumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "150 mg 皮下注射液",
+        "150 mg 皮下注射用粉末"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日"
+  },
+  "eu_ustekinumab": {
+    "submission": {
+      "id": "eu_ustekinumab",
+      "decision": "reviewed",
+      "date": "2026-12-15",
+      "base": null,
+      "kind": "ema_smpc",
+      "brand": "Stelara",
+      "ingredient": "ustekinumab",
+      "holder": "Janssen-Cilag International NV",
+      "indication": "STELARA, alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients",
+      "presentations": [
+        [
+          "STELARA 130 mg concentrate for solution for infusion",
+          "Each vial contains 130 mg ustekinumab in 26 mL (5 mg/mL).",
+          "STELARA 130 mg is for intravenous use only."
+        ],
+        [
+          "STELARA 45 mg solution for injection",
+          "Each vial contains 45 mg ustekinumab in 0.5 mL.",
+          "STELARA 45 mg vials or 45 mg and 90 mg pre-filled syringes are for subcutaneous injection only."
+        ]
+      ]
+    },
+    "review": {
+      "kind": "ema_smpc",
+      "category": "免疫与风湿"
+    },
+    "status": "scope_verified",
+    "sha256": "0463d1f29e4cf8626324fd1c4b71643bdb2e38b2c005ac658c369b097c58951d",
+    "urls": [
+      "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf"
+    ],
+    "proof": {
+      "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf": {
+        "id": "eu_ustekinumab",
+        "decision": "reviewed",
+        "date": "2026-12-15",
+        "base": null,
+        "kind": "ema_smpc",
+        "brand": "Stelara",
+        "ingredient": "ustekinumab",
+        "holder": "Janssen-Cilag International NV",
+        "indication": "STELARA, alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients",
+        "presentations": [
+          [
+            "STELARA 130 mg concentrate for solution for infusion",
+            "Each vial contains 130 mg ustekinumab in 26 mL (5 mg/mL).",
+            "STELARA 130 mg is for intravenous use only."
+          ],
+          [
+            "STELARA 45 mg solution for injection",
+            "Each vial contains 45 mg ustekinumab in 0.5 mL.",
+            "STELARA 45 mg vials or 45 mg and 90 mg pre-filled syringes are for subcutaneous injection only."
+          ]
+        ],
+        "values": {
+          "brand": "Stelara",
+          "ingredient": "ustekinumab",
+          "holder": "Janssen-Cilag International NV",
+          "presentation_0": [
+            "STELARA 130 mg concentrate for solution for infusion",
+            "Each vial contains 130 mg ustekinumab in 26 mL (5 mg/mL).",
+            "STELARA 130 mg is for intravenous use only."
+          ],
+          "indication": "STELARA, alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients",
+          "presentation_1": [
+            "STELARA 45 mg solution for injection",
+            "Each vial contains 45 mg ustekinumab in 0.5 mL.",
+            "STELARA 45 mg vials or 45 mg and 90 mg pre-filled syringes are for subcutaneous injection only."
+          ]
+        },
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "fragments": {
+          "brand": "82719ab9ff4dd5c2bd4ad52bc100d4fb3b6706b1fa83dec2b0301abf9ee072e9",
+          "ingredient": "5596ddd571d233b78038ee0b02d8ec9444a3dd9c74dfadccc5c61b613756640c",
+          "holder": "cf5d3285d96a9a0e81a928a163bd66dc627681636503256fbceb707a73d3d407",
+          "presentation_0": "23941680db12ec633a1a8e9f7db5cacc42dbc7cee3a8bc54aeeea02bfa287362",
+          "indication": "7449ac78cb209cb57a264a4292821a74d4d1774136abc9a532c78f01b193fa1e",
+          "presentation_1": "29134c1c4a37eecc5c99e46853543283733e8f6bbc961cdfe4bd4f2bf396666c"
+        },
+        "fields": [
+          "aliases",
+          "domestic_examples",
+          "origin_company",
+          "origin_brand",
+          "origin_brand_en",
+          "note",
+          "generic",
+          "category",
+          "forms"
+        ],
+        "excerpt": {
+          "brand": "Stelara",
+          "ingredient": "ustekinumab",
+          "holder": "Janssen-Cilag International NV",
+          "presentation_0": [
+            "STELARA 130 mg concentrate for solution for infusion",
+            "Each vial contains 130 mg ustekinumab in 26 mL (5 mg/mL).",
+            "STELARA 130 mg is for intravenous use only."
+          ],
+          "indication": "STELARA, alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients",
+          "presentation_1": [
+            "STELARA 45 mg solution for injection",
+            "Each vial contains 45 mg ustekinumab in 0.5 mL.",
+            "STELARA 45 mg vials or 45 mg and 90 mg pre-filled syringes are for subcutaneous injection only."
+          ]
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "aliases",
+      "domestic_examples",
+      "origin_company",
+      "origin_brand",
+      "origin_brand_en",
+      "note",
+      "generic",
+      "category",
+      "forms"
+    ],
+    "field_evidence": {
+      "brand": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "excerpt": "Stelara",
+        "fragment": "82719ab9ff4dd5c2bd4ad52bc100d4fb3b6706b1fa83dec2b0301abf9ee072e9",
+        "date": "2026-12-15"
+      },
+      "ingredient": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "excerpt": "ustekinumab",
+        "fragment": "5596ddd571d233b78038ee0b02d8ec9444a3dd9c74dfadccc5c61b613756640c",
+        "date": "2026-12-15"
+      },
+      "holder": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "excerpt": "Janssen-Cilag International NV",
+        "fragment": "cf5d3285d96a9a0e81a928a163bd66dc627681636503256fbceb707a73d3d407",
+        "date": "2026-12-15"
+      },
+      "presentation_0": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "excerpt": [
+          "STELARA 130 mg concentrate for solution for infusion",
+          "Each vial contains 130 mg ustekinumab in 26 mL (5 mg/mL).",
+          "STELARA 130 mg is for intravenous use only."
+        ],
+        "fragment": "23941680db12ec633a1a8e9f7db5cacc42dbc7cee3a8bc54aeeea02bfa287362",
+        "date": "2026-12-15"
+      },
+      "indication": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "excerpt": "STELARA, alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients",
+        "fragment": "7449ac78cb209cb57a264a4292821a74d4d1774136abc9a532c78f01b193fa1e",
+        "date": "2026-12-15"
+      },
+      "presentation_1": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+        "sha256": "fc1cff87559a2e47313d4a4a9f51b34035748452bff7f09d92aede3e4395271b",
+        "excerpt": [
+          "STELARA 45 mg solution for injection",
+          "Each vial contains 45 mg ustekinumab in 0.5 mL.",
+          "STELARA 45 mg vials or 45 mg and 90 mg pre-filled syringes are for subcutaneous injection only."
+        ],
+        "fragment": "29134c1c4a37eecc5c99e46853543283733e8f6bbc961cdfe4bd4f2bf396666c",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+    "summary": [
+      "欧盟品牌、成分、持有人和列明的制剂"
+    ],
+    "before": null,
+    "after": {
+      "id": "eu_ustekinumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Janssen-Cilag International NV",
+      "origin_brand": "Stelara（欧盟）",
+      "origin_brand_en": "Stelara",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Ustekinumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "130 mg 静脉输注用浓缩液",
+        "45 mg 皮下注射液"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日"
   }
 }

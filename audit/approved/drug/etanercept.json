@@ -1,0 +1,350 @@
+{
+  "row": {
+    "id": "etanercept",
+    "generic": "依那西普",
+    "origin_brand": "恩利",
+    "origin_brand_en": "Enbrel",
+    "origin_company": "辉瑞",
+    "domestic_examples": [
+      "注射用依那西普（三生制药）"
+    ],
+    "category": "免疫与风湿",
+    "forms": [
+      "注射液"
+    ],
+    "note": "TNF-α融合蛋白，原研安进",
+    "aliases": [
+      "Etanercept"
+    ],
+    "audit_status": "partial_pending",
+    "eu_summary": {
+      "brand": "Enbrel",
+      "number": "EMEA/H/C/000262",
+      "status": "Authorised",
+      "active": "etanercept",
+      "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+      "listed_company": "Pfizer Europe MA EEIG",
+      "date": "02/02/2000"
+    },
+    "verified_on": "2026-12-15",
+    "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+    "second_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+    "eu_biosimilar": "Benepali"
+  },
+  "evidence": {
+    "submission": {
+      "id": "etanercept",
+      "decision": "reviewed",
+      "date": "2026-12-15",
+      "base": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+      "kind": "ema_biosimilar",
+      "brand": "Benepali",
+      "reference": "Enbrel",
+      "ingredient": "etanercept"
+    },
+    "review": {
+      "kind": "ema_biosimilar",
+      "category": "免疫与风湿"
+    },
+    "status": "partial_pending",
+    "sha256": "78d110268c9bf99cb687c93d47734a2bf8d9eb0146203196c3da4292ee121cf8",
+    "urls": [
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali"
+    ],
+    "proof": {
+      "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali": {
+        "id": "etanercept",
+        "decision": "reviewed",
+        "date": "2026-12-15",
+        "base": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+        "kind": "ema_biosimilar",
+        "brand": "Benepali",
+        "reference": "Enbrel",
+        "ingredient": "etanercept",
+        "values": {
+          "ingredient": "etanercept",
+          "reference": "Enbrel",
+          "brand": "Benepali",
+          "relationship": "Benepali contains the active substance etanercept and is a ‘biosimilar medicine’. This means that Benepali is highly similar to a biological medicine (also known as the ‘reference medicine’) that is already authorised in the European Union (EU). The reference medicine for Benepali is Enbrel."
+        },
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "fragments": {
+          "ingredient": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
+          "reference": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
+          "brand": "8cad149600039ed8db1fcdfeea63f198603f16104b6c5a6b348c0e74d1e8d2e9",
+          "relationship": "f1aa9d1a54aadf85a7de49364b4d52ad88f598752219462dd030f02c25bc29fc"
+        },
+        "fields": [
+          "second_url",
+          "eu_biosimilar"
+        ],
+        "excerpt": {
+          "ingredient": "etanercept",
+          "reference": "Enbrel",
+          "brand": "Benepali",
+          "relationship": "Benepali contains the active substance etanercept and is a ‘biosimilar medicine’. This means that Benepali is highly similar to a biological medicine (also known as the ‘reference medicine’) that is already authorised in the European Union (EU). The reference medicine for Benepali is Enbrel."
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "second_url",
+      "eu_biosimilar"
+    ],
+    "field_evidence": {
+      "ingredient": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "etanercept",
+        "fragment": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
+        "date": "2026-12-15"
+      },
+      "reference": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "Enbrel",
+        "fragment": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
+        "date": "2026-12-15"
+      },
+      "brand": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "Benepali",
+        "fragment": "8cad149600039ed8db1fcdfeea63f198603f16104b6c5a6b348c0e74d1e8d2e9",
+        "date": "2026-12-15"
+      },
+      "relationship": {
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+        "sha256": "e13632c530de7239620b696e33f2105aaee4525ee02c613061a43dea025a8b01",
+        "excerpt": "Benepali contains the active substance etanercept and is a ‘biosimilar medicine’. This means that Benepali is highly similar to a biological medicine (also known as the ‘reference medicine’) that is already authorised in the European Union (EU). The reference medicine for Benepali is Enbrel.",
+        "fragment": "f1aa9d1a54aadf85a7de49364b4d52ad88f598752219462dd030f02c25bc29fc",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+    "summary": "ema_biosimilar",
+    "before": {
+      "id": "etanercept",
+      "generic": "依那西普",
+      "origin_brand": "恩利",
+      "origin_brand_en": "Enbrel",
+      "origin_company": "辉瑞",
+      "domestic_examples": [
+        "注射用依那西普（三生制药）"
+      ],
+      "category": "免疫与风湿",
+      "forms": [
+        "注射液"
+      ],
+      "note": "TNF-α融合蛋白，原研安进",
+      "aliases": [
+        "Etanercept"
+      ],
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Enbrel",
+        "number": "EMEA/H/C/000262",
+        "status": "Authorised",
+        "active": "etanercept",
+        "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "02/02/2000"
+      },
+      "verified_on": "2026-12-14"
+    },
+    "after": {
+      "id": "etanercept",
+      "generic": "依那西普",
+      "origin_brand": "恩利",
+      "origin_brand_en": "Enbrel",
+      "origin_company": "辉瑞",
+      "domestic_examples": [
+        "注射用依那西普（三生制药）"
+      ],
+      "category": "免疫与风湿",
+      "forms": [
+        "注射液"
+      ],
+      "note": "TNF-α融合蛋白，原研安进",
+      "aliases": [
+        "Etanercept"
+      ],
+      "audit_status": "partial_pending",
+      "eu_summary": {
+        "brand": "Enbrel",
+        "number": "EMEA/H/C/000262",
+        "status": "Authorised",
+        "active": "etanercept",
+        "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+        "listed_company": "Pfizer Europe MA EEIG",
+        "date": "02/02/2000"
+      },
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "second_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "eu_biosimilar": "Benepali"
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日",
+    "previous_evidence": {
+      "status": "partial_pending",
+      "sha256": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+      "fields": [
+        "eu_summary"
+      ],
+      "urls": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ],
+      "date": "2026-12-14",
+      "summary": "仅核欧盟品牌、成分、授权状态和日期，不证明中国信息或历史国产示例",
+      "source": "EMA medicines report",
+      "pending": "原研、实际生产、当前批准、在售、过评与中国参比须分别核查",
+      "review": {
+        "kind": "仅核欧盟品牌、成分、授权状态和日期，不证明中国信息或历史国产示例"
+      },
+      "field_evidence": {
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.brand": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Enbrel",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.number": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "EMEA/H/C/000262",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "2eeecb24f75dd9d3375bd038652d6c4d4eba4740b402107a5e109b07ec54dd69"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.status": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Authorised",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "47cb1181a02129cffea7a8194a530909a569e4332219907a212c211c9f2b9191"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.active": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "etanercept",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.area": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "310b9b2c3758daf5b34516abff7d01925324503a64c9c1e3db241082f13ea0bf"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.listed_company": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "Pfizer Europe MA EEIG",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "ce8c0185a5e9243711c3b4a357ad1e7c816543d3bcbe308a785af1721b9fd13f"
+        },
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx.date": {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "date": "2026-12-14",
+          "excerpt": "02/02/2000",
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "fragment": "f3f7dec6a95ef576b59085c666cf9c52f22ccf4e800c5e2da0fbc697dbef6d2f"
+        }
+      },
+      "review_due": "90天或证据变化",
+      "prior_commit": "207d62a",
+      "proof": {
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx": {
+          "sha256": "001e5aaa01228c660cdd6a24948b65df5a1c59d7811db2ebadb12a16a5b17b50",
+          "values": {
+            "brand": "Enbrel",
+            "number": "EMEA/H/C/000262",
+            "status": "Authorised",
+            "active": "etanercept",
+            "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+            "listed_company": "Pfizer Europe MA EEIG",
+            "date": "02/02/2000"
+          },
+          "fragments": {
+            "brand": "ee2360ca73e50231e4b6048b2c1b832384cd768e0af0250e99c6053b859fd251",
+            "number": "2eeecb24f75dd9d3375bd038652d6c4d4eba4740b402107a5e109b07ec54dd69",
+            "status": "47cb1181a02129cffea7a8194a530909a569e4332219907a212c211c9f2b9191",
+            "active": "5cba4820794b7967e6cab955776d1cebc59b1f9a10bc28356044a10ca1df3a2a",
+            "area": "310b9b2c3758daf5b34516abff7d01925324503a64c9c1e3db241082f13ea0bf",
+            "listed_company": "ce8c0185a5e9243711c3b4a357ad1e7c816543d3bcbe308a785af1721b9fd13f",
+            "date": "f3f7dec6a95ef576b59085c666cf9c52f22ccf4e800c5e2da0fbc697dbef6d2f"
+          },
+          "fields": [
+            "eu_summary"
+          ],
+          "excerpt": "EMA medicines report · EMEA/H/C/000262",
+          "kind": "ema_medicine",
+          "number": "EMEA/H/C/000262"
+        }
+      },
+      "before": {
+        "id": "etanercept",
+        "generic": "依那西普",
+        "origin_brand": "恩利",
+        "origin_brand_en": "Enbrel",
+        "origin_company": "辉瑞",
+        "domestic_examples": [
+          "注射用依那西普（三生制药）"
+        ],
+        "category": "免疫与风湿",
+        "forms": [
+          "注射液"
+        ],
+        "note": "TNF-α融合蛋白，原研安进",
+        "aliases": [
+          "Etanercept"
+        ],
+        "audit_status": "partial_pending",
+        "eu_summary": {
+          "brand": "Enbrel",
+          "number": "EMEA/H/C/000262",
+          "status": "Authorised",
+          "active": "etanercept",
+          "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+          "listed_company": "Pfizer Europe MA EEIG",
+          "date": "02/02/2000"
+        },
+        "verified_on": "2026-12-14"
+      },
+      "after": {
+        "id": "etanercept",
+        "generic": "依那西普",
+        "origin_brand": "恩利",
+        "origin_brand_en": "Enbrel",
+        "origin_company": "辉瑞",
+        "domestic_examples": [
+          "注射用依那西普（三生制药）"
+        ],
+        "category": "免疫与风湿",
+        "forms": [
+          "注射液"
+        ],
+        "note": "TNF-α融合蛋白，原研安进",
+        "aliases": [
+          "Etanercept"
+        ],
+        "audit_status": "partial_pending",
+        "eu_summary": {
+          "brand": "Enbrel",
+          "number": "EMEA/H/C/000262",
+          "status": "Authorised",
+          "active": "etanercept",
+          "area": "Spondylitis, Ankylosing;Arthritis, Juvenile Rheumatoid;Arthritis, Psoriatic;Psoriasis;Arthritis, Rheumatoid",
+          "listed_company": "Pfizer Europe MA EEIG",
+          "date": "02/02/2000"
+        },
+        "verified_on": "2026-12-14"
+      }
+    }
+  },
+  "decision": "approved",
+  "base": "d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba",
+  "reviewed_hash": "1dfd74dd0ff1958b3ccdfc61cb6eccd6e747cc219a86246351fddf07380ca007"
+}

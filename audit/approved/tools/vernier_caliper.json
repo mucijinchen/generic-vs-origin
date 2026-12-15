@@ -1,0 +1,224 @@
+{
+  "row": {
+    "id": "vernier_caliper",
+    "source_url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+    "verified_on": "2026-12-15",
+    "aliases": [
+      "三丰",
+      "游标卡尺",
+      "Digimatic"
+    ],
+    "domestic_examples": [],
+    "origin_company": "",
+    "item": "数显卡尺",
+    "category": "五金工具",
+    "bar": [
+      "Mitutoyo 500-196-32"
+    ],
+    "origin_traits": "量程 0-150mm，分辨率 0.01mm，精度 ±0.02mm，重复性 0.01mm。",
+    "domestic_traits": "同条件对照待核。",
+    "gap": "",
+    "verify": "按具体型号核对规格与校准要求。",
+    "verdict": "depends",
+    "audit_status": "spec",
+    "audit_scope": [
+      "厂家型号行及所列公制规格"
+    ]
+  },
+  "evidence": {
+    "submission": {
+      "id": "vernier_caliper",
+      "decision": "reviewed",
+      "date": "2026-12-15",
+      "base": "19461e509c1b48eb3aca77ea58c0575d0602772ae08d0fa051e31c38f5f2036b",
+      "kind": "mitutoyo_row",
+      "model": "500-196-32",
+      "Range": "0-150mm",
+      "Resolution": "0.01mm",
+      "Accuracy": "±0.02mm",
+      "Repeatability": "0.01mm"
+    },
+    "review": {
+      "kind": "mitutoyo_row",
+      "category": "五金工具"
+    },
+    "status": "spec",
+    "sha256": "34e72df475c340b108a80776f292df0f312a6b50db17898026d177df65d269cd",
+    "urls": [
+      "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/"
+    ],
+    "proof": {
+      "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/": {
+        "id": "vernier_caliper",
+        "decision": "reviewed",
+        "date": "2026-12-15",
+        "base": "19461e509c1b48eb3aca77ea58c0575d0602772ae08d0fa051e31c38f5f2036b",
+        "kind": "mitutoyo_row",
+        "model": "500-196-32",
+        "Range": "0-150mm",
+        "Resolution": "0.01mm",
+        "Accuracy": "±0.02mm",
+        "Repeatability": "0.01mm",
+        "values": {
+          "model": "500-196-32",
+          "Range": "0-150mm",
+          "Resolution": "0.01mm",
+          "Accuracy": "±0.02mm",
+          "Repeatability": "0.01mm"
+        },
+        "sha256": "c000f51c2f6a7734c671753af03944b8caba97ff4d7af610617920f469e571f3",
+        "fragments": {
+          "model": "c141778307c92bb69c42a0818b0cb526749cbaae4069124ec5810e600dd309f3",
+          "Range": "e6ff0ad62d7e947940ea0eb1f1df3c887cc14d761489f7c93612cc4c58c5c3ca",
+          "Resolution": "d3af2b85b6c0b09df9787bf641c7ad2db92df27187f49b17466c7d0fe9d199ab",
+          "Accuracy": "28e005a55e395677485bb149e597d642722308f5d8fe879eb27ae1b2feeef33d",
+          "Repeatability": "d3af2b85b6c0b09df9787bf641c7ad2db92df27187f49b17466c7d0fe9d199ab"
+        },
+        "fields": [
+          "aliases",
+          "domestic_examples",
+          "origin_company",
+          "item",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "gap",
+          "verify"
+        ],
+        "excerpt": {
+          "model": "500-196-32",
+          "Range": "0-150mm",
+          "Resolution": "0.01mm",
+          "Accuracy": "±0.02mm",
+          "Repeatability": "0.01mm"
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "aliases",
+      "domestic_examples",
+      "origin_company",
+      "item",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "gap",
+      "verify"
+    ],
+    "field_evidence": {
+      "model": {
+        "url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+        "sha256": "c000f51c2f6a7734c671753af03944b8caba97ff4d7af610617920f469e571f3",
+        "excerpt": "500-196-32",
+        "fragment": "c141778307c92bb69c42a0818b0cb526749cbaae4069124ec5810e600dd309f3",
+        "date": "2026-12-15"
+      },
+      "Range": {
+        "url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+        "sha256": "c000f51c2f6a7734c671753af03944b8caba97ff4d7af610617920f469e571f3",
+        "excerpt": "0-150mm",
+        "fragment": "e6ff0ad62d7e947940ea0eb1f1df3c887cc14d761489f7c93612cc4c58c5c3ca",
+        "date": "2026-12-15"
+      },
+      "Resolution": {
+        "url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+        "sha256": "c000f51c2f6a7734c671753af03944b8caba97ff4d7af610617920f469e571f3",
+        "excerpt": "0.01mm",
+        "fragment": "d3af2b85b6c0b09df9787bf641c7ad2db92df27187f49b17466c7d0fe9d199ab",
+        "date": "2026-12-15"
+      },
+      "Accuracy": {
+        "url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+        "sha256": "c000f51c2f6a7734c671753af03944b8caba97ff4d7af610617920f469e571f3",
+        "excerpt": "±0.02mm",
+        "fragment": "28e005a55e395677485bb149e597d642722308f5d8fe879eb27ae1b2feeef33d",
+        "date": "2026-12-15"
+      },
+      "Repeatability": {
+        "url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+        "sha256": "c000f51c2f6a7734c671753af03944b8caba97ff4d7af610617920f469e571f3",
+        "excerpt": "0.01mm",
+        "fragment": "d3af2b85b6c0b09df9787bf641c7ad2db92df27187f49b17466c7d0fe9d199ab",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+    "summary": [
+      "厂家型号行及所列公制规格"
+    ],
+    "before": {
+      "id": "vernier_caliper",
+      "item": "游标卡尺（0–150mm，机械/数显）",
+      "category": "五金工具",
+      "bar": [
+        "Mitutoyo",
+        "Starrett"
+      ],
+      "origin_company": "日本 Mitutoyo / 美国 Starrett",
+      "origin_traits": "量爪研磨面平直度高，夹纸测厚重复性好；尺身刻线与游标对齐严，闭合零位稳定；数显款分辨率 0.01mm、重复性约 0.01mm，温漂与抗干扰表现好",
+      "domestic_traits": "国产（广陆、恒量、成量）0–150mm 机械卡尺已相当可用，日常测量够；低价数显款同一件连测三次可差 0.02–0.05mm，电池耗电快、零位漂移，滑轨松紧不均匀",
+      "gap": "量爪成对研磨与尺身刻线/容栅传感器品质：进口量爪配对研磨、逐支检定；低价品磨削后不配对，数显用低成本容栅，抗干扰差",
+      "domestic_examples": [
+        "广陆 GUANGLU",
+        "恒量",
+        "成量"
+      ],
+      "verdict": "depends",
+      "verify": "闭合量爪看零位是否对齐；同一根钻头柄连测 5 次看读数离散；用标准量块或已知圆棒比对；数显款关机再开机测同一件看是否漂移；推拉尺框手感应均匀无松紧突变",
+      "aliases": [
+        "卡尺",
+        "数显卡尺",
+        "vernier caliper",
+        "caliper"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "vernier_caliper",
+      "source_url": "https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/",
+      "verified_on": "2026-12-15",
+      "aliases": [
+        "三丰",
+        "游标卡尺",
+        "Digimatic"
+      ],
+      "domestic_examples": [],
+      "origin_company": "",
+      "item": "数显卡尺",
+      "category": "五金工具",
+      "bar": [
+        "Mitutoyo 500-196-32"
+      ],
+      "origin_traits": "量程 0-150mm，分辨率 0.01mm，精度 ±0.02mm，重复性 0.01mm。",
+      "domestic_traits": "同条件对照待核。",
+      "gap": "",
+      "verify": "按具体型号核对规格与校准要求。",
+      "verdict": "depends",
+      "audit_status": "spec",
+      "audit_scope": [
+        "厂家型号行及所列公制规格"
+      ]
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日",
+    "previous_evidence": {
+      "status": "pending",
+      "sha256": "19461e509c1b48eb3aca77ea58c0575d0602772ae08d0fa051e31c38f5f2036b",
+      "fields": [],
+      "urls": [],
+      "date": null,
+      "summary": "沿用历史记录，本轮未重新核实内容",
+      "source": "历史资料",
+      "pending": "产地与实测差异待核",
+      "review": "记录或来源变化、不可访问、距核验满90天",
+      "before": {},
+      "after": {
+        "audit_status": "pending"
+      }
+    }
+  },
+  "decision": "approved",
+  "base": "19461e509c1b48eb3aca77ea58c0575d0602772ae08d0fa051e31c38f5f2036b",
+  "reviewed_hash": "8cc562ea660dbf21d9936d248e17dab5658d3d28b2ee73d59983d622598667ca"
+}

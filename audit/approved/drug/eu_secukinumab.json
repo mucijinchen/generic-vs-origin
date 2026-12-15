@@ -1,0 +1,229 @@
+{
+  "row": {
+    "id": "eu_secukinumab",
+    "source_url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+    "verified_on": "2026-12-15",
+    "aliases": [],
+    "domestic_examples": [],
+    "origin_company": "欧盟上市许可持有人：Novartis Europharm Limited",
+    "origin_brand": "Cosentyx（欧盟）",
+    "origin_brand_en": "Cosentyx",
+    "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+    "generic": "Secukinumab",
+    "category": "免疫与风湿",
+    "forms": [
+      "150 mg 皮下注射液",
+      "150 mg 皮下注射用粉末"
+    ],
+    "audit_status": "scope_verified",
+    "audit_scope": [
+      "欧盟品牌、成分、持有人和列明的制剂"
+    ]
+  },
+  "evidence": {
+    "submission": {
+      "id": "eu_secukinumab",
+      "decision": "reviewed",
+      "date": "2026-12-15",
+      "base": null,
+      "kind": "ema_smpc",
+      "brand": "Cosentyx",
+      "ingredient": "secukinumab",
+      "holder": "Novartis Europharm Limited",
+      "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+      "presentations": [
+        [
+          "Cosentyx 150 mg solution for injection in pre-filled syringe",
+          "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ],
+        [
+          "Cosentyx 150 mg powder for solution for injection",
+          "Each vial of powder contains 150 mg secukinumab.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ]
+      ]
+    },
+    "review": {
+      "kind": "ema_smpc",
+      "category": "免疫与风湿"
+    },
+    "status": "scope_verified",
+    "sha256": "ff2f68770aaf151054f529e9845e1855669210902805a243905a467edba9779c",
+    "urls": [
+      "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf"
+    ],
+    "proof": {
+      "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf": {
+        "id": "eu_secukinumab",
+        "decision": "reviewed",
+        "date": "2026-12-15",
+        "base": null,
+        "kind": "ema_smpc",
+        "brand": "Cosentyx",
+        "ingredient": "secukinumab",
+        "holder": "Novartis Europharm Limited",
+        "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+        "presentations": [
+          [
+            "Cosentyx 150 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ],
+          [
+            "Cosentyx 150 mg powder for solution for injection",
+            "Each vial of powder contains 150 mg secukinumab.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ]
+        ],
+        "values": {
+          "brand": "Cosentyx",
+          "ingredient": "secukinumab",
+          "holder": "Novartis Europharm Limited",
+          "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+          "presentation_0": [
+            "Cosentyx 150 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ],
+          "presentation_1": [
+            "Cosentyx 150 mg powder for solution for injection",
+            "Each vial of powder contains 150 mg secukinumab.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ]
+        },
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "fragments": {
+          "brand": "d98adc017d2ba66ab00218cb821aa78b3d32e8a8b6d530f45bf38e960b3ef64b",
+          "ingredient": "e72621d32ee0d4567730f8ddcf41b4f316342e44ad1c2764f0d329d0fb6cee3c",
+          "holder": "4b05ff023a7c3614cc7f32e6bdb45c65e2e11662aa8480bc75e7e390890c83d2",
+          "indication": "1a5941ee5cac0ff30ea51c9c3250d063624d0149a5d4598a013b4a6e738a3ac6",
+          "presentation_0": "e38434bdee274b438f3558eb19b735a81cef997c95007658427cc20b5143e780",
+          "presentation_1": "c860ee4822d150bed24fff066f09113eeb0328c9f6518f6d1cea59c4222ee5ea"
+        },
+        "fields": [
+          "aliases",
+          "domestic_examples",
+          "origin_company",
+          "origin_brand",
+          "origin_brand_en",
+          "note",
+          "generic",
+          "category",
+          "forms"
+        ],
+        "excerpt": {
+          "brand": "Cosentyx",
+          "ingredient": "secukinumab",
+          "holder": "Novartis Europharm Limited",
+          "indication": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+          "presentation_0": [
+            "Cosentyx 150 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ],
+          "presentation_1": [
+            "Cosentyx 150 mg powder for solution for injection",
+            "Each vial of powder contains 150 mg secukinumab.",
+            "Cosentyx is to be administered by subcutaneous injection."
+          ]
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "aliases",
+      "domestic_examples",
+      "origin_company",
+      "origin_brand",
+      "origin_brand_en",
+      "note",
+      "generic",
+      "category",
+      "forms"
+    ],
+    "field_evidence": {
+      "brand": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "Cosentyx",
+        "fragment": "d98adc017d2ba66ab00218cb821aa78b3d32e8a8b6d530f45bf38e960b3ef64b",
+        "date": "2026-12-15"
+      },
+      "ingredient": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "secukinumab",
+        "fragment": "e72621d32ee0d4567730f8ddcf41b4f316342e44ad1c2764f0d329d0fb6cee3c",
+        "date": "2026-12-15"
+      },
+      "holder": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "Novartis Europharm Limited",
+        "fragment": "4b05ff023a7c3614cc7f32e6bdb45c65e2e11662aa8480bc75e7e390890c83d2",
+        "date": "2026-12-15"
+      },
+      "indication": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": "Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients",
+        "fragment": "1a5941ee5cac0ff30ea51c9c3250d063624d0149a5d4598a013b4a6e738a3ac6",
+        "date": "2026-12-15"
+      },
+      "presentation_0": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": [
+          "Cosentyx 150 mg solution for injection in pre-filled syringe",
+          "Each pre-filled syringe contains 150 mg secukinumab in 1 ml.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ],
+        "fragment": "e38434bdee274b438f3558eb19b735a81cef997c95007658427cc20b5143e780",
+        "date": "2026-12-15"
+      },
+      "presentation_1": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "sha256": "e90a637f56176372b4f133756d7de3de4b79e0d0983d93d2d9d3b8e6f1373921",
+        "excerpt": [
+          "Cosentyx 150 mg powder for solution for injection",
+          "Each vial of powder contains 150 mg secukinumab.",
+          "Cosentyx is to be administered by subcutaneous injection."
+        ],
+        "fragment": "c860ee4822d150bed24fff066f09113eeb0328c9f6518f6d1cea59c4222ee5ea",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+    "summary": [
+      "欧盟品牌、成分、持有人和列明的制剂"
+    ],
+    "before": null,
+    "after": {
+      "id": "eu_secukinumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Novartis Europharm Limited",
+      "origin_brand": "Cosentyx（欧盟）",
+      "origin_brand_en": "Cosentyx",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Secukinumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "150 mg 皮下注射液",
+        "150 mg 皮下注射用粉末"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日"
+  },
+  "decision": "approved",
+  "base": null,
+  "reviewed_hash": "9448a761cb6da58402a0907b82dbcdb5ff11d6a72d1ce54f2eba97be3b3faaf2"
+}

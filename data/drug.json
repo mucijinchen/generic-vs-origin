@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 706,
-    "updated": "2026-12-14",
+    "count": 708,
+    "updated": "2026-12-15",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
   "drugs": [
@@ -80,7 +80,10 @@
         "listed_company": "Pfizer Europe MA EEIG",
         "date": "02/02/2000"
       },
-      "verified_on": "2026-12-14"
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "second_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/benepali",
+      "eu_biosimilar": "Benepali"
     },
     {
       "id": "allopurinol",
@@ -16083,6 +16086,48 @@
         }
       ],
       "cn_checked": "2026-12-14"
+    },
+    {
+      "id": "eu_secukinumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Novartis Europharm Limited",
+      "origin_brand": "Cosentyx（欧盟）",
+      "origin_brand_en": "Cosentyx",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Secukinumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "150 mg 皮下注射液",
+        "150 mg 皮下注射用粉末"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
+    },
+    {
+      "id": "eu_ustekinumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/stelara-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Janssen-Cilag International NV",
+      "origin_brand": "Stelara（欧盟）",
+      "origin_brand_en": "Stelara",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Ustekinumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "130 mg 静脉输注用浓缩液",
+        "45 mg 皮下注射液"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
     }
   ]
 }
