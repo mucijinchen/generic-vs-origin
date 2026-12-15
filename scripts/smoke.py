@@ -1,10 +1,12 @@
 import shutil
+import os
 from playwright.sync_api import sync_playwright
 from pathlib import Path
 with sync_playwright() as p:
- b=p.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'))
- for w in (390,1440):
-  page=b.new_page(color_scheme='dark' if w==390 else 'light',viewport={'width':w,'height':850})
+ webkit=os.environ.get('CATALOG_WEBKIT')=='1'
+ b=p.webkit.launch() if webkit else p.chromium.launch(executable_path=shutil.which('google-chrome') or shutil.which('chromium'))
+ for w in ((375,390,430) if webkit else (390,1440)):
+  page=b.new_page(color_scheme='dark' if w<=430 else 'light',viewport={'width':w,'height':850},**({'is_mobile':True,'has_touch':True,'device_scale_factor':3} if webkit else {}))
   page.route("http://localhost/**",lambda route:route.fulfill(path=Path(route.request.url.split("/")[-1]).name))
   page.set_default_timeout(3500)
   errors=[]
@@ -46,6 +48,7 @@ with sync_playwright() as p:
       overflow:document.documentElement.scrollWidth>innerWidth,
       rail:chips.scrollWidth>chips.clientWidth};
    }"""
+   assert page.evaluate("getComputedStyle(document.querySelector('#sbar')).marginLeft==='0px'")
    initial=page.evaluate(geometry)
    assert abs(initial['left']-initial['cardLeft'])<1 and abs(initial['right']-initial['cardRight'])<1,initial
    for y in (500,1100,650):
@@ -53,7 +56,7 @@ with sync_playwright() as p:
     page.wait_for_function("y=>Math.abs(scrollY-y)<2",arg=y)
     g=page.evaluate(geometry)
     assert abs(g['top'])<2 and abs(g['left']-initial['left'])<1 and abs(g['right']-initial['right'])<1 and not g['overflow'],g
-   if w==390:
+   if w<=430:
     assert page.evaluate(geometry)['rail']
     page.evaluate("document.querySelector('#chips').scrollLeft=180")
     page.wait_for_function("document.querySelector('#chips').scrollLeft>0")
@@ -67,5 +70,5 @@ with sync_playwright() as p:
    page.locator('#chips .chip').nth(1).click()
    assert page.locator('article').count()
    assert not errors,errors
-   print(w,name,'OK')
+   print('WebKit' if webkit else 'Chromium',w,name,'OK',flush=True)
  b.close()

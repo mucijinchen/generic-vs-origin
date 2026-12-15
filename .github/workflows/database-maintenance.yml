@@ -12,7 +12,7 @@ jobs:
   validate:
     outputs:
       intake: ${{ steps.intake.outputs.changed }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v6
@@ -42,6 +42,11 @@ jobs:
             candidate-evidence.json
       - run: pip install --retries 4 playwright==1.58.0 && google-chrome --version
       - run: python scripts/smoke.py
+      - name: Mobile WebKit regression
+        if: github.event_name == 'pull_request'
+        run: |
+          python -m playwright install --with-deps webkit
+          CATALOG_WEBKIT=1 python scripts/smoke.py
       - if: github.event_name != 'pull_request'
         run: pip install openpyxl==3.1.5 && (which pdftotext || sudo apt-get install -y poppler-utils) && python scripts/sources.py
       - uses: actions/upload-artifact@v6
