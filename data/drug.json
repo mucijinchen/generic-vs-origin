@@ -13165,7 +13165,7 @@
         "参比身份"
       ],
       "us_rld": true,
-      "category_url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:TRYVIO&limit=1"
+      "category_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfe7a2ee-612c-4aba-834a-d68e6b59a0a6"
     },
     {
       "id": "us_216993",

@@ -23,6 +23,8 @@ if __name__=='__main__':
     urls.update(r["pmda_url"] for r in drugs if r.get("pmda_url"))
     logs={page:json.load(open('audit/'+page+'.json')) for page in ('drug','tools')}
     urls.update(u for log in logs.values() for e in log.values() for u in e.get('proof',{}))
+    import origin
+    urls.update(u for group in origin.inputs()[2].values() for u in group)
     urls.add("https://www.tp-link.com/us/home-networking/wifi-router/")
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         pages=dict(zip(sorted(urls),pool.map(get,sorted(urls))))
@@ -64,5 +66,6 @@ if __name__=='__main__':
     from discover import discover,norm
     report['channels']=discover(get,{norm(x) for r in drugs+tools for x in [r.get('generic',''),r.get('origin_brand_en',''),r.get('item',''),*r['aliases']]})
     report['overdue']=[r['id'] for r in drugs+tools if not r.get('verified_on') or (datetime.date.today()-datetime.date.fromisoformat(r['verified_on'])).days>=90]
+    report["origin_review"] = origin.review(pages)
     Path('source-check.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(len(urls),len(report['unavailable']),report['review'],len(report['drug_candidates']),len(report['tool_candidates']))
