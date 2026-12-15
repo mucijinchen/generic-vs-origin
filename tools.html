@@ -25,7 +25,8 @@
     color-scheme:dark}
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-html,body{margin:0;max-width:100%;overflow-x:hidden}
+html,body{margin:0;max-width:100%}
+html{overflow-x:clip}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Noto Sans SC",sans-serif;
   background:var(--bg);color:var(--label);-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.45}
@@ -43,8 +44,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","N
 
 /* ---------- search ---------- */
 main{max-width:680px;width:100%;margin:0 auto;padding:0 16px calc(28px + env(safe-area-inset-bottom))}
-.searchbar{position:relative;z-index:20;margin:0 -16px;padding:8px 16px 6px;background:var(--bg)}
-.searchbar.pinned{position:fixed;left:0;right:0;top:0;padding:calc(8px + env(safe-area-inset-top)) 16px 6px;border-bottom:1px solid var(--sep2)}
+.searchbar{position:sticky;top:env(safe-area-inset-top, 0px);z-index:20;margin:0 -16px;padding:8px 16px 6px;background:var(--bg);box-shadow:0 calc(-1 * env(safe-area-inset-top, 0px)) 0 env(safe-area-inset-top, 0px) var(--bg)}
 .searchbox{display:flex;align-items:center;gap:8px;background:var(--fill);border-radius:10px;padding:0 10px;height:40px}
 .searchbox:focus-within{box-shadow:inset 0 0 0 1.5px var(--tint)}
 .searchbox svg{flex:none;color:var(--label3)}
@@ -74,9 +74,6 @@ main{max-width:680px;width:100%;margin:0 auto;padding:0 16px calc(28px + env(saf
   border:0;background:var(--fill);color:var(--label);font-size:13px;cursor:pointer}
 .tok span.x{color:var(--label3);font-size:14px}
 .morebtn{flex:none;border:0;background:transparent;color:var(--tint);font-size:15px;height:30px;padding:0 2px;cursor:pointer;white-space:nowrap}
-.searchbar.pinned:not(.open) .drawer{display:none}
-.searchbar.pinned.open .drawer{position:absolute;left:0;right:0;top:100%;padding:2px 16px 12px;background:var(--bg);border-bottom:1px solid var(--sep2)}
-.searchbar.pinned .scope{display:flex;align-items:center;gap:8px;padding:2px 0 4px}
 .ph{height:0;overflow:hidden}
 
 .hint{font-size:13px;color:var(--label2);margin:10px 2px 10px}
@@ -302,70 +299,8 @@ article{overflow-wrap:anywhere} a{color:var(--tint)}
     }
   }
 
-  var wrap = document.querySelector('.railwrap');
-  var chipsEl, chipBox;
-  function setupRail(){
-    chipsEl = document.querySelector('.chipset');
-    chipBox = document.getElementById('chips');
-    var btn = document.createElement('button');
-    btn.type='button'; btn.className='chip morebtn'; btn.setAttribute('aria-label','展开全部分类');
-    btn.textContent='全部分类';
-    btn.onclick = function(){ sbx.classList.toggle('open'); btn.textContent = sbx.classList.contains('open') ? '收起' : '全部分类'; };
-    wrap.appendChild(btn);
-  }
-  function compact(){
-    if (!chipsEl) return;
-    var open = sbx.classList.contains('open');
-    if (window.innerWidth <= 430 && window.scrollY > 8 && !open){
-      document.querySelector('.chips .chip.on').scrollIntoView({block:'nearest', inline:'center'});
-    } else if (window.innerWidth <= 430 && !open){
-      chipsEl.scrollLeft = 0;
-    }
-  }
-  var sbx = document.querySelector('.searchbar');
-  var ph = document.querySelector('.ph');
-  var heroEl = document.querySelector('.hero');
-  var scopeRow = document.getElementById('scope');
-  var moreBtn = document.createElement('button');
-  moreBtn.type = 'button'; moreBtn.className = 'morebtn'; moreBtn.textContent = '全部分类';
-  moreBtn.setAttribute('aria-label', '展开全部分类');
-  moreBtn.onclick = function(){
-    sbx.classList.toggle('open');
-    moreBtn.textContent = sbx.classList.contains('open') ? '收起' : '全部分类';
-    if (sbx.classList.contains('open')) ph.style.height = (sbx.offsetHeight + 52) + 'px';
-  };
-  scopeRow.appendChild(moreBtn);
-  function closeDrawer(){
-    if (!sbx.classList.contains('open')) return;
-    sbx.classList.remove('open');
-    moreBtn.textContent = '全部分类';
-    ph.style.height = (sbx.offsetHeight + 10) + 'px';
-  }
-
-  function pinState(){
-    var pinned = sbx.classList.contains('pinned');
-    var limit = (heroEl ? heroEl.offsetHeight : 120) - 6;
-    if (window.scrollY > limit && !pinned){
-      sbx.classList.add('pinned');
-      ph.style.height = (sbx.offsetHeight + 10) + 'px';
-    } else if (window.scrollY <= limit && pinned){
-      sbx.classList.remove('pinned', 'open');
-      moreBtn.textContent = '全部分类';
-      ph.style.height = '0px';
-    }
-  }
-  function compact(){
-    if (window.innerWidth > 430 || sbx.classList.contains('open')) return;
-    var on = document.querySelector('#chips .chip.on');
-    if (on && on.scrollIntoView) on.scrollIntoView({block:'nearest', inline:'center'});
-  }
-  var ticking = false;
-  window.addEventListener('scroll', function(){
-    if (ticking) return; ticking = true;
-    requestAnimationFrame(function(){ pinState(); compact(); ticking = false; });
-  }, {passive:true});
-  window.addEventListener('resize', function(){ if (sbx.classList.contains('pinned')) ph.style.height = (sbx.offsetHeight + 10) + 'px'; });
-  pinState();
+  // Native sticky positioning keeps the search and filters in normal document flow.
+  function closeDrawer(){}
 
   var t;
   q.addEventListener('input', function(){ clearTimeout(t); t = setTimeout(render, 80); });
