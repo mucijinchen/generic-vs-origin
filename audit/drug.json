@@ -9210,36 +9210,150 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "nifedipine": {
-    "status": "pending",
-    "sha256": "9f170e67378994713a43ebd5e5f5df9fbeeb86d164c71a73bcd19068efe88c30",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
-  },
-  "nifedipine_gits": {
-    "status": "pending",
-    "sha256": "5796f8ae1fa2e4e2df6a45dfe3437c08c9d1cbb427fab56a70e6aaa49305898e",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "partial_pending",
+    "sha256": "2fed1b618ba6947942b1b85fae32184c7538a950d43357e8034e977d131cbfa7",
+    "fields": [
+      "境外商品名",
+      "成分",
+      "剂型",
+      "规格",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "NIFEDIPINE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "ADALAT",
+      "Applicant": "BAYER PHARMS",
+      "Strength": "10MG",
+      "Appl_Type": "N",
+      "Appl_No": "019478",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Nov 27, 1985",
+      "RLD": "No",
+      "RS": "No",
+      "Type": "DISCN",
+      "Applicant_Full_Name": "BAYER PHARMACEUTICALS CORP"
+    },
+    "source": "https://www.fda.gov/media/76860/download",
+    "pending": "中国批准、原研归属与权利变更待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
+      "id": "nifedipine",
+      "generic": "硝苯地平",
+      "origin_brand": "拜新同",
+      "origin_brand_en": "Adalat",
+      "origin_company": "拜耳",
       "domestic_examples": [
-        "硝苯地平控释片（青岛黄海制药）",
-        "硝苯地平控释片（厂家待核实）"
-      ]
+        "圣通平（北京双鹤药业）",
+        "欣然（青岛国风药业）"
+      ],
+      "category": "心血管",
+      "forms": [
+        "控释片",
+        "缓释片"
+      ],
+      "note": "二氢吡啶类钙通道阻滞剂，原研硝苯地平为拜耳开发",
+      "aliases": [
+        "Nifedipine",
+        "心痛定"
+      ],
+      "audit_status": "pending"
     },
     "after": {
+      "id": "nifedipine",
+      "generic": "硝苯地平胶囊（美国）",
+      "origin_brand": "",
+      "origin_brand_en": "Adalat",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "心血管",
+      "forms": [
+        "胶囊"
+      ],
+      "note": "美国 Adalat 10 mg 胶囊列入停止销售目录，不能据此推定中国状态。 原研及中国批准另核。",
+      "aliases": [
+        "Nifedipine",
+        "心痛定"
+      ],
+      "audit_status": "partial_pending",
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.fda.gov/media/76860/download"
+    }
+  },
+  "nifedipine_gits": {
+    "status": "partial_pending",
+    "sha256": "874ed4f8fef17a7964a46343a5e25573502fa1ba6f185d17fc247345583ff921",
+    "fields": [
+      "境外商品名",
+      "成分",
+      "剂型",
+      "规格",
+      "途径"
+    ],
+    "urls": [
+      "https://cima.aemps.es/cima/dochtml/ft/59538/FT_59538.html"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "number": "59538",
+      "name": "ADALAT OROS 30 mg, COMPRIMIDOS DE LIBERACION PROLONGADA",
+      "holder": "Bayer Hispania S.L.",
+      "ingredient": "nifedipino",
+      "strength": "30 mg nifedipino",
+      "form": "COMPRIMIDO DE LIBERACIÓN PROLONGADA",
+      "route": [
+        "VÍA ORAL"
+      ],
+      "query": "adalat",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/59538/FT_59538.html",
+      "sha256": "f26426fa6f6769e5458c6b111f78895a55d6df8cc5de6917a2d355a00008020d",
+      "excerpt": "Cada comprimido de liberación prolongada contiene 30 mg de nifedipino."
+    },
+    "source": "https://cima.aemps.es/cima/dochtml/ft/59538/FT_59538.html",
+    "pending": "中国批准、原研归属与权利变更待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "nifedipine_gits",
+      "generic": "硝苯地平控释片",
+      "origin_brand": "拜新同",
+      "origin_brand_en": "Adalat GITS",
+      "origin_company": "拜耳",
       "domestic_examples": [
         "硝苯地平控释片（青岛黄海制药）"
-      ]
+      ],
+      "category": "心血管",
+      "forms": [
+        "控释片"
+      ],
+      "note": "二氢吡啶类钙拮抗剂，控释剂型原研拜耳商品名Adalat GITS。",
+      "aliases": [
+        "Nifedipine GITS"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "nifedipine_gits",
+      "generic": "硝苯地平缓释片（西班牙）",
+      "origin_brand": "",
+      "origin_brand_en": "Adalat Oros",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "心血管",
+      "forms": [
+        "缓释片"
+      ],
+      "note": "西班牙 Adalat Oros 30 mg 为延长释放片。中国商品名、批准及释放技术对应关系待查。 原研及中国批准另核。",
+      "aliases": [
+        "Nifedipine GITS"
+      ],
+      "audit_status": "partial_pending",
+      "verified_on": "2026-12-15",
+      "source_url": "https://cima.aemps.es/cima/dochtml/ft/59538/FT_59538.html"
     }
   },
   "clopidogrel": {
@@ -12783,22 +12897,76 @@
     }
   },
   "tamsulosin_duodart": {
-    "status": "pending",
-    "sha256": "80a0c58e75b49d0543b0f30e2cf95b971ac2b3eb199aa757301b6d77faded983",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "partial_pending",
+    "sha256": "a0fb55250a93b654511785b5b4ef10f9e853696938c6357d2f131f08358971fb",
+    "fields": [
+      "境外商品名",
+      "成分",
+      "剂型",
+      "规格",
+      "途径"
+    ],
+    "urls": [
+      "https://cima.aemps.es/cima/dochtml/ft/72275/FT_72275.html"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "number": "72275",
+      "name": "DUODART 0,5 MG/0,4 MG CAPSULAS DURAS",
+      "holder": "Glaxosmithkline S.A.",
+      "ingredient": "dutasterida + tamsulosina",
+      "strength": "0,5 mg/0,4 mg",
+      "form": "CÁPSULA DURA",
+      "route": [
+        "VÍA ORAL"
+      ],
+      "query": "duodart",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/72275/FT_72275.html",
+      "sha256": "ad3321185eb7e77099d66bf7510039653a0566f8cb7a57f8ad9dda7cdd8b6d93",
+      "excerpt": "Cada cápsula dura contiene 0,5 mg de dutasterida y 0,4 mg de hidrocloruro de tamsulosina (equivalente a 0,367 mg de tamsulosina)."
+    },
+    "source": "https://cima.aemps.es/cima/dochtml/ft/72275/FT_72275.html",
+    "pending": "中国批准、原研归属与权利变更待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "坦索罗辛度他雄胺缓释胶囊（国内仿制）"
-      ]
+      "id": "tamsulosin_duodart",
+      "generic": "坦索罗辛度他雄胺",
+      "origin_brand": "西洛特",
+      "origin_brand_en": "Duodart",
+      "origin_company": "葛兰素史克",
+      "domestic_examples": [],
+      "category": "泌尿与男科",
+      "forms": [
+        "胶囊"
+      ],
+      "note": "α1受体阻滞剂与5α还原酶抑制剂的复方制剂，原研GSK商品名Duodart。",
+      "aliases": [
+        "Tamsulosin/dutasteride"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
+      "id": "tamsulosin_duodart",
+      "generic": "度他雄胺坦索罗辛（西班牙）",
+      "origin_brand": "",
+      "origin_brand_en": "Duodart",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "泌尿与男科",
+      "forms": [
+        "硬胶囊"
+      ],
+      "note": "西班牙 Duodart 含度他雄胺 0.5 mg 和盐酸坦索罗辛 0.4 mg。 原研及中国批准另核。",
+      "aliases": [
+        "度他雄胺坦索罗辛",
+        "坦索罗辛度他雄胺",
+        "Dutasteride/Tamsulosin",
+        "Tamsulosin/Dutasteride"
+      ],
+      "audit_status": "partial_pending",
+      "combination_key": "dutasteride+tamsulosin hydrochloride",
+      "verified_on": "2026-12-15",
+      "source_url": "https://cima.aemps.es/cima/dochtml/ft/72275/FT_72275.html"
     }
   },
   "oxybutynin_er": {
@@ -13161,22 +13329,77 @@
     }
   },
   "dutasteride_tamsulosin": {
-    "status": "pending",
-    "sha256": "45d95cf895697e6d52619b10f91aeeb6753a571e4bcb2796ed66fe7b416dc1ea",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "partial_pending",
+    "sha256": "f164a0e341293722a120ba65587ec0871a6c420f4e663fac97d99d2af1d49a99",
+    "fields": [
+      "境外商品名",
+      "成分",
+      "剂型",
+      "规格",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "DUTASTERIDE; TAMSULOSIN HYDROCHLORIDE",
+      "DF;Route": "CAPSULE;ORAL",
+      "Trade_Name": "JALYN",
+      "Applicant": "WAYLIS THERAP",
+      "Strength": "0.5MG;0.4MG",
+      "Appl_Type": "N",
+      "Appl_No": "022460",
+      "Product_No": "001",
+      "TE_Code": "AB",
+      "Approval_Date": "Jun 14, 2010",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "WAYLIS THERAPEUTICS LLC"
+    },
+    "source": "https://www.fda.gov/media/76860/download",
+    "pending": "中国批准、原研归属与权利变更待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "度他雄胺坦索罗辛胶囊（多家国内药企）"
-      ]
+      "id": "dutasteride_tamsulosin",
+      "generic": "度他雄胺坦索罗辛",
+      "origin_brand": "美凯达",
+      "origin_brand_en": "Jalyn / Combodart",
+      "origin_company": "葛兰素史克",
+      "domestic_examples": [],
+      "category": "泌尿与男科",
+      "forms": [
+        "胶囊"
+      ],
+      "note": "5α还原酶抑制剂与α1受体阻滞剂的固定复方，原研为GSK；国内仿制/类似药进展待核",
+      "aliases": [
+        "Dutasteride/Tamsulosin"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
+      "id": "dutasteride_tamsulosin",
+      "generic": "度他雄胺坦索罗辛（美国）",
+      "origin_brand": "",
+      "origin_brand_en": "Jalyn",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "泌尿与男科",
+      "forms": [
+        "胶囊"
+      ],
+      "note": "美国 Jalyn 含度他雄胺 0.5 mg 和盐酸坦索罗辛 0.4 mg。 原研及中国批准另核。",
+      "aliases": [
+        "度他雄胺坦索罗辛",
+        "坦索罗辛度他雄胺",
+        "Dutasteride/Tamsulosin",
+        "Tamsulosin/Dutasteride"
+      ],
+      "audit_status": "partial_pending",
+      "combination_key": "dutasteride+tamsulosin hydrochloride",
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.fda.gov/media/76860/download"
     }
   },
   "tolvaptan": {
@@ -15564,21 +15787,60 @@
   },
   "valproate_magnesium": {
     "status": "pending",
-    "sha256": "026f018aed54bafa7f43643803df82bb82b79bf7bf76eac1d89f8a5b19839d5c",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "sha256": "3abbab9d01a64de5618a74eef62eecbd221c314927a158de0a5c941a68ef41f6",
+    "fields": [
+      "排除不同盐型的品牌依据"
+    ],
+    "urls": [
+      "https://cima.aemps.es/cima/dochtml/ft/48827/FT_48827.html"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "url": "https://cima.aemps.es/cima/dochtml/ft/48827/FT_48827.html",
+      "sha256": "b457e4a6aa6535dd5dc5eccd5bc320993dfcf18f25b30a7db9e06d933526f2e7",
+      "excerpt": "contiene 200 mg de valproato sódico"
+    },
+    "source": "https://cima.aemps.es/cima/dochtml/ft/48827/FT_48827.html",
+    "pending": "中国批准、原研归属与权利变更待核",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "丙戊酸镁缓释片（国内多家）"
-      ]
+      "id": "valproate_magnesium",
+      "generic": "丙戊酸镁",
+      "origin_brand": "德巴金",
+      "origin_brand_en": "Depakine",
+      "origin_company": "赛诺菲",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "片剂",
+        "缓释片",
+        "口服液"
+      ],
+      "note": "丙戊酸盐类心境稳定剂，镁盐剂型为国内开发的品种，无对应进口原研商品。",
+      "aliases": [
+        "Magnesium valproate"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
+      "id": "valproate_magnesium",
+      "generic": "丙戊酸镁",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "片剂",
+        "缓释片",
+        "口服液"
+      ],
+      "note": "西班牙 Depakine 200 mg 肠溶片为丙戊酸钠，不能用作镁盐商品名依据。镁盐原研归属待查。",
+      "aliases": [
+        "Magnesium valproate"
+      ],
+      "audit_status": "pending",
+      "source_url": "https://cima.aemps.es/cima/dochtml/ft/48827/FT_48827.html"
     }
   },
   "propofol": {
@@ -19297,26 +19559,151 @@
     }
   },
   "venlafaxine": {
-    "status": "pending",
-    "sha256": "9a4436316be19855f56e81cac0c8ce80e4d2b98b58ad743f1308263288a49514",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "status": "partial_pending",
+    "sha256": "ab287364fb76df4222346e1228d2221f5157f407fdfa948c9392278ebe3a1598",
+    "fields": [
+      "境外商品名",
+      "成分",
+      "剂型",
+      "规格",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "VENLAFAXINE HYDROCHLORIDE",
+      "DF;Route": "TABLET;ORAL",
+      "Trade_Name": "EFFEXOR",
+      "Applicant": "WYETH PHARMS INC",
+      "Strength": "EQ 12.5MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+      "Appl_Type": "N",
+      "Appl_No": "020151",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Dec 28, 1993",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "DISCN",
+      "Applicant_Full_Name": "WYETH PHARMACEUTICALS INC"
+    },
+    "source": "https://www.fda.gov/media/76860/download",
+    "pending": "中国批准、原研归属与权利变更待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "venlafaxine",
+      "generic": "盐酸文拉法辛",
+      "origin_brand": "怡诺思",
+      "origin_brand_en": "Efexor",
+      "origin_company": "辉瑞",
+      "domestic_examples": [
+        "盐酸文拉法辛缓释胶囊（成都康弘药业）"
+      ],
+      "category": "神经精神",
+      "forms": [
+        "缓释胶囊"
+      ],
+      "note": "SNRI类抗抑郁药，原研惠氏、后归辉瑞",
+      "aliases": [
+        "Venlafaxine",
+        "文拉法辛"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "venlafaxine",
+      "generic": "盐酸文拉法辛片（美国）",
+      "origin_brand": "",
+      "origin_brand_en": "Effexor",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "片剂"
+      ],
+      "note": "美国 Effexor 普通片所核产品列入停止销售目录，与 XR 缓释胶囊分列。 原研及中国批准另核。",
+      "aliases": [
+        "Venlafaxine",
+        "文拉法辛"
+      ],
+      "audit_status": "partial_pending",
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.fda.gov/media/76860/download"
+    }
   },
   "venlafaxine_xr": {
-    "status": "pending",
-    "sha256": "9d986b1e3aa2cd09afb48c41cd75fb481b8f915a97287c860603f239c5c1abc7",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "status": "partial_pending",
+    "sha256": "da980e35f8b5ab201eec1d9a20d00c3dd01173d14bdeba463841535da0cb2a4d",
+    "fields": [
+      "境外商品名",
+      "成分",
+      "剂型",
+      "规格",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "VENLAFAXINE HYDROCHLORIDE",
+      "DF;Route": "CAPSULE, EXTENDED RELEASE;ORAL",
+      "Trade_Name": "EFFEXOR XR",
+      "Applicant": "UPJOHN",
+      "Strength": "EQ 37.5MG BASE",
+      "Appl_Type": "N",
+      "Appl_No": "020699",
+      "Product_No": "001",
+      "TE_Code": "AB",
+      "Approval_Date": "Oct 20, 1997",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "RX",
+      "Applicant_Full_Name": "UPJOHN US 2 LLC"
+    },
+    "source": "https://www.fda.gov/media/76860/download",
+    "pending": "中国批准、原研归属与权利变更待核",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "venlafaxine_xr",
+      "generic": "盐酸文拉法辛缓释胶囊",
+      "origin_brand": "怡诺思",
+      "origin_brand_en": "Effexor XR",
+      "origin_company": "辉瑞（原惠氏）",
+      "domestic_examples": [
+        "盐酸文拉法辛缓释胶囊（江苏豪森药业）",
+        "盐酸文拉法辛缓释胶囊（成都康弘药业）"
+      ],
+      "category": "神经精神",
+      "forms": [
+        "缓释胶囊"
+      ],
+      "note": "SNRI类抗抑郁药，原研惠氏（现辉瑞）商品名Effexor XR。",
+      "aliases": [
+        "Venlafaxine XR"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "venlafaxine_xr",
+      "generic": "盐酸文拉法辛缓释胶囊（美国）",
+      "origin_brand": "",
+      "origin_brand_en": "Effexor XR",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "缓释胶囊"
+      ],
+      "note": "美国 Effexor XR 为口服缓释胶囊，所核规格相当于文拉法辛 37.5 mg。 原研及中国批准另核。",
+      "aliases": [
+        "Venlafaxine XR"
+      ],
+      "audit_status": "partial_pending",
+      "verified_on": "2026-12-15",
+      "source_url": "https://www.fda.gov/media/76860/download"
+    }
   },
   "trazodone": {
     "status": "pending",

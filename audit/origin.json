@@ -12,7 +12,8 @@
       "related": [
         "tacrolimus",
         "他克莫司"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "etanercept": {
       "status": "部分核验",
@@ -30,7 +31,8 @@
         "number": "EMEA/H/C/000262",
         "brand": "Enbrel",
         "active": "etanercept"
-      }
+      },
+      "market_file": "markets.json"
     },
     "allopurinol": {
       "status": "部分核验",
@@ -59,7 +61,8 @@
         "number": "EMEA/H/C/000082",
         "brand": "CellCept",
         "active": "mycophenolate mofetil"
-      }
+      },
+      "market_file": "markets.json"
     },
     "zoledronic_acid": {
       "status": "部分核验",
@@ -77,7 +80,8 @@
         "number": "EMEA/H/C/000595",
         "brand": "Aclasta",
         "active": "zoledronic acid"
-      }
+      },
+      "market_file": "markets.json"
     },
     "tocilizumab": {
       "status": "部分核验",
@@ -87,7 +91,8 @@
       "unavailable": [],
       "related": [],
       "batch": "audit/batches/01.json",
-      "history": "origin-history.json"
+      "history": "origin-history.json",
+      "market_file": "markets.json"
     },
     "leflunomide": {
       "status": "部分核验",
@@ -130,7 +135,8 @@
         "cyclosporine",
         "neoral",
         "环孢素"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "cyclosporine_oral": {
       "status": "部分核验",
@@ -144,7 +150,8 @@
         "cyclosporine",
         "neoral",
         "环孢素"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "methotrexate": {
       "status": "待核验",
@@ -153,7 +160,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "azathioprine": {
       "status": "部分核验",
@@ -163,7 +171,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "hydroxychloroquine": {
       "status": "部分核验",
@@ -173,7 +182,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "colchicine": {
       "status": "部分核验",
@@ -190,7 +200,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "benzbromarone": {
       "status": "待核验",
@@ -199,7 +210,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "infliximab": {
       "status": "部分核验",
@@ -217,7 +229,8 @@
         "number": "EMEA/H/C/000240",
         "brand": "Remicade",
         "active": "infliximab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "sirolimus": {
       "status": "部分核验",
@@ -235,7 +248,8 @@
         "number": "EMEA/H/C/000273",
         "brand": "Rapamune",
         "active": "sirolimus"
-      }
+      },
+      "market_file": "markets.json"
     },
     "alendronate": {
       "status": "部分核验",
@@ -245,7 +259,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "adalimumab": {
       "status": "部分核验",
@@ -263,7 +278,8 @@
         "number": "EMEA/H/C/000481",
         "brand": "Humira",
         "active": "adalimumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "tripterygium": {
       "status": "待核验",
@@ -272,7 +288,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "penicillamine": {
       "status": "部分核验",
@@ -280,7 +297,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "febuxostat": {
       "status": "部分核验",
@@ -305,7 +323,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "ibandronate": {
       "status": "部分核验",
@@ -333,7 +352,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "deferoxamine": {
       "status": "部分核验",
@@ -343,7 +363,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "folic_acid": {
       "status": "待核验",
@@ -352,7 +373,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "deferasirox": {
       "status": "部分核验",
@@ -361,7 +383,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "denosumab": {
       "status": "部分核验",
@@ -379,7 +402,8 @@
         "number": "EMEA/H/C/001120",
         "brand": "Prolia",
         "active": "denosumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "polysaccharide_iron": {
       "status": "待核验",
@@ -388,7 +412,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "levocarnitine": {
       "status": "部分核验",
@@ -398,7 +423,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "patiromer": {
       "status": "部分核验",
@@ -417,7 +443,8 @@
         "number": "EMEA/H/C/004180",
         "brand": "Veltassa",
         "active": "patiromer sorbitex calcium"
-      }
+      },
+      "market_file": "markets.json"
     },
     "glucosamine": {
       "status": "待核验",
@@ -426,7 +453,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "tranexamic_acid": {
       "status": "部分核验",
@@ -454,7 +482,8 @@
       "related": [
         "玻璃酸钠"
       ],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "ferrous_succinate": {
       "status": "待核验",
@@ -463,7 +492,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "cyanocobalamin": {
       "status": "待核验",
@@ -472,7 +502,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "sevelamer": {
       "status": "部分核验",
@@ -485,7 +516,8 @@
       "prior_review": [
         "https://www.ema.europa.eu/en/medicines/human/EPAR/renagel",
         "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "sodium_bicarbonate": {
       "status": "待核验",
@@ -494,7 +526,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "vitamin_b1": {
       "status": "待核验",
@@ -503,7 +536,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "vitamin_b6": {
       "status": "待核验",
@@ -512,7 +546,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "vitamin_c": {
       "status": "待核验",
@@ -521,7 +556,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "polystyrene_sulfonate": {
       "status": "待核验",
@@ -530,7 +566,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "adenine_phosphate": {
       "status": "待核验",
@@ -539,7 +576,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "adenosylcobalamin": {
       "status": "待核验",
@@ -548,7 +586,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "iron_sucrose_inj": {
       "status": "部分核验",
@@ -557,7 +596,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "cinacalcet": {
       "status": "部分核验",
@@ -575,16 +615,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "fluticasone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "860d9d68833666e9499dce1f46ac6cdc663d86f453b0f85f2a72612f346731de",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "umeclidinium_vilanterol": {
       "status": "部分核验",
@@ -593,10 +635,11 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "acetylcysteine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "5fb043646e01b226e3d0a22200126bb38d1cf529b8c70df25a1d902a651f0af3",
       "matched": [],
       "review": [],
@@ -604,7 +647,8 @@
       "related": [
         "乙酰半胱氨酸"
       ],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "ebastine": {
       "status": "待核验",
@@ -615,7 +659,8 @@
       "related": [
         "依巴斯汀"
       ],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "beclomethasone": {
       "status": "部分核验",
@@ -633,7 +678,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "budesonide_nebule": {
       "status": "部分核验",
@@ -651,7 +697,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "desloratadine": {
       "status": "部分核验",
@@ -669,7 +716,8 @@
         "number": "EMEA/H/C/000313",
         "brand": "Aerius",
         "active": "desloratadine"
-      }
+      },
+      "market_file": "markets.json"
     },
     "ipratropium_salbutamol": {
       "status": "部分核验",
@@ -681,13 +729,14 @@
       "batch": "audit/batches/02.json"
     },
     "olopatadine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "f86b8a20d7461c278c683dc5f60e924ac474f27a32706e0b06c24c0ad97190bc",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "omalizumab": {
       "status": "部分核验",
@@ -705,7 +754,8 @@
         "number": "EMEA/H/C/000606",
         "brand": "Xolair",
         "active": "omalizumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "montelukast": {
       "status": "部分核验",
@@ -714,7 +764,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "formoterol": {
       "status": "部分核验",
@@ -750,7 +801,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "budesonide_formoterol": {
       "status": "部分核验",
@@ -795,7 +847,8 @@
         "number": "EMEA/H/C/004433",
         "brand": "Fasenra",
         "active": "Benralizumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "eucalyptol_limonene_pinene": {
       "status": "待核验",
@@ -804,7 +857,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "fluticasone_vilanterol": {
       "status": "部分核验",
@@ -813,16 +867,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "loratadine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ceb5de1882bab5ee044c805d40ea4bed0d099f563c045e0bf67b779b688a0884",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "salbutamol": {
       "status": "部分核验",
@@ -834,13 +890,14 @@
       "batch": "audit/batches/01.json"
     },
     "salmeterol_fluticasone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "44403c45558eed621048bdfc443183a1eb6a45e0c9db057dd0930eb48befac30",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "terbutaline": {
       "status": "部分核验",
@@ -858,7 +915,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "procaterol": {
       "status": "待核验",
@@ -867,7 +925,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "ambroxol": {
       "status": "待核验",
@@ -876,7 +935,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "mometasone": {
       "status": "部分核验",
@@ -886,7 +946,8 @@
       "unavailable": [],
       "related": [
         "mometasonefuroate"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "roflumilast": {
       "status": "部分核验",
@@ -895,7 +956,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "mepolizumab": {
       "status": "部分核验",
@@ -913,7 +975,8 @@
         "number": "EMEA/H/C/003860",
         "brand": "Nucala",
         "active": "Mepolizumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "xylometazoline": {
       "status": "待核验",
@@ -922,7 +985,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "carbocisteine": {
       "status": "待核验",
@@ -931,7 +995,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "sodium_cromoglicate": {
       "status": "部分核验",
@@ -949,7 +1014,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "theophylline_sr": {
       "status": "待核验",
@@ -958,7 +1024,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "cetirizine": {
       "status": "部分核验",
@@ -979,13 +1046,14 @@
       "batch": "audit/batches/02.json"
     },
     "ketotifen": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0f17a1920a86a672ced4c7618f707f1edfc2e045260d8631f773f688b6e4e229",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "fexofenadine": {
       "status": "部分核验",
@@ -1003,7 +1071,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "clotrimazole_vaginal": {
       "status": "待核验",
@@ -1012,7 +1081,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/02.json"
+      "batch": "audit/batches/02.json",
+      "market_file": "markets.json"
     },
     "cabergoline": {
       "status": "部分核验",
@@ -1021,7 +1091,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "dydrogesterone": {
       "status": "待核验",
@@ -1030,7 +1101,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "dinoprostone": {
       "status": "部分核验",
@@ -1039,16 +1111,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "dienogest": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0a477cbf395b2f070d76254bbcab70592187ff6e3200d0dc5faf11cbf6cfaea0",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "gestrinone": {
       "status": "待核验",
@@ -1057,7 +1131,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "drospirenone_ethinylestradiol": {
       "status": "部分核验",
@@ -1074,7 +1149,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "levonorgestrel_ius": {
       "status": "部分核验",
@@ -1083,7 +1159,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "levonorgestrel_emergency": {
       "status": "部分核验",
@@ -1104,22 +1181,24 @@
       "batch": "audit/batches/01.json"
     },
     "estradiol_valerate": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "873df0d6509749754455f4f97ae21223253ce56a56d89951c4f0eeef4f27bea6",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "estradiol_valerate_cyproterone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2119db59bac9bde346052088cdf5a7506fa788b4bd12066c92256614cd1575f7",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "tibolone": {
       "status": "待核验",
@@ -1128,7 +1207,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "bromocriptine": {
       "status": "部分核验",
@@ -1140,13 +1220,14 @@
       "batch": "audit/batches/03.json"
     },
     "ethinylestradiol_cyproterone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "134b6e7c39023a85e4a0801089869ac1538b07410bda5fa8102cf5638a7e4be1",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "thiamazole": {
       "status": "待核验",
@@ -1155,7 +1236,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "raloxifene": {
       "status": "部分核验",
@@ -1182,7 +1264,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "misoprostol": {
       "status": "部分核验",
@@ -1193,13 +1276,14 @@
       "related": []
     },
     "mifepristone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "27804362cf6b11e23f2091cae1fd7565b72d9e27a0f2611cdc030daa87ec682a",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "hydroxyprogesterone": {
       "status": "待核验",
@@ -1208,7 +1292,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "ulipristal": {
       "status": "部分核验",
@@ -1216,7 +1301,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "medroxyprogesterone": {
       "status": "部分核验",
@@ -1233,25 +1319,28 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "estradiol_dydrogesterone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9ffd63d1424a49a3359d3a707f26eab3792b3c3ea8d6ac960aa7bec2f95929c4",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "micronized_progesterone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9d2dc821af25602d55230b2293f8dc8325843aeddb31a19b05abbcb532bc3c93",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "progesterone_gel": {
       "status": "部分核验",
@@ -1260,7 +1349,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "ivabradine": {
       "status": "部分核验",
@@ -1285,7 +1375,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "evolocumab": {
       "status": "部分核验",
@@ -1303,7 +1394,8 @@
         "number": "EMEA/H/C/003766",
         "brand": "Repatha",
         "active": "Evolocumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "rivaroxaban": {
       "status": "部分核验",
@@ -1324,7 +1416,8 @@
         "number": "EMEA/H/C/000944",
         "brand": "Xarelto",
         "active": "rivaroxaban"
-      }
+      },
+      "market_file": "markets.json"
     },
     "pitavastatin": {
       "status": "部分核验",
@@ -1351,7 +1444,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "carvedilol": {
       "status": "待核验",
@@ -1360,7 +1454,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "irbesartan": {
       "status": "部分核验",
@@ -1387,7 +1482,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "indobufen": {
       "status": "待核验",
@@ -1396,7 +1492,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "indapamide": {
       "status": "待核验",
@@ -1405,7 +1502,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "furosemide": {
       "status": "部分核验",
@@ -1430,7 +1528,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "perindopril": {
       "status": "待核验",
@@ -1439,7 +1538,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "amiloride_compound": {
       "status": "待核验",
@@ -1448,7 +1548,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "nebivolol": {
       "status": "待核验",
@@ -1457,7 +1558,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "olmesartan": {
       "status": "部分核验",
@@ -1484,7 +1586,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "nitrendipine": {
       "status": "待核验",
@@ -1493,7 +1596,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "levamlodipine": {
       "status": "待核验",
@@ -1502,7 +1606,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "bumetanide": {
       "status": "部分核验",
@@ -1522,13 +1627,14 @@
       "batch": "audit/batches/03.json"
     },
     "lacidipine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0953817f4ca67068c1775061c1e9d72429fd4aa2f91ca878aaf583dd4f9baa6d",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "pravastatin": {
       "status": "部分核验",
@@ -1546,7 +1652,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "ticagrelor": {
       "status": "部分核验",
@@ -1554,7 +1661,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "telmisartan": {
       "status": "部分核验",
@@ -1590,7 +1698,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "fluvastatin": {
       "status": "部分核验",
@@ -1602,13 +1711,14 @@
       "batch": "audit/batches/03.json"
     },
     "hydrochlorothiazide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "19ff8ce9951fa92e260bd6904d7fa1258b2dd9f752cf32a4e719db427ab3b417",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "losartan": {
       "status": "部分核验",
@@ -1618,7 +1728,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "losartan_hctz": {
       "status": "部分核验",
@@ -1627,7 +1738,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "sacubitril_valsartan": {
       "status": "部分核验",
@@ -1636,7 +1748,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "rosuvastatin": {
       "status": "部分核验",
@@ -1655,7 +1768,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "edoxaban": {
       "status": "部分核验",
@@ -1667,13 +1781,14 @@
       "batch": "audit/batches/03.json"
     },
     "lercanidipine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "40746c1274858cd79e8847a5219b1fc6e6ccab967d5d77d19df3e57bfd832597",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "labetalol": {
       "status": "部分核验",
@@ -1682,7 +1797,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "propafenone": {
       "status": "部分核验",
@@ -1691,7 +1807,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "tirofiban": {
       "status": "部分核验",
@@ -1700,7 +1817,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "sarpogrelate": {
       "status": "待核验",
@@ -1709,7 +1827,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/03.json"
+      "batch": "audit/batches/03.json",
+      "market_file": "markets.json"
     },
     "sotalol": {
       "status": "部分核验",
@@ -1745,7 +1864,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "arotinolol": {
       "status": "待核验",
@@ -1754,29 +1874,32 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "nifedipine": {
       "status": "部分核验",
-      "sha256": "9f170e67378994713a43ebd5e5f5df9fbeeb86d164c71a73bcd19068efe88c30",
+      "sha256": "2fed1b618ba6947942b1b85fae32184c7538a950d43357e8034e977d131cbfa7",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "拜新同"
       ],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "nifedipine_gits": {
-      "status": "待核验",
-      "sha256": "5796f8ae1fa2e4e2df6a45dfe3437c08c9d1cbb427fab56a70e6aaa49305898e",
+      "status": "部分核验",
+      "sha256": "874ed4f8fef17a7964a46343a5e25573502fa1ba6f185d17fc247345583ff921",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "拜新同"
       ],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "clopidogrel": {
       "status": "部分核验",
@@ -1795,7 +1918,8 @@
         "number": "EMEA/H/C/000174",
         "brand": "Plavix",
         "active": "clopidogrel hydrogen sulfate"
-      }
+      },
+      "market_file": "markets.json"
     },
     "fosinopril": {
       "status": "部分核验",
@@ -1812,16 +1936,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "valsartan_hctz": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8772e2f947ddf974b21a6ea8ec6062a94183415c80917bea4e70c781f934a9bc",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "amlodipine": {
       "status": "部分核验",
@@ -1833,7 +1959,8 @@
       "unavailable": [],
       "related": [
         "苯磺酸氨氯地平"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "inclisiran": {
       "status": "部分核验",
@@ -1841,7 +1968,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "spironolactone": {
       "status": "部分核验",
@@ -1858,7 +1986,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "cilostazol": {
       "status": "待核验",
@@ -1867,7 +1996,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "benazepril": {
       "status": "部分核验",
@@ -1884,7 +2014,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "simvastatin_ezetimibe": {
       "status": "部分核验",
@@ -1902,7 +2033,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "metoprolol": {
       "status": "待核验",
@@ -1911,7 +2043,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "ginkgo_biloba": {
       "status": "待核验",
@@ -1920,7 +2053,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "aliskiren": {
       "status": "部分核验",
@@ -1947,7 +2081,8 @@
         "number": "EMEA/H/C/003882",
         "brand": "Praluent",
         "active": "alirocumab"
-      }
+      },
+      "market_file": "markets.json"
     },
     "argatroban": {
       "status": "待核验",
@@ -1956,7 +2091,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "aspirin": {
       "status": "待核验",
@@ -1965,7 +2101,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "apixaban": {
       "status": "部分核验",
@@ -1983,7 +2120,8 @@
         "number": "EMEA/H/C/002148",
         "brand": "Eliquis",
         "active": "apixaban"
-      }
+      },
+      "market_file": "markets.json"
     },
     "atorvastatin": {
       "status": "部分核验",
@@ -1993,7 +2131,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "azelnidipine": {
       "status": "待核验",
@@ -2002,7 +2141,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "atenolol": {
       "status": "部分核验",
@@ -2010,7 +2150,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "ramipril": {
       "status": "待核验",
@@ -2019,7 +2160,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "ranolazine": {
       "status": "部分核验",
@@ -2035,7 +2177,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "fenofibrate": {
       "status": "待核验",
@@ -2044,16 +2187,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "enalapril": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0f3676155139b14c5b34d3ca3ede9edb275265f037d567ae20e959ef6a7203ae",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "imipenem_cilastatin": {
       "status": "待核验",
@@ -2062,7 +2207,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "itraconazole": {
       "status": "部分核验",
@@ -2088,16 +2234,18 @@
         "number": "EMEA/H/C/000387",
         "brand": "Vfend",
         "active": "voriconazole"
-      }
+      },
+      "market_file": "markets.json"
     },
     "clarithromycin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c84cc3d3dba0eb4d5f6962ba31bbc2637c653ceedbb2e28aa030f94df92594a8",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "linezolid": {
       "status": "部分核验",
@@ -2123,7 +2271,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "piperacillin_tazobactam": {
       "status": "部分核验",
@@ -2150,7 +2299,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "ceftazidime": {
       "status": "待核验",
@@ -2159,7 +2309,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "ceftazidime_avibactam": {
       "status": "部分核验",
@@ -2185,7 +2336,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "cefepime": {
       "status": "部分核验",
@@ -2197,13 +2349,14 @@
       "batch": "audit/batches/04.json"
     },
     "cefuroxime": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b5066fcbe4a07ab7e7f30b31b11eae229242db20756018c49078a2e0b941a6ce",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "cefoperazone_sulbactam": {
       "status": "待核验",
@@ -2212,7 +2365,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "cefazolin": {
       "status": "待核验",
@@ -2221,7 +2375,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "ceftizoxime": {
       "status": "待核验",
@@ -2230,7 +2385,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "cefotaxime": {
       "status": "部分核验",
@@ -2265,7 +2421,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "ceftriaxone": {
       "status": "部分核验",
@@ -2284,7 +2441,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "cefoxitin": {
       "status": "部分核验",
@@ -2302,7 +2460,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "levofloxacin": {
       "status": "待核验",
@@ -2313,7 +2472,8 @@
       "related": [
         "左氧氟沙星"
       ],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "isoniazid": {
       "status": "待核验",
@@ -2322,7 +2482,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "neomycin_bacitracin": {
       "status": "待核验",
@@ -2331,7 +2492,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "tigecycline": {
       "status": "部分核验",
@@ -2349,7 +2511,8 @@
         "number": "EMEA/H/C/000644",
         "brand": "Tygacil",
         "active": "tigecycline"
-      }
+      },
+      "market_file": "markets.json"
     },
     "tinidazole": {
       "status": "待核验",
@@ -2358,7 +2521,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "fluconazole": {
       "status": "部分核验",
@@ -2366,7 +2530,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "ampicillin_sulbactam": {
       "status": "部分核验",
@@ -2384,7 +2549,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "metronidazole": {
       "status": "部分核验",
@@ -2395,13 +2561,14 @@
       "related": []
     },
     "vancomycin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0a2348d92f3cb74d47d38f836f93810a4cb029340945e14f5ecc908fbe2fa6cb",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "ethambutol": {
       "status": "部分核验",
@@ -2421,13 +2588,14 @@
       "related": []
     },
     "terbinafine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ee813b6d54cbfd8c4779bbbbfdad12b4a5315cc38e6dba128e1f570c591e5cc7",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "minocycline": {
       "status": "部分核验",
@@ -2445,7 +2613,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "polymyxin_b": {
       "status": "待核验",
@@ -2454,7 +2623,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "gentamicin": {
       "status": "部分核验",
@@ -2472,7 +2642,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/04.json"
+      "batch": "audit/batches/04.json",
+      "market_file": "markets.json"
     },
     "meropenem": {
       "status": "待核验",
@@ -2481,7 +2652,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "moxifloxacin": {
       "status": "部分核验",
@@ -2524,7 +2696,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "efavirenz": {
       "status": "部分核验",
@@ -2541,7 +2714,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "dolutegravir": {
       "status": "部分核验",
@@ -2549,7 +2723,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "tenofovir_alafenamide": {
       "status": "部分核验",
@@ -2567,7 +2742,8 @@
         "number": "EMEA/H/C/004169",
         "brand": "Vemlidy",
         "active": "tenofovir alafenamide fumarate"
-      }
+      },
+      "market_file": "markets.json"
     },
     "tenofovir_df": {
       "status": "部分核验",
@@ -2585,7 +2761,8 @@
         "number": "EMEA/H/C/000419",
         "brand": "Viread",
         "active": "tenofovir disoproxil fumarate"
-      }
+      },
+      "market_file": "markets.json"
     },
     "entecavir": {
       "status": "部分核验",
@@ -2603,7 +2780,8 @@
         "number": "EMEA/H/C/000623",
         "brand": "Baraclude",
         "active": "Entecavir"
-      }
+      },
+      "market_file": "markets.json"
     },
     "zanamivir": {
       "status": "部分核验",
@@ -2611,7 +2789,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "lamivudine": {
       "status": "部分核验",
@@ -2646,7 +2825,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "bictegravir_taf": {
       "status": "部分核验",
@@ -2656,7 +2836,8 @@
       "unavailable": [],
       "related": [],
       "batch": "audit/batches/05.json",
-      "history": "origin-history.json"
+      "history": "origin-history.json",
+      "market_file": "markets.json"
     },
     "baloxavir": {
       "status": "部分核验",
@@ -2664,7 +2845,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "valaciclovir": {
       "status": "部分核验",
@@ -2673,7 +2855,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "oseltamivir": {
       "status": "部分核验",
@@ -2682,7 +2865,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "history": "origin-history.json"
+      "history": "origin-history.json",
+      "market_file": "markets.json"
     },
     "sofosbuvir": {
       "status": "部分核验",
@@ -2690,7 +2874,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "peginterferon_alpha": {
       "status": "部分核验",
@@ -2700,7 +2885,8 @@
       "unavailable": [],
       "related": [],
       "batch": "audit/batches/05.json",
-      "history": "origin-history.json"
+      "history": "origin-history.json",
+      "market_file": "markets.json"
     },
     "adefovir": {
       "status": "部分核验",
@@ -2716,7 +2902,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "alprostadil": {
       "status": "待核验",
@@ -2725,7 +2912,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "desmopressin": {
       "status": "部分核验",
@@ -2737,13 +2925,14 @@
       "batch": "audit/batches/05.json"
     },
     "tamsulosin_duodart": {
-      "status": "待核验",
-      "sha256": "80a0c58e75b49d0543b0f30e2cf95b971ac2b3eb199aa757301b6d77faded983",
+      "status": "部分核验",
+      "sha256": "a0fb55250a93b654511785b5b4ef10f9e853696938c6357d2f131f08358971fb",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "oxybutynin_er": {
       "status": "部分核验",
@@ -2771,7 +2960,8 @@
         "number": "EMEA/H/C/000723",
         "brand": "Toviaz",
         "active": "fesoterodine fumarate"
-      }
+      },
+      "market_file": "markets.json"
     },
     "dutasteride": {
       "status": "部分核验",
@@ -2779,16 +2969,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "dutasteride_tamsulosin": {
       "status": "部分核验",
-      "sha256": "45d95cf895697e6d52619b10f91aeeb6753a571e4bcb2796ed66fe7b416dc1ea",
+      "sha256": "f164a0e341293722a120ba65587ec0871a6c420f4e663fac97d99d2af1d49a99",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "tolvaptan": {
       "status": "部分核验",
@@ -2796,7 +2988,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "tolterodine": {
       "status": "部分核验",
@@ -2805,7 +2998,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "potassium_citrate": {
       "status": "待核验",
@@ -2814,7 +3008,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "sildenafil": {
       "status": "部分核验",
@@ -2828,7 +3023,8 @@
         "万艾可",
         "枸橼酸西地那非",
         "西地那非"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "sildenafil_odt": {
       "status": "待核验",
@@ -2841,7 +3037,8 @@
         "枸橼酸西地那非",
         "西地那非"
       ],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "doxazosin": {
       "status": "部分核验",
@@ -2867,7 +3064,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "terazosin": {
       "status": "部分核验",
@@ -2885,16 +3083,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "dapoxetine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d54e8f515a1f099af8f521a2598d92b299f6c0a05cb7d052a9c445d3e802dbe7",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "mirabegron": {
       "status": "部分核验",
@@ -2911,7 +3111,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "minoxidil_topical": {
       "status": "待核验",
@@ -2920,7 +3121,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "solifenacin": {
       "status": "部分核验",
@@ -2929,16 +3131,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "solifenacin_tamsulosin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7a3d0d1ba8b0b7d6e11a9369c1c97910ea53d03203b4e5346f6b472d3490ec61",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "silodosin": {
       "status": "待核验",
@@ -2947,7 +3151,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "tolterodine_er": {
       "status": "部分核验",
@@ -2956,7 +3161,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "finasteride": {
       "status": "部分核验",
@@ -2964,7 +3170,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "finasteride_1mg": {
       "status": "部分核验",
@@ -2973,16 +3180,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "lactulose": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e336182749c7ac636c043276f761cbf14bbffdab232507c88ecb3678550be06e",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "lansoprazole": {
       "status": "待核验",
@@ -2991,7 +3200,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "rifaximin": {
       "status": "部分核验",
@@ -3003,13 +3213,14 @@
       "batch": "audit/batches/05.json"
     },
     "pinaverium_bromide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "46519ca16f4e96e6fc3160406f0dc3b4ca740bfdb0b29aac30440e4fb066d267",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "bifidobacterium_triple_powder": {
       "status": "待核验",
@@ -3018,7 +3229,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "bifidobacterium_quadruple": {
       "status": "待核验",
@@ -3027,7 +3239,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "bicyclol": {
       "status": "待核验",
@@ -3036,7 +3249,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "dexlansoprazole": {
       "status": "部分核验",
@@ -3044,7 +3258,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "bacillus_licheniformis": {
       "status": "待核验",
@@ -3053,7 +3268,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "esomeprazole": {
       "status": "部分核验",
@@ -3065,7 +3281,8 @@
         "nexium",
         "耐信"
       ],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "glycyrrhizin": {
       "status": "待核验",
@@ -3074,16 +3291,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "domperidone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c930e123f880bdf87d7738fd4780efa3a1e627399b93ab6c6ce5fef06b67be61",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "octreotide": {
       "status": "部分核验",
@@ -3095,13 +3314,14 @@
       "batch": "audit/batches/05.json"
     },
     "omeprazole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b0c79693ae24188c9427c01e1bcf309e3573ac9e03f089035c830f18b7e2bdaf",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "saccharomyces_boulardii": {
       "status": "待核验",
@@ -3110,7 +3330,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "tropisetron": {
       "status": "待核验",
@@ -3119,7 +3340,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "lafutidine": {
       "status": "待核验",
@@ -3128,7 +3350,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "ondansetron": {
       "status": "部分核验",
@@ -3146,7 +3369,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "mosapride": {
       "status": "待核验",
@@ -3155,16 +3379,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "cinitapride": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "980e72a09b5987f8d25a76f221a623ef6483d1049ea681610fb14289998d6b79",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "bismuth_potassium_citrate": {
       "status": "待核验",
@@ -3173,7 +3399,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "granisetron": {
       "status": "部分核验",
@@ -3192,10 +3419,11 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "esomeprazole_sodium": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ad5211b833aa7f4692806da673012995c747ea57dec2c0ed29bebe630d9d8abf",
       "matched": [],
       "review": [],
@@ -3204,16 +3432,18 @@
         "nexium",
         "耐信"
       ],
-      "batch": "audit/batches/05.json"
+      "batch": "audit/batches/05.json",
+      "market_file": "markets.json"
     },
     "pantoprazole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "22588424e4e932ff70738f516f453d43c02c91c23b82d17a6337c9c024aed1df",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "loperamide": {
       "status": "部分核验",
@@ -3231,7 +3461,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "rebamipide": {
       "status": "待核验",
@@ -3240,7 +3471,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "somatostatin": {
       "status": "待核验",
@@ -3249,7 +3481,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "itopride": {
       "status": "待核验",
@@ -3258,7 +3491,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "sucralfate": {
       "status": "部分核验",
@@ -3275,16 +3509,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "mesalazine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "94485cf7fc164d8e86af73e805d6f40b13302cd344b172bb90435cc6280096ad",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "polyethylene_glycol": {
       "status": "待核验",
@@ -3293,7 +3529,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "ilaprazole": {
       "status": "部分核验",
@@ -3315,7 +3552,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "cimetidine": {
       "status": "部分核验",
@@ -3332,7 +3570,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "hydrotalcite": {
       "status": "待核验",
@@ -3341,7 +3580,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "ornithine_aspartate": {
       "status": "待核验",
@@ -3350,16 +3590,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "rabeprazole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "eeaa3af8a103a89fb95dab40bc105a711348f05f8719a305e9ee6d5e91295503",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "trimebutine": {
       "status": "待核验",
@@ -3368,7 +3610,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "fluticasone_cream": {
       "status": "部分核验",
@@ -3386,7 +3629,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "tacrolimus_ointment": {
       "status": "部分核验",
@@ -3399,7 +3643,8 @@
       "related": [
         "tacrolimus",
         "他克莫司"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "tafluprost": {
       "status": "部分核验",
@@ -3425,7 +3670,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "gatifloxacin_gel": {
       "status": "部分核验",
@@ -3433,34 +3679,38 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "calcipotriol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "193e8a5cc58fcbf5a299a8abd7ecf05e2f21f6482031adc2e11e5405109e210b",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "calcipotriol_betamethasone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0af47aa5a09b6db6071b028430a5cef8fc568f733ad18b8c400cb6b55b3cf6cb",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "rupatadine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "92fa5af0ba4038ebf6fd26613ff63bb183278be2f4e059126908a7546af473b4",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "halometasone": {
       "status": "待核验",
@@ -3469,7 +3719,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "pimecrolimus": {
       "status": "部分核验",
@@ -3477,7 +3728,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "mizolastine": {
       "status": "待核验",
@@ -3486,7 +3738,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "imiquimod": {
       "status": "部分核验",
@@ -3503,7 +3756,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "tropicamide": {
       "status": "待核验",
@@ -3512,7 +3766,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "fusidic_acid": {
       "status": "待核验",
@@ -3521,7 +3776,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "nepafenac": {
       "status": "部分核验",
@@ -3529,7 +3785,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "tobramycin_dexamethasone": {
       "status": "部分核验",
@@ -3538,7 +3795,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "brinzolamide": {
       "status": "部分核验",
@@ -3546,7 +3804,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "conbercept": {
       "status": "待核验",
@@ -3555,7 +3814,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "isotretinoin": {
       "status": "部分核验",
@@ -3564,7 +3824,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "latanoprost": {
       "status": "部分核验",
@@ -3572,16 +3833,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "latanoprost_timolol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2d8bf35884948c2280c629de0dfc4af14a0ba0cb51b899fac1b5a394e337f48d",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "travoprost": {
       "status": "部分核验",
@@ -3598,7 +3861,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "zinc_oxide": {
       "status": "待核验",
@@ -3607,7 +3871,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "ofloxacin_eye": {
       "status": "待核验",
@@ -3616,7 +3881,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "dapsone_gel": {
       "status": "部分核验",
@@ -3625,7 +3891,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "loteprednol": {
       "status": "部分核验",
@@ -3633,7 +3900,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "bromfenac": {
       "status": "部分核验",
@@ -3651,7 +3919,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "sodium_hyaluronate_eye": {
       "status": "待核验",
@@ -3662,7 +3931,8 @@
       "related": [
         "玻璃酸钠"
       ],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "azelastine_eye": {
       "status": "部分核验",
@@ -3674,13 +3944,14 @@
       "batch": "audit/batches/06.json"
     },
     "miconazole_nitrate": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2cc3981a5ace54c3b66dcd722aafca2a6984999c2c7b3fcb44be2653a7430f2e",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "mometasone_cream": {
       "status": "部分核验",
@@ -3698,7 +3969,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "polyvinyl_alcohol_eye": {
       "status": "待核验",
@@ -3707,7 +3979,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "mupirocin": {
       "status": "部分核验",
@@ -3718,10 +3991,11 @@
       "related": [
         "bactroban",
         "百多邦"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "mupirocin_nasal": {
-      "status": "待核验",
+      "status": "存在争议",
       "sha256": "cef6730be2a16b468a88c4b4e315fb9c87ab569d28413e0a8881445be8cc1cd5",
       "matched": [],
       "review": [],
@@ -3730,7 +4004,8 @@
         "bactroban",
         "百多邦"
       ],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "bimatoprost": {
       "status": "部分核验",
@@ -3741,13 +4016,14 @@
       "related": []
     },
     "benzoyl_peroxide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "adee3411fbc037ddcf88e0f6e81f9a1172ca44a8fa3de06da764742a2a5097e7",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "ketorolac_eye": {
       "status": "部分核验",
@@ -3756,7 +4032,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "ketoconazole_cream": {
       "status": "部分核验",
@@ -3764,7 +4041,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "aflibercept": {
       "status": "部分核验",
@@ -3772,16 +4050,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "acitretin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c8c5eb8344dbe77d94f493f61b83620e00017868c5c88ce5cf01905a9e06de39",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "adapalene": {
       "status": "部分核验",
@@ -3789,7 +4069,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "ranibizumab": {
       "status": "部分核验",
@@ -3797,7 +4078,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "timolol": {
       "status": "部分核验",
@@ -3806,16 +4088,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "podophyllotoxin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d1b07da325c1445d2f16bcd94e1324fd4a3ad596cab1a18c3c2dfa96dd887160",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "butylphthalide": {
       "status": "部分核验",
@@ -3829,12 +4113,13 @@
     },
     "valproate_magnesium": {
       "status": "待核验",
-      "sha256": "026f018aed54bafa7f43643803df82bb82b79bf7bf76eac1d89f8a5b19839d5c",
+      "sha256": "3abbab9d01a64de5618a74eef62eecbd221c314927a158de0a5c941a68ef41f6",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "propofol": {
       "status": "部分核验",
@@ -3850,7 +4135,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "penfluridol": {
       "status": "待核验",
@@ -3859,7 +4145,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/06.json"
+      "batch": "audit/batches/06.json",
+      "market_file": "markets.json"
     },
     "zolmitriptan": {
       "status": "部分核验",
@@ -3867,7 +4154,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "brexpiprazole": {
       "status": "部分核验",
@@ -3882,13 +4170,14 @@
       ]
     },
     "etomidate": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "6f6a4b9445c71a18b66306d7b8450c4d75c858693fdb8dbc94bf9fd840bd77ca",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "eletriptan": {
       "status": "部分核验",
@@ -3898,7 +4187,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "edaravone": {
       "status": "部分核验",
@@ -3907,7 +4197,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "betahistine": {
       "status": "待核验",
@@ -3916,7 +4207,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "risperidone": {
       "status": "部分核验",
@@ -3935,7 +4227,8 @@
       "related": [
         "善思达"
       ],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "gabapentin": {
       "status": "部分核验",
@@ -3943,7 +4236,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "lorazepam": {
       "status": "部分核验",
@@ -3982,7 +4276,8 @@
         "number": "EMEA/H/C/000169",
         "brand": "Exelon",
         "active": "rivastigmine"
-      }
+      },
+      "market_file": "markets.json"
     },
     "rivastigmine_2": {
       "status": "待核验",
@@ -3993,7 +4288,8 @@
       "related": [
         "艾斯能"
       ],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "carbamazepine": {
       "status": "部分核验",
@@ -4001,7 +4297,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "clonidine": {
       "status": "部分核验",
@@ -4018,7 +4315,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "dexmedetomidine": {
       "status": "部分核验",
@@ -4027,7 +4325,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "selegiline": {
       "status": "部分核验",
@@ -4044,16 +4343,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "midazolam": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9cace57ac5edb147075630b3904d71101ef42b4e2fb3c73ec73961c5034471ee",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "pipotiazine": {
       "status": "待核验",
@@ -4062,7 +4363,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "methylphenidate": {
       "status": "部分核验",
@@ -4071,7 +4373,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "zonisamide": {
       "status": "部分核验",
@@ -4088,7 +4391,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "diazepam": {
       "status": "部分核验",
@@ -4096,7 +4400,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "donepezil": {
       "status": "部分核验",
@@ -4116,7 +4421,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "perphenazine": {
       "status": "部分核验",
@@ -4149,7 +4455,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "olanzapine": {
       "status": "部分核验",
@@ -4171,7 +4478,8 @@
         "number": "EMEA/H/C/000115",
         "brand": "Zyprexa",
         "active": "olanzapine"
-      }
+      },
+      "market_file": "markets.json"
     },
     "olanzapine_odt": {
       "status": "部分核验",
@@ -4183,7 +4491,8 @@
         "再普乐",
         "奥氮平"
       ],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "oxazepam": {
       "status": "部分核验",
@@ -4199,7 +4508,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "levetiracetam": {
       "status": "部分核验",
@@ -4207,7 +4517,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "blonanserin": {
       "status": "待核验",
@@ -4216,7 +4527,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "brivaracetam": {
       "status": "部分核验",
@@ -4234,7 +4546,8 @@
       "unavailable": [],
       "related": [
         "帕利哌酮"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "entacapone": {
       "status": "部分核验",
@@ -4266,7 +4579,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "atomoxetine_cap": {
       "status": "部分核验",
@@ -4287,7 +4601,8 @@
         "vimpat",
         "拉考沙胺",
         "维派特"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "lacosamide_oral_solution": {
       "status": "部分核验",
@@ -4300,7 +4615,8 @@
         "拉考沙胺",
         "维派特"
       ],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "lamotrigine": {
       "status": "部分核验",
@@ -4308,7 +4624,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "pramipexole": {
       "status": "待核验",
@@ -4317,7 +4634,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "pregabalin": {
       "status": "部分核验",
@@ -4338,7 +4656,8 @@
         "number": "EMEA/H/C/000546",
         "brand": "Lyrica",
         "active": "pregabalin"
-      }
+      },
+      "market_file": "markets.json"
     },
     "tandospirone": {
       "status": "待核验",
@@ -4347,7 +4666,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "paliperidone_palmitate": {
       "status": "部分核验",
@@ -4358,16 +4678,18 @@
       "related": [
         "善思达",
         "帕利哌酮"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "biperiden": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "af046d9df236df483e2c00e7b6868773f7e79cfcaaa0992dc7fc420592105c2e",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "haloperidol": {
       "status": "部分核验",
@@ -4384,25 +4706,28 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "flupentixol_melitracen": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "34b78d351f569d57de9aff3fdd4914a259958851d8af8e79b060b7d298476613",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "flunarizine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9faf6dbdc92c5fa197619efe362e114cd4579dd0b04bc0ccebff4ec7d26e3bfa",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "flurazepam": {
       "status": "部分核验",
@@ -4429,7 +4754,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "vigabatrin": {
       "status": "部分核验",
@@ -4437,16 +4763,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "amisulpride": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e13edafcb950042a3e3738193133ca40f4443bc47e6aa56f52edb90d3f2a47f8",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "clozapine": {
       "status": "部分核验",
@@ -4455,7 +4783,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "vortioxetine": {
       "status": "部分核验",
@@ -4464,7 +4793,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "safinamide": {
       "status": "部分核验",
@@ -4503,7 +4833,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "buspirone": {
       "status": "部分核验",
@@ -4521,7 +4852,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "doxepin": {
       "status": "待核验",
@@ -4530,7 +4862,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "donepezil_2": {
       "status": "部分核验",
@@ -4542,7 +4875,8 @@
       "unavailable": [],
       "related": [
         "donepezil"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "bupropion": {
       "status": "部分核验",
@@ -4567,7 +4901,7 @@
       "batch": "audit/batches/01.json"
     },
     "paroxetine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "97262d3ee0933d32977ee54f2441ecc54860f495a574abda4a631520eb5afe65",
       "matched": [],
       "review": [],
@@ -4575,7 +4909,8 @@
       "related": [
         "赛乐特"
       ],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "paroxetine_cr": {
       "status": "部分核验",
@@ -4586,7 +4921,8 @@
       "related": [
         "赛乐特"
       ],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "duloxetine": {
       "status": "部分核验",
@@ -4597,26 +4933,28 @@
       "related": []
     },
     "venlafaxine": {
-      "status": "待核验",
-      "sha256": "9a4436316be19855f56e81cac0c8ce80e4d2b98b58ad743f1308263288a49514",
+      "status": "部分核验",
+      "sha256": "ab287364fb76df4222346e1228d2221f5157f407fdfa948c9392278ebe3a1598",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "怡诺思"
       ],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "venlafaxine_xr": {
       "status": "部分核验",
-      "sha256": "9d986b1e3aa2cd09afb48c41cd75fb481b8f915a97287c860603f239c5c1abc7",
+      "sha256": "da980e35f8b5ab201eec1d9a20d00c3dd01173d14bdeba463841535da0cb2a4d",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "怡诺思"
       ],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "trazodone": {
       "status": "部分核验",
@@ -4643,7 +4981,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "memantine": {
       "status": "部分核验",
@@ -4675,7 +5014,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "trihexyphenidyl": {
       "status": "部分核验",
@@ -4702,7 +5042,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "maprotiline": {
       "status": "部分核验",
@@ -4728,7 +5069,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "lithium_carbonate": {
       "status": "待核验",
@@ -4737,7 +5079,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "mianserin": {
       "status": "待核验",
@@ -4746,7 +5089,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "mirtazapine": {
       "status": "部分核验",
@@ -4758,7 +5102,8 @@
       "unavailable": [],
       "related": [
         "米氮平"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "mirtazapine_odt": {
       "status": "部分核验",
@@ -4778,7 +5123,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/07.json"
+      "batch": "audit/batches/07.json",
+      "market_file": "markets.json"
     },
     "ropinirole": {
       "status": "部分核验",
@@ -4795,7 +5141,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "guanfacine": {
       "status": "部分核验",
@@ -4807,13 +5154,14 @@
       "batch": "audit/batches/07.json"
     },
     "citicoline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b3559f6ce038edf29c971bd95caf0110f1bf233cb8cf6a1a31164b011da0a5ee",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "cerebrolysin": {
       "status": "待核验",
@@ -4822,25 +5170,28 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "sertindole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7d494a9ae7963f01fed3b4e8d815d84cefed0c68aa96f76772bcc0a3ee9e7db4",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "sulpiride": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "618b2713c0d59faef10f06fa90b6bab7b2515677a7825833a3b8cda10ebab2b1",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "sufentanil": {
       "status": "待核验",
@@ -4849,16 +5200,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "sumatriptan": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e883e028f808f6820998d95e4f90a29e02229050f39ee52afa5919fa66a61337",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "estazolam": {
       "status": "部分核验",
@@ -4883,16 +5236,18 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "phenobarbital": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2c2faca1ef676605f9b9eff0692ca146ca9b7db2bd1fbd65808b3e5aa1ba1818",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "rizatriptan": {
       "status": "部分核验",
@@ -4901,7 +5256,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "escitalopram": {
       "status": "部分核验",
@@ -4922,7 +5278,7 @@
       "batch": "audit/batches/08.json"
     },
     "zolpidem": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "6b564cb098571509d58b0d3b14ae337ae2024ca2d234c32d93b67545145c956d",
       "matched": [],
       "review": [],
@@ -4930,7 +5286,8 @@
       "related": [
         "酒石酸唑吡坦"
       ],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "zolpidem_cr": {
       "status": "部分核验",
@@ -4959,7 +5316,8 @@
       "unavailable": [],
       "related": [
         "aripiprazole"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "aripiprazole_lauroxil": {
       "status": "部分核验",
@@ -4989,7 +5347,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "ramelteon": {
       "status": "部分核验",
@@ -5006,7 +5365,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "voglibose": {
       "status": "待核验",
@@ -5015,7 +5375,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "liraglutide": {
       "status": "部分核验",
@@ -5023,7 +5384,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "linagliptin": {
       "status": "部分核验",
@@ -5031,7 +5393,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "linagliptin_metformin": {
       "status": "部分核验",
@@ -5040,7 +5403,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "canagliflozin": {
       "status": "部分核验",
@@ -5048,7 +5412,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "semaglutide": {
       "status": "部分核验",
@@ -5056,7 +5421,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "insulin_detemir": {
       "status": "部分核验",
@@ -5073,7 +5439,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "dulaglutide": {
       "status": "部分核验",
@@ -5081,7 +5448,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "insulin_degludec": {
       "status": "部分核验",
@@ -5089,7 +5457,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "insulin_degludec_aspart": {
       "status": "部分核验",
@@ -5106,7 +5475,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "tirzepatide": {
       "status": "部分核验",
@@ -5115,7 +5485,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "glipizide": {
       "status": "部分核验",
@@ -5145,7 +5516,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "glibenclamide": {
       "status": "待核验",
@@ -5154,7 +5526,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "glimepiride": {
       "status": "部分核验",
@@ -5165,13 +5538,14 @@
       "related": []
     },
     "gliclazide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "05a01057648edcda02322315ca867239942bfa94291586679d413850589c3cdd",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "saxagliptin": {
       "status": "部分核验",
@@ -5179,7 +5553,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "saxagliptin_metformin": {
       "status": "部分核验",
@@ -5204,16 +5579,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "insulin_glargine_u300": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "fcf8889e9b88fa4c180803d86c737311c8a872f59c7e9f957ca79200a6ef4932",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "metformin": {
       "status": "部分核验",
@@ -5222,7 +5599,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "pioglitazone": {
       "status": "部分核验",
@@ -5244,13 +5622,14 @@
       }
     },
     "insulin_lispro_mix": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "090ea96ad1b979da0885cee9905e5454192f36b79cfc73f89a943bcb2043adef",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "vildagliptin": {
       "status": "部分核验",
@@ -5324,7 +5703,8 @@
         "number": "EMEA/H/C/000722",
         "brand": "Januvia",
         "active": "sitagliptin"
-      }
+      },
+      "market_file": "markets.json"
     },
     "sitagliptin_metformin": {
       "status": "部分核验",
@@ -5333,7 +5713,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "sitagliptin_ertugliflozin": {
       "status": "部分核验",
@@ -5350,7 +5731,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "bexagliflozin": {
       "status": "部分核验",
@@ -5369,7 +5751,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "dapagliflozin": {
       "status": "部分核验",
@@ -5378,7 +5761,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "nateglinide": {
       "status": "部分核验",
@@ -5394,16 +5778,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "insulin_aspart_mix": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "52303197aa620f8f36ec43f18b89d2eb0e00ef764209acdd0e40f6b58cb4d661",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "acarbose": {
       "status": "待核验",
@@ -5412,7 +5798,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "alogliptin": {
       "status": "部分核验",
@@ -5421,7 +5808,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "rosiglitazone": {
       "status": "部分核验",
@@ -5438,7 +5826,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "exemestane": {
       "status": "部分核验",
@@ -5446,7 +5835,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "capecitabine": {
       "status": "部分核验",
@@ -5462,7 +5852,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "lapatinib": {
       "status": "部分核验",
@@ -5471,7 +5862,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "tegafur_uracil": {
       "status": "待核验",
@@ -5480,7 +5872,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "temozolomide": {
       "status": "部分核验",
@@ -5496,7 +5889,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "lenalidomide": {
       "status": "部分核验",
@@ -5504,7 +5898,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "tamoxifen": {
       "status": "部分核验",
@@ -5530,7 +5925,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "osimertinib": {
       "status": "部分核验",
@@ -5548,7 +5944,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "erlotinib": {
       "status": "部分核验",
@@ -5565,7 +5962,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "anlotinib": {
       "status": "部分核验",
@@ -5583,7 +5981,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "sunitinib": {
       "status": "部分核验",
@@ -5591,7 +5990,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "aprepitant": {
       "status": "部分核验",
@@ -5599,7 +5999,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "anastrozole": {
       "status": "部分核验",
@@ -5607,7 +6008,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "afatinib": {
       "status": "部分核验",
@@ -5636,13 +6038,14 @@
       "related": []
     },
     "etoricoxib": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "05967a1a3f8080866be11e263ac7099de0a903a5075a22972f9ac6116f0831d0",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "lidocaine_patch": {
       "status": "部分核验",
@@ -5662,7 +6065,8 @@
       "related": [
         "扶他林"
       ],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "diclofenac": {
       "status": "部分核验",
@@ -5673,7 +6077,8 @@
       "related": [
         "扶他林"
       ],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "celecoxib": {
       "status": "部分核验",
@@ -5681,7 +6086,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "acetaminophen": {
       "status": "部分核验",
@@ -5698,7 +6104,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/01.json"
+      "batch": "audit/batches/01.json",
+      "market_file": "markets.json"
     },
     "flurbiprofen_cataplasm": {
       "status": "待核验",
@@ -5707,7 +6114,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "flurbiprofen_axetil": {
       "status": "待核验",
@@ -5716,7 +6124,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "lornoxicam": {
       "status": "待核验",
@@ -5725,7 +6134,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "loxoprofen": {
       "status": "待核验",
@@ -5736,7 +6146,8 @@
       "related": [
         "洛索洛芬钠"
       ],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "compound_codeine": {
       "status": "待核验",
@@ -5745,7 +6156,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "tramadol": {
       "status": "待核验",
@@ -5754,7 +6166,8 @@
       "review": [],
       "unavailable": [],
       "related": [],
-      "batch": "audit/batches/08.json"
+      "batch": "audit/batches/08.json",
+      "market_file": "markets.json"
     },
     "oxycodone_cr": {
       "status": "部分核验",
@@ -5789,7 +6202,8 @@
         "number": "EMEA/H/C/004958",
         "brand": "Nilemdo",
         "active": "bempedoic acid"
-      }
+      },
+      "market_file": "markets.json"
     },
     "finerenone": {
       "status": "部分核验",
@@ -5809,7 +6223,8 @@
         "number": "EMEA/H/C/005200",
         "brand": "Kerendia",
         "active": "finerenone"
-      }
+      },
+      "market_file": "markets.json"
     },
     "resmetirom": {
       "status": "部分核验",
@@ -5829,7 +6244,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "fezolinetant": {
       "status": "部分核验",
@@ -5856,7 +6272,8 @@
         "number": "EMEA/H/C/005755",
         "brand": "Sotyktu",
         "active": "deucravacitinib"
-      }
+      },
+      "market_file": "markets.json"
     },
     "atogepant": {
       "status": "部分核验",
@@ -5892,7 +6309,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_217026": {
       "status": "部分核验",
@@ -5906,7 +6324,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_218276": {
       "status": "部分核验",
@@ -5921,7 +6340,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_216403": {
       "status": "部分核验",
@@ -5963,7 +6383,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_213972": {
       "status": "部分核验",
@@ -5992,7 +6413,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_214783": {
       "status": "部分核验",
@@ -6006,7 +6428,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_217686": {
       "status": "部分核验",
@@ -6031,7 +6454,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_218784": {
       "status": "部分核验",
@@ -6045,7 +6469,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_209195": {
       "status": "部分核验",
@@ -6059,7 +6484,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_215383": {
       "status": "部分核验",
@@ -6074,7 +6500,8 @@
       "rechecked": "origin-rechecks.json",
       "prior_review": [
         "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
-      ]
+      ],
+      "market_file": "markets.json"
     },
     "us_213931": {
       "status": "部分核验",
@@ -6469,7 +6896,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_204063": {
       "status": "部分核验",
@@ -6479,7 +6907,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_211855": {
       "status": "部分核验",
@@ -6499,7 +6928,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_021814": {
       "status": "部分核验",
@@ -6530,7 +6960,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_210259": {
       "status": "部分核验",
@@ -6540,7 +6971,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_214998": {
       "status": "部分核验",
@@ -6550,7 +6982,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_205494": {
       "status": "部分核验",
@@ -6560,7 +6993,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_207500": {
       "status": "部分核验",
@@ -6570,7 +7004,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_020193": {
       "status": "部分核验",
@@ -6580,7 +7015,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_021500": {
       "status": "部分核验",
@@ -6600,7 +7036,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_022535": {
       "status": "部分核验",
@@ -6610,7 +7047,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_212904": {
       "status": "部分核验",
@@ -6630,7 +7068,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_205677": {
       "status": "部分核验",
@@ -6650,7 +7089,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "us_213716": {
       "status": "部分核验",
@@ -6952,7 +7392,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "eu_ustekinumab": {
       "status": "部分核验",
@@ -6962,7 +7403,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     },
     "eu_ixekizumab": {
       "status": "部分核验",
@@ -6972,7 +7414,8 @@
       ],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "market_file": "markets.json"
     }
   },
   "names": {

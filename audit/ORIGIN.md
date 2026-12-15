@@ -1,3 +1,16 @@
+# 原研专项第四轮 · 2026-12-15
+
+基线 70a3352。709 条中部分核验 549 条，待核验 159 条，存在争议 1 条，未认定任何条目完成全链条核验。原 222 条中 62 条补充局部证据，1 条转争议。原 487 条中 221 条有新增市场资料。
+
+- [字段覆盖](field-progress.json) 按 ID 去重。境外字段表示至少一个关联市场产品有资料，不保证同一规格覆盖所有列。统计列包括历史目录、已采纳的批次原件、地区档案和医保申报。医保列示文号、企业和首次上市日期按申报口径统计。NMPA 现行批准、CDE 正式参比和首研全链条需独立审核。运行 python scripts/field_progress.py 重算，自动检查附件 source-check.json 也会带上 field_progress。stale 列出指纹变化后需复核的地区记录。
+- [市场档案](markets.json) 以登记号限定产品。CA 来自加拿大卫生部在市 DPD 的 drug、ingred、form、route、comp 表，按药品代码关联。ingredients 每项依次为成分、强度、单位、分母值及单位。DIN_owner 是加拿大编号持有者。ES 来自西班牙 AEMPS，query 对应 search 的 URL 和摘要。US 使用 FDA 橙皮书 001 号产品行，原件摘要见 origin.json 的 names.sources。境外持证和申请人均不证明首研或中国批准。CA_ingredient_leads 为单成分检索线索，空查询表示缺少可用英文词，未提升状态。
+- 已分列美国 Adalat 胶囊和西班牙 Adalat Oros 缓释片、美国 Effexor 普通片和 Effexor XR 缓释胶囊。Duodart 与 Jalyn 共用成分检索键，按西班牙 72275 和美国 NDA 022460 区分。旧 ID 仅供兼容，旧版中国商标及例子留在 drug.json 的 before，待补中国说明书再关联。
+- 已撤下丙戊酸镁关联的 Depakine。西班牙 48827 说明书中 200 mg 片为钠盐。请 ChatGPT 优先核对国内镁盐说明书、拜新同和怡诺思的批准及持有人沿革。
+- **争议** mupirocin_nasal 的西班牙 59531 目录剂量写 20 µg/g，产品名与说明书第 2 节写 20 mg/g。待查来源更正，未采纳冲突规格。请勿外推至中国产品。
+- [监管采集与提交复查](regulators.json) 记录 6 条已入库 submissions 的复现状态。中文 NMPA 返回空正文，CDE 第 113 批是征求意见，均不用于批准认定。新证据仍按 submissions/README.md 的候选、复查、发布流程处理。
+
+---
+
 # 原研专项共享清单 · 2026-12-15 第三轮
 
 Codex 已逐条检索基线 4a0539c 的 400 条待核验记录。按 ID 固定分批。下表为补查后结论。批次 JSON 留存首轮检索，逐条结论以后续 origin.json 为准。全库 709 条，部分核验 487 条，待核验 222 条，完整核验 0 条。

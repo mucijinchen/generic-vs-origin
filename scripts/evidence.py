@@ -21,7 +21,7 @@ www.knipex.com www.blum.com www.michelinman.com www.zwilling.com www.staedtler.c
 www.petzl.com www.kaercher.com www.mitutoyo.com www.sandvik.coromant.com
 www.nortonabrasives.com www.dji.com www.ifixit.com www.uni-trend.com www.worx.com
 """.split())
-DISCOVERY = MEDICAL | SUPPLIERS | {'www.chugai-pharm.co.jp','www.gilead.com','www.ndf.gov.sg','www.ilyang.co.kr','pharm.ncmi.cn',
+DISCOVERY = MEDICAL | SUPPLIERS | {'cima.aemps.es','www.chugai-pharm.co.jp','www.gilead.com','www.ndf.gov.sg','www.ilyang.co.kr','pharm.ncmi.cn',
                                      'www.kegg.jp','dailymed-beta.nlm.nih.gov'}
 
 def require(condition, message):
