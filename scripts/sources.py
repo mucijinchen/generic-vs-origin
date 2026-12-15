@@ -66,6 +66,9 @@ if __name__=='__main__':
     from discover import discover,norm
     report['channels']=discover(get,{norm(x) for r in drugs+tools for x in [r.get('generic',''),r.get('origin_brand_en',''),r.get('item',''),*r['aliases']]})
     report['overdue']=[r['id'] for r in drugs+tools if not r.get('verified_on') or (datetime.date.today()-datetime.date.fromisoformat(r['verified_on'])).days>=90]
+    from regulator import collect, submission_checks
+    report['regulators'] = collect()
+    report['submissions'] = submission_checks(logs, pages)
     report["origin_review"] = origin.review(pages)
     Path('source-check.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(len(urls),len(report['unavailable']),report['review'],len(report['drug_candidates']),len(report['tool_candidates']))

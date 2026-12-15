@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-15",
+  "roots": {
+    "NMPA": {
+      "url": "https://www.nmpa.gov.cn/yaopin/ypggtg/index.html",
+      "status": "空正文或访问验证页",
+      "sha256": "feeb1f52e1aed79568e6072e48738b85f0d943b84a40bfa7bc39c23622d0794c",
+      "leads": {},
+      "attempts": 1
+    },
+    "NMPA英文": {
+      "url": "https://english.nmpa.gov.cn/drugs.html",
+      "status": "可提取线索",
+      "sha256": "7924620149823482647be80794217fd34231c15ff27fea6f22993618edc7b62d",
+      "leads": {
+        "https://english.nmpa.gov.cn/drugs.html": "Drugs",
+        "https://english.nmpa.gov.cn/2026-10/30/c_1227068.htm": "Good Clinical Practice for Drugs (2026 Revision): Questions and Answers",
+        "https://english.nmpa.gov.cn/2026-10/30/c_1227067.htm": "Work Procedure for the Protection of Drug Regulatory Data",
+        "https://english.nmpa.gov.cn/2026-10/27/c_1226987.htm": "Announcement by the National Medical Products Administration on Issuing the Implementation Measures for the Drug Regulatory Data Protection (No. 47, 2026)",
+        "https://english.nmpa.gov.cn/2026-10/27/c_1226986.htm": "Implementation Measures for Drug Regulatory Data Protection",
+        "https://english.nmpa.gov.cn/2026-06/29/c_1193721.htm": "Opinions issued on integrated development of AI and drug regulation",
+        "https://english.nmpa.gov.cn/2025-05/19/c_1094217.htm": "Policy measures to advance drug, medical device regulation reform"
+      },
+      "attempts": 1
+    },
+    "CDE": {
+      "url": "https://www.cde.org.cn/",
+      "status": "可提取线索",
+      "sha256": "6bb730d6b4d501c355f033a9e75d39679f46926239fab673eb9c8a5e9a37fbcb",
+      "leads": {
+        "https://www.cde.org.cn/main/xxgk/listpage/b40868b5e21c038a6aa8b4319d21b07d": "上市药品信息",
+        "https://www.cde.org.cn/hymlj/index": "药品目录集信息",
+        "https://www.cde.org.cn/main/xxgk/listpage/c8d79e513a6df98adf05893281ace198": "附条件批准品种",
+        "https://www.cde.org.cn/main/xxgk/listpage/940f6cce8604a8bb54b2ed4a24929c50": "药品试验数据保护品种",
+        "https://wbca.cde.org.cn/wbca/progressQueryEvaluation": "仿制药一致性评价",
+        "https://wbca.cde.org.cn/wbca/listedDrugsAllReviewed": "上市药品信息",
+        "https://wbca.cde.org.cn/wbca/CDEdirectoryInformed": "化学药品目录集",
+        "https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20261203113840158.html": "国家药监局关于适用《E2D（R1）：上市后安全数据：个例安全性报告管理和报告的定义与标准》国际人用药品注册技术协调会指导原则的公告（2026年第116号）",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/237adec961d712670c6c1a9c2400290d": "国家药监局药审中心关于发布《细胞与基因治疗药品“先锐计划”》的通告(2026年第61号)",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/690a0b211cacaa14636c6ed377aa5db0": "国家药监局药审中心关于发布《真实世界证据支持已上市药品扩展儿童适应症的沟通交流技术指导原则（试行）》的通告（2026年第60号）",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/7feca3b594426e76f4d394145f44a47c": "国家药品监督管理局药品审评中心2026年度聘用制人员公开招聘（第二批）递补面试人选公告",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/e307a5bcedafb63d441260c0ed947d9f": "国家药品监督管理局药品审评中心2026年度聘用制人员公开招聘（第二批）面试公告",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/51b398b238d1d30903504260ab1fb658": "关于公开征求《药品市场独占期工作程序（征求意见稿）》意见的通知",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/189e280823cb3f8c36bf34d24657ca38": "关于公开征求《化学仿制药参比制剂目录（第一百一十三批）（征求意见稿）》意见的通知",
+        "https://www.cde.org.cn/main/news/viewInfoCommon/b50b5ce8a7cf8f893c2fd27289bf120a": "国家药监局药审中心关于修订发布《药品审评中心补充资料工作程序》的通告(2026年第62号)",
+        "https://www.cde.org.cn/xzsl/zcfwzl/listpage/fd227b21a5f0f8988cd64ddfdd937d86": "注册指导",
+        "https://www.cde.org.cn/xzsl/zcfwzl/listpage/a8f81d6f8f90168c561de58be6934d69": "注册申请前指导",
+        "https://www.cde.org.cn/xzsl/zcfwzl/listpage/09f1a58fe20c444155fac723b18e3289": "上市许可申请",
+        "https://www.cde.org.cn/xzsl/zcfwzl/listpage/7ca4a5dbb4090096145e5e55c424e328": "上市后变更申请",
+        "https://www.cde.org.cn/xzsl/zcfwzl/listpage/e41829022f95a89b5d6c2714735dace9": "再注册申请",
+        "https://www.cde.org.cn/xzsl/zcfwzl/listpage/1937595ca6ed2e79a32d95c03a3fceaf": "药品注册简介",
+        "https://www.nmpa.gov.cn/zhuanti/cxylqx/index.html": "创新药品名录",
+        "https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/20260127172639127.html": "药品管理法实施条例",
+        "https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/20250416155943156.html": "放射性药品管理办法",
+        "https://www.nmpa.gov.cn/xxgk/fgwj/flxzhfg/20250416171145152.html": "麻醉药品和精神药品管理条例",
+        "https://www.cde.org.cn/main/policy/view/2f5d01af26ead0e3b149d99ad8022d8d": "药品注册管理办法",
+        "https://www.cde.org.cn/main/policy/view/43c28bd3a5d4eda90ad09d82c1c9d017": "中华人民共和国药品管理法",
+        "https://www.cde.org.cn/main/policy/view/ca8bc8e4640f10eb79cc2294aa015536": "国家药监局关于进一步完善药品关联审评审批和监管工作有关事宜的公告（2019年第56号）",
+        "https://www.cde.org.cn/main/policy/view/058ddb35127bbd69e306855e4442f664": "关于发布化学仿制药参比制剂遴选与确定程序的公告（2019年第25号）",
+        "https://www.cde.org.cn/main/policy/view/2e0e9a93c5fcce678ad2c86a72a928d1": "国家药品监督管理局关于仿制药质量和疗效一致性评价有关事项的公告（2018年第102号）"
+      },
+      "attempts": 1
+    },
+    "药品查询": {
+      "url": "https://www.nmpa.gov.cn/datasearch/home-index.html",
+      "status": "空正文或访问验证页",
+      "sha256": "5ea981574c98fef1713edd527722597520188c8359b8593e949a459fc47ba3e9",
+      "leads": {},
+      "attempts": 1
+    }
+  },
+  "notices": {
+    "https://www.cde.org.cn/main/news/viewInfoCommon/189e280823cb3f8c36bf34d24657ca38": {
+      "url": "https://www.cde.org.cn/main/news/viewInfoCommon/189e280823cb3f8c36bf34d24657ca38",
+      "status": "未取得可解析正文",
+      "sha256": "af2f560f6a44abb9cbe1a0ca553ea26037145ae1df6a3b32194630585949d50d",
+      "leads": {},
+      "attempts": 1,
+      "title": "关于公开征求《化学仿制药参比制剂目录（第一百一十三批）（征求意见稿）》意见的通知",
+      "consultation": true
+    },
+    "https://www.cde.org.cn/main/policy/view/058ddb35127bbd69e306855e4442f664": {
+      "url": "https://www.cde.org.cn/main/policy/view/058ddb35127bbd69e306855e4442f664",
+      "status": "未取得可解析正文",
+      "sha256": "126dee4db84b54517bb9362cbec53f2f4fcb339a56dad144a5b6d38286f09845",
+      "leads": {},
+      "attempts": 1,
+      "title": "关于发布化学仿制药参比制剂遴选与确定程序的公告（2019年第25号）",
+      "consultation": false
+    }
+  },
+  "submissions": {
+    "eu_ixekizumab": {
+      "file": "submissions/20261215-chatgpt-cloud.json",
+      "status": "已入库且原件字段复现"
+    },
+    "mi_smart_multifunctional_rice_cooker": {
+      "file": "submissions/20261215-chatgpt-cloud.json",
+      "status": "已入库且原件字段复现"
+    },
+    "eu_secukinumab": {
+      "file": "submissions/pr2.json",
+      "status": "已入库且原件字段复现"
+    },
+    "eu_ustekinumab": {
+      "file": "submissions/pr2.json",
+      "status": "已入库且原件字段复现"
+    },
+    "etanercept": {
+      "file": "submissions/pr2.json",
+      "status": "已入库且原件字段复现"
+    },
+    "vernier_caliper": {
+      "file": "submissions/pr2.json",
+      "status": "已入库且原件字段复现"
+    }
+  }
+}
