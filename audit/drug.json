@@ -1154,15 +1154,62 @@
     }
   },
   "tocilizumab": {
-    "status": "pending",
-    "sha256": "c2a56f272b9d51444259c466ec9efce367d69af36c61aaae795134dd5f2bc22d",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "status": "partial_pending",
+    "sha256": "1a12108a3c2ef35e494c2537d6b8752b26c831cf5586750309b3923c894ebe30",
+    "fields": [
+      "研发沿革"
+    ],
+    "urls": [
+      "https://www.chugai-pharm.co.jp/english/profile/overview/history/age04.html",
+      "https://www.chugai-pharm.co.jp/english/profile/overview/history/history06.html"
+    ],
+    "date": "2026-12-15",
+    "summary": "中外制药与大阪大学合作研究 IL-6 抑制剂，中外制药于 2005 年在日本推出 Actemra，后经罗氏集团渠道销售。原记录将单独原研归于罗氏有误。",
+    "source": "企业官方历史",
+    "pending": "中国批准、持有人、参比、授权及具体制剂原研身份待查",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "tocilizumab",
+      "generic": "托珠单抗",
+      "origin_brand": "雅美罗",
+      "origin_brand_en": "Actemra",
+      "origin_company": "罗氏",
+      "domestic_examples": [
+        "托珠单抗注射液（百奥泰）",
+        "托珠单抗注射液（丽珠医药）"
+      ],
+      "category": "免疫与风湿",
+      "forms": [
+        "注射液"
+      ],
+      "note": "IL-6受体单克隆抗体，原研罗氏",
+      "aliases": [
+        "Tocilizumab"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "tocilizumab",
+      "generic": "托珠单抗",
+      "origin_brand": "雅美罗",
+      "origin_brand_en": "Actemra",
+      "origin_company": "中外制药（与大阪大学合作研究）",
+      "domestic_examples": [
+        "托珠单抗注射液（百奥泰）",
+        "托珠单抗注射液（丽珠医药）"
+      ],
+      "category": "免疫与风湿",
+      "forms": [
+        "注射液"
+      ],
+      "note": "中外制药与大阪大学合作研究 IL-6 抑制剂，中外制药于 2005 年在日本推出 Actemra，后经罗氏集团渠道销售。",
+      "aliases": [
+        "Tocilizumab"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/age04.html",
+      "verified_on": "2026-12-15"
+    }
   },
   "leflunomide": {
     "status": "partial_pending",
@@ -12558,15 +12605,66 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "oseltamivir": {
-    "status": "pending",
-    "sha256": "80a8492015db333bb004a782c3ace3fa647062884322184c4a2365d0e157bf03",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "status": "partial_pending",
+    "sha256": "3064ff76f5ef2f83bbbba9f1e4a64b4de3eee4cfb63990c1d9b9c798da1b6460",
+    "fields": [
+      "研发沿革"
+    ],
+    "urls": [
+      "https://www.gilead.com/news/news-details/2005/gilead-and-roche-end-tamiflur-dispute-expanded-collaboration-includes-gilead-role-in-oversight-of-manufacturing-and-commercialization",
+      "https://www.gilead.com/news/news-details/1999/roche-receives-fda-approval-of-tamiflu-first-pill-to-treat-the-most-common-strains-of-influenza-ab"
+    ],
+    "date": "2026-12-15",
+    "summary": "吉利德发明 Tamiflu，1996 年授权罗氏，双方合作开发。罗氏亦参与研发。",
+    "source": "企业官方历史",
+    "pending": "中国批准、持有人、参比、授权及具体制剂原研身份待查",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "oseltamivir",
+      "generic": "磷酸奥司他韦",
+      "origin_brand": "达菲",
+      "origin_brand_en": "Tamiflu",
+      "origin_company": "罗氏",
+      "domestic_examples": [
+        "磷酸奥司他韦胶囊（东阳光）",
+        "磷酸奥司他韦颗粒（宜昌东阳光）"
+      ],
+      "category": "抗病毒",
+      "forms": [
+        "胶囊",
+        "颗粒"
+      ],
+      "note": "神经氨酸酶抑制剂，原研由吉利德开发、罗氏推广",
+      "aliases": [
+        "Oseltamivir",
+        "奥司他韦"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "oseltamivir",
+      "generic": "磷酸奥司他韦",
+      "origin_brand": "达菲",
+      "origin_brand_en": "Tamiflu",
+      "origin_company": "吉利德（发明）、罗氏（合作开发）",
+      "domestic_examples": [
+        "磷酸奥司他韦胶囊（东阳光）",
+        "磷酸奥司他韦颗粒（宜昌东阳光）"
+      ],
+      "category": "抗病毒",
+      "forms": [
+        "胶囊",
+        "颗粒"
+      ],
+      "note": "吉利德发明 Tamiflu，1996 年授权罗氏，双方合作开发。罗氏亦参与研发。",
+      "aliases": [
+        "Oseltamivir",
+        "奥司他韦"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.gilead.com/news/news-details/2005/gilead-and-roche-end-tamiflur-dispute-expanded-collaboration-includes-gilead-role-in-oversight-of-manufacturing-and-commercialization",
+      "verified_on": "2026-12-15"
+    }
   },
   "sofosbuvir": {
     "status": "pending",
@@ -15379,15 +15477,90 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "butylphthalide": {
-    "status": "pending",
-    "sha256": "3dd8591a0e8cd7825ff96d6dd99fc15be6c9fa706426c783c2b24d6c02d5e298",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
+    "status": "partial_pending",
+    "sha256": "699679cb12ce818bea44db715eed4ae5b7700d80105eb2bd9090b2e995fc0c48",
+    "fields": [
+      "通用名",
+      "商品名",
+      "规格",
+      "上市许可持有人（授权企业）",
+      "申报所列大陆首次上市时间"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600087/YPSN202600087.pdf",
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600089/YPSN202600089.pdf"
+    ],
+    "date": "2026-12-15",
+    "summary": [
+      {
+        "filing": "YPSN202600087",
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600087/YPSN202600087.pdf",
+        "sha256": "cba3a052caec1fb199b5172af0f81b73d66824caf68ff0870a9b4e7fd8b36d46",
+        "name": "丁苯酞软胶囊",
+        "brand": "恩必普",
+        "holder_or_authorized": "石药集团恩必普药业有限公司",
+        "strength": "0.1g",
+        "reported_first_mainland_listing": "2005-02",
+        "indication": "用于治疗轻、中度急性缺血性脑卒中。"
+      },
+      {
+        "filing": "YPSN202600089",
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600089/YPSN202600089.pdf",
+        "sha256": "f2e8b23aa4ce9cca1c012a34733f0b156251683748ad779c62dd77d2187513a3",
+        "name": "丁苯酞氯化钠注射液",
+        "brand": "无",
+        "holder_or_authorized": "石药集团恩必普药业有限公司",
+        "strength": "100ml:丁苯酞25mg与氯化钠0.9g",
+        "reported_first_mainland_listing": "2010-04",
+        "indication": "用于急性缺血性脑卒中患者神经功能缺损的改善。"
+      }
+    ],
+    "source": "国家医保局2026年公示申报材料",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "butylphthalide",
+      "generic": "丁苯酞",
+      "origin_brand": "",
+      "origin_brand_en": "—",
+      "origin_company": "",
+      "domestic_examples": [
+        "恩必普（石药集团）"
+      ],
+      "category": "神经精神",
+      "forms": [
+        "软胶囊",
+        "注射剂"
+      ],
+      "note": "国产原创，无进口原研。国产原创药物，无进口原研",
+      "aliases": [
+        "Butylphthalide"
+      ],
+      "domestic_original": true,
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "butylphthalide",
+      "generic": "丁苯酞",
+      "origin_brand": "",
+      "origin_brand_en": "—",
+      "origin_company": "",
+      "domestic_examples": [
+        "恩必普（石药集团）"
+      ],
+      "category": "神经精神",
+      "forms": [
+        "软胶囊",
+        "注射剂"
+      ],
+      "note": "医保公示中，恩必普为丁苯酞软胶囊（0.1g），丁苯酞氯化钠注射液另有申报，未列商品名。原研归属及现行批准状态待核。",
+      "aliases": [
+        "Butylphthalide"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600087/YPSN202600087.pdf",
+      "verified_on": "2026-12-15"
+    }
   },
   "valproate_magnesium": {
     "status": "pending",
@@ -15885,22 +16058,72 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "risperidone_la": {
-    "status": "pending",
-    "sha256": "560131a52af198dc52c79f5ad629451e85b18959928a3fbb77412df9a73aaa6f",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "partial_pending",
+    "sha256": "e09b3779d0d423e02fb605f762a173624996151f5f18f13ba2db2b8468068440",
+    "fields": [
+      "美国商品名",
+      "成分",
+      "剂型",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "RISPERIDONE",
+      "DF;Route": "POWDER;INTRAMUSCULAR",
+      "Trade_Name": "RISPERDAL CONSTA",
+      "Applicant": "JANSSEN PHARMS",
+      "Strength": "12.5MG/VIAL",
+      "Appl_Type": "N",
+      "Appl_No": "021346",
+      "Product_No": "004",
+      "TE_Code": "AB",
+      "Approval_Date": "Apr 12, 2007",
+      "RLD": "Yes",
+      "RS": "Yes",
+      "Type": "RX",
+      "Applicant_Full_Name": "JANSSEN PHARMACEUTICALS INC"
+    },
+    "source": "FDA Orange Book",
+    "pending": "中国批准、持有人、参比、授权及具体制剂原研身份待查",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "注射用利培酮微球（国内多家仿制）"
-      ]
+      "id": "risperidone_la",
+      "generic": "利培酮长效微球注射液",
+      "origin_brand": "善思达",
+      "origin_brand_en": "Risperdal Consta",
+      "origin_company": "杨森（Janssen）",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "缓释注射液"
+      ],
+      "note": "利培酮的长效微球注射剂型，原研杨森商品名Risperdal Consta，国内以进口为主。",
+      "aliases": [
+        "Risperidone long-acting"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
+      "id": "risperidone_la",
+      "generic": "利培酮长效微球注射液",
+      "origin_brand": "",
+      "origin_brand_en": "Risperdal Consta",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "注射剂"
+      ],
+      "note": "美国 Risperdal Consta 为利培酮肌注粉剂。撤下与棕榈酸帕利哌酮共用的中文品牌，境内名称待查。 NDA 021346。原研归属及中国批准状态待核。",
+      "aliases": [
+        "Risperidone long-acting"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     }
   },
   "gabapentin": {
@@ -18869,44 +19092,147 @@
     }
   },
   "bupropion": {
-    "status": "pending",
-    "sha256": "1b9524970c3489f3a5e090c2b347bf47e755a230301ac57c0bf31873dee4cb5b",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "partial_pending",
+    "sha256": "4269f11ff59602b7bd2d2793fb75ffb7bea54044e59053d3b45ab43fe7238424",
+    "fields": [
+      "美国商品名",
+      "成分",
+      "剂型",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "BUPROPION HYDROCHLORIDE",
+      "DF;Route": "TABLET;ORAL",
+      "Trade_Name": "WELLBUTRIN",
+      "Applicant": "GLAXOSMITHKLINE",
+      "Strength": "50MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+      "Appl_Type": "N",
+      "Appl_No": "018644",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Dec 30, 1985",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "DISCN",
+      "Applicant_Full_Name": "GLAXOSMITHKLINE"
+    },
+    "source": "FDA Orange Book",
+    "pending": "中国批准、持有人、参比、授权及具体制剂原研身份待查",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "盐酸安非他酮缓释片（国内多家仿制）"
-      ]
+      "id": "bupropion",
+      "generic": "盐酸安非他酮",
+      "origin_brand": "乐孚亭",
+      "origin_brand_en": "Wellbutrin",
+      "origin_company": "葛兰素史克",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "缓释片"
+      ],
+      "note": "去甲肾上腺素和多巴胺再摄取抑制剂，原研葛兰素史克",
+      "aliases": [
+        "Bupropion",
+        "安非他酮"
+      ],
+      "audit_status": "pending"
     },
     "after": {
-      "domestic_examples": []
+      "id": "bupropion",
+      "generic": "盐酸安非他酮",
+      "origin_brand": "",
+      "origin_brand_en": "Wellbutrin",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "神经精神",
+      "forms": [
+        "片剂"
+      ],
+      "note": "美国 Wellbutrin 属普通片，缓释产品另见 Wellbutrin SR。 NDA 018644。原研归属及中国批准状态待核。",
+      "aliases": [
+        "Bupropion",
+        "安非他酮"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     }
   },
   "bupropion_sr": {
-    "status": "pending",
-    "sha256": "59b3747063aa6833183cdcf1eb98ba2c8de75064948f84dbfef5b8709f45e8ce",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
+    "status": "partial_pending",
+    "sha256": "6a3ef418f1bb561bc92b827ea91e9e88bdb724048cf084c5acceffc315e93143",
+    "fields": [
+      "美国商品名",
+      "成分",
+      "剂型",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "BUPROPION HYDROCHLORIDE",
+      "DF;Route": "TABLET, EXTENDED RELEASE;ORAL",
+      "Trade_Name": "WELLBUTRIN SR",
+      "Applicant": "GLAXOSMITHKLINE",
+      "Strength": "50MG",
+      "Appl_Type": "N",
+      "Appl_No": "020358",
+      "Product_No": "001",
+      "TE_Code": "",
+      "Approval_Date": "Oct 4, 1996",
+      "RLD": "No",
+      "RS": "No",
+      "Type": "DISCN",
+      "Applicant_Full_Name": "GLAXOSMITHKLINE"
+    },
+    "source": "FDA Orange Book",
+    "pending": "中国批准、持有人、参比、授权及具体制剂原研身份待查",
     "review": "记录或来源变化、不可访问、距核验满90天",
     "before": {
-      "domestic_examples": [
-        "盐酸安非他酮缓释片（江苏恩华药业）",
-        "盐酸安非他酮片（厂家待核实）"
-      ]
-    },
-    "after": {
+      "id": "bupropion_sr",
+      "generic": "盐酸安非他酮缓释片",
+      "origin_brand": "悦复隆",
+      "origin_brand_en": "Wellbutrin SR",
+      "origin_company": "葛兰素史克",
       "domestic_examples": [
         "盐酸安非他酮缓释片（江苏恩华药业）"
-      ]
+      ],
+      "category": "神经精神",
+      "forms": [
+        "缓释片"
+      ],
+      "note": "去甲肾上腺素与多巴胺再摄取抑制剂类抗抑郁药，原研GSK商品名Wellbutrin/Zyban。",
+      "aliases": [
+        "Bupropion SR"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "bupropion_sr",
+      "generic": "盐酸安非他酮缓释片",
+      "origin_brand": "",
+      "origin_brand_en": "Wellbutrin SR",
+      "origin_company": "",
+      "domestic_examples": [
+        "盐酸安非他酮缓释片（江苏恩华药业）"
+      ],
+      "category": "神经精神",
+      "forms": [
+        "缓释片"
+      ],
+      "note": "美国 Wellbutrin SR 为盐酸安非他酮缓释片，中文品牌待查。 NDA 020358。原研归属及中国批准状态待核。",
+      "aliases": [
+        "Bupropion SR"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     }
   },
   "paroxetine": {
@@ -20575,15 +20901,75 @@
     }
   },
   "glipizide": {
-    "status": "pending",
-    "sha256": "2423daf965f2e84919215166372104e5357bfeeee99d1c5242a8eb4e5ad0ec78",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
-    "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "status": "partial_pending",
+    "sha256": "3719597c5d344f069e9916beffd80fc5f7de74beee3a3e091e0d1fedb81e9954",
+    "fields": [
+      "美国商品名",
+      "成分",
+      "剂型",
+      "途径"
+    ],
+    "urls": [
+      "https://www.fda.gov/media/76860/download"
+    ],
+    "date": "2026-12-15",
+    "summary": {
+      "Ingredient": "GLIPIZIDE",
+      "DF;Route": "TABLET;ORAL",
+      "Trade_Name": "GLUCOTROL",
+      "Applicant": "PFIZER",
+      "Strength": "2.5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**",
+      "Appl_Type": "N",
+      "Appl_No": "017783",
+      "Product_No": "003",
+      "TE_Code": "",
+      "Approval_Date": "May 11, 1993",
+      "RLD": "Yes",
+      "RS": "No",
+      "Type": "DISCN",
+      "Applicant_Full_Name": "PFIZER INC"
+    },
+    "source": "FDA Orange Book",
+    "pending": "中国批准、持有人、参比、授权及具体制剂原研身份待查",
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "glipizide",
+      "generic": "格列吡嗪",
+      "origin_brand": "瑞易宁",
+      "origin_brand_en": "Glucotrol",
+      "origin_company": "辉瑞",
+      "domestic_examples": [
+        "迪沙（迪沙药业集团）"
+      ],
+      "category": "糖尿病",
+      "forms": [
+        "控释片"
+      ],
+      "note": "磺脲类促泌剂，原研辉瑞",
+      "aliases": [
+        "Glipizide"
+      ],
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "glipizide",
+      "generic": "格列吡嗪",
+      "origin_brand": "",
+      "origin_brand_en": "Glucotrol",
+      "origin_company": "",
+      "domestic_examples": [],
+      "category": "糖尿病",
+      "forms": [
+        "片剂"
+      ],
+      "note": "美国 Glucotrol 属普通片，延长释放剂型另见 Glucotrol XL。 NDA 017783。原研归属及中国批准状态待核。",
+      "aliases": [
+        "Glipizide"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
+    }
   },
   "glipizide_er": {
     "status": "pending",
@@ -22367,15 +22753,78 @@
     "review": "记录或来源变化、不可访问、距核验满90天"
   },
   "anlotinib": {
-    "status": "pending",
-    "sha256": "d0c873fa6654b1efb54b82558ed7aeb495610ae78c5894646c9f4f09d0e9b2d2",
-    "fields": [],
-    "urls": [],
-    "date": null,
-    "summary": "沿用历史记录，本轮未重新核实内容",
-    "source": "历史资料",
+    "status": "partial_pending",
+    "sha256": "e2d5770425776233164ae5c167a2040aa6222667d79dd5ef9f4138bc2daf2041",
+    "fields": [
+      "通用名",
+      "商品名",
+      "规格",
+      "上市许可持有人（授权企业）",
+      "申报所列大陆首次上市时间"
+    ],
+    "urls": [
+      "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600231/YPSN202600231.pdf"
+    ],
+    "date": "2026-12-15",
+    "summary": [
+      {
+        "filing": "YPSN202600231",
+        "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600231/YPSN202600231.pdf",
+        "sha256": "694a82a5fc6b391f4bed816ff0856db977806ec9795bb1ee94682bed5a2b7019",
+        "name": "盐酸安罗替尼胶囊",
+        "brand": "福可维",
+        "holder_or_authorized": "正大天晴药业集团股份有限公司",
+        "strength": "按C23H22FN3O3计：（1）12mg；（2）10mg；（3）8mg；（4）6mg。",
+        "reported_first_mainland_listing": "2018-05",
+        "indication": null
+      }
+    ],
+    "source": "国家医保局2026年公示申报材料",
     "pending": "中国批准、参比、销售、原研归属与厂家待核",
-    "review": "记录或来源变化、不可访问、距核验满90天"
+    "review": "记录或来源变化、不可访问、距核验满90天",
+    "before": {
+      "id": "anlotinib",
+      "generic": "盐酸安罗替尼",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [
+        "福可维（正大天晴）"
+      ],
+      "category": "肿瘤靶向",
+      "forms": [
+        "胶囊"
+      ],
+      "note": "多靶点酪氨酸激酶抑制剂，由正大天晴自主研发，属于国产原创靶向药，没有进口原研品牌。",
+      "aliases": [
+        "Anlotinib",
+        "安罗替尼"
+      ],
+      "domestic_original": true,
+      "audit_status": "pending"
+    },
+    "after": {
+      "id": "anlotinib",
+      "generic": "盐酸安罗替尼",
+      "origin_brand": "",
+      "origin_brand_en": "",
+      "origin_company": "",
+      "domestic_examples": [
+        "福可维（正大天晴）"
+      ],
+      "category": "肿瘤靶向",
+      "forms": [
+        "胶囊"
+      ],
+      "note": "医保公示列福可维胶囊 6、8、10、12mg，申报企业为正大天晴药业集团股份有限公司。原研归属及现行批准状态待核。",
+      "aliases": [
+        "Anlotinib",
+        "安罗替尼"
+      ],
+      "audit_status": "partial_pending",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600231/YPSN202600231.pdf",
+      "verified_on": "2026-12-15"
+    }
   },
   "melphalan": {
     "status": "pending",
