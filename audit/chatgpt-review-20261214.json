@@ -12,7 +12,11 @@
         "ingredient": "secukinumab",
         "eu_brand": "Cosentyx",
         "eu_holder": "Novartis Europharm Limited",
-        "ema_product_number": "EMEA/H/C/003729"
+        "ema_product_number": "EMEA/H/C/003729",
+        "forms": [
+          "solution for injection",
+          "powder for solution for injection"
+        ]
       },
       "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/cosentyx",
       "reviewed_fields": [
@@ -25,6 +29,10 @@
         "中国批准、参比、国产厂家",
         "完整剂型核验",
         "原件指纹及发布适配器"
+      ],
+      "additional_sources": [
+        "https://www.ema.europa.eu/en/documents/product-information/cosentyx-epar-product-information_en.pdf",
+        "https://www.ema.europa.eu/en/medicines/human/variation/cosentyx"
       ]
     },
     {
@@ -37,7 +45,9 @@
         "routes": [
           "皮下注射",
           "静脉输注"
-        ]
+        ],
+        "eu_holder": "Janssen-Cilag International NV",
+        "ema_product_number": "EMEA/H/C/000958"
       },
       "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/stelara",
       "reviewed_fields": [
@@ -49,6 +59,9 @@
         "中国批准、参比、国产厂家",
         "持证商、具体剂型及规格",
         "原件指纹及发布适配器"
+      ],
+      "additional_sources": [
+        "https://www.ema.europa.eu/en/medicines/human/variation/stelara"
       ]
     },
     {
@@ -86,7 +99,9 @@
   "blocked": [
     {
       "id": "sevelamer",
-      "reason": "EMA Renvela and Renagel original page open failed; retain partial_pending."
+      "reason": "Renvela EMA page now retrieved: carbonate, EMEA/H/C/000993, Sanofi Winthrop Industrie. Renagel not independently confirmed this run; raw fingerprints still unavailable.",
+      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela"
     }
-  ]
+  ],
+  "followup_review_date": "2026-12-14"
 }
