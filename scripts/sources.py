@@ -69,6 +69,8 @@ if __name__=='__main__':
     from regulator import collect, submission_checks
     report['regulators'] = collect()
     report['submissions'] = submission_checks(logs, pages)
+    from field_progress import progress
+    report["field_progress"] = progress()
     report["origin_review"] = origin.review(pages)
     Path('source-check.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
     print(len(urls),len(report['unavailable']),report['review'],len(report['drug_candidates']),len(report['tool_candidates']))

@@ -39,10 +39,6 @@
     "rivaroxaban",
     "cn_ypsw26_122"
   ],
-  "拜新同": [
-    "nifedipine",
-    "nifedipine_gits"
-  ],
   "苯磺酸氨氯地平": [
     "amlodipine",
     "cn_ypsw26_267"
@@ -50,6 +46,22 @@
   "左氧氟沙星": [
     "levofloxacin",
     "cn_ypsw26_058"
+  ],
+  "dutasteride/tamsulosin": [
+    "tamsulosin_duodart",
+    "dutasteride_tamsulosin"
+  ],
+  "tamsulosin/dutasteride": [
+    "tamsulosin_duodart",
+    "dutasteride_tamsulosin"
+  ],
+  "坦索罗辛度他雄胺": [
+    "tamsulosin_duodart",
+    "dutasteride_tamsulosin"
+  ],
+  "度他雄胺坦索罗辛": [
+    "tamsulosin_duodart",
+    "dutasteride_tamsulosin"
   ],
   "万艾可": [
     "sildenafil",
@@ -126,10 +138,6 @@
   "赛乐特": [
     "paroxetine",
     "paroxetine_cr"
-  ],
-  "怡诺思": [
-    "venlafaxine",
-    "venlafaxine_xr"
   ],
   "memantine": [
     "memantine",
