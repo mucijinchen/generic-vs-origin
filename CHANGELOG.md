@@ -70,3 +70,7 @@
 ## 2026-12-15 drug 通过预审及来源指纹复查 etanercept, eu_secukinumab, eu_ustekinumab
 
 ## 2026-12-15 tools 通过预审及来源指纹复查 vernier_caliper
+
+## 2026-12-15 drug 通过预审及来源指纹复查 eu_ixekizumab
+
+## 2026-12-15 tools 通过预审及来源指纹复查 mi_smart_multifunctional_rice_cooker

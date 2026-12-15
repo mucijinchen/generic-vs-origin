@@ -1,0 +1,195 @@
+{
+  "row": {
+    "id": "eu_ixekizumab",
+    "source_url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+    "verified_on": "2026-12-15",
+    "aliases": [],
+    "domestic_examples": [],
+    "origin_company": "欧盟上市许可持有人：Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+    "origin_brand": "Taltz（欧盟）",
+    "origin_brand_en": "Taltz",
+    "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+    "generic": "Ixekizumab",
+    "category": "免疫与风湿",
+    "forms": [
+      "80 mg 皮下注射液"
+    ],
+    "audit_status": "scope_verified",
+    "audit_scope": [
+      "欧盟品牌、成分、持有人和列明的制剂"
+    ]
+  },
+  "evidence": {
+    "submission": {
+      "decision": "reviewed",
+      "id": "eu_ixekizumab",
+      "kind": "ema_smpc",
+      "brand": "Taltz",
+      "date": "2026-12-15",
+      "base": null,
+      "ingredient": "ixekizumab",
+      "holder": "Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+      "indication": "indicated for the treatment of active psoriatic arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drug (DMARD) therapies",
+      "presentations": [
+        [
+          "Taltz 80 mg solution for injection in pre-filled syringe",
+          "Each pre-filled syringe contains 80 mg ixekizumab in 1 mL.",
+          "Taltz is for subcutaneous injection."
+        ]
+      ]
+    },
+    "review": {
+      "kind": "ema_smpc",
+      "category": "免疫与风湿"
+    },
+    "status": "scope_verified",
+    "sha256": "91be70249159ee1679a599b5d4679b1a5a0c4f58282986cf23217c59dc1fd104",
+    "urls": [
+      "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf"
+    ],
+    "proof": {
+      "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf": {
+        "decision": "reviewed",
+        "id": "eu_ixekizumab",
+        "kind": "ema_smpc",
+        "brand": "Taltz",
+        "date": "2026-12-15",
+        "base": null,
+        "ingredient": "ixekizumab",
+        "holder": "Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+        "indication": "indicated for the treatment of active psoriatic arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drug (DMARD) therapies",
+        "presentations": [
+          [
+            "Taltz 80 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 80 mg ixekizumab in 1 mL.",
+            "Taltz is for subcutaneous injection."
+          ]
+        ],
+        "values": {
+          "brand": "Taltz",
+          "ingredient": "ixekizumab",
+          "holder": "Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+          "indication": "indicated for the treatment of active psoriatic arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drug (DMARD) therapies",
+          "presentation_0": [
+            "Taltz 80 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 80 mg ixekizumab in 1 mL.",
+            "Taltz is for subcutaneous injection."
+          ]
+        },
+        "sha256": "f449380f0849b33ad619f5ae5676924bf717d85b4fc30ce625002744eb8359ab",
+        "fragments": {
+          "brand": "a2bbbbcf9f9a1cdf566caf0e9858fcfabf5620b34e42944e92bdad5126cfd59b",
+          "ingredient": "ff659e3579966bf88eb61a2942dfb3a44c094f63b2a56072afc38b3937617bf4",
+          "holder": "3fc17a87442d86397b47999f16ac274058ee0878e10ffa735b7493ed20395839",
+          "indication": "a36819143964d9f5e6787954b061389d9d9cb37edd8cd23d96a281d772ea1aed",
+          "presentation_0": "d1b4d8a57656c3fcf5a43a2e988da34d8a7a908e265b3fea87dd5492cf2defe1"
+        },
+        "fields": [
+          "aliases",
+          "domestic_examples",
+          "origin_company",
+          "origin_brand",
+          "origin_brand_en",
+          "note",
+          "generic",
+          "category",
+          "forms"
+        ],
+        "excerpt": {
+          "brand": "Taltz",
+          "ingredient": "ixekizumab",
+          "holder": "Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+          "indication": "indicated for the treatment of active psoriatic arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drug (DMARD) therapies",
+          "presentation_0": [
+            "Taltz 80 mg solution for injection in pre-filled syringe",
+            "Each pre-filled syringe contains 80 mg ixekizumab in 1 mL.",
+            "Taltz is for subcutaneous injection."
+          ]
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "aliases",
+      "domestic_examples",
+      "origin_company",
+      "origin_brand",
+      "origin_brand_en",
+      "note",
+      "generic",
+      "category",
+      "forms"
+    ],
+    "field_evidence": {
+      "brand": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+        "sha256": "f449380f0849b33ad619f5ae5676924bf717d85b4fc30ce625002744eb8359ab",
+        "excerpt": "Taltz",
+        "fragment": "a2bbbbcf9f9a1cdf566caf0e9858fcfabf5620b34e42944e92bdad5126cfd59b",
+        "date": "2026-12-15"
+      },
+      "ingredient": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+        "sha256": "f449380f0849b33ad619f5ae5676924bf717d85b4fc30ce625002744eb8359ab",
+        "excerpt": "ixekizumab",
+        "fragment": "ff659e3579966bf88eb61a2942dfb3a44c094f63b2a56072afc38b3937617bf4",
+        "date": "2026-12-15"
+      },
+      "holder": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+        "sha256": "f449380f0849b33ad619f5ae5676924bf717d85b4fc30ce625002744eb8359ab",
+        "excerpt": "Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+        "fragment": "3fc17a87442d86397b47999f16ac274058ee0878e10ffa735b7493ed20395839",
+        "date": "2026-12-15"
+      },
+      "indication": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+        "sha256": "f449380f0849b33ad619f5ae5676924bf717d85b4fc30ce625002744eb8359ab",
+        "excerpt": "indicated for the treatment of active psoriatic arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drug (DMARD) therapies",
+        "fragment": "a36819143964d9f5e6787954b061389d9d9cb37edd8cd23d96a281d772ea1aed",
+        "date": "2026-12-15"
+      },
+      "presentation_0": {
+        "url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+        "sha256": "f449380f0849b33ad619f5ae5676924bf717d85b4fc30ce625002744eb8359ab",
+        "excerpt": [
+          "Taltz 80 mg solution for injection in pre-filled syringe",
+          "Each pre-filled syringe contains 80 mg ixekizumab in 1 mL.",
+          "Taltz is for subcutaneous injection."
+        ],
+        "fragment": "d1b4d8a57656c3fcf5a43a2e988da34d8a7a908e265b3fea87dd5492cf2defe1",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+    "summary": [
+      "欧盟品牌、成分、持有人和列明的制剂"
+    ],
+    "before": null,
+    "after": {
+      "id": "eu_ixekizumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+      "origin_brand": "Taltz（欧盟）",
+      "origin_brand_en": "Taltz",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Ixekizumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "80 mg 皮下注射液"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日"
+  },
+  "decision": "approved",
+  "base": null,
+  "reviewed_hash": "046bfc1ce07cd4d07965903434d3afef3b55f6360024738c7764b29b93b46ba7"
+}

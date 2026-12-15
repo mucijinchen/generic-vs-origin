@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产药与原研药对照",
-    "count": 708,
+    "count": 709,
     "updated": "2026-12-15",
     "disclaimer": "本库仅供药品信息查询，不构成用药建议。国际品牌不代表中国已批准或在售；国产示例、剂型、厂家及原研归属须核对批准文号和说明书。未附核验来源的记录仍待逐项复核，不可据此自行换药。"
   },
@@ -16123,6 +16123,26 @@
       "forms": [
         "130 mg 静脉输注用浓缩液",
         "45 mg 皮下注射液"
+      ],
+      "audit_status": "scope_verified",
+      "audit_scope": [
+        "欧盟品牌、成分、持有人和列明的制剂"
+      ]
+    },
+    {
+      "id": "eu_ixekizumab",
+      "source_url": "https://www.ema.europa.eu/en/documents/product-information/taltz-epar-product-information_en.pdf",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "欧盟上市许可持有人：Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+      "origin_brand": "Taltz（欧盟）",
+      "origin_brand_en": "Taltz",
+      "note": "仅列欧盟说明书中复核的部分规格和途径。不同制剂不可据此互换。",
+      "generic": "Ixekizumab",
+      "category": "免疫与风湿",
+      "forms": [
+        "80 mg 皮下注射液"
       ],
       "audit_status": "scope_verified",
       "audit_scope": [

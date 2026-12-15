@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "国产 vs 原厂 · 工具耗材",
-    "count": 322,
+    "count": 323,
     "updated": "2026-12-15",
     "disclaimer": "本库提供品类及品牌示例，不代表同产地产品性能一致。未附来源的性能比较及选购倾向尚待逐型号核验；以具体规格、技术数据表、安全数据表和同条件检测为准。"
   },
@@ -8692,6 +8692,28 @@
       "verified_on": "2026-12-14",
       "audit_scope": [
         "所列型号与参数"
+      ]
+    },
+    {
+      "id": "mi_smart_multifunctional_rice_cooker",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "",
+      "item": "智能电饭煲",
+      "category": "厨房用品",
+      "bar": [
+        "Xiaomi Smart Multifunctional Rice Cooker"
+      ],
+      "origin_traits": "Product model MFB120A - 1 · Rated capacity of rice 1L · Rated capacity of water 3L · Rated power 595 - 710W",
+      "domestic_traits": "同条件对照待核。",
+      "gap": "",
+      "verify": "按具体型号核对当地版本及安全说明。",
+      "verdict": "depends",
+      "audit_status": "spec",
+      "audit_scope": [
+        "官网所列参数"
       ]
     }
   ]

@@ -9593,5 +9593,179 @@
         "所列型号与参数"
       ]
     }
+  },
+  "mi_smart_multifunctional_rice_cooker": {
+    "submission": {
+      "decision": "reviewed",
+      "id": "mi_smart_multifunctional_rice_cooker",
+      "kind": "mi_spec",
+      "slug": "xiaomi-smart-multifunctional-rice-cooker",
+      "labels": [
+        "Product model",
+        "Rated capacity of rice",
+        "Rated capacity of water",
+        "Rated power"
+      ],
+      "date": "2026-12-15",
+      "base": null,
+      "item": "智能电饭煲",
+      "category": "厨房用品",
+      "expected": {
+        "product": "Xiaomi Smart Multifunctional Rice Cooker",
+        "Product model": "MFB120A - 1",
+        "Rated capacity of rice": "1L",
+        "Rated capacity of water": "3L",
+        "Rated power": "595 - 710W"
+      }
+    },
+    "review": {
+      "kind": "mi_spec",
+      "category": "厨房用品"
+    },
+    "status": "spec",
+    "sha256": "1577d6515ed929b4cd1aa5692f2ce781ac24a771bbbc9c81663632ba8b557b8d",
+    "urls": [
+      "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/"
+    ],
+    "proof": {
+      "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/": {
+        "decision": "reviewed",
+        "id": "mi_smart_multifunctional_rice_cooker",
+        "kind": "mi_spec",
+        "slug": "xiaomi-smart-multifunctional-rice-cooker",
+        "labels": [
+          "Product model",
+          "Rated capacity of rice",
+          "Rated capacity of water",
+          "Rated power"
+        ],
+        "date": "2026-12-15",
+        "base": null,
+        "item": "智能电饭煲",
+        "category": "厨房用品",
+        "expected": {
+          "product": "Xiaomi Smart Multifunctional Rice Cooker",
+          "Product model": "MFB120A - 1",
+          "Rated capacity of rice": "1L",
+          "Rated capacity of water": "3L",
+          "Rated power": "595 - 710W"
+        },
+        "values": {
+          "product": "Xiaomi Smart Multifunctional Rice Cooker",
+          "Product model": "MFB120A - 1",
+          "Rated capacity of rice": "1L",
+          "Rated capacity of water": "3L",
+          "Rated power": "595 - 710W"
+        },
+        "sha256": "6c5b48bc086a86c65761c78d0fb9f160dee24cdb961a09f4dda5a0eda2a63727",
+        "fragments": {
+          "product": "f87dfb113a16350b95040ab05c45b980ec9d03cadb8f98141d9fd4544beea3b7",
+          "Product model": "e7d36bfee64bf1f3923a2a2b08827bc67873bc4438bbc9559725aa21d8801b14",
+          "Rated capacity of rice": "a0fee8155c7e77ff9287cd34256f2b41fb49774059f53b8c75d2b91e2cd27cb2",
+          "Rated capacity of water": "4dd812eba90d625101564aade8ed732c7fb940f773bcf2572436f0ad719ea49c",
+          "Rated power": "c6d69a77f81f69a3ce426d4b2e60d9b7ced267080b58fcf41002959516302e8a"
+        },
+        "fields": [
+          "aliases",
+          "domestic_examples",
+          "origin_company",
+          "item",
+          "category",
+          "bar",
+          "origin_traits",
+          "domestic_traits",
+          "gap",
+          "verify",
+          "verdict"
+        ],
+        "excerpt": {
+          "product": "Xiaomi Smart Multifunctional Rice Cooker",
+          "Product model": "MFB120A - 1",
+          "Rated capacity of rice": "1L",
+          "Rated capacity of water": "3L",
+          "Rated power": "595 - 710W"
+        }
+      }
+    },
+    "date": "2026-12-15",
+    "fields": [
+      "aliases",
+      "domestic_examples",
+      "origin_company",
+      "item",
+      "category",
+      "bar",
+      "origin_traits",
+      "domestic_traits",
+      "gap",
+      "verify",
+      "verdict"
+    ],
+    "field_evidence": {
+      "product": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+        "sha256": "6c5b48bc086a86c65761c78d0fb9f160dee24cdb961a09f4dda5a0eda2a63727",
+        "excerpt": "Xiaomi Smart Multifunctional Rice Cooker",
+        "fragment": "f87dfb113a16350b95040ab05c45b980ec9d03cadb8f98141d9fd4544beea3b7",
+        "date": "2026-12-15"
+      },
+      "Product model": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+        "sha256": "6c5b48bc086a86c65761c78d0fb9f160dee24cdb961a09f4dda5a0eda2a63727",
+        "excerpt": "MFB120A - 1",
+        "fragment": "e7d36bfee64bf1f3923a2a2b08827bc67873bc4438bbc9559725aa21d8801b14",
+        "date": "2026-12-15"
+      },
+      "Rated capacity of rice": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+        "sha256": "6c5b48bc086a86c65761c78d0fb9f160dee24cdb961a09f4dda5a0eda2a63727",
+        "excerpt": "1L",
+        "fragment": "a0fee8155c7e77ff9287cd34256f2b41fb49774059f53b8c75d2b91e2cd27cb2",
+        "date": "2026-12-15"
+      },
+      "Rated capacity of water": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+        "sha256": "6c5b48bc086a86c65761c78d0fb9f160dee24cdb961a09f4dda5a0eda2a63727",
+        "excerpt": "3L",
+        "fragment": "4dd812eba90d625101564aade8ed732c7fb940f773bcf2572436f0ad719ea49c",
+        "date": "2026-12-15"
+      },
+      "Rated power": {
+        "url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+        "sha256": "6c5b48bc086a86c65761c78d0fb9f160dee24cdb961a09f4dda5a0eda2a63727",
+        "excerpt": "595 - 710W",
+        "fragment": "c6d69a77f81f69a3ce426d4b2e60d9b7ced267080b58fcf41002959516302e8a",
+        "date": "2026-12-15"
+      }
+    },
+    "source": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+    "summary": [
+      "官网所列参数"
+    ],
+    "before": null,
+    "after": {
+      "id": "mi_smart_multifunctional_rice_cooker",
+      "source_url": "https://www.mi.com/global/product/xiaomi-smart-multifunctional-rice-cooker/specs/",
+      "verified_on": "2026-12-15",
+      "aliases": [],
+      "domestic_examples": [],
+      "origin_company": "",
+      "item": "智能电饭煲",
+      "category": "厨房用品",
+      "bar": [
+        "Xiaomi Smart Multifunctional Rice Cooker"
+      ],
+      "origin_traits": "Product model MFB120A - 1 · Rated capacity of rice 1L · Rated capacity of water 3L · Rated power 595 - 710W",
+      "domestic_traits": "同条件对照待核。",
+      "gap": "",
+      "verify": "按具体型号核对当地版本及安全说明。",
+      "verdict": "depends",
+      "audit_status": "spec",
+      "audit_scope": [
+        "官网所列参数"
+      ]
+    },
+    "pending": "仅限列明字段，其他地区、生产地及可替代性未核实",
+    "review_due": "证据变化或90日"
   }
 }
