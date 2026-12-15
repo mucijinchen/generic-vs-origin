@@ -1,0 +1,5 @@
+[
+  {"decision":"candidate","id":"cn_example","kind":"nhsa_application","code":"YPSW202600613"},
+  {"decision":"candidate","id":"mi_example","kind":"mi_spec","slug":"xiaomi-smart-air-fryer-pro-4l","labels":["Product model","Rated volume"]},
+  {"decision":"candidate","id":"eu_example","kind":"ema_smpc","brand":"Stelara"}
+]

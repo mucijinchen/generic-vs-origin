@@ -77,6 +77,19 @@ def span_values(body):
     return [html.unescape(re.sub('<[^>]+>','',t)).strip()
             for t in re.findall('<span[^>]*>(.*?)</span>',body.decode(),re.S) if t.strip()]
 
+from functools import lru_cache
+
+@lru_cache(maxsize=1)
+def ema_rows(body):
+    # Cache only identical bytes within this process. Keep every duplicate for ambiguity checks.
+    import openpyxl,io
+    entries={}
+    rows=openpyxl.load_workbook(io.BytesIO(body),read_only=True).active.values
+    for row in rows:
+        if row[0]=='Human':
+            entries.setdefault(row[2],[]).append(row)
+    return entries
+
 def extract(url,body,spec):
     typ=spec['kind']
     if typ in ("ema_smpc","ema_biosimilar","mitutoyo_row"):
@@ -97,8 +110,7 @@ def extract(url,body,spec):
         return out
     if typ=='ema_medicine':
         require(host(url)=='www.ema.europa.eu','wrong agency')
-        import openpyxl,io
-        rows=openpyxl.load_workbook(io.BytesIO(body),read_only=True).active.values
+        rows=ema_rows(body).get(spec["number"],[])
         columns=(1,2,3,7,8,25,31)
         items=[dict(zip(('brand','number','status','active','area','listed_company','date'),
                         (r[i] for i in columns))) for r in rows if r[0]=='Human' and r[2]==spec['number']]

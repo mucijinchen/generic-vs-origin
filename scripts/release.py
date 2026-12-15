@@ -80,6 +80,9 @@ def run():
             p=json.load(open(file))
             row=p['row']
             k=row['id']
+            if p['base'] is None and k in rows and rows[k]!=row:
+                results.append([k,'superseded'])
+                continue
             if rows.get(k)==row:
                 results.append([k,'unchanged'])
                 continue
@@ -93,6 +96,8 @@ def run():
                     conflicts=scan(proposed.values())
                     assert not any(k in ids for ids in conflicts.values()) or p.get('reviewed_conflicts')==digest(conflicts)
                 else:
+                    if 'submission' in p['evidence']:
+                        assert not any(other['id']!=k and (other.get('source_url')==row['source_url'] or set(other['bar']) & set(row['bar'])) for other in rows.values())
                     assert len({r['item'].casefold() for r in proposed.values()})==len(proposed)
             except Exception as err:
                 reason=type(err).__name__

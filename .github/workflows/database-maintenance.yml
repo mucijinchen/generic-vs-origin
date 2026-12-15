@@ -10,6 +10,8 @@ permissions:
   contents: read
 jobs:
   validate:
+    outputs:
+      intake: ${{ steps.intake.outputs.changed }}
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
@@ -37,6 +39,7 @@ jobs:
             audit/approved/
             release-result.json
             preparation.json
+            candidate-evidence.json
       - run: pip install --retries 4 playwright==1.58.0 && google-chrome --version
       - run: python scripts/smoke.py
       - if: github.event_name != 'pull_request'
@@ -49,6 +52,13 @@ jobs:
       - if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         id: live
         run: python scripts/online.py
+      - id: intake
+        if: github.event_name == 'push'
+        env:
+          BASE: ${{ github.event.before }}
+        run: |
+          git cat-file -e "$BASE^{commit}" || git fetch origin "$BASE"
+          if ! git diff --quiet "$BASE" HEAD -- submissions; then echo 'changed=yes' >> "$GITHUB_OUTPUT"; fi
       - if: always() && github.event_name != 'pull_request'
         env:
           BASE_SHA: ${{ github.event_name == 'push' && github.event.before || github.sha }}
@@ -59,7 +69,8 @@ jobs:
           git cat-file -e "$BASE_SHA^{commit}" || git fetch origin "$BASE_SHA"
           python scripts/report.py >> "$GITHUB_STEP_SUMMARY"
   publish-reviewed:
-    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    needs: validate
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch' || needs.validate.outputs.intake == 'yes')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency: reviewed-main

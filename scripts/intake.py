@@ -1,12 +1,13 @@
 """Compile reviewed submissions only. No caller-supplied HTML, commands or generated clinical advice."""
-import datetime, html, json, re, subprocess
+import datetime, html, json, re, subprocess, sys, os
 from pathlib import Path
 from evidence import require, host, MEDICAL, SUPPLIERS, sha, fragments
 from release import digest, verify, write, fetch_proof
 
 EMA='https://www.ema.europa.eu/en/'
 PIM='https://pim.mitutoyo.com/products/small-tool-instruments-and-data-management/calipers/digimatic-calipers/absolute-digimatic-caliper/'
-KINDS={'ema_smpc','ema_biosimilar','mitutoyo_row','nhsa_application'}
+TOOLS={'mi_spec','mitutoyo_row'}
+KINDS={'mi_spec','ema_smpc','ema_biosimilar','mitutoyo_row','nhsa_application'}
 def plain(s):
     return ' '.join(html.unescape(re.sub('<[^>]+>',' ',s)).split())
 
@@ -57,6 +58,10 @@ def extract_review(url,body,spec):
     return out
 
 def url_for(s):
+    if s['kind']=='mi_spec':
+        require(re.fullmatch('xiaomi-[a-z0-9-]+',s['slug']),'bad model URL')
+        require(1<=len(s['labels'])<=6 and len(set(s['labels']))==len(s['labels']),'ambiguous spec')
+        return 'https://www.mi.com/global/product/'+s['slug']+'/specs/'
     if s['kind']=='mitutoyo_row':return PIM
     if s['kind']=='nhsa_application':
         code=s['code']
@@ -74,15 +79,26 @@ def render(s,v,old,day):
     require(re.fullmatch('[a-z0-9_]{2,80}',k),'invalid id')
     require(0<=(datetime.date.fromisoformat(day)-datetime.date.fromisoformat(s['date'])).days<90,'expired review')
     row=dict(id=k,source_url=url,verified_on=day,aliases=[],domestic_examples=[],origin_company='')
+    if kind=='mi_spec':
+        require(v==s['expected'] and v['product'].startswith('Xiaomi ') and 'product' not in s['labels'],'model or spec mismatch')
+        require(all(v[label].strip() for label in s['labels']),'missing value')
+        catalog=json.loads(Path('data/tools.json').read_text())['items']
+        require(s['category'] in {r['category'] for r in catalog} and s['item'].strip(),'unknown category')
+        if old:
+            require(old['audit_status']=='pending' and (s['item'],s['category'])==(old['item'],old['category']),'wrong target')
+        require(not any(r['id']!=k and (r.get('source_url')==url or v['product'] in r['bar']) for r in catalog),'duplicate model')
+        return dict(row,item=s['item'],category=s['category'],bar=[v['product']],origin_traits=' · '.join(label+' '+v[label] for label in s['labels']),domestic_traits='同条件对照待核。',gap='',verify='按具体型号核对当地版本及安全说明。',verdict='depends',audit_status='spec',audit_scope=['官网所列参数'])
     if kind=='mitutoyo_row':
         require(old and k=='vernier_caliper' and all(v[f]==s[f] for f in ['model','Range','Resolution','Accuracy','Repeatability']),'model mismatch')
         return dict(row,item='数显卡尺',category='五金工具',bar=['Mitutoyo '+v['model']],aliases=['三丰','游标卡尺','Digimatic'],origin_traits='量程 {Range}，分辨率 {Resolution}，精度 {Accuracy}，重复性 {Repeatability}。'.format(**v),domestic_traits='同条件对照待核。',gap='',verify='按具体型号核对规格与校准要求。',verdict='depends',audit_status='spec',audit_scope=['厂家型号行及所列公制规格'])
     row.update(origin_brand='',origin_brand_en='',note='')
     if kind=='nhsa_application':
+        require(s['category'] in {r['category'] for r in json.loads(Path('data/drug.json').read_text())['drugs']} and s['form'].strip(),'unknown category or form')
         require(not old and v==s['expected'] and s['form'] in v['name'],'filing mismatch')
         return dict(row,generic=v['name'],category=s['category'],forms=[s['form']],cn=[dict(url=url,**{f:x for f,x in v.items() if f!='indication'})],cn_checked=day,audit_status='cn_scope')
     require(v['brand']==s['brand'] and v['ingredient']==s['ingredient'],'ingredient mismatch')
     if kind=='ema_biosimilar':
+        require(old and not old.get('eu_biosimilar') and not old.get('second_url'),'existing association')
         require(old and old['origin_brand_en']==s['reference']==v['reference'] and old['eu_summary']['active'].lower()==v['ingredient'],'reference mismatch')
         return dict(old,source_url=url,second_url=url,verified_on=day,audit_status='partial_pending',eu_biosimilar=v['brand'])
     require(not old and v['holder']==s['holder'] and v['indication']==s['indication'] and 'indicated for the treatment of active psoriatic arthritis' in v['indication'],'indication/holder mismatch')
@@ -121,25 +137,56 @@ def compile_record(s,old,body):
     if s['kind']=='nhsa_application':
         review.update(kind='filing_only',form=row['forms'],clinical_basis={u:v['indication']})
     e=dict(submission=s,review=review,status=row['audit_status'],sha256=digest(row),urls=[u],proof={u:p},date=day,fields=fields,field_evidence=details(u,p,day),source=u,summary=row.get('audit_scope') or review['kind'],before=old,after=row,pending='仅限列明字段，其他地区、生产地及可替代性未核实',review_due='证据变化或90日')
+    if old:
+        page='tools' if 'item' in old else 'drug'
+        e['previous_evidence']=json.loads(Path('audit/'+page+'.json').read_text())[old['id']]
     result=dict(row=row,evidence=e,decision='approved',base=s['base'],reviewed_hash=digest([row,e,s['base']]))
     verify(result,False)
     return result
 
+def inspect_candidate(s,old):
+    """Read-only extraction. This output must never become an approval automatically."""
+    from evidence import extract
+    u=url_for(s)
+    body=fetch_proof(u,SUPPLIERS if s['kind'] in TOOLS else MEDICAL)
+    if s['kind']=='ema_smpc':
+        require(body.startswith(b'%PDF-'),'invalid source')
+        raw=subprocess.run(['pdftotext','-layout','-','-'],input=body,timeout=35,capture_output=True,check=True).stdout.decode()
+        values=[]
+        for b in re.split(r'1\.\s+NAME OF THE MEDICINAL PRODUCT\s+',raw.split('ANNEX II')[0])[1:]:
+            t=' '.join(b.split())
+            values.append(dict(product=t.split('3. PHARMACEUTICAL FORM')[0][:2000],
+                clinical=t.partition('4.1 Therapeutic indications')[2].partition('4.2 Posology')[0][:3000],
+                administration=t.partition('Method of administration')[2][:1200],
+                holder=t.partition('7. MARKETING AUTHORISATION HOLDER')[2][:250]))
+        require(values,'no SmPC sections')
+    else:
+        values=extract(u,body,s)
+    return dict(id=s['id'],url=u,accessed=str(datetime.date.today()),sha256=sha(body),
+                base=digest(old) if old else None,values=values,fragments=fragments(values))
+
 def prepare():
-    report=[]
+    report=[]; candidates=[]; seen=set()
     write('preparation.json',report)
     for path in sorted(Path('submissions').glob('*.json')):
         for s in json.loads(path.read_text()):
-            if s['decision']!='reviewed':continue
-            page,key=('tools','items') if s['kind']=='mitutoyo_row' else ('drug','drugs')
+            require(s['decision'] in ('candidate','reviewed') and s['kind'] in KINDS,'unknown decision or source')
+            if s['decision']=='candidate' and '--preview' not in sys.argv:continue
+            page,key=('tools','items') if s['kind'] in TOOLS else ('drug','drugs')
             k=s['id']
             require(re.fullmatch('[a-z0-9_]{2,80}',k),'invalid id')
+            require(k not in seen,'duplicate submission')
+            seen.add(k)
             target=Path('audit/approved',page,k+'.json')
             if target.exists():
                 require(json.loads(target.read_text())['evidence'].get('submission')==s,'immutable submission')
                 continue
             old=next((r for r in json.loads(Path('data/'+page+'.json').read_text())[key] if r['id']==k),None)
             try:
+                if s['decision']=='candidate':
+                    candidates.append(inspect_candidate(s,old))
+                    write('candidate-evidence.json',candidates)
+                    continue
                 u=url_for(s)
                 body=fetch_proof(u,SUPPLIERS if page=='tools' else MEDICAL)
                 result=compile_record(s,old,body)
@@ -150,7 +197,11 @@ def prepare():
                 print('::warning::Not prepared',k,type(error).__name__,flush=True)
                 report.append([k,'blocked',type(error).__name__])
             write('preparation.json',report)
-    if '--preview' in __import__('sys').argv:
+    if os.getenv('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as out:
+            print('## 原件复核（候选不自动批准）',file=out)
+            print('<pre>'+html.escape(json.dumps(report+candidates,ensure_ascii=False,indent=2)[:60000])+'</pre>',file=out)
+    if '--preview' in sys.argv:
         require(all(item[1]=='prepared' for item in report),'blocked submission')
 
 def check():
@@ -159,5 +210,4 @@ def check():
         require(status=='prepared' and results.get(k) in ('added','updated'),'publication failed '+k)
 
 if __name__=='__main__':
-    import sys
     check() if '--check' in sys.argv else prepare()

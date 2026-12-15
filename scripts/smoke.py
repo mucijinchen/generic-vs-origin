@@ -15,11 +15,12 @@ with sync_playwright() as p:
    if name=='drug' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).drugs.some(x=>x.id==='cn_ciclo_eye')") and ('HJ20220043','Santen Oy') not in queries: queries.append(('HJ20220043','Santen Oy'))
    if name=='drug' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).drugs.some(x=>x.id==='cn_ypsw26_154')"):
     queries.append(('HJ20260028','洛替拉纳滴眼液'))
-   ids=page.evaluate("Object.keys(JSON.parse(document.querySelector('#DATA').textContent)).length && Array.from((JSON.parse(document.querySelector('#DATA').textContent).drugs||JSON.parse(document.querySelector('#DATA').textContent).items),x=>x.id)")
+   rows=page.evaluate("() => { const d=JSON.parse(document.querySelector('#DATA').textContent); return d.drugs||d.items }")
+   ids={r['id'] for r in rows}
    if 'eu_secukinumab' in ids:queries.append(('Cosentyx','皮下注射用粉末'))
    if 'eu_ustekinumab' in ids:queries.append(('Stelara','静脉输注用浓缩液'))
-   if name=='drug' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).drugs.some(x=>x.eu_biosimilar==='Benepali')"):queries.append(('Benepali','Enbrel'))
-   if name=='tools' and page.evaluate("JSON.parse(document.querySelector('#DATA').textContent).items.some(x=>x.bar.includes('Mitutoyo 500-196-32'))"):queries.append(('500-196-32','±0.02mm'))
+   if any(r.get('eu_biosimilar')=='Benepali' for r in rows):queries.append(('Benepali','Enbrel'))
+   if any('Mitutoyo 500-196-32' in r.get('bar',[]) for r in rows):queries.append(('500-196-32','±0.02mm'))
    for q,expected in queries:
     print(q,flush=True)
     page.fill('#q',q)
