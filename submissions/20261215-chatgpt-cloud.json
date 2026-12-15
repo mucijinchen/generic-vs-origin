@@ -1,0 +1,43 @@
+[
+  {
+    "decision": "reviewed",
+    "id": "eu_ixekizumab",
+    "kind": "ema_smpc",
+    "brand": "Taltz",
+    "date": "2026-12-15",
+    "base": null,
+    "ingredient": "ixekizumab",
+    "holder": "Eli Lilly and Company (Ireland) Limited, Dunderrow, Kinsale, Co. Cork, Ireland.",
+    "indication": "indicated for the treatment of active psoriatic arthritis in adult patients who have responded inadequately to, or who are intolerant to one or more disease-modifying anti-rheumatic drug (DMARD) therapies",
+    "presentations": [
+      [
+        "Taltz 80 mg solution for injection in pre-filled syringe",
+        "Each pre-filled syringe contains 80 mg ixekizumab in 1 mL.",
+        "Taltz is for subcutaneous injection."
+      ]
+    ]
+  },
+  {
+    "decision": "reviewed",
+    "id": "mi_smart_multifunctional_rice_cooker",
+    "kind": "mi_spec",
+    "slug": "xiaomi-smart-multifunctional-rice-cooker",
+    "labels": [
+      "Product model",
+      "Rated capacity of rice",
+      "Rated capacity of water",
+      "Rated power"
+    ],
+    "date": "2026-12-15",
+    "base": null,
+    "item": "智能电饭煲",
+    "category": "厨房用品",
+    "expected": {
+      "product": "Xiaomi Smart Multifunctional Rice Cooker",
+      "Product model": "MFB120A - 1",
+      "Rated capacity of rice": "1L",
+      "Rated capacity of water": "3L",
+      "Rated power": "595 - 710W"
+    }
+  }
+]
