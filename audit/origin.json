@@ -80,12 +80,14 @@
       }
     },
     "tocilizumab": {
-      "status": "待核验",
-      "sha256": "c2a56f272b9d51444259c466ec9efce367d69af36c61aaae795134dd5f2bc22d",
+      "status": "部分核验",
+      "sha256": "1a12108a3c2ef35e494c2537d6b8752b26c831cf5586750309b3923c894ebe30",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json",
+      "history": "origin-history.json"
     },
     "leflunomide": {
       "status": "部分核验",
@@ -150,7 +152,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "azathioprine": {
       "status": "部分核验",
@@ -186,7 +189,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "benzbromarone": {
       "status": "待核验",
@@ -194,7 +198,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "infliximab": {
       "status": "部分核验",
@@ -266,7 +271,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "penicillamine": {
       "status": "部分核验",
@@ -283,11 +289,13 @@
         "https://www.fda.gov/media/76860/download",
         "https://www.pmda.go.jp/files/000281190.pdf"
       ],
-      "review": [
-        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ]
     },
     "calcitriol": {
       "status": "部分核验",
@@ -300,20 +308,22 @@
       "related": []
     },
     "ibandronate": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "cf68dbe246faad06a502d8573b3c6fc34dfbe39682d84d92027ee4091b084f00",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "edetic_calcium": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9abb88f82b6aa8e5a94b1baf2bba586ccc706eabb2a059064477c8b96a292bd1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "risedronate": {
       "status": "部分核验",
@@ -341,15 +351,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "deferasirox": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "085c6d7575deb6bbc96df6e3df7e61adee3c6b150170ba3d6181514aa5ee12a8",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "denosumab": {
       "status": "部分核验",
@@ -375,7 +387,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "levocarnitine": {
       "status": "部分核验",
@@ -412,7 +425,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "tranexamic_acid": {
       "status": "部分核验",
@@ -423,12 +437,13 @@
       "related": []
     },
     "potassium_chloride_sr": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "43bb5187c9a3f17e38b3e0e09f6ca23fdba0a6917f1403cea9d9e49bc29e7415",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "hyaluronic_acid_inj": {
       "status": "待核验",
@@ -438,7 +453,8 @@
       "unavailable": [],
       "related": [
         "玻璃酸钠"
-      ]
+      ],
+      "batch": "audit/batches/02.json"
     },
     "ferrous_succinate": {
       "status": "待核验",
@@ -446,7 +462,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "cyanocobalamin": {
       "status": "待核验",
@@ -454,18 +471,21 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "sevelamer": {
       "status": "部分核验",
       "sha256": "c3e848da72584ac2673030ec1394ad49a16357defb8cca9261b0f78c1369f6da",
       "matched": [],
-      "review": [
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
         "https://www.ema.europa.eu/en/medicines/human/EPAR/renagel",
         "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela"
-      ],
-      "unavailable": [],
-      "related": []
+      ]
     },
     "sodium_bicarbonate": {
       "status": "待核验",
@@ -473,7 +493,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "vitamin_b1": {
       "status": "待核验",
@@ -481,7 +502,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "vitamin_b6": {
       "status": "待核验",
@@ -489,7 +511,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "vitamin_c": {
       "status": "待核验",
@@ -497,7 +520,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "polystyrene_sulfonate": {
       "status": "待核验",
@@ -505,7 +529,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "adenine_phosphate": {
       "status": "待核验",
@@ -513,7 +538,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "adenosylcobalamin": {
       "status": "待核验",
@@ -521,23 +547,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "iron_sucrose_inj": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1d41262282d15cbee7bacf62517bc3cdb47e70be5e80763cf00d534f63b8f0e9",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "cinacalcet": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b073d2d2168940dfb5eabb5036701b0748bdd6bf72a4df2be34addb93d720b35",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "mouse_ngf": {
       "status": "待核验",
@@ -545,7 +574,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "fluticasone": {
       "status": "待核验",
@@ -553,15 +583,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "umeclidinium_vilanterol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c2f6f83c0d87bee8fded92843dd96743bacee5c450f62b111fcc86f22f5d2fdb",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "acetylcysteine": {
       "status": "待核验",
@@ -571,7 +603,8 @@
       "unavailable": [],
       "related": [
         "乙酰半胱氨酸"
-      ]
+      ],
+      "batch": "audit/batches/02.json"
     },
     "ebastine": {
       "status": "待核验",
@@ -581,15 +614,17 @@
       "unavailable": [],
       "related": [
         "依巴斯汀"
-      ]
+      ],
+      "batch": "audit/batches/02.json"
     },
     "beclomethasone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8f4c4561a755845ef0616d86e1a90df158d2e226b7d4d2f6addfa6d116788db7",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "cezemyq_sipu": {
       "status": "待核验",
@@ -597,23 +632,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "budesonide_nebule": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "37cfe2963a8189a7e9f46fd9b7cffec8d9ca4ad1c66612202a85552209ad03e1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "tiotropium": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "bd45957662e48cc35207848790f23beba6e1e21edb16081d04914419ef2cca5c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "desloratadine": {
       "status": "部分核验",
@@ -634,12 +672,13 @@
       }
     },
     "ipratropium_salbutamol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2811ba1fffe740207855ce0303ce6e6fb4d60bc3c3c20bb64db42e99d322f142",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "olopatadine": {
       "status": "待核验",
@@ -647,7 +686,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "omalizumab": {
       "status": "部分核验",
@@ -668,68 +708,76 @@
       }
     },
     "montelukast": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ad109c5e0b1c683bdb56f1cfb936e3c34d2ed84930735679e76a7c7bc6abe339",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "formoterol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "08f0847cacc68d5d2f2e69efe998c1ad511fecbb9e6050ab33a04840e66c603f",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "levocetirizine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "f4e546e3dcc87194989377d9225b5d658a92d5c4c202c2c77d26cd7fa23bb171",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "budesonide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "47110762004601d22a48fc94e8f076ecb07f969f53d3f3aa187b9ffcc197e1a9",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "budesonide_glycopyrronium_formoterol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3a7cb54aa390b0e22a3a8d42d69e03350cf98d6c47d688457fc2b6e9370fa85b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "budesonide_formoterol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "39df99b0f0cf0fc3748f14e5cf1d7d172a3bdcda8e470ee8accd0d434c3a4345",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "ipratropium": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c37f32b961be8b60a61fccd44f0e8303759aacaaf3a77d3458b7b909bfc1e0cb",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "salmeterol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "540c5b1058902859a112e2e9f864e7cfb09a125155522500177e5fcb5ed12a67",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "benralizumab": {
       "status": "部分核验",
@@ -755,15 +803,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "fluticasone_vilanterol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d5a3d36efa869399a41dd04cafc020b83cc9f90d6daad8c26b6ae002e938e2d3",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "loratadine": {
       "status": "待核验",
@@ -771,15 +821,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "salbutamol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e54937a84fdc7e61c3e913b38afb4d6a2bbad6925d8c90e88b5222a521f3a962",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "salmeterol_fluticasone": {
       "status": "待核验",
@@ -787,15 +839,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "terbutaline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "54ed0f73bb3813a46b47980ba83dd47bf59129c8860c3bf344e3d21131d91985",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "bambuterol": {
       "status": "待核验",
@@ -803,7 +857,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "procaterol": {
       "status": "待核验",
@@ -811,7 +866,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "ambroxol": {
       "status": "待核验",
@@ -819,7 +875,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "mometasone": {
       "status": "部分核验",
@@ -832,12 +889,13 @@
       ]
     },
     "roflumilast": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d1feca4cd5ca9321431d3b18fce2e1cedbb388c992c5e6dc7b11ae90bdb6d9e9",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "mepolizumab": {
       "status": "部分核验",
@@ -863,7 +921,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "carbocisteine": {
       "status": "待核验",
@@ -871,23 +930,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "sodium_cromoglicate": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7056bc13a831a70fb6456443127768e8d0aa1c3a31be6028c6b7d74a8bb4d505",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "indacaterol_glycopyrronium": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d5c0b30c7247efd2202510b3d90b707c1d949a7be7853ab5ba27a44f45639075",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "theophylline_sr": {
       "status": "待核验",
@@ -895,23 +957,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "cetirizine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "f1bd5c3278b7ab81ffc287394c0f5d0b9b9e4b8eccbea5c396a5a722f8881488",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "cyproheptadine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "36a8951201a1b3e42ad24d9d380f6fe4fe38d1868a90187d7372c307c9ed8666",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "ketotifen": {
       "status": "待核验",
@@ -919,15 +984,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "fexofenadine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e3ab2aea0bcf93250f2a68f648a0c6e12bb1bdaf29b3f26a923a3382e476651f",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "chlorpheniramine": {
       "status": "待核验",
@@ -935,7 +1002,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "clotrimazole_vaginal": {
       "status": "待核验",
@@ -943,15 +1011,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/02.json"
     },
     "cabergoline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7efc879821e9f6f67f03f897e5cc7293acb1b61cb978bf14946128a75d07ef1c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "dydrogesterone": {
       "status": "待核验",
@@ -959,15 +1029,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "dinoprostone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "5e9ad99c5fbca3d89e380ee775808970bf083216ea3226a653f3a28c6b04b050",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "dienogest": {
       "status": "待核验",
@@ -975,7 +1047,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "gestrinone": {
       "status": "待核验",
@@ -983,15 +1056,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "drospirenone_ethinylestradiol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "6d768a675d2b8f78849317dc04ebabd4e25825d14739a7faaf2a8ff3e7db65ba",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "levonorgestrel_ec": {
       "status": "部分核验",
@@ -1002,28 +1077,31 @@
       "related": []
     },
     "levonorgestrel_ius": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8ffde4a5ce13d102bacaa808267bcc202a7cb5e2cee1f35a0bac516b4312fea9",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "levonorgestrel_emergency": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "5cf2e3b710ae199c05e42222a5c366dbf4c14613ecc8265a5d5c8623f574d099",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "levothyroxine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c198c8f1c75aa9ca54ad6f5b645ae90fdadc9738e0f7fe3d272c63703e6c00ae",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "estradiol_valerate": {
       "status": "待核验",
@@ -1031,7 +1109,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "estradiol_valerate_cyproterone": {
       "status": "待核验",
@@ -1039,7 +1118,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "tibolone": {
       "status": "待核验",
@@ -1047,15 +1127,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "bromocriptine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "65de40224e7e3b1bfc1bf06cfa2242a82ddb2daaaff13733d1b35c4d59bd9cf1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "ethinylestradiol_cyproterone": {
       "status": "待核验",
@@ -1063,7 +1145,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "thiamazole": {
       "status": "待核验",
@@ -1071,7 +1154,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "raloxifene": {
       "status": "部分核验",
@@ -1097,7 +1181,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "misoprostol": {
       "status": "部分核验",
@@ -1113,7 +1198,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "hydroxyprogesterone": {
       "status": "待核验",
@@ -1121,7 +1207,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "ulipristal": {
       "status": "部分核验",
@@ -1140,12 +1227,13 @@
       "related": []
     },
     "estradiol_gel": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "16864a52d7041deda584e13912d86ae34de1ea057edbb881ea7551c828aafd8e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "estradiol_dydrogesterone": {
       "status": "待核验",
@@ -1153,7 +1241,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "micronized_progesterone": {
       "status": "待核验",
@@ -1161,23 +1250,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "progesterone_gel": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3cd082a83c5b02f6541007a52373da5b88085c44e181a2c45f259d9495e7b029",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "ivabradine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1f65daaed02e89ad68f17ec3dab2b5888a1606a1e0ee186b5cff550f323fe12f",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "ezetimibe": {
       "status": "部分核验",
@@ -1235,20 +1327,22 @@
       }
     },
     "pitavastatin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "cca68232e9d0aed67d941566af245e29710547a21e3a04047c2796d63dd377f4",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "warfarin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "84483ecef70a35596be976e9a17fe176e922f3f56aa7a827ad9a7fff29f51047",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "isosorbide_mononitrate": {
       "status": "待核验",
@@ -1256,7 +1350,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "carvedilol": {
       "status": "待核验",
@@ -1264,7 +1359,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "irbesartan": {
       "status": "部分核验",
@@ -1285,12 +1381,13 @@
       }
     },
     "irbesartan_hctz": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8315f7cf07ef993b43fe92112a05b39e27cfe4dfb1598b25f6e80051c0498356",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "indobufen": {
       "status": "待核验",
@@ -1298,7 +1395,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "indapamide": {
       "status": "待核验",
@@ -1306,7 +1404,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "furosemide": {
       "status": "部分核验",
@@ -1325,12 +1424,13 @@
       "related": []
     },
     "candesartan": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "5506c9a18131c433f86532f64ce075dada77c7024318fda26d14c741a51f0c5c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "perindopril": {
       "status": "待核验",
@@ -1338,7 +1438,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "amiloride_compound": {
       "status": "待核验",
@@ -1346,7 +1447,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "nebivolol": {
       "status": "待核验",
@@ -1354,23 +1456,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "olmesartan": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "64d1b3bfaf401f82abe5623cdb79fe218a4b35841e39deb6b2c884251a9ccc3c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "olmesartan_hctz": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "824f31e23c28cc3161639d9ac51274796e45d96bc1055e9a50f47a0cfcdd93ae",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "nicorandil": {
       "status": "待核验",
@@ -1378,7 +1483,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "nitrendipine": {
       "status": "待核验",
@@ -1386,7 +1492,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "levamlodipine": {
       "status": "待核验",
@@ -1394,7 +1501,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "bumetanide": {
       "status": "部分核验",
@@ -1405,12 +1513,13 @@
       "related": []
     },
     "torsemide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "467174d1bd3c7e7addd37fa70f35936bc64e2a094836d8f35f8e37b84d27219b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "lacidipine": {
       "status": "待核验",
@@ -1418,15 +1527,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "pravastatin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1e40004e69db691f3b68bf8ad6f70215b0481ef34a34bc13381f99b14638c049",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "trimetazidine": {
       "status": "待核验",
@@ -1434,7 +1545,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "ticagrelor": {
       "status": "部分核验",
@@ -1463,12 +1575,13 @@
       }
     },
     "telmisartan_hctz": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8868ba409049bda6733396cfe7adee4b2ec9661fd1b7ad9fc67674b3ee646092",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "bisoprolol": {
       "status": "待核验",
@@ -1476,15 +1589,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "fluvastatin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1bc4a0a0f8c6ac82c0bb3b002010172032b47c54017bfeea2751244af9cd09dd",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "hydrochlorothiazide": {
       "status": "待核验",
@@ -1492,7 +1607,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "losartan": {
       "status": "部分核验",
@@ -1505,20 +1621,22 @@
       "related": []
     },
     "losartan_hctz": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "bd4649a16cf4bf97b39f579c501784d1911de3be14df0e1215c4001a74c78c0b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "sacubitril_valsartan": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a3e39d9892a7eaa16525fab3311cc8364a495182eddd0a523b60bc1279f824fc",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "rosuvastatin": {
       "status": "部分核验",
@@ -1536,15 +1654,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "edoxaban": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a86d49e61913e69fbede38943083234945603d1ca2e8e49d2b0c6e4428dd7ce1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "lercanidipine": {
       "status": "待核验",
@@ -1552,31 +1672,35 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "labetalol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "746e57e8b70ce642cb76359c91537344055001c97b20d9017873309baef9947e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "propafenone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0e16d92dd967d94797e61c9a6bd523a28a8db91471b24171248dd910a0d69a4a",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "tirofiban": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7313a25aa43c17b13ea41f814c829ed97a79bcc0939b747b9e7e8e6580ac83a6",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "sarpogrelate": {
       "status": "待核验",
@@ -1584,31 +1708,35 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/03.json"
     },
     "sotalol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "92a9807adfb078c108a7816cd8fff5b6f183677e34ea08d43f70119577a12692",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "mexiletine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "05555ee9019523bbbecf579e5fdece629c666659f2928e8ee2d2b31aeea00fc0",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "amiodarone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7eef5b67d1d5214f6bdc18b109a8d625c743fb59ff967e03902c77168e6a41c8",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "benidipine": {
       "status": "待核验",
@@ -1616,7 +1744,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "arotinolol": {
       "status": "待核验",
@@ -1624,17 +1753,19 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "nifedipine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9f170e67378994713a43ebd5e5f5df9fbeeb86d164c71a73bcd19068efe88c30",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "拜新同"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "nifedipine_gits": {
       "status": "待核验",
@@ -1644,7 +1775,8 @@
       "unavailable": [],
       "related": [
         "拜新同"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "clopidogrel": {
       "status": "部分核验",
@@ -1666,12 +1798,13 @@
       }
     },
     "fosinopril": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "fbde6a071319da155d2ccf080aab7c59e7598bbbacd8c7d74c19ebb116d82e06",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "valsartan": {
       "status": "部分核验",
@@ -1687,7 +1820,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "amlodipine": {
       "status": "部分核验",
@@ -1723,7 +1857,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cilostazol": {
       "status": "待核验",
@@ -1731,15 +1866,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "benazepril": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "fb2fb2ecbf28578445abe1a5de50e7bdf3f3b27d03b193fb5a1a031ca27b76f6",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "simvastatin": {
       "status": "部分核验",
@@ -1750,20 +1887,22 @@
       "related": []
     },
     "simvastatin_ezetimibe": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "945acc3e97a58d041658f99778c6de8d8eae03e902b97a41ad6d311e3aacff02",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "dabigatran": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "68ea61d85ad2f104fb5f7d7bbb1e81636a91941f1dd3cfab2455e16dd9b0dcb8",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "metoprolol": {
       "status": "待核验",
@@ -1771,7 +1910,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "ginkgo_biloba": {
       "status": "待核验",
@@ -1779,15 +1919,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "aliskiren": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "273060946efa38f6bf7a4412c15f955b63a4d6adeff0dbba08f8b8d3fb9e4de5",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "alirocumab": {
       "status": "部分核验",
@@ -1813,7 +1955,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "aspirin": {
       "status": "待核验",
@@ -1821,7 +1964,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "apixaban": {
       "status": "部分核验",
@@ -1857,7 +2001,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "atenolol": {
       "status": "部分核验",
@@ -1873,7 +2018,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ranolazine": {
       "status": "部分核验",
@@ -1897,7 +2043,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "enalapril": {
       "status": "待核验",
@@ -1905,7 +2052,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "imipenem_cilastatin": {
       "status": "待核验",
@@ -1913,7 +2061,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "itraconazole": {
       "status": "部分核验",
@@ -1947,7 +2096,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "linezolid": {
       "status": "部分核验",
@@ -1958,12 +2108,13 @@
       "related": []
     },
     "rifampicin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "183bd92ddc63c3ab85d400751480765966e462da48aaf60d36ba4973de13f110",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "pyrazinamide": {
       "status": "待核验",
@@ -1971,23 +2122,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "piperacillin_tazobactam": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "86db7035ae7d5ca24e71700b133177a33ac64f9ce60ffd35ed83b18afa95c810",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "trimethoprim_sulfamethoxazole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "64bcdb4f19a6d9ee219d391bb297d33d9f25fe5ba312e903b61ef8cbb0b222e5",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "colistin": {
       "status": "待核验",
@@ -1995,7 +2149,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ceftazidime": {
       "status": "待核验",
@@ -2003,15 +2158,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ceftazidime_avibactam": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1c62433b5e96dfae0d664ad69d65cd670c6fd483c3d02496917574cf151de4a1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefaclor": {
       "status": "部分核验",
@@ -2027,15 +2184,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "cefepime": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d70a3aab3feec4ab5dd3f54106b4fc443bbc7b18f93a542ed024d138e79201ec",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefuroxime": {
       "status": "待核验",
@@ -2043,7 +2202,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "cefoperazone_sulbactam": {
       "status": "待核验",
@@ -2051,7 +2211,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefazolin": {
       "status": "待核验",
@@ -2059,7 +2220,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ceftizoxime": {
       "status": "待核验",
@@ -2067,15 +2229,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefotaxime": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "71e632ce8de37d20d733af3c1079bde4ccd5f99b580303014fd6d94e21300667",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefdinir": {
       "status": "部分核验",
@@ -2086,12 +2250,13 @@
       "related": []
     },
     "ceftibuten": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0d2c85088ac610c6ed124576db903c5498dd55db414bad3db9b4f21de8ccc402",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefradine": {
       "status": "待核验",
@@ -2099,15 +2264,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ceftriaxone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d01286882c628787ee6e0672bd1b00c9f749b17a4cd8a92779245fe42a489c6a",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json",
+      "history": "origin-history.json"
     },
     "cefmetazole": {
       "status": "待核验",
@@ -2115,15 +2283,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "cefoxitin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0de93bd4c70d6008e6b319f97700fb1f7fd7af39dee3596ed29f4201384ebef7",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ornidazole": {
       "status": "待核验",
@@ -2131,7 +2301,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "levofloxacin": {
       "status": "待核验",
@@ -2141,7 +2312,8 @@
       "unavailable": [],
       "related": [
         "左氧氟沙星"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "isoniazid": {
       "status": "待核验",
@@ -2149,7 +2321,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "neomycin_bacitracin": {
       "status": "待核验",
@@ -2157,7 +2330,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "tigecycline": {
       "status": "部分核验",
@@ -2183,7 +2357,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "fluconazole": {
       "status": "部分核验",
@@ -2194,12 +2369,13 @@
       "related": []
     },
     "ampicillin_sulbactam": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c8ebedd89ab0aea052748b919d096fc04e9415f7a2119faf0c048642545d984e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ciprofloxacin": {
       "status": "待核验",
@@ -2207,7 +2383,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "metronidazole": {
       "status": "部分核验",
@@ -2223,15 +2400,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "ethambutol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "bb1c623ca327615319323abbd65e307d1d41212014d642d21d67f4b4f516f2a1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "doxycycline": {
       "status": "部分核验",
@@ -2247,15 +2426,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "minocycline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "720d0c4fa03f8a0f6c316f357d02acbe4fbe438de27869ccc73284c76c5f6c9c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "nifuratel": {
       "status": "待核验",
@@ -2263,7 +2444,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "polymyxin_b": {
       "status": "待核验",
@@ -2271,15 +2453,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "gentamicin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1b594f991d00a851ba37fcf5a1d5bb8da4f48be36884c5d81ab2343430ce3e64",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "fosfomycin_trometamol": {
       "status": "待核验",
@@ -2287,7 +2471,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/04.json"
     },
     "meropenem": {
       "status": "待核验",
@@ -2295,15 +2480,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "moxifloxacin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a864a034127324e0b6c6f3e5d00df3dd5f74c0bfb0d2ae6791fabbf97c3c8666",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "azithromycin": {
       "status": "部分核验",
@@ -2314,12 +2501,13 @@
       "related": []
     },
     "azlocillin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "484180000be4780c54f83b024c1421eddf7ecbe1ab54594675c9466a7929616b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "amoxicillin": {
       "status": "部分核验",
@@ -2335,7 +2523,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "efavirenz": {
       "status": "部分核验",
@@ -2346,12 +2535,13 @@
       "related": []
     },
     "doravirine_taf": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "51a4e8785a77526c4f8b834ba47f00cb99815b21a05c8a80897d0e9945298393",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "dolutegravir": {
       "status": "部分核验",
@@ -2450,20 +2640,23 @@
       "related": []
     },
     "ledipasvir_sofosbuvir": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "815dd4f18b92f270e0cd9bab5dbb1b411d75df27c91e5cfc02d7b963e2a204fd",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "bictegravir_taf": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "942d0c8ac650cd454b2d5e3dd2fdde129f305ee8ec654559f37bdceaf898ef7e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json",
+      "history": "origin-history.json"
     },
     "baloxavir": {
       "status": "部分核验",
@@ -2474,20 +2667,22 @@
       "related": []
     },
     "valaciclovir": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "eda779032c50f3919350ec184bec4da7caa37d904fcbfa6f1f279057f1b64d31",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "oseltamivir": {
       "status": "部分核验",
-      "sha256": "80a8492015db333bb004a782c3ace3fa647062884322184c4a2365d0e157bf03",
+      "sha256": "3064ff76f5ef2f83bbbba9f1e4a64b4de3eee4cfb63990c1d9b9c798da1b6460",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "history": "origin-history.json"
     },
     "sofosbuvir": {
       "status": "部分核验",
@@ -2498,12 +2693,14 @@
       "related": []
     },
     "peginterferon_alpha": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9b97e4592785bdbf1dc412370b9e4fcba5aa9017eac8f39efc54fdb8ad25b38a",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json",
+      "history": "origin-history.json"
     },
     "adefovir": {
       "status": "部分核验",
@@ -2527,15 +2724,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "desmopressin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "f40a89a234a9cea0e33168ed35c67b95be08d7be3c4cb0aac1462a62a10a7ea8",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "tamsulosin_duodart": {
       "status": "待核验",
@@ -2543,15 +2742,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "oxybutynin_er": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a9b37154edbda66c6aac5656f0b49b70e363922d87cc6ff80ea21c867ddc37ee",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "fesoterodine": {
       "status": "部分核验",
@@ -2581,12 +2782,13 @@
       "related": []
     },
     "dutasteride_tamsulosin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "45d95cf895697e6d52619b10f91aeeb6753a571e4bcb2796ed66fe7b416dc1ea",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "tolvaptan": {
       "status": "部分核验",
@@ -2597,12 +2799,13 @@
       "related": []
     },
     "tolterodine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a268db3237ec14f51186c65544c914e880d24feb37398bef9405e1bca3130a3c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "potassium_citrate": {
       "status": "待核验",
@@ -2610,7 +2813,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "sildenafil": {
       "status": "部分核验",
@@ -2636,15 +2840,17 @@
         "万艾可",
         "枸橼酸西地那非",
         "西地那非"
-      ]
+      ],
+      "batch": "audit/batches/05.json"
     },
     "doxazosin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b04442d96720a2a860d6d72367d685c2e0386eef12caa6228e2564711e46d769",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "vardenafil": {
       "status": "部分核验",
@@ -2660,15 +2866,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "terazosin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3b90a6ba2bfbd7b02b085cf911d038729762ed3309ffecb65728de2fe4b392bf",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "papaverine_inj": {
       "status": "待核验",
@@ -2676,7 +2884,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "dapoxetine": {
       "status": "待核验",
@@ -2684,7 +2893,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "mirabegron": {
       "status": "部分核验",
@@ -2700,7 +2910,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "minoxidil_topical": {
       "status": "待核验",
@@ -2708,15 +2919,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "solifenacin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e03ff4309961cdccaf25f95b3ee00b63ad707c82d0a00ae90742d9c05c702f05",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "solifenacin_tamsulosin": {
       "status": "待核验",
@@ -2724,7 +2937,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "silodosin": {
       "status": "待核验",
@@ -2732,15 +2946,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "tolterodine_er": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3e4a43bff75f9724690343dafb11f241a35d6f9e5a2470c3096f28be7627adbb",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "finasteride": {
       "status": "部分核验",
@@ -2751,12 +2967,13 @@
       "related": []
     },
     "finasteride_1mg": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9b79b87561075192ab4222019c10fc0eecaefeffa126e2acde2079badce34148",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "lactulose": {
       "status": "待核验",
@@ -2764,7 +2981,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "lansoprazole": {
       "status": "待核验",
@@ -2772,15 +2990,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "rifaximin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c6504ad89933f5d2fcdc52a6ac26caebbb521aa892fc73883a2eba2220cd2f98",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "pinaverium_bromide": {
       "status": "待核验",
@@ -2788,7 +3008,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "bifidobacterium_triple_powder": {
       "status": "待核验",
@@ -2796,7 +3017,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "bifidobacterium_quadruple": {
       "status": "待核验",
@@ -2804,7 +3026,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "bicyclol": {
       "status": "待核验",
@@ -2812,7 +3035,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "dexlansoprazole": {
       "status": "部分核验",
@@ -2828,10 +3052,11 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "esomeprazole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1d71f0139e4b40e412690db459583f2f31baa902cbef411733f654e5bbdd4fe9",
       "matched": [],
       "review": [],
@@ -2839,7 +3064,8 @@
       "related": [
         "nexium",
         "耐信"
-      ]
+      ],
+      "batch": "audit/batches/05.json"
     },
     "glycyrrhizin": {
       "status": "待核验",
@@ -2847,7 +3073,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "domperidone": {
       "status": "待核验",
@@ -2855,15 +3082,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "octreotide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ba6a8a8ee8c691704610637327dcf07b1e940ae3734a8a23388c250c4245db2c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "omeprazole": {
       "status": "待核验",
@@ -2871,7 +3100,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "saccharomyces_boulardii": {
       "status": "待核验",
@@ -2879,7 +3109,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "tropisetron": {
       "status": "待核验",
@@ -2887,7 +3118,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "lafutidine": {
       "status": "待核验",
@@ -2895,15 +3127,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "ondansetron": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3a629604d09b8464246b1a243297a14605c5aa35dc2c25095697cc8629b2acf7",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "teprenone": {
       "status": "待核验",
@@ -2911,7 +3145,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "mosapride": {
       "status": "待核验",
@@ -2919,7 +3154,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "cinitapride": {
       "status": "待核验",
@@ -2927,7 +3163,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "bismuth_potassium_citrate": {
       "status": "待核验",
@@ -2935,15 +3172,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "granisetron": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8b4173438ed70c6de1743479f180aced619a82ae3eb8a1014434308b8532b264",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json",
+      "history": "origin-history.json"
     },
     "famotidine": {
       "status": "待核验",
@@ -2951,7 +3191,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/05.json"
     },
     "esomeprazole_sodium": {
       "status": "待核验",
@@ -2962,7 +3203,8 @@
       "related": [
         "nexium",
         "耐信"
-      ]
+      ],
+      "batch": "audit/batches/05.json"
     },
     "pantoprazole": {
       "status": "待核验",
@@ -2970,15 +3212,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "loperamide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b90425bf8e919af9e5f9b0422f1fcf216a01b73b14aef0fc62f79848ce13a1db",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "ursodeoxycholic_acid": {
       "status": "待核验",
@@ -2986,7 +3230,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "rebamipide": {
       "status": "待核验",
@@ -2994,7 +3239,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "somatostatin": {
       "status": "待核验",
@@ -3002,7 +3248,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "itopride": {
       "status": "待核验",
@@ -3010,7 +3257,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "sucralfate": {
       "status": "部分核验",
@@ -3026,7 +3274,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "mesalazine": {
       "status": "待核验",
@@ -3034,7 +3283,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "polyethylene_glycol": {
       "status": "待核验",
@@ -3042,17 +3292,21 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "ilaprazole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "11a70fe4d1cbfa9491380a62abbd29107fa475bf05ad23010d07c1e85aef2c84",
       "matched": [],
-      "review": [
-        "https://www.ilyang.co.kr/sub/rnd/pipeline?language=en"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json",
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.ilyang.co.kr/sub/rnd/pipeline?language=en"
+      ]
     },
     "diosmectite": {
       "status": "待核验",
@@ -3060,7 +3314,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "cimetidine": {
       "status": "部分核验",
@@ -3076,7 +3331,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "hydrotalcite": {
       "status": "待核验",
@@ -3084,7 +3340,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "ornithine_aspartate": {
       "status": "待核验",
@@ -3092,7 +3349,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "rabeprazole": {
       "status": "待核验",
@@ -3100,7 +3358,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "trimebutine": {
       "status": "待核验",
@@ -3108,15 +3367,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "fluticasone_cream": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e7306f8f249cc352ea3dc6bab3c05135907b8aee3d8daaf6be64fdca8bad25ca",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "clobetasol": {
       "status": "待核验",
@@ -3124,7 +3385,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "tacrolimus_ointment": {
       "status": "部分核验",
@@ -3140,20 +3402,22 @@
       ]
     },
     "tafluprost": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "145114ec1f7056de2f45ba72911ecb66a7a6eb8148d6f051248a6403260181b7",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "clindamycin_gel": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "4c536c0199832ae2da5448a3bc1864b14bcaffa413b0eb974f2e10e4bef4a310",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "crisaborole": {
       "status": "部分核验",
@@ -3177,7 +3441,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "calcipotriol_betamethasone": {
       "status": "待核验",
@@ -3185,7 +3450,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "rupatadine": {
       "status": "待核验",
@@ -3193,7 +3459,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "halometasone": {
       "status": "待核验",
@@ -3201,7 +3468,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "pimecrolimus": {
       "status": "部分核验",
@@ -3217,7 +3485,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "imiquimod": {
       "status": "部分核验",
@@ -3233,7 +3502,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "tropicamide": {
       "status": "待核验",
@@ -3241,7 +3511,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "fusidic_acid": {
       "status": "待核验",
@@ -3249,7 +3520,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "nepafenac": {
       "status": "部分核验",
@@ -3260,12 +3532,13 @@
       "related": []
     },
     "tobramycin_dexamethasone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "40a31c1519ee0af5bb0b623474adde998d3b14d093b80ac7b1384d2d64f94ff9",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "brinzolamide": {
       "status": "部分核验",
@@ -3281,15 +3554,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "isotretinoin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1f2394de489e554c51dcd50f231eaa3c563d877e8bb3831b5623f79276aaf7c1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "latanoprost": {
       "status": "部分核验",
@@ -3305,7 +3580,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "travoprost": {
       "status": "部分核验",
@@ -3321,7 +3597,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "zinc_oxide": {
       "status": "待核验",
@@ -3329,7 +3606,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "ofloxacin_eye": {
       "status": "待核验",
@@ -3337,15 +3615,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "dapsone_gel": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3321d0ee3026e722f969f487913cccfb7bfb40bec931112a98d4f5d2209de03b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "loteprednol": {
       "status": "部分核验",
@@ -3356,20 +3636,22 @@
       "related": []
     },
     "bromfenac": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c7a976faa206e942158a8307b4626b549a8c433c35da03107b5eb63580857973",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "brimonidine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3c8c3b6d8e12919b1ba0d23e958060c0c39311a5d7ea4883357a77678f9163be",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "sodium_hyaluronate_eye": {
       "status": "待核验",
@@ -3379,15 +3661,17 @@
       "unavailable": [],
       "related": [
         "玻璃酸钠"
-      ]
+      ],
+      "batch": "audit/batches/06.json"
     },
     "azelastine_eye": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e99853dd3d432bd0664ef153327d32dab6a138df72f8f7b619b7b15f2f8d63df",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "miconazole_nitrate": {
       "status": "待核验",
@@ -3395,7 +3679,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "mometasone_cream": {
       "status": "部分核验",
@@ -3421,7 +3706,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "mupirocin": {
       "status": "部分核验",
@@ -3443,7 +3729,8 @@
       "related": [
         "bactroban",
         "百多邦"
-      ]
+      ],
+      "batch": "audit/batches/06.json"
     },
     "bimatoprost": {
       "status": "部分核验",
@@ -3459,15 +3746,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "ketorolac_eye": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e17d2403b49c8bbb9e47f9157497b37fea16abb860020d61f06246708e6ee3d8",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "ketoconazole_cream": {
       "status": "部分核验",
@@ -3491,7 +3780,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "adapalene": {
       "status": "部分核验",
@@ -3510,12 +3800,13 @@
       "related": []
     },
     "timolol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d283a134b229963d2d4256d10c4e22741c0dce3a9fffbab977fac89799e4ba9b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "podophyllotoxin": {
       "status": "待核验",
@@ -3523,15 +3814,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "butylphthalide": {
-      "status": "待核验",
-      "sha256": "3dd8591a0e8cd7825ff96d6dd99fc15be6c9fa706426c783c2b24d6c02d5e298",
+      "status": "部分核验",
+      "sha256": "699679cb12ce818bea44db715eed4ae5b7700d80105eb2bd9090b2e995fc0c48",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json",
+      "supplement": "audit/drug.json#butylphthalide"
     },
     "valproate_magnesium": {
       "status": "待核验",
@@ -3539,7 +3833,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "propofol": {
       "status": "部分核验",
@@ -3563,7 +3858,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/06.json"
     },
     "zolmitriptan": {
       "status": "部分核验",
@@ -3591,7 +3887,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "eletriptan": {
       "status": "部分核验",
@@ -3604,12 +3901,13 @@
       "related": []
     },
     "edaravone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "68aa01a44d02d85d94bb34d0d44157f0ad06de0dfa3bdb98a3d106bffaed057e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "betahistine": {
       "status": "待核验",
@@ -3617,7 +3915,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "risperidone": {
       "status": "部分核验",
@@ -3628,14 +3927,15 @@
       "related": []
     },
     "risperidone_la": {
-      "status": "待核验",
-      "sha256": "560131a52af198dc52c79f5ad629451e85b18959928a3fbb77412df9a73aaa6f",
+      "status": "部分核验",
+      "sha256": "e09b3779d0d423e02fb605f762a173624996151f5f18f13ba2db2b8468068440",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "善思达"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "gabapentin": {
       "status": "部分核验",
@@ -3692,7 +3992,8 @@
       "unavailable": [],
       "related": [
         "艾斯能"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "carbamazepine": {
       "status": "部分核验",
@@ -3703,12 +4004,13 @@
       "related": []
     },
     "clonidine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e2d7d3ae97cedf8f36381d6bee255654d9409ff93d48fe195fe91bac18baf98f",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "eszopiclone": {
       "status": "部分核验",
@@ -3719,20 +4021,22 @@
       "related": []
     },
     "dexmedetomidine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "83bb62d45b0337bcb3552c6dd1ad8418d722e4556aa20e9cddad9d8989961769",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "selegiline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a6fda684c4e10398af9bb221d3f78db07e6d42140b0e740eab5c0c91635af0d1",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "perampanel": {
       "status": "部分核验",
@@ -3748,7 +4052,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "pipotiazine": {
       "status": "待核验",
@@ -3756,15 +4061,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "methylphenidate": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1b0c5d494bda286040e81211997e16066c5c3e1465e2b3bc28e6897b9816d90c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "zonisamide": {
       "status": "部分核验",
@@ -3775,12 +4082,13 @@
       "related": []
     },
     "quetiapine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2cd97709863baa6b15bb093bc7e015076d226c86ddf7f4724847d6cd3fbb55cd",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "diazepam": {
       "status": "部分核验",
@@ -3840,7 +4148,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "olanzapine": {
       "status": "部分核验",
@@ -3865,7 +4174,7 @@
       }
     },
     "olanzapine_odt": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2235990cd29921aea050e59a2ea42c8994050a19eb201eb044863cc79190b674",
       "matched": [],
       "review": [],
@@ -3873,7 +4182,8 @@
       "related": [
         "再普乐",
         "奥氮平"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "oxazepam": {
       "status": "部分核验",
@@ -3905,7 +4215,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "brivaracetam": {
       "status": "部分核验",
@@ -3958,12 +4269,13 @@
       "related": []
     },
     "atomoxetine_cap": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7e7920ad6b5cad4917b2bc2fbdbe74edcf45c7eac1e8f63fae1fba9258239c57",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "lacosamide": {
       "status": "部分核验",
@@ -3978,7 +4290,7 @@
       ]
     },
     "lacosamide_oral_solution": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "fe7d4ec6b334b38d199405bac1bdef826c05d09e5bd142ab6293595a8c6b57f4",
       "matched": [],
       "review": [],
@@ -3987,7 +4299,8 @@
         "vimpat",
         "拉考沙胺",
         "维派特"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "lamotrigine": {
       "status": "部分核验",
@@ -4003,7 +4316,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "pregabalin": {
       "status": "部分核验",
@@ -4032,7 +4346,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "paliperidone_palmitate": {
       "status": "部分核验",
@@ -4051,7 +4366,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "haloperidol": {
       "status": "部分核验",
@@ -4067,7 +4383,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "flupentixol_melitracen": {
       "status": "待核验",
@@ -4075,7 +4392,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "flunarizine": {
       "status": "待核验",
@@ -4083,23 +4401,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "flurazepam": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "fb3115da768dbd3909372b62e438ee5a94ca18684a944acd49edf3365e89cd72",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "galantamine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "db9e06160f88309c493e46455120a6052da9d2beb34e8ac9c49ee5662bf05b0b",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "citalopram": {
       "status": "待核验",
@@ -4107,7 +4428,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "vigabatrin": {
       "status": "部分核验",
@@ -4123,23 +4445,26 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "clozapine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9f55a86ce0a350bdd3d1d5f882d81a7ef5c5e18f24f284b8a2cc1263d3e4bd07",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "vortioxetine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "dd78f5bab7b220d11d0a631533b9cde62d06babadd81c75b49704397b4d695bf",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "safinamide": {
       "status": "部分核验",
@@ -4163,12 +4488,13 @@
       "related": []
     },
     "remifentanil": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "80983a6aa2499fa8e0d0fc82fdc5a18a7576c9f17f08e5fd3cd42d2a20a4de42",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "fluphenazine": {
       "status": "待核验",
@@ -4176,15 +4502,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "buspirone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e68b3bc14776ff94e166cff5583ef8dbf780eba3397a7a87e6f0b57ea0dcb551",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "nortriptyline": {
       "status": "待核验",
@@ -4192,7 +4520,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "doxepin": {
       "status": "待核验",
@@ -4200,7 +4529,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "donepezil_2": {
       "status": "部分核验",
@@ -4215,24 +4545,26 @@
       ]
     },
     "bupropion": {
-      "status": "待核验",
-      "sha256": "1b9524970c3489f3a5e090c2b347bf47e755a230301ac57c0bf31873dee4cb5b",
+      "status": "部分核验",
+      "sha256": "4269f11ff59602b7bd2d2793fb75ffb7bea54044e59053d3b45ab43fe7238424",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "安非他酮"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "bupropion_sr": {
-      "status": "待核验",
-      "sha256": "59b3747063aa6833183cdcf1eb98ba2c8de75064948f84dbfef5b8709f45e8ce",
+      "status": "部分核验",
+      "sha256": "6a3ef418f1bb561bc92b827ea91e9e88bdb724048cf084c5acceffc315e93143",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "安非他酮"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "paroxetine": {
       "status": "待核验",
@@ -4242,17 +4574,19 @@
       "unavailable": [],
       "related": [
         "赛乐特"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "paroxetine_cr": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "39fb3bf63dab618bff913f52649e908d646f651d9e511e1ab1c5f180bbb1173d",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "赛乐特"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "duloxetine": {
       "status": "部分核验",
@@ -4270,51 +4604,57 @@
       "unavailable": [],
       "related": [
         "怡诺思"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "venlafaxine_xr": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "9d986b1e3aa2cd09afb48c41cd75fb481b8f915a97287c860603f239c5c1abc7",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "怡诺思"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "trazodone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2ca1bb4d1952a8d1f0e295e219bee965be4548d01ca18f47dcaa345c8b54332c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "fluoxetine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "deb777f20678cfa99b15bd835ca73c52d72782c468e9014d7ca79cbd6003bd2d",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "clomipramine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "514ad1e6abd919030c5a1ab028a6dcdd0735100aaaa1c9fe35d2df1ea23b3f5d",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "memantine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "654bcbc6d9aa77bb6073593e8fb807abe3c9bacf267d1f6dc9a097600c4f32ab",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "memantine"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "memantine_2": {
       "status": "部分核验",
@@ -4329,28 +4669,31 @@
       ]
     },
     "sertraline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "f34e59d807373832e003ad7a9bd72c6b723f22f8015aa4f48ea7a8948cb8ff35",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "trihexyphenidyl": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2179933aedccdedacca7fa79aacb3486f1cadba6b2c977d6205e41b79a6598fe",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "amantadine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "2cb6149c6ea1ecdded9a1f7242e04e596710a51ba76fd5cf88b93f50801ef409",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "amitriptyline": {
       "status": "待核验",
@@ -4358,15 +4701,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "maprotiline": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "5fcd725f6c386f503d5285f39adda240d0119f08d89831f34a690f9b1f8e4a26",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "lurasidone": {
       "status": "部分核验",
@@ -4377,12 +4722,13 @@
       "related": []
     },
     "ziprasidone": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b543481cb7aee55a6c861af7e6a619053a153a804007576adaca3b61b957e8ef",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "lithium_carbonate": {
       "status": "待核验",
@@ -4390,7 +4736,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "mianserin": {
       "status": "待核验",
@@ -4398,7 +4745,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "mirtazapine": {
       "status": "部分核验",
@@ -4413,30 +4761,33 @@
       ]
     },
     "mirtazapine_odt": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "1a3c128d1acff51a4a874f1d2293eef9b307cc2f4da331e9819df3d03180aa72",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "米氮平"
-      ]
+      ],
+      "batch": "audit/batches/07.json"
     },
     "naltrexone_bupropion": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "f6688d3faae9c670db4cc07e9b3bc3670e289ece8957fbecfcbcd7960f84bb5f",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "ropinirole": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3c953db55e35f459669a069abd5d28c82ec820b1b332465eae4cd4b063e8a912",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "rotigotine": {
       "status": "部分核验",
@@ -4447,12 +4798,13 @@
       "related": []
     },
     "guanfacine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "c6b32ae9aff8dc9d3141ea59d910b341393d30691e2a96ffcdd9af44d14d798e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/07.json"
     },
     "citicoline": {
       "status": "待核验",
@@ -4460,7 +4812,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "cerebrolysin": {
       "status": "待核验",
@@ -4468,7 +4821,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "sertindole": {
       "status": "待核验",
@@ -4476,7 +4830,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "sulpiride": {
       "status": "待核验",
@@ -4484,7 +4839,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "sufentanil": {
       "status": "待核验",
@@ -4492,7 +4848,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "sumatriptan": {
       "status": "待核验",
@@ -4500,7 +4857,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "estazolam": {
       "status": "部分核验",
@@ -4519,12 +4877,13 @@
       "related": []
     },
     "phenytoin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a3a48564b4329fa5a0444cd36b08822462cd4ee5d432c147331dfa7e78ee5cfe",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "phenobarbital": {
       "status": "待核验",
@@ -4532,31 +4891,35 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "rizatriptan": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "dd8d2956a467fc8a807055157a3533bbddee8f29c1185bc2a2c42a62a46e3440",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "escitalopram": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "8107c1dc4432d137693b17bedd6b2911aa9024aa9ed63c5e5a59f38728d84161",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "melatonin_pr": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "12d2103d7de009c0134999df1868befb349a16895d3aee49349df0d7750d4e18",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "zolpidem": {
       "status": "待核验",
@@ -4566,17 +4929,19 @@
       "unavailable": [],
       "related": [
         "酒石酸唑吡坦"
-      ]
+      ],
+      "batch": "audit/batches/08.json"
     },
     "zolpidem_cr": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "3f9c6f0c7853a185912b05a6b028572a78255290f680aea33e109b526a52a434",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "酒石酸唑吡坦"
-      ]
+      ],
+      "batch": "audit/batches/08.json"
     },
     "agomelatine": {
       "status": "部分核验",
@@ -4635,12 +5000,13 @@
       "related": []
     },
     "fluvoxamine": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e6ed736bfdb288d23c27095fa3802d37e06f29f73b4d2966d244230bcd4ad2b4",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "voglibose": {
       "status": "待核验",
@@ -4648,7 +5014,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "liraglutide": {
       "status": "部分核验",
@@ -4667,12 +5034,13 @@
       "related": []
     },
     "linagliptin_metformin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "011714fb1e16afa0f91937bf465b6745e8e98fd3816a1db6995ef0c15779e343",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "canagliflozin": {
       "status": "部分核验",
@@ -4704,7 +5072,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "dulaglutide": {
       "status": "部分核验",
@@ -4723,12 +5092,13 @@
       "related": []
     },
     "insulin_degludec_aspart": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "fc6eaf1566747df397a7e983a107cda4cc75f73ac0fead2237f0ab21e1a153a9",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "empagliflozin": {
       "status": "部分核验",
@@ -4739,16 +5109,17 @@
       "related": []
     },
     "tirzepatide": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "775b633d07996ac04c5b99a8e6a6026b3f09cdd8a44d8e338b8bf6a1ebe00a80",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "glipizide": {
       "status": "部分核验",
-      "sha256": "2423daf965f2e84919215166372104e5357bfeeee99d1c5242a8eb4e5ad0ec78",
+      "sha256": "3719597c5d344f069e9916beffd80fc5f7de74beee3a3e091e0d1fedb81e9954",
       "matched": [],
       "review": [],
       "unavailable": [],
@@ -4757,14 +5128,15 @@
       ]
     },
     "glipizide_er": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "b8a60b99f796b0a5329c7fd10273644c1c79c18138ba8fe2a729f6df385a8aa5",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "瑞易宁"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "gliquidone": {
       "status": "待核验",
@@ -4772,7 +5144,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "glibenclamide": {
       "status": "待核验",
@@ -4780,7 +5153,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "glimepiride": {
       "status": "部分核验",
@@ -4796,7 +5170,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "saxagliptin": {
       "status": "部分核验",
@@ -4807,12 +5182,13 @@
       "related": []
     },
     "saxagliptin_metformin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "aa9f8e210cd396b9d130730e7a280a6f1e033852c66f069e620b8e251114c793",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "repaglinide": {
       "status": "部分核验",
@@ -4836,15 +5212,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "metformin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "d2af893961bfb340d8ae3be74566cc4d0f27350de57e8dff1a1b9c97296c1164",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "pioglitazone": {
       "status": "部分核验",
@@ -4871,7 +5249,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "vildagliptin": {
       "status": "部分核验",
@@ -4882,12 +5261,13 @@
       "related": []
     },
     "vildagliptin_metformin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "bb5e861cf8a2e6161c9c3b8706ea2a61c8ccc34edbece3b9c91d8b8de01f0bfc",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "exenatide": {
       "status": "部分核验",
@@ -4900,14 +5280,15 @@
       ]
     },
     "exenatide_weekly": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "71ad89c01db969e4053c2a2bd9b0fd3b6301d825b3cc8ddd6750cc160871ccb2",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "百泌达"
-      ]
+      ],
+      "batch": "audit/batches/08.json"
     },
     "ertugliflozin": {
       "status": "部分核验",
@@ -4918,12 +5299,13 @@
       "related": []
     },
     "alogliptin_metformin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "4589a08112d72a1b826d0c4f4d2f2b2d20739761e88db9e0231b3f2d6b5f904e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "sitagliptin": {
       "status": "部分核验",
@@ -4945,20 +5327,22 @@
       }
     },
     "sitagliptin_metformin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7a5a6f51d0cca7104a554d5cfc9bfcacfb10e128f11c68df35268a31bbc0e2cd",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "sitagliptin_ertugliflozin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "5d875829798a78d244576f63633ed47b776fab49e109e1acef02d5d481ce564f",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "insulin_glulisine": {
       "status": "部分核验",
@@ -4988,12 +5372,13 @@
       "related": []
     },
     "dapagliflozin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "a1b1ff71e72130cfd837880020ecb46379ae28856e6b45f3daf8e0ffb1d22262",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "nateglinide": {
       "status": "部分核验",
@@ -5017,7 +5402,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "acarbose": {
       "status": "待核验",
@@ -5025,15 +5411,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "alogliptin": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "4ad1b3ba93f53c3689130930e28a47a0bb1f4fbd815326737011ce723434adda",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "rosiglitazone": {
       "status": "部分核验",
@@ -5044,12 +5432,13 @@
       "related": []
     },
     "lenvatinib": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "134eb63eac6c9bd8c833a23292edc3ecafd39971a3ad24a91fd1cd6864defe4c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "exemestane": {
       "status": "部分核验",
@@ -5076,12 +5465,13 @@
       "related": []
     },
     "lapatinib": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "cc24233b102abebfda85573a487abefeafaa85391a45730532aed5c1f15cb988",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "tegafur_uracil": {
       "status": "待核验",
@@ -5089,7 +5479,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "temozolomide": {
       "status": "部分核验",
@@ -5116,12 +5507,13 @@
       "related": []
     },
     "tamoxifen": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "68ef88267df0bf09a8d1c2abab822e6640928477d8943445c85d783cbbff8e51",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "bicalutamide": {
       "status": "部分核验",
@@ -5132,12 +5524,13 @@
       "related": []
     },
     "imatinib": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "4169c3c88e2e15722df98f1422ea965178b2dfa0bc0950a6dbafac754472717e",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "osimertinib": {
       "status": "部分核验",
@@ -5171,15 +5564,18 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "anlotinib": {
-      "status": "待核验",
-      "sha256": "d0c873fa6654b1efb54b82558ed7aeb495610ae78c5894646c9f4f09d0e9b2d2",
+      "status": "部分核验",
+      "sha256": "e2d5770425776233164ae5c167a2040aa6222667d79dd5ef9f4138bc2daf2041",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json",
+      "supplement": "audit/drug.json#anlotinib"
     },
     "melphalan": {
       "status": "部分核验",
@@ -5214,20 +5610,22 @@
       "related": []
     },
     "afatinib": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "e5738a852b0c667eddb26d5468d0783d61fdad6e2e3510eb72a24d9e7a97099c",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "tapentadol": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ae91b45be83cf268c56f0597cc0970e55bf5c1f272901a5dc9ce32e82394d7b7",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "etodolac": {
       "status": "部分核验",
@@ -5243,15 +5641,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "lidocaine_patch": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ed8ae528dc92c7746141a9574f7db99a9fea092c5437241cf209170895907670",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "diclofenac_diethylamine": {
       "status": "待核验",
@@ -5261,17 +5661,19 @@
       "unavailable": [],
       "related": [
         "扶他林"
-      ]
+      ],
+      "batch": "audit/batches/08.json"
     },
     "diclofenac": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "4ba3ff4f82ab9896775cf4dbfd4a74fc1bd8f87fedc8366aed5f2a4405ab366e",
       "matched": [],
       "review": [],
       "unavailable": [],
       "related": [
         "扶他林"
-      ]
+      ],
+      "batch": "audit/batches/01.json"
     },
     "celecoxib": {
       "status": "部分核验",
@@ -5295,7 +5697,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/01.json"
     },
     "flurbiprofen_cataplasm": {
       "status": "待核验",
@@ -5303,7 +5706,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "flurbiprofen_axetil": {
       "status": "待核验",
@@ -5311,7 +5715,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "lornoxicam": {
       "status": "待核验",
@@ -5319,7 +5724,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "loxoprofen": {
       "status": "待核验",
@@ -5329,7 +5735,8 @@
       "unavailable": [],
       "related": [
         "洛索洛芬钠"
-      ]
+      ],
+      "batch": "audit/batches/08.json"
     },
     "compound_codeine": {
       "status": "待核验",
@@ -5337,7 +5744,8 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "tramadol": {
       "status": "待核验",
@@ -5345,15 +5753,17 @@
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "oxycodone_cr": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "36ca7d9694bcba46211530465f582936f24c30ef8cf8234b49bb4cf70a1180f7",
       "matched": [],
       "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "batch": "audit/batches/08.json"
     },
     "meloxicam": {
       "status": "部分核验",
@@ -5405,11 +5815,13 @@
       "status": "部分核验",
       "sha256": "914d94c1db9dcb4aefefc8db6511d3875248c9716e5878ab5db3945e2509dc4a",
       "matched": [],
-      "review": [
-        "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra"
+      ]
     },
     "vutrisiran": {
       "status": "部分核验",
@@ -5460,11 +5872,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1"
+      ]
     },
     "us_206192": {
       "status": "部分核验",
@@ -5472,11 +5886,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1"
+      ]
     },
     "us_217026": {
       "status": "部分核验",
@@ -5484,11 +5900,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1"
+      ]
     },
     "us_218276": {
       "status": "部分核验",
@@ -5497,11 +5915,13 @@
         "https://www.fda.gov/media/76860/download",
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600270/YPSN202600270.pdf"
       ],
-      "review": [
-        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ]
     },
     "us_216403": {
       "status": "部分核验",
@@ -5509,11 +5929,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1"
+      ]
     },
     "us_219209": {
       "status": "部分核验",
@@ -5521,11 +5943,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1"
+      ]
     },
     "us_214662": {
       "status": "部分核验",
@@ -5533,11 +5957,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1"
+      ]
     },
     "us_213972": {
       "status": "部分核验",
@@ -5545,11 +5971,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1"
+      ]
     },
     "us_215887": {
       "status": "部分核验",
@@ -5558,11 +5986,13 @@
         "https://www.fda.gov/media/76860/download",
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600227/YPSW202600227.pdf"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1"
+      ]
     },
     "us_214783": {
       "status": "部分核验",
@@ -5570,11 +6000,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1"
+      ]
     },
     "us_217686": {
       "status": "部分核验",
@@ -5593,11 +6025,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1"
+      ]
     },
     "us_218784": {
       "status": "部分核验",
@@ -5605,11 +6039,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1"
+      ]
     },
     "us_209195": {
       "status": "部分核验",
@@ -5617,11 +6053,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1"
+      ]
     },
     "us_215383": {
       "status": "部分核验",
@@ -5630,11 +6068,13 @@
         "https://www.fda.gov/media/76860/download",
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600079/YPSW202600079.pdf"
       ],
-      "review": [
-        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx"
+      ]
     },
     "us_213931": {
       "status": "部分核验",
@@ -5642,11 +6082,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1"
+      ]
     },
     "us_213969": {
       "status": "部分核验",
@@ -5654,11 +6096,13 @@
       "matched": [
         "https://www.fda.gov/media/76860/download"
       ],
-      "review": [
-        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1"
-      ],
+      "review": [],
       "unavailable": [],
-      "related": []
+      "related": [],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1"
+      ]
     },
     "cn_eze_ator": {
       "status": "部分核验",
@@ -5800,17 +6244,18 @@
       "related": []
     },
     "cn_ypsw26_058": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "ee8f830be996b245af13e223be148b2a4729a524cb806a79c4ed6db231ec367c",
       "matched": [],
-      "review": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
-      ],
-      "unavailable": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
-      ],
+      "review": [],
+      "unavailable": [],
       "related": [
         "左氧氟沙星"
+      ],
+      "batch": "audit/batches/08.json",
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf"
       ]
     },
     "cn_ypsw26_064": {
@@ -6238,28 +6683,30 @@
       "related": []
     },
     "cn_ypsw26_253": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "0393199de45895ee5e3238785f3becf4bdcc03a47397f4804d548d26b193fe6d",
       "matched": [],
-      "review": [
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "batch": "audit/batches/08.json",
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf"
-      ],
-      "unavailable": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf"
-      ],
-      "related": []
+      ]
     },
     "cn_ypsw26_254": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "293764c846f7ea4282ee588dcca7401cfe57204a5287e607823938d55eae23e0",
       "matched": [],
-      "review": [
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "batch": "audit/batches/08.json",
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf"
-      ],
-      "unavailable": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf"
-      ],
-      "related": []
+      ]
     },
     "cn_ypsw26_175": {
       "status": "部分核验",
@@ -6302,16 +6749,17 @@
       "related": []
     },
     "cn_ypsw26_093": {
-      "status": "待核验",
+      "status": "部分核验",
       "sha256": "7535ed2467816935aefd8a34a2eb8df96815af4014c3fe0b4c8f9e007431c6a4",
       "matched": [],
-      "review": [
+      "review": [],
+      "unavailable": [],
+      "related": [],
+      "batch": "audit/batches/08.json",
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf"
-      ],
-      "unavailable": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf"
-      ],
-      "related": []
+      ]
     },
     "cn_ypsw26_190": {
       "status": "部分核验",
@@ -6456,14 +6904,14 @@
       "matched": [
         "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600584/YPSW202600584.pdf"
       ],
-      "review": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf"
-      ],
-      "unavailable": [
-        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf"
-      ],
+      "review": [],
+      "unavailable": [],
       "related": [
         "乙酰半胱氨酸"
+      ],
+      "rechecked": "origin-rechecks.json",
+      "prior_review": [
+        "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf"
       ]
     },
     "cn_ypsw26_588": {

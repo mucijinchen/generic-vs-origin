@@ -1,0 +1,84 @@
+{
+  "tocilizumab": {
+    "id": "tocilizumab",
+    "date": "2026-12-15",
+    "conclusion": "中外制药与大阪大学合作研究 IL-6 抑制剂，中外制药于 2005 年在日本推出 Actemra，后经罗氏集团渠道销售。原记录将单独原研归于罗氏有误。",
+    "sources": [
+      {
+        "url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/age04.html",
+        "sha256": "aab20ce76dd973f1bf3bedfb0ce93b7b448fbd278f6c04e355acc70262dd4bb6",
+        "excerpt": "Chugai Pharmaceutical Start of the collaborative research on IL-6 inhibitors (now Actemra) with Osaka University"
+      },
+      {
+        "url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/history06.html",
+        "sha256": "472a10b0a42cfcddbdc2de9ea76ca06e522821646b3e19701e547586a1678cd2",
+        "excerpt": "In 2005, Chugai launched Actemra, the first therapeutic antibody produced in Japan. 15 years since its introduction in Japan, Actemra has grown into a product sold in more than 110 countries worldwide through the channels of the Roche Group."
+      }
+    ]
+  },
+  "oseltamivir": {
+    "id": "oseltamivir",
+    "date": "2026-12-15",
+    "conclusion": "吉利德发明 Tamiflu，1996 年授权罗氏，双方合作开发。罗氏亦参与研发。",
+    "sources": [
+      {
+        "url": "https://www.gilead.com/news/news-details/2005/gilead-and-roche-end-tamiflur-dispute-expanded-collaboration-includes-gilead-role-in-oversight-of-manufacturing-and-commercialization",
+        "sha256": "fe9072a1e4faa1023a596c86d2ff6b3d49a91252c00a0e3b92257e6345b532c4",
+        "excerpt": "Tamiflu, the only oral antiviral for the treatment and prevention of influenza A and B, was invented by Gilead and licensed to Roche in 1996. The companies collaborated on the development of the product"
+      },
+      {
+        "url": "https://www.gilead.com/news/news-details/1999/roche-receives-fda-approval-of-tamiflu-first-pill-to-treat-the-most-common-strains-of-influenza-ab",
+        "sha256": "befb69f37471ebed9ea97a990f6c59b8b8fc112d64b0a7fa33383bc8016bee9d",
+        "excerpt": "TAMIFLU™ (oseltamivir phosphate)"
+      }
+    ]
+  },
+  "bictegravir_taf": {
+    "id": "bictegravir_taf",
+    "date": "2026-12-15",
+    "conclusion": "吉利德披露美国 Biktarvy 三种成分与该片剂规格。无法单独证明首研或大陆进口情况。",
+    "sources": [
+      {
+        "url": "https://www.gilead.com/news/news-details/2024/fda-approves-biktarvy-label-update-with-data-for-pregnant-adults-with-hiv",
+        "sha256": "472f1bccf9c650c8a113cf054c4afd7dabd96eba1db64a2de88a18877af312c0",
+        "excerpt": "Biktarvy ® (bictegravir 50 mg/emtricitabine 200 mg/tenofovir alafenamide 25 mg tablets, B/F/TAF)"
+      }
+    ]
+  },
+  "ceftriaxone": {
+    "id": "ceftriaxone",
+    "date": "2026-12-15",
+    "conclusion": "日本罗氏在日本推出 Rocephin，属头孢菌素类。仅限日本历史信息，首研和中国大陆持有人另核。",
+    "sources": [
+      {
+        "url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/age04.html",
+        "sha256": "aab20ce76dd973f1bf3bedfb0ce93b7b448fbd278f6c04e355acc70262dd4bb6",
+        "excerpt": "Nippon Roche Launched Rocephin, a cephem antibiotic agent (Aug.)"
+      }
+    ]
+  },
+  "granisetron": {
+    "id": "granisetron",
+    "date": "2026-12-15",
+    "conclusion": "日本罗氏曾在日本推出 Kytril 止吐药。仅限日本历史信息，首研和中国大陆持有人另核。",
+    "sources": [
+      {
+        "url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/age05.html",
+        "sha256": "7618de948c73975cc2c547a7c1767e865ce439073e2bddb8007f7cb1c503bdf0",
+        "excerpt": "Nippon Roche Launched Kytril, an anti-emetic agent (Feb.)"
+      }
+    ]
+  },
+  "peginterferon_alpha": {
+    "id": "peginterferon_alpha",
+    "date": "2026-12-15",
+    "conclusion": "日本企业史列 Pegasys 为聚乙二醇干扰素 α-2a，不能扩展到 α-2b。仅限日本历史信息，首研和中国大陆持有人另核。",
+    "sources": [
+      {
+        "url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/age05.html",
+        "sha256": "7618de948c73975cc2c547a7c1767e865ce439073e2bddb8007f7cb1c503bdf0",
+        "excerpt": "Launched Pegasys, peginterferon alfa-2a(genetical recombination) (Dec.)"
+      }
+    ]
+  }
+}

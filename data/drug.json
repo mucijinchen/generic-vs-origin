@@ -201,7 +201,7 @@
       "generic": "托珠单抗",
       "origin_brand": "雅美罗",
       "origin_brand_en": "Actemra",
-      "origin_company": "罗氏",
+      "origin_company": "中外制药（与大阪大学合作研究）",
       "domestic_examples": [
         "托珠单抗注射液（百奥泰）",
         "托珠单抗注射液（丽珠医药）"
@@ -210,11 +210,13 @@
       "forms": [
         "注射液"
       ],
-      "note": "IL-6受体单克隆抗体，原研罗氏",
+      "note": "中外制药与大阪大学合作研究 IL-6 抑制剂，中外制药于 2005 年在日本推出 Actemra，后经罗氏集团渠道销售。",
       "aliases": [
         "Tocilizumab"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.chugai-pharm.co.jp/english/profile/overview/history/age04.html",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "leflunomide",
@@ -5681,7 +5683,7 @@
       "generic": "磷酸奥司他韦",
       "origin_brand": "达菲",
       "origin_brand_en": "Tamiflu",
-      "origin_company": "罗氏",
+      "origin_company": "吉利德（发明）、罗氏（合作开发）",
       "domestic_examples": [
         "磷酸奥司他韦胶囊（东阳光）",
         "磷酸奥司他韦颗粒（宜昌东阳光）"
@@ -5691,12 +5693,14 @@
         "胶囊",
         "颗粒"
       ],
-      "note": "神经氨酸酶抑制剂，原研由吉利德开发、罗氏推广",
+      "note": "吉利德发明 Tamiflu，1996 年授权罗氏，双方合作开发。罗氏亦参与研发。",
       "aliases": [
         "Oseltamivir",
         "奥司他韦"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.gilead.com/news/news-details/2005/gilead-and-roche-end-tamiflur-dispute-expanded-collaboration-includes-gilead-role-in-oversight-of-manufacturing-and-commercialization",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "sofosbuvir",
@@ -8075,12 +8079,13 @@
         "软胶囊",
         "注射剂"
       ],
-      "note": "国产原创，无进口原研。国产原创药物，无进口原研",
+      "note": "医保公示中，恩必普为丁苯酞软胶囊（0.1g），丁苯酞氯化钠注射液另有申报，未列商品名。原研归属及现行批准状态待核。",
       "aliases": [
         "Butylphthalide"
       ],
-      "domestic_original": true,
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600087/YPSN202600087.pdf",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "valproate_magnesium",
@@ -8324,19 +8329,21 @@
     {
       "id": "risperidone_la",
       "generic": "利培酮长效微球注射液",
-      "origin_brand": "善思达",
+      "origin_brand": "",
       "origin_brand_en": "Risperdal Consta",
-      "origin_company": "杨森（Janssen）",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
-        "缓释注射液"
+        "注射剂"
       ],
-      "note": "利培酮的长效微球注射剂型，原研杨森商品名Risperdal Consta，国内以进口为主。",
+      "note": "美国 Risperdal Consta 为利培酮肌注粉剂。撤下与棕榈酸帕利哌酮共用的中文品牌，境内名称待查。 NDA 021346。原研归属及中国批准状态待核。",
       "aliases": [
         "Risperidone long-acting"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "gabapentin",
@@ -9693,27 +9700,29 @@
     {
       "id": "bupropion",
       "generic": "盐酸安非他酮",
-      "origin_brand": "乐孚亭",
+      "origin_brand": "",
       "origin_brand_en": "Wellbutrin",
-      "origin_company": "葛兰素史克",
+      "origin_company": "",
       "domestic_examples": [],
       "category": "神经精神",
       "forms": [
-        "缓释片"
+        "片剂"
       ],
-      "note": "去甲肾上腺素和多巴胺再摄取抑制剂，原研葛兰素史克",
+      "note": "美国 Wellbutrin 属普通片，缓释产品另见 Wellbutrin SR。 NDA 018644。原研归属及中国批准状态待核。",
       "aliases": [
         "Bupropion",
         "安非他酮"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "bupropion_sr",
       "generic": "盐酸安非他酮缓释片",
-      "origin_brand": "悦复隆",
+      "origin_brand": "",
       "origin_brand_en": "Wellbutrin SR",
-      "origin_company": "葛兰素史克",
+      "origin_company": "",
       "domestic_examples": [
         "盐酸安非他酮缓释片（江苏恩华药业）"
       ],
@@ -9721,11 +9730,13 @@
       "forms": [
         "缓释片"
       ],
-      "note": "去甲肾上腺素与多巴胺再摄取抑制剂类抗抑郁药，原研GSK商品名Wellbutrin/Zyban。",
+      "note": "美国 Wellbutrin SR 为盐酸安非他酮缓释片，中文品牌待查。 NDA 020358。原研归属及中国批准状态待核。",
       "aliases": [
         "Bupropion SR"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "paroxetine",
@@ -10939,21 +10950,21 @@
     {
       "id": "glipizide",
       "generic": "格列吡嗪",
-      "origin_brand": "瑞易宁",
+      "origin_brand": "",
       "origin_brand_en": "Glucotrol",
-      "origin_company": "辉瑞",
-      "domestic_examples": [
-        "迪沙（迪沙药业集团）"
-      ],
+      "origin_company": "",
+      "domestic_examples": [],
       "category": "糖尿病",
       "forms": [
-        "控释片"
+        "片剂"
       ],
-      "note": "磺脲类促泌剂，原研辉瑞",
+      "note": "美国 Glucotrol 属普通片，延长释放剂型另见 Glucotrol XL。 NDA 017783。原研归属及中国批准状态待核。",
       "aliases": [
         "Glipizide"
       ],
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.fda.gov/media/76860/download",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "glipizide_er",
@@ -11950,13 +11961,14 @@
       "forms": [
         "胶囊"
       ],
-      "note": "多靶点酪氨酸激酶抑制剂，由正大天晴自主研发，属于国产原创靶向药，没有进口原研品牌。",
+      "note": "医保公示列福可维胶囊 6、8、10、12mg，申报企业为正大天晴药业集团股份有限公司。原研归属及现行批准状态待核。",
       "aliases": [
         "Anlotinib",
         "安罗替尼"
       ],
-      "domestic_original": true,
-      "audit_status": "pending"
+      "audit_status": "partial_pending",
+      "source_url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSN202600231/YPSN202600231.pdf",
+      "verified_on": "2026-12-15"
     },
     {
       "id": "melphalan",

@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-15",
+  "scope": "逐项复现历史证据，不提升原研身份。",
+  "records": {
+    "febuxostat": {
+      "generic": "非布司他片",
+      "evidence": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "http": 200,
+          "sha256": "5bdf98b49c346125d92cf60a1eb67727da4d11744ab2462b9e5a04c5d25e364a",
+          "fields": {
+            "number": "EMEA/H/C/000777",
+            "name": "Adenuric",
+            "active": "febuxostat",
+            "area": "Gout"
+          },
+          "conclusion": "EMA 人用药目录中商品名和治疗领域与原摘录相符。"
+        }
+      ]
+    },
+    "sevelamer": {
+      "generic": "碳酸司维拉姆",
+      "evidence": [
+        {
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/renagel",
+          "http": 200,
+          "sha256": "90abfee7d8ecb2510d8e5a6f05284529c9e2a01996fa0cdf6dd48ef1878e7f33",
+          "fields": {
+            "product": "Renagel",
+            "salt": "active substance sevelamer hydrochloride"
+          },
+          "conclusion": "EMA 产品页支持对应盐型，两盐分开处理。"
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/renvela",
+          "http": 200,
+          "sha256": "1d9a2bf2a044222ccb46e1c3626f46bae2d9ada89ffe57f4f9d57a168345e3fc",
+          "fields": {
+            "product": "Renvela",
+            "salt": "active substance sevelamer carbonate"
+          },
+          "conclusion": "EMA 产品页支持对应盐型，两盐分开处理。"
+        }
+      ]
+    },
+    "ilaprazole": {
+      "generic": "艾普拉唑",
+      "evidence": [
+        {
+          "url": "https://www.ilyang.co.kr/sub/rnd/pipeline?language=en",
+          "http": 200,
+          "sha256": "257df72262172d6d849fd8bda5ea46cede0ad658d8959604d0c3e6fd3b09e7e9",
+          "fields": {
+            "brand": "“Noltec tab”(Ilaprazole)",
+            "region": "was launched in Korea"
+          },
+          "conclusion": "一养药品研发页称 Noltec 先在中国亮相、后在韩国上市，不能由此推断中国持有人。"
+        }
+      ]
+    },
+    "resmetirom": {
+      "generic": "Resmetirom",
+      "evidence": [
+        {
+          "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra",
+          "http": 200,
+          "sha256": "4d5f71c2d527808be06fb5bfb86e2bf56e8e60f832ac34e7ce190fbc31daa872",
+          "fields": {
+            "ingredient": "Rezdiffra contains the active substance resmetirom.",
+            "form": "available as tablets",
+            "approval": "conditional marketing authorisation valid throughout the EU on 18 August 2025",
+            "holder": "Madrigal Pharmaceuticals EU Limited"
+          },
+          "conclusion": "EMA 产品页支持成分、片剂、欧盟附条件许可及持有人。"
+        }
+      ]
+    },
+    "us_214070": {
+      "generic": "Albuterol sulfate; budesonide",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:AIRSUPRA&limit=1",
+          "http": 200,
+          "sha256": "cd43df48bab1f5a9a08369902a3dc808723da8acbbbb29c3bacaf08b49ec0818",
+          "fields": {
+            "brand": [
+              "AIRSUPRA"
+            ],
+            "application": [
+              "NDA214070"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE AIRSUPRA is indicated for the as-needed treatment or prevention of bronchoconstriction and to reduce the risk of exacerbations in patients with asthma 18 years of age and older. AIRSUPRA is a combination of albuterol, a beta 2 -adrenergic agonist and budesonide, a corticosteroid, indicated for the as-needed treatment or prevention of bronc"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_206192": {
+      "generic": "Cobimetinib fumarate",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:COTELLIC&limit=1",
+          "http": 200,
+          "sha256": "f4d8853c7a7e5df58e7449f8af984b73128cf6c6615d1f4de04cb57e20f63fd9",
+          "fields": {
+            "brand": [
+              "Cotellic"
+            ],
+            "application": [
+              "NDA206192"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE COTELLIC ® is a kinase inhibitor indicated: For the treatment of adult patients with unresectable or metastatic melanoma with a BRAF V600E or V600K mutation, in combination with vemurafenib. ( 1.1 , 14.1 ) As a single agent for the treatment of adult patients with histiocytic neoplasms. ( 1.2 , 14.2 ) 1.1 Unresectable or Metastatic Melanom"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_217026": {
+      "generic": "Trofinetide",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:DAYBUE&limit=1",
+          "http": 200,
+          "sha256": "96871c63bcc6edfb6c8eed1029711a6023f0a4a99eefa363d674f7f28fc76526",
+          "fields": {
+            "brand": [
+              "Daybue",
+              "Daybue Stix"
+            ],
+            "application": [
+              "NDA217026",
+              "NDA219884"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE DAYBUE and DAYBUE STIX are indicated for the treatment of Rett syndrome in adults and pediatric patients 2 years of age and older. DAYBUE and DAYBUE STIX are indicated for the treatment of Rett syndrome in adults and pediatric patients 2 years of age and older. ( 1 )"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_218276": {
+      "generic": "Iptacopan hydrochloride",
+      "evidence": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "http": 200,
+          "sha256": "5bdf98b49c346125d92cf60a1eb67727da4d11744ab2462b9e5a04c5d25e364a",
+          "fields": {
+            "number": "EMEA/H/C/005764",
+            "name": "Fabhalta",
+            "active": "iptacopan hydrochloride monohydrate",
+            "area": "Hemoglobinuria, Paroxysmal"
+          },
+          "conclusion": "EMA 人用药目录中商品名和治疗领域与原摘录相符。"
+        }
+      ]
+    },
+    "us_216403": {
+      "generic": "Sparsentan",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:FILSPARI&limit=1",
+          "http": 200,
+          "sha256": "35862341500569cf4dc00263ac43773b8c0035faa0cfd1e9813e24937dda9003",
+          "fields": {
+            "brand": [
+              "FILSPARI"
+            ],
+            "application": [
+              "NDA216403"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE FILSPARI is an endothelin and angiotensin II receptor antagonist indicated: • To slow kidney function decline in adults with primary immunoglobulin A nephropathy (IgAN) who are at risk for disease progression ( 1.1 , 12.1 , 14.1 ). • To reduce proteinuria in adult and pediatric patients aged 8 years and older with focal segmental glomerulo"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_219209": {
+      "generic": "Suzetrigine",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:JOURNAVX&limit=1",
+          "http": 200,
+          "sha256": "6e952da249735fcc380cad086069107e8efcf1f1e911bdb442ec74995f6c8a18",
+          "fields": {
+            "brand": [
+              "JOURNAVX"
+            ],
+            "application": [
+              "NDA219209"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE JOURNAVX is indicated for the treatment of moderate to severe acute pain, including postoperative pain, in adults. JOURNAVX is a sodium channel blocker indicated for the treatment of moderate to severe acute pain, including postoperative pain, in adults. ( 1 )"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_214662": {
+      "generic": "Maralixibat chloride",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:LIVMARLI&limit=1",
+          "http": 200,
+          "sha256": "62b4c5dc50e5914233bfe0f046253fbf99c52fd53b88412c37f7b8a3cc10ff20",
+          "fields": {
+            "brand": [
+              "Livmarli"
+            ],
+            "application": [
+              "NDA214662",
+              "NDA219485"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE LIVMARLI is an ileal bile acid transporter (IBAT) inhibitor indicated for: • the treatment of cholestatic pruritus in patients 3 months of age and older with Alagille syndrome (ALGS). ( 1.1 ) • the treatment of cholestatic pruritus in patients 12 months of age and older with progressive familial intrahepatic cholestasis (PFIC). ( 1.2 ) o L"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_213972": {
+      "generic": "Probenecid; sulopenem etzadroxil",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ORLYNVAH&limit=1",
+          "http": 200,
+          "sha256": "978d3445957847b06371db9607cceecf39e1d185d98a858e4695bcdb0de64211",
+          "fields": {
+            "brand": [
+              "ORLYNVAH"
+            ],
+            "application": [
+              "NDA213972"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE ORLYNVAH, a combination of sulopenem etzadroxil, a penem antibacterial, and probenecid, a renal tubular transport inhibitor, is indicated for the treatment of uncomplicated urinary tract infections (uUTI) caused by the designated microorganisms Escherichia coli, Klebsiella pneumoniae, or Proteus mirabilis in adult women who have limited or"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_215887": {
+      "generic": "Tofersen",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:QALSODY&limit=1",
+          "http": 200,
+          "sha256": "40fcd8b4588661f46eaa69fab4232875a5f4d29822b7713b5d23591a6e15be34",
+          "fields": {
+            "brand": [
+              "QALSODY"
+            ],
+            "application": [
+              "NDA215887"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE QALSODY is indicated for the treatment of amyotrophic lateral sclerosis (ALS) in adults who have a mutation in the superoxide dismutase 1 ( SOD1 ) gene. This indication is approved under accelerated approval based on reduction in plasma neurofilament light chain (NfL) observed in patients treated with QALSODY [see Clinical Studies ( 14 )] "
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_214783": {
+      "generic": "Belumosudil mesylate",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:REZUROCK&limit=1",
+          "http": 200,
+          "sha256": "5403f37e5e09894499b480b1f34c2c72d6f20573fb3c0c00f623d7a8dba64585",
+          "fields": {
+            "brand": [
+              "Rezurock"
+            ],
+            "application": [
+              "NDA214783"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE REZUROCK is indicated for the treatment of adult and pediatric patients 12 years and older with chronic graft-versus-host disease (chronic GVHD) after failure of at least two prior lines of systemic therapy. REZUROCK is a kinase inhibitor indicated for the treatment of adult and pediatric patients 12 years and older with chronic graft-vers"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_216993": {
+      "generic": "Quizartinib dihydrochloride",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VANFLYTA&limit=1",
+          "http": 200,
+          "sha256": "fdeae027936f2b18a3262da19b8f05f18b9fb8975c57d1ab1c51f9be82c3c22c",
+          "fields": {
+            "brand": [
+              "VANFLYTA"
+            ],
+            "application": [
+              "NDA216993"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE VANFLYTA is indicated in combination with standard cytarabine and anthracycline induction and cytarabine consolidation, and as maintenance monotherapy following consolidation chemotherapy, for the treatment of adult patients with newly diagnosed acute myeloid leukemia (AML) that is FLT3 internal tandem duplication (ITD)-positive as detecte"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_218784": {
+      "generic": "Vorasidenib",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VORANIGO&limit=1",
+          "http": 200,
+          "sha256": "cfc653966fb6a8e53d6efcf2a479f163c969bc10a026cced4b3339e2249c4b33",
+          "fields": {
+            "brand": [
+              "VORANIGO"
+            ],
+            "application": [
+              "NDA218784"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE VORANIGO is indicated for the treatment of adult and pediatric patients 12 years and older with Grade 2 astrocytoma or oligodendroglioma with a susceptible isocitrate dehydrogenase-1 (IDH1) or isocitrate dehydrogenase-2 (IDH2) mutation, as detected by an FDA-approved test, following surgery including biopsy, sub-total resection, or gross t"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_209195": {
+      "generic": "Sofosbuvir; velpatasvir; voxilaprevir",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:VOSEVI&limit=1",
+          "http": 200,
+          "sha256": "7222966a750b59e25203602b7b825955153f47e16f035b6698d8ac010578cd96",
+          "fields": {
+            "brand": [
+              "Vosevi"
+            ],
+            "application": [
+              "NDA209195"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE VOSEVI is indicated for the treatment of adult patients with chronic hepatitis C virus (HCV) infection without cirrhosis or with compensated cirrhosis (Child-Pugh A) who have [see Dosage and Administration (2.2) and Clinical Studies (14) ]: genotype 1, 2, 3, 4, 5, or 6 infection and have previously been treated with an HCV regimen containi"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_215383": {
+      "generic": "Belzutifan",
+      "evidence": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+          "http": 200,
+          "sha256": "5bdf98b49c346125d92cf60a1eb67727da4d11744ab2462b9e5a04c5d25e364a",
+          "fields": {
+            "number": "EMEA/H/C/005636",
+            "name": "Welireg",
+            "active": "belzutifan",
+            "area": "Carcinoma, Renal Cell;von Hippel-Lindau Disease"
+          },
+          "conclusion": "EMA 人用药目录中商品名和治疗领域与原摘录相符。"
+        }
+      ]
+    },
+    "us_213931": {
+      "generic": "Tenapanor hydrochloride",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:XPHOZAH&limit=1",
+          "http": 200,
+          "sha256": "66e95148efa3939bd81f5bb3b4931f1133c82b95371e9f2e7d43a8925620eeeb",
+          "fields": {
+            "brand": [
+              "XPHOZAH 10 mg",
+              "XPHOZAH 20 mg",
+              "XPHOZAH 30 mg"
+            ],
+            "application": [
+              "NDA213931"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE XPHOZAH is indicated to reduce serum phosphorus in adults with chronic kidney disease (CKD) on dialysis as add-on therapy in patients who have an inadequate response to phosphate binders or who are intolerant of any dose of phosphate binder therapy. XPHOZAH is a sodium hydrogen exchanger 3 (NHE3) inhibitor indicated to reduce serum phospho"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "us_213969": {
+      "generic": "Lonafarnib",
+      "evidence": [
+        {
+          "url": "https://api.fda.gov/drug/label.json?search=openfda.brand_name:ZOKINVY&limit=1",
+          "http": 200,
+          "sha256": "b1b58716238a31234427617f8518620ac55b1021012c77cad219cc22e2599bac",
+          "fields": {
+            "brand": [
+              "Zokinvy"
+            ],
+            "application": [
+              "NDA213969"
+            ],
+            "excerpt": "1 INDICATIONS AND USAGE ZOKINVY is indicated in patients 12 months of age and older with a body surface area (BSA) of 0.39 m 2 and above: To reduce the risk of mortality in Hutchinson-Gilford Progeria Syndrome (HGPS) For the treatment of processing-deficient Progeroid Laminopathies with either: Heterozygous LMNA mutation with progerin-like protein accumulation Ho"
+          },
+          "conclusion": "openFDA 标签含目标 NDA，适应症原摘录复现，仅支持分类。"
+        }
+      ]
+    },
+    "cn_ypsw26_058": {
+      "generic": "左氧氟沙星口服溶液",
+      "evidence": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600058/YPSW202600058.pdf",
+          "http": 200,
+          "sha256": "c809d1f06616a59d22acef59816a2b6eb392bbf198cdeb562e300fe3ad6620d4",
+          "fields": {
+            "name": "左氧氟沙星口服溶液",
+            "brand": "",
+            "holder": "湖北欣泽霏药业有限公司",
+            "registration": "化药3类",
+            "numbers": [
+              "H20244312"
+            ],
+            "indication": "左氧氟沙星口服溶液可用于由下列细菌的敏感菌株所引起的下列轻、中、重度感染。1.医院获得性肺炎；2.社区获得性肺炎；3.急性细菌性鼻窦炎；4.慢性支气管炎的急性细菌性发作；5.复杂性皮肤及皮肤结构感染；6.非复杂性皮肤及皮肤软组织感染；7.慢性细菌性前列腺炎；8.复杂性尿路感染；9.急性肾盂肾炎；10.非复杂性尿路感染；11.吸入性炭疽（暴露后）"
+          },
+          "conclusion": "国家医保局申报公示复现，持有人栏含授权企业，不能证明首研身份或当前有效注册。"
+        }
+      ]
+    },
+    "cn_ypsw26_253": {
+      "generic": "苯丁酸钠颗粒",
+      "evidence": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600253/YPSW202600253.pdf",
+          "http": 200,
+          "sha256": "ebbe26931e17282f6c3e3496e5853f2d5e8ec1a88b6b3d637b7291d7cbc80ff3",
+          "fields": {
+            "name": "苯丁酸钠颗粒",
+            "brand": "瑞本纳平",
+            "holder": "兆科药业（广州）有限公司",
+            "registration": "化学药品3类",
+            "numbers": [
+              "H20213365"
+            ],
+            "indication": "作为辅助治疗药物，用于氨基甲酰磷酸合成酶缺乏症、鸟氨酸氨甲酰基转移酶缺乏症或精氨基琥珀酸合成酶缺乏症引起的尿素循环异常患者。本品适用于所有新生儿期（出生28天内）出现完全酶缺乏症的患者，也适用于有高血氨性脑病病史的迟发型（部分酶缺乏症，发生于出生1个月后）患者。"
+          },
+          "conclusion": "国家医保局申报公示复现，持有人栏含授权企业，不能证明首研身份或当前有效注册。"
+        }
+      ]
+    },
+    "cn_ypsw26_254": {
+      "generic": "玛仕度肽注射液",
+      "evidence": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600254/YPSW202600254.pdf",
+          "http": 200,
+          "sha256": "5691308e8dbc7d46041a6bf819f53c67654ea3c802a69f57ef23c6669ab1dcb2",
+          "fields": {
+            "name": "玛仕度肽注射液",
+            "brand": "",
+            "holder": "信达生物制药（苏州）有限公司",
+            "registration": "化学药品1类",
+            "numbers": [
+              "H20269105"
+            ],
+            "indication": "本品适用于成人2型糖尿病患者的血糖控制：1.单药治疗-单纯饮食控制和运动干预后血糖仍控制不佳的成人2型糖尿病患者；2.联合治疗-在饮食控制和运动基础上，接受二甲双胍和/或磺脲类药物、接受二甲双胍和/或钠-葡萄糖共转运蛋白2抑制剂（SGLT2i）类药物治疗血糖仍控制不佳的成人2型糖尿病患者。"
+          },
+          "conclusion": "国家医保局申报公示复现，持有人栏含授权企业，不能证明首研身份或当前有效注册。"
+        }
+      ]
+    },
+    "cn_ypsw26_093": {
+      "generic": "斯鲁利单抗注射液",
+      "evidence": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600093/YPSW202600093.pdf",
+          "http": 200,
+          "sha256": "63833c41815144b8028489641625fdd7ea87831a4cc6a3bcbc1670fca6eeffe7",
+          "fields": {
+            "name": "斯鲁利单抗注射液",
+            "brand": "汉斯状",
+            "holder": "上海复宏瑞霖生物技术有限公司",
+            "registration": "治疗用生物制品1类",
+            "indication": "【1】胃癌：本品联合奥沙利铂和替吉奥用于肿瘤PD-L1表达CPS≥5的可手术切除的胃癌新辅助及手术后本品单药辅助治疗。【2】小细胞",
+            "numbers": []
+          },
+          "conclusion": "国家医保局申报公示复现，持有人栏含授权企业，不能证明首研身份或当前有效注册。原证据未记录批准文号，需另查 NMPA。"
+        }
+      ]
+    },
+    "cn_ypsw26_584": {
+      "generic": "乙酰半胱氨酸口服溶液",
+      "evidence": [
+        {
+          "url": "https://www.nhsa.gov.cn/attach/Ypsn2026/YPSW202600595/YPSW202600595.pdf",
+          "http": 200,
+          "sha256": "0448fb42b0486b5238dbcc2b77cb3fb70e22befe4ad11c171256930ad8cd5d08",
+          "fields": {
+            "name": "乙酰半胱氨酸口服溶液",
+            "brand": "",
+            "holder": "舒美奇成都生物科技有限公司",
+            "registration": "化药3类",
+            "indication": "适用于慢性支气管炎等咳嗽有粘痰而不易咳出的患者。",
+            "numbers": []
+          },
+          "conclusion": "国家医保局申报公示复现，持有人栏含授权企业，不能证明首研身份或当前有效注册。原证据未记录批准文号，需另查 NMPA。"
+        }
+      ]
+    }
+  }
+}
