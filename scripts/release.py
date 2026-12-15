@@ -42,8 +42,13 @@ def verify(p, fetch, *, as_of=None):
         if fetch:
             assert check_snapshot(url,fetch_proof(url,allowed),proof), 'material evidence change'
     assert set(evidence['fields'])<=supported
+    if 'submission' in evidence:
+        from intake import gate
+        gate(row,evidence)
+        assert p['base']==evidence['submission']['base']
     if 'generic' in row:
-        if row['audit_status']=='us_scope':us_gate(row,evidence)
+        if 'submission' in evidence and row['audit_status']!='cn_scope':pass
+        elif row['audit_status']=='us_scope':us_gate(row,evidence)
         else:clinical_gate(row,evidence)
         assert evidence['field_evidence'] and row['verified_on']==evidence['date']
         for field,detail in evidence['field_evidence'].items():
@@ -58,6 +63,8 @@ def verify(p, fetch, *, as_of=None):
                 assert maker=='TP-Link' and row['bar']==[maker+' '+model] and row['origin_traits']==spec
     assert row['source_url'] in evidence['urls']
     changed={k for k in row if k not in ['id','audit_status','verified_on','audit_scope','markers','source_url','second_url'] and row[k]}
+    if 'submission' in evidence and evidence['before']:
+        changed={k for k in changed if evidence['before'].get(k)!=row[k]}
     assert changed<=supported, changed-supported
 
 def run():

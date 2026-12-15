@@ -15,7 +15,7 @@ wbca.cde.org.cn www.nhsa.gov.cn www.fda.gov api.fda.gov www.accessdata.fda.gov
 dailymed.nlm.nih.gov www.pmda.go.jp www.ema.europa.eu
 """.split())
 SUPPLIERS = frozenset("""
-www.mi.com www.hakko.com www.tp-link.com www.osha.gov www.bosch-professional.com
+pim.mitutoyo.com www.mi.com www.hakko.com www.tp-link.com www.osha.gov www.bosch-professional.com
 www.fluke.com next.henkel-adhesives.com www.henkel-adhesives.com www.3m.com
 www.knipex.com www.blum.com www.michelinman.com www.zwilling.com www.staedtler.com
 www.petzl.com www.kaercher.com www.mitutoyo.com www.sandvik.coromant.com
@@ -79,6 +79,9 @@ def span_values(body):
 
 def extract(url,body,spec):
     typ=spec['kind']
+    if typ in ("ema_smpc","ema_biosimilar","mitutoyo_row"):
+        from intake import extract_review
+        return extract_review(url,body,spec)
     if typ=='nhsa_application':
         require(host(url)=='www.nhsa.gov.cn','wrong jurisdiction')
         code=spec['code']

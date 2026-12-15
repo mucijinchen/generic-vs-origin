@@ -1,0 +1,10 @@
+[
+ {"id":"eu_secukinumab","decision":"reviewed","date":"2026-12-15","base":null,"kind":"ema_smpc","brand":"Cosentyx","ingredient":"secukinumab","holder":"Novartis Europharm Limited","indication":"Cosentyx, alone or in combination with methotrexate (MTX), is indicated for the treatment of active psoriatic arthritis in adult patients","presentations":[
+ ["Cosentyx 150 mg solution for injection in pre-filled syringe","Each pre-filled syringe contains 150 mg secukinumab in 1 ml.","Cosentyx is to be administered by subcutaneous injection."],
+ ["Cosentyx 150 mg powder for solution for injection","Each vial of powder contains 150 mg secukinumab.","Cosentyx is to be administered by subcutaneous injection."]]},
+ {"id":"eu_ustekinumab","decision":"reviewed","date":"2026-12-15","base":null,"kind":"ema_smpc","brand":"Stelara","ingredient":"ustekinumab","holder":"Janssen-Cilag International NV","indication":"STELARA, alone or in combination with MTX, is indicated for the treatment of active psoriatic arthritis in adult patients","presentations":[
+ ["STELARA 130 mg concentrate for solution for infusion","Each vial contains 130 mg ustekinumab in 26 mL (5 mg/mL).","STELARA 130 mg is for intravenous use only."],
+ ["STELARA 45 mg solution for injection","Each vial contains 45 mg ustekinumab in 0.5 mL.","STELARA 45 mg vials or 45 mg and 90 mg pre-filled syringes are for subcutaneous injection only."]]},
+ {"id":"etanercept","decision":"reviewed","date":"2026-12-15","base":"d11ad98d69759015e6d764cb9bd9adf6102d4cdf5edd777e7c9e12d5552d5fba","kind":"ema_biosimilar","brand":"Benepali","reference":"Enbrel","ingredient":"etanercept"},
+ {"id":"vernier_caliper","decision":"reviewed","date":"2026-12-15","base":"19461e509c1b48eb3aca77ea58c0575d0602772ae08d0fa051e31c38f5f2036b","kind":"mitutoyo_row","model":"500-196-32","Range":"0-150mm","Resolution":"0.01mm","Accuracy":"±0.02mm","Repeatability":"0.01mm"}
+]
