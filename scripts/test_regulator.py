@@ -1,6 +1,9 @@
 import unittest
+import io
+import zipfile
+import hashlib
 from urllib.error import HTTPError
-from regulator import retrieve, collect, ROOTS
+from regulator import retrieve, collect, ROOTS, docx_tables, inspect_notice_attachments
 
 
 class RegulatorTest(unittest.TestCase):
@@ -52,6 +55,64 @@ class RegulatorTest(unittest.TestCase):
         self.assertNotIn('https://www.cde.org.cn/files/final.docx', called)
         self.assertIn('https://www.cde.org.cn/files/final.docx',
                       result['notices'][final]['attachments'])
+
+
+    @staticmethod
+    def fixture(xml=None):
+        if xml is None:
+            xml = ('<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
+                   '<w:body><w:tbl><w:tr><w:tc><w:p><w:r><w:t>品名</w:t></w:r></w:p></w:tc>'
+                   '<w:tc><w:p><w:r><w:t>规格</w:t></w:r></w:p></w:tc></w:tr>'
+                   '<w:tr><w:tc><w:p><w:r><w:t>测试</w:t></w:r><w:r><w:t>品</w:t></w:r></w:p></w:tc>'
+                   '<w:tc><w:tcPr><w:vMerge/></w:tcPr><w:p/></w:tc></w:tr>'
+                   '</w:tbl></w:body></w:document>')
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, 'w') as archive:
+            archive.writestr('word/document.xml', xml)
+        return buf.getvalue()
+
+    def test_docx_preserves_cells_and_merge_flags(self):
+        tables = docx_tables(self.fixture())
+        self.assertEqual(tables[0][0], [{'text': '品名', 'merged': False},
+                                        {'text': '规格', 'merged': False}])
+        self.assertEqual(tables[0][1], [{'text': '测试品', 'merged': False},
+                                        {'text': '', 'merged': True}])
+
+    def test_docx_rejects_entity_declarations(self):
+        with self.assertRaises(ValueError):
+            docx_tables(self.fixture('<!DOCTYPE x [<!ENTITY a "bad">]><x/>'))
+
+    def test_docx_only_explicit_final_notice_and_bounded(self):
+        body = self.fixture()
+        called = []
+        def fetch(url, domains):
+            called.append(url)
+            return body
+        root = 'https://www.cde.org.cn'
+        final = '国家药监局关于发布仿制药参比制剂目录（第五十三批）的通告（2022年第23号）'
+        details = {
+            root + '/draft': dict(title=final + '征求意见稿', consultation=True,
+                                   attachments={root + '/draft.docx': '目录.docx'}),
+            root + '/policy': dict(title='关于发布参比制剂遴选程序的公告', consultation=False,
+                                    attachments={root + '/policy.docx': '附件.docx'}),
+            root + '/final': dict(title=final, consultation=False,
+                                   attachments={root + '/one.docx': '附件.docx',
+                                                root + '/two.docx': '附件.docx',
+                                                root + '/three.docx': '附件.docx'})}
+        result = inspect_notice_attachments(details, fetch)
+        self.assertEqual(called, [root + '/one.docx', root + '/two.docx'])
+        self.assertEqual(result[called[0]]['sha256'], hashlib.sha256(body).hexdigest())
+        self.assertEqual(result[called[0]]['status'], '仅表格线索')
+        self.assertEqual(result[called[0]]['notice_url'], root + '/final')
+        self.assertNotIn('approved', result[called[0]])
+
+    def test_bad_attachment_retains_error_without_data(self):
+        url = 'https://www.cde.org.cn/bad.docx'
+        details = {'notice': dict(title='国家药监局关于发布仿制药参比制剂目录（第五十三批）的通告',
+                                  consultation=False, attachments={url: '附件.docx'})}
+        result = inspect_notice_attachments(details, lambda *_: b'<html>error</html>')
+        self.assertEqual(result[url]['status'], '附件待重查')
+        self.assertNotIn('tables', result[url])
 
 
 if __name__ == '__main__':
