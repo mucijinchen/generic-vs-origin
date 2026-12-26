@@ -21,6 +21,7 @@ DOMAINS = {'www.cde.org.cn', 'www.nmpa.gov.cn', 'english.nmpa.gov.cn',
            'datasearch.nmpa.gov.cn', 'wbca.cde.org.cn'}
 ROOTS = {k: feeds[k] for k in ('NMPA', 'NMPA英文', 'CDE')}
 ROOTS['药品查询'] = 'https://www.nmpa.gov.cn/datasearch/home-index.html'
+ROOTS['NMPA公告'] = 'https://www.nmpa.gov.cn/xxgk/ggtg/index.html'
 
 
 class NoticeLinks(HTMLParser):
@@ -429,13 +430,26 @@ def _inspect_file(url, read, *, expected_heading=None, historical=False):
 
 def _blocked_attachments(details, blocked_links=()):
     blocked = set(blocked_links)
+    owners = {}
     for notice in details.values():
         blocked.update(notice.get('blocked', []))
         if (notice['consultation'] or _draft(notice['title'], unquote(notice.get('url', '')))
                 or notice.get('blocked_notice') or _conflict(notice)):
             blocked.update(notice.get('attachments', {}))
+        title = _key(notice['title'])
         for link, label in notice.get('attachments', {}).items():
             if _draft(label, unquote(link)):
+                blocked.add(link)
+            if not _final(title):
+                continue
+            # Do not let a duplicate URL erase a different batch or announcement.
+            if owners.setdefault(link, title) != title:
+                blocked.add(link)
+            numbers = re.findall(r'20[0-9]{2}年第[0-9]+号', _key(label))
+            batches = re.findall(r'第[一二三四五六七八九十百千万〇零0-9]+批', _key(label))
+            if (any('(' + b + ')' not in title for b in batches) or
+                    any('(' + n + ')' not in title and n != notice.get('attachment_number')
+                        for n in numbers) and ('年第' in title or notice.get('attachment_number'))):
                 blocked.add(link)
     return blocked
 
@@ -536,8 +550,20 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch
     ordered = sorted(candidates, key=priority)
     # Keep one global ceiling of six detail pages and two DOCX attempts.
     # When no national DOCX is available, prefer actual reprints to policy links.
-    first = [u for u in ordered if priority(u) == 0][:6]
-    details = {u: read_notice(u) for u in first}
+    details, paused = {}, set()
+
+    def visit(url):
+        domain = urlsplit(url).hostname
+        if domain in paused or url in details:
+            return
+        details[url] = read_notice(url)
+        if details[url].get('reason') in ('401', '403', '412', '429'):
+            paused.add(domain)
+
+    for url in ordered:
+        if len(details) >= 6 or priority(url) != 0:
+            break
+        visit(url)
     review = {}
     if (reprint_fetch is not None and len(details) < 6
             and not _eligible_attachments(details, blocked)):
@@ -549,9 +575,12 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch
                       for row in [*roots.values(), *details.values()])
         exclude = _blocked_attachments(details, blocked) | set(details)
         fallback = discover_reprints(reprint_fetch, 6 - len(details),
-                                      issuer_fetch=None if refused else fetch,
+                                      issuer_fetch=None if refused or 'www.nmpa.gov.cn' in paused else fetch,
                                       exchange_fetch=None if refused else exchange_fetch,
+                                      current_fetch=fetch if require_catalogue and fetch is download else None,
                                       exclude=exclude)
+        if fallback['current']:
+            roots['近期候选'] = fallback['current']
         if fallback['exchange']:
             roots['交流中心转载'] = fallback['exchange']
         roots['陕西省药监局转载'] = fallback['index']
@@ -561,8 +590,7 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch
         for url in ordered:
             if len(details) >= 6:
                 break
-            if url not in details:
-                details[url] = read_notice(url)
+            visit(url)
         review = inspect_notice_attachments(details, fetch, blocked_links=blocked,
                                              require_catalogue=require_catalogue)
     return dict(date=datetime.date.today().isoformat(), roots=roots, notices=details,

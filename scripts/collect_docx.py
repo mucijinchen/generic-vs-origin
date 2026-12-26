@@ -56,6 +56,9 @@ def _chain(report, url, doc, blocked):
 
 def coverage(report):
     docs = report['attachment_review']
+    candidate = report['roots'].get('近期候选', {}).get('observation')
+    if candidate is not None and (len(docs) != 1 or candidate.get('status') != '仅表格线索'):
+        return {}
     if not 0 < len(docs) <= 2 or len(report['notices']) > 6:
         return {}
     try:
@@ -89,6 +92,9 @@ def main():
     for name, root in report['roots'].items():
         code = root.get('http_status') or root.get('reason', '')
         print(name, root['status'], code, 'leads', len(root['leads']))
+        if name == '近期候选':
+            observation = root.get('observation', {})
+            print('来源 近期候选，仅待核查', observation.get('status'), observation.get('sha256'))
         if root.get('issuer_check'):
             item = root['issuer_check']
             print('国家站公告详情', item['status'], item.get('reason', ''))

@@ -288,7 +288,8 @@ def _issuer(index, fetch, exclude):
     return None, None
 
 
-def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_fetch=None):
+def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_fetch=None,
+                      current_fetch=None):
     index = dict(url=ROOT, status='待重查', leads={}, pages=[], source=SOURCE,
                  unverified_national_links={})
     details, pending, review = {}, {}, {}
@@ -330,6 +331,15 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
             elif notice['reason'] in ('401', '403', '412', '429'):
                 break
 
+    # One candidate may use the second slot, never the primary-source gate.
+    current = None
+    if (current_fetch and exchange_fetch and len(details) < limit and
+            any(ISSUER_FILE.fullmatch(link) and link not in blocked for link in pending)):
+        from current_docx import locate
+        current, hint = locate(current_fetch, index, blocked | set(pending))
+        if hint is not None:
+            details[hint['url']] = hint
+
     for url, title in candidates:
         if len(details) >= limit:
             break
@@ -355,7 +365,7 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
             notice.update(blocked_notice=True, status='待重查', reason='附件归属冲突')
     issuer_denied = False
     for link, (notice, heading) in pending.items():
-        if len(review) >= 2:
+        if len(review) >= 2 or (review and current and current.get('file')):
             break
         if link in blocked or notice.get('blocked_notice'):
             continue
@@ -374,4 +384,10 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
         if notice['url'] == index.get('issuer_check', {}).get('url'):
             index['issuer_check'] = dict(url=notice['url'], title=notice['title'],
                                          status=item['status'])
-    return dict(index=index, exchange=exchange, notices=details, attachment_review=review)
+    if (current and current.get('file') and not issuer_denied and len(review) == 1
+            and current['file'] not in blocked and current['file'] not in review
+            and next(iter(review.values()))['status'] == '仅表格线索'):
+        from current_docx import inspect_candidate
+        inspect_candidate(current, current_fetch)
+    return dict(index=index, exchange=exchange, current=current,
+                notices=details, attachment_review=review)
