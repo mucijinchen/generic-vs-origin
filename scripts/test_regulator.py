@@ -956,5 +956,40 @@ class ReprintTests(unittest.TestCase):
                          ['attachment_review'])
 
 
+    def test_index_gateway_errors_have_one_shared_retry_budget(self):
+        from shaanxi import CENTER_LISTS, _center_index
+        from unittest.mock import patch
+        calls = []
+        def transient(url, _):
+            calls.append(url)
+            if len(calls) in (1, 3, 4, 5):
+                raise HTTPError(url, 502, '', {}, None)
+            return b'<html></html>'
+        with patch('shaanxi.time.sleep') as pause:
+            root = _center_index(transient)
+        self.assertEqual(calls, [CENTER_LISTS[0]] * 2 + [CENTER_LISTS[1]] * 2)
+        self.assertEqual(pause.call_count, 2)
+        self.assertEqual(root['pages'][0]['retries'], [dict(http_status=502, delay=2)])
+        self.assertEqual(root['pages'][1]['reason'], '502')
+
+    def test_index_recovers_without_retrying_restricted_or_deferred_responses(self):
+        from shaanxi import _center_index
+        from unittest.mock import patch
+        for code, delay, expected in ((502, '3', [3, 4]), (503, '31', []), (503, 'later', []),
+                                      (401, '', []), (403, '', []), (412, '', []), (429, '', [])):
+            calls = []
+            def fetch(url, _):
+                calls.append(url)
+                if len(calls) <= 2:
+                    raise HTTPError(url, code, '', {'Retry-After': delay}, None)
+                return ''.join(f'<a href="{self.center.replace("123", i)}">{self.numbered}</a>'
+                               for i in ('124', '125')).encode()
+            with patch('shaanxi.time.sleep') as pause:
+                result = _center_index(fetch)
+            self.assertEqual([args.args[0] for args in pause.call_args_list], expected)
+            self.assertEqual(len(calls), len(expected) + 1)
+            self.assertEqual(len(result['leads']), 2 if expected else 0)
+
+
 if __name__ == '__main__':
     unittest.main()

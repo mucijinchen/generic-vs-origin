@@ -5,6 +5,7 @@ from http.client import HTTPException
 from urllib.error import HTTPError
 from urllib.parse import unquote, urljoin
 import re
+import time
 
 from evidence import host, sha
 from regulator import NoticeLinks, _draft, _final, _inspect_file, _key, retrieve
@@ -51,9 +52,21 @@ class _Page(NoticeLinks):
         super().handle_data(data)
 
 
-def _page(url, fetch, record, site=SITE):
+def _page(url, fetch, record, site=SITE, *, retries=0):
     try:
-        body = fetch(url, {site})
+        for attempt in range(retries + 1):
+            try:
+                body = fetch(url, {site})
+                break
+            except HTTPError as exc:
+                if attempt >= retries or exc.code not in (502, 503, 504):
+                    raise
+                retry = (exc.headers or {}).get('Retry-After', '')
+                if retry and (not re.fullmatch('[0-9]{1,2}', retry) or int(retry) > 30):
+                    raise
+                delay = max(2 ** (attempt + 1), int(retry or 0))
+                record.setdefault('retries', []).append(dict(http_status=exc.code, delay=delay))
+                time.sleep(delay)
         record['sha256'] = sha(body)
         page = _Page()
         page.feed(body.decode('utf-8-sig'))
@@ -179,10 +192,14 @@ CENTER_DETAIL = re.compile(re.escape(ARCHIVE) + r'webinfo/20[0-9]{2}/[01][0-9]/[
 def _center_index(fetch):
     root = dict(url=CENTER_LISTS[0], status='待重查', leads={}, pages=[], source=CENTER_SOURCE)
     blocked = set()
+    # Two extra GETs shared by the entire index. Never retry a refusal,
+    # announcement detail, or attachment here.
+    remaining = 2
     for listing in CENTER_LISTS:
         record = dict(url=listing, status='未取得可解析正文')
         root['pages'].append(record)
-        index = _page(listing, fetch, record, CENTER)
+        index = _page(listing, fetch, record, CENTER, retries=remaining)
+        remaining -= len(record.get('retries', ()))
         if index is None:
             break
         record['status'] = '本页未识别合规标题'
