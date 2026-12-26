@@ -781,6 +781,21 @@ class ReprintTests(unittest.TestCase):
         bad = self.collect({self.base: index + f'<a href="{ref}">撤回</a>'})
         self.assertFalse(bad['roots']['陕西省药监局转载']['unverified_national_links'])
 
+    def test_public_national_detail_failure_does_not_consume_docx_budget(self):
+        ref = 'https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20250601000000000.html'
+        title = self.title + '(2025年第8号)'
+        index = f'<a href="{ref}">{title}</a><a href="{self.notice}">{self.title}</a>'
+        called = []
+        def primary(url, _):
+            if url in ROOTS.values():
+                return b''
+            called.append(url)
+            raise HTTPError(url, 412, '', {}, None)
+        data = self.collect({self.base: index}, primary)
+        self.assertEqual(called, [ref])
+        self.assertEqual(data['notices'][ref]['reason'], '412')
+        self.assertEqual(list(data['attachment_review']), [self.link])
+
     def test_live_check_needs_a_complete_unbroken_chain(self):
         from collect_docx import verified
         result = self.collect()

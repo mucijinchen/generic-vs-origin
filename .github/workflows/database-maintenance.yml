@@ -23,6 +23,29 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install --retries 2 playwright==1.58.0 && google-chrome --version
+      - name: Check public bulletin index availability on regulator partner sites
+        run: |
+          PYTHONPATH=scripts python -B - <<'PY'
+          from evidence import download
+          from regulator import NoticeLinks, _final
+          from urllib.parse import urljoin
+          from http.client import HTTPException
+          import re
+          for site, path in [('www.ydcdei.org.cn', '/policy/law'),
+                             ('www.ccfdie.org', '/zryyxxw/yaop/cfdatz/A030503index_7.htm')]:
+              url = 'https://' + site + path
+              try:
+                  raw = download(url, {site})
+                  page = NoticeLinks()
+                  page.feed(raw.decode('utf-8-sig'))
+                  rows = [(urljoin(url, h), t) for h, t, _ in page.items if _final(t)]
+                  print('INDEX', site, len(raw), len(page.items), len(rows))
+                  for link, t in rows[:4]:
+                      if re.fullmatch('https://' + re.escape(site) + '/[a-zA-Z0-9_./]+', link):
+                          print('LINK', link, t)
+              except (OSError, HTTPException, ValueError) as exc:
+                  print('INDEX', site, type(exc).__name__, getattr(exc, 'code', None))
+          PY
       - name: Discover live notices and parse DOCX leads without publishing
         run: python -B scripts/collect_docx.py
       - uses: actions/upload-artifact@v6

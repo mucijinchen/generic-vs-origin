@@ -410,7 +410,7 @@ def _inspect_file(url, read, *, expected_heading=None):
     return result
 
 
-def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
+def _eligible_attachments(details, blocked_links):
     # A matching title is a discovery filter, never a publication decision.
     results = {}
     blocked = {link for d in details.values() for link in d.get('blocked', [])}
@@ -441,9 +441,14 @@ def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
             except ValueError:
                 continue
             if path.lower().endswith('.docx') or title.lower().endswith('.docx'):
-                results[link] = dict(inspect_docx(link, fetch), notice_url=url,
-                                     notice_title=notice['title'])
+                results[link] = url
     return results
+
+
+def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
+    return {link: dict(inspect_docx(link, fetch), notice_url=url,
+                       notice_title=details[url]['title'])
+            for link, url in _eligible_attachments(details, blocked_links).items()}
 
 
 def collect(fetch=download, *, search_index=None, reprint_fetch=None):
@@ -498,12 +503,15 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None):
     first = [u for u in ordered if priority(u) == 0][:6]
     details = {u: read_notice(u) for u in first}
     review = {}
-    has_docx = any(title.lower().endswith('.docx') or
-                   unquote(urlsplit(link).path).lower().endswith('.docx')
-                   for n in details.values() for link, title in n.get('attachments', {}).items())
-    if reprint_fetch is not None and not has_docx and len(details) < 6:
+    if (reprint_fetch is not None and len(details) < 6
+            and not _eligible_attachments(details, blocked)):
         from shaanxi import discover_reprints
-        fallback = discover_reprints(reprint_fetch, 6 - len(details))
+        # A link on a provincial site is not proof of national publication.
+        # Follow at most one such public detail link, within the same budget.
+        refused = roots.get('NMPA', {}).get('reason') in ('401', '403', '429')
+        fallback = discover_reprints(reprint_fetch, 6 - len(details),
+                                      issuer_fetch=None if refused else fetch,
+                                      exclude=blocked | set(details))
         roots['陕西省药监局转载'] = fallback['index']
         details.update(fallback['notices'])
         review.update(fallback['attachment_review'])

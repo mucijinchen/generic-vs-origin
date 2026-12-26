@@ -7,7 +7,7 @@ from urllib.parse import unquote, urljoin
 import re
 
 from evidence import host, sha
-from regulator import NoticeLinks, _draft, _final, _inspect_file, _key
+from regulator import NoticeLinks, _draft, _final, _inspect_file, _key, retrieve
 
 SITE = 'mpa.shaanxi.gov.cn'
 ROOT = 'https://' + SITE + '/ztzl/ypzcgl/fzyyzxpj/'
@@ -167,12 +167,57 @@ def _confirm(page, url, title, links, notice):
     return heading, None
 
 
-def discover_reprints(fetch, limit):
+def _issuer(index, fetch, exclude):
+    """Check one numbered bulletin on the issuing agency's own host."""
+    for url, name in index['unverified_national_links'].items():
+        number = re.search(r'[(](20[0-9]{2}年第[0-9]+号)[)]$', _key(name))
+        if (url in exclude or not number or
+                not re.search(r'/[0-9]{17}[.]html$', url)):
+            continue
+        page = retrieve(url, fetch)
+        notice = dict(page, title=name, consultation=False, source='国家药监局（省局索引）',
+                      blocked_notice=True)
+        notice.setdefault('attachments', {})
+        index['issuer_check'] = dict(url=url, title=name, status='待重查',
+                                     reason=page.get('reason', '未核实标题或附件'))
+        titles = [_key(t) for t in page.get('headings', [])]
+        files = [(u, _key(label)) for u, label in page.get('attachments', {}).items()
+                 if u.lower().endswith('.docx') or label.lower().endswith('.docx')]
+        if (page.get('ambiguous_heading') or _key(name) not in titles or
+                any(_draft(h) or ('参比制剂' in h and h != _key(name)) for h in titles)
+                or len(files) != 1):
+            return notice, None
+        link, label = files[0]
+        match = LABEL.fullmatch(label)
+        if (link in page['blocked'] or link in exclude or not match or
+                match[1] != number[1] or not re.fullmatch(
+                    r'https://www[.]nmpa[.]gov[.]cn/directory/web/nmpa/images/[0-9]+[.]docx', link)):
+            return notice, None
+        batch = _key(name).split('参比制剂目录', 1)[1].split('的通告', 1)[0]
+        doc = _inspect_file(link, lambda: fetch(link, {'www.nmpa.gov.cn'}),
+                            expected_heading='化学仿制药参比制剂目录' + batch)
+        notice['blocked_notice'] = False
+        notice['attachment_number'] = number[1]
+        index['issuer_check'] = dict(url=url, title=name, status=doc['status'])
+        index['leads'][url] = name
+        return notice, dict(doc, source=notice['source'], notice_url=url, notice_title=name)
+    return None, None
+
+
+def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=()):
     index = dict(url=ROOT, status='待重查', leads={}, pages=[], source=SOURCE,
                  unverified_national_links={})
     details, pending, review = {}, {}, {}
     blocked = set()
-    for url, title in _candidates(index, fetch):
+    candidates = list(_candidates(index, fetch))
+    if issuer_fetch is not None and limit > 0:
+        issuer, doc = _issuer(index, issuer_fetch, exclude)
+        if issuer:
+            details[issuer['url']] = issuer
+        if doc:
+            review[doc['url']] = doc
+            index['unverified_national_links'].pop(issuer['url'])
+    for url, title in candidates:
         if len(details) >= limit:
             break
         notice = dict(url=url, title=title, consultation=False, source=SOURCE,
