@@ -87,6 +87,8 @@ def retrieve(url, fetch=download, pause=time.sleep):
                     blocked.add(link)
                 if (ATTACHMENT.search(unquote(urlsplit(link).path)) or
                         ATTACHMENT.search(title)):
+                    if link in attachments and _key(attachments[link]) != _key(title):
+                        blocked.add(link)
                     attachments[link] = title[:280]
                     continue
                 if re.search('参比制剂|上市|注册|批准|一致性|药品|approval|drug', _key(title), re.I):
@@ -323,7 +325,7 @@ def _paragraph_text(nodes, detail):
     return ''.join(chunks)
 
 
-def _extract_docx(body, *, expected_heading=None):
+def _extract_docx(body, *, expected_heading=None, historical=False):
     content = _document(body)
     headings = []
     tables, details, count = [], [], 0
@@ -340,8 +342,12 @@ def _extract_docx(body, *, expected_heading=None):
                         raise DocxReview('ambiguous reprint heading')
                     headings.append(text)
             continue
-        if expected_heading is not None and headings != ['附件', expected_heading]:
-            raise DocxReview('unconfirmed document heading')
+        if expected_heading is not None:
+            allowed = {expected_heading}
+            if historical:
+                allowed.add(expected_heading.removeprefix('化学'))
+            if len(headings) != 2 or headings[0] != '附件' or headings[1] not in allowed:
+                raise DocxReview('unconfirmed document heading')
         grid = _one(block, 'tblGrid')
         if grid is not None and len(grid.findall(WORD_NS + 'gridCol')) > MAX_CELLS:
             raise DocxReview('grid limit exceeded')
@@ -397,15 +403,15 @@ def catalogue_table(tables, *, historical=False):
         len(row) == 7 and row[1]['text'].strip() for row in tables[0][1:])
 
 
-def _inspect_file(url, read, *, expected_heading=None):
+def _inspect_file(url, read, *, expected_heading=None, historical=False):
     result = dict(url=url, status='待人工复核')
     try:
         body = read()
         if not isinstance(body, (bytes, bytearray)):
             raise DocxReview('expected DOCX bytes')
         result['sha256'] = hashlib.sha256(body).hexdigest()
-        tables, details = _extract_docx(body, expected_heading=expected_heading)
-        if expected_heading is not None and not catalogue_table(tables):
+        tables, details = _extract_docx(body, expected_heading=expected_heading, historical=historical)
+        if expected_heading is not None and not catalogue_table(tables, historical=historical):
             raise DocxReview('unconfirmed reference table')
         result.update(tables=tables, status='仅表格线索' if tables else '未提取表格')
         if details:
@@ -461,13 +467,23 @@ def _eligible_attachments(details, blocked_links):
     return results
 
 
-def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
-    return {link: dict(inspect_docx(link, fetch), notice_url=url,
-                       notice_title=details[url]['title'])
-            for link, url in _eligible_attachments(details, blocked_links).items()}
+def inspect_notice_attachments(details, fetch=download, *, blocked_links=(), require_catalogue=False):
+    review = {}
+    for link, url in _eligible_attachments(details, blocked_links).items():
+        title = details[url]['title']
+        if require_catalogue:
+            # The 2022 originals have two heading variants, both with a batch number.
+            batch = _key(title).split('参比制剂目录', 1)[1].split('的通告', 1)[0]
+            item = _inspect_file(link, lambda: fetch(link, DOMAINS), historical=True,
+                                 expected_heading='化学仿制药参比制剂目录' + batch)
+        else:
+            item = inspect_docx(link, fetch)
+        review[link] = dict(item, notice_url=url, notice_title=title)
+    return review
 
 
-def collect(fetch=download, *, search_index=None, reprint_fetch=None, exchange_fetch=None):
+def collect(fetch=download, *, search_index=None, reprint_fetch=None, exchange_fetch=None,
+            require_catalogue=False):
     roots = {name: retrieve(url, fetch) for name, url in ROOTS.items()}
     # CDE's public homepage often contains only the selection policy. The
     # dedicated title search is rendered dynamically. Never seed a notice URL.
@@ -481,10 +497,12 @@ def collect(fetch=download, *, search_index=None, reprint_fetch=None, exchange_f
         reprint_fetch = download
     if exchange_fetch is None and fetch is download:
         exchange_fetch = download
-    return collect_notices(roots, fetch, reprint_fetch=reprint_fetch, exchange_fetch=exchange_fetch)
+    return collect_notices(roots, fetch, reprint_fetch=reprint_fetch,
+                           exchange_fetch=exchange_fetch, require_catalogue=require_catalogue)
 
 
-def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch=None):
+def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch=None,
+                    require_catalogue=False):
     candidates = {}
     blocked = {link for root in roots.values() for link in root.get('blocked', [])}
     for root in roots.values():
@@ -545,7 +563,8 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch
                 break
             if url not in details:
                 details[url] = read_notice(url)
-        review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
+        review = inspect_notice_attachments(details, fetch, blocked_links=blocked,
+                                             require_catalogue=require_catalogue)
     return dict(date=datetime.date.today().isoformat(), roots=roots, notices=details,
                 attachment_review=review)
 

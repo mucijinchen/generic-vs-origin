@@ -924,6 +924,37 @@ class ReprintTests(unittest.TestCase):
         result['notices'][self.center]['attachments'][self.original] = '草稿.docx'
         self.assertFalse(verified(result))
 
+    def test_pagination_follows_new_announcements_not_one_fixed_archive_page(self):
+        from shaanxi import CENTER_LISTS
+        other = self.center.replace('123', '456')
+        alt = self.original.replace('1000', '2000')
+        self.sources({CENTER_LISTS[2]: f'<a href="{other}">{self.numbered}</a>',
+                      other: self.center_page().replace(self.original, alt),
+                      alt: self.document()})
+        self.assertIn(alt, self.reads)
+        self.assertNotIn(CENTER_LISTS[3], self.reads)
+        self.sources({CENTER_LISTS[1]: HTTPError(CENTER_LISTS[1], 403, '', {}, None)})
+        self.assertNotIn(CENTER_LISTS[2], self.reads)
+        self.assertEqual(len(CENTER_LISTS), 8)
+
+    def test_primary_live_check_rejects_wrong_embedded_batch_and_duplicate_labels(self):
+        from collect_docx import verified
+        def run(body, suffix=''):
+            def fetch(url, domains):
+                if url == ROOTS['NMPA']:
+                    return f'<a href="{self.issuer}">{self.numbered}</a>'.encode()
+                if url == self.issuer:
+                    return (f'<h1>{self.numbered}</h1>'
+                            f'<a href="{self.original}">{self.label}</a>' + suffix).encode()
+                if url == self.original:
+                    return body
+                return b''
+            return collect(fetch, require_catalogue=True)
+        self.assertTrue(verified(run(self.document()), require_direct=True))
+        self.assertFalse(verified(run(self.document(heading=self.heading.replace('十', '九')))))
+        self.assertFalse(run(self.document(), f'<a href="{self.original}">另一附件</a>')
+                         ['attachment_review'])
+
 
 if __name__ == '__main__':
     unittest.main()

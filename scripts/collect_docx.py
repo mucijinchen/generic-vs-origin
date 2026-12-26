@@ -82,7 +82,7 @@ def main():
     parser.add_argument('--require-direct', action='store_true',
                         help='Require both the notice and its DOCX on NMPA or CDE.')
     opts = parser.parse_args()
-    report = collect()
+    report = collect(require_catalogue=True)
     report['verified_chains'] = coverage(report)
     Path('regulator-leads.json').write_text(json.dumps(report, ensure_ascii=False),
                                             encoding='utf-8')

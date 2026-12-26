@@ -170,11 +170,9 @@ def _confirm(page, url, title, links, notice):
 CENTER = 'www.ccfdie.org'
 ARCHIVE = 'https://' + CENTER + '/zryyxxw/yaop/cfdatz/'
 ISSUER_FILE = re.compile(r'https://www[.]nmpa[.]gov[.]cn/directory/web/nmpa/images/[0-9]+[.]docx')
-
-
 CENTER_SOURCE = '中国食品药品国际交流中心转载'
-# Two recent listing pages plus a bounded archive sample. No detail or file URL.
-CENTER_LISTS = tuple(ARCHIVE + 'A030503index' + page + '.htm' for page in ('_1', '_2', '_7'))
+# Start at the newest page. Stop at two candidates or eight pages, whichever comes first.
+CENTER_LISTS = tuple(ARCHIVE + f'A030503index_{i}.htm' for i in range(1, 9))
 CENTER_DETAIL = re.compile(re.escape(ARCHIVE) + r'webinfo/20[0-9]{2}/[01][0-9]/[0-9]+[.]htm')
 
 
@@ -186,9 +184,8 @@ def _center_index(fetch):
         root['pages'].append(record)
         index = _page(listing, fetch, record, CENTER)
         if index is None:
-            if record['reason'] in ('401', '403', '412', '429'):
-                break
-            continue
+            break
+        record['status'] = '本页未识别合规标题'
         for url, title, label in _links(index, listing, CENTER_DETAIL, CENTER):
             if (not _final(title) or label not in ('', title)
                     or not re.search(r'[(]20[0-9]{2}年第[0-9]+号[)]$', title)
@@ -215,7 +212,8 @@ def _center_notice(page, notice):
     links = list(_links(page, url, ISSUER_FILE, 'www.nmpa.gov.cn'))
     notice['attachments'] = {u: t for u, t, _ in links}
     if (any(_draft(t) or ('参比制剂' in _key(t) and _key(t).rstrip('-') != title)
-            for t in page.headings) or len(page.titles) != 1 or page.titles[0].rstrip('-') != title or title not in text
+            for t in page.headings) or len(page.titles) != 1
+            or page.titles[0].removesuffix('-') != title or title not in text
             or _draft(text) or '摘自：国家药监局网站' not in text or '特此通告' not in text
             or '现发布' + name + '。' not in text or len(signed) != 1
             or signed[0][0] != number[1][:4]
@@ -279,7 +277,7 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
     details, pending, review = {}, {}, {}
     blocked = set(exclude)
 
-    def consider(notice, link, heading):
+    def consider(notice, link=None, heading=None):
         if not link:
             blocked.update(notice['attachments'])
             return
@@ -292,7 +290,7 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
         issuer, item = _issuer(index, issuer_fetch, blocked)
         if issuer:
             details[issuer['url']] = issuer
-            consider(issuer, *(item or (None, None)))
+            consider(issuer, *(item or ()))
             if issuer.get('reason') in ('401', '403', '429'):
                 exchange_fetch = None
 
@@ -347,7 +345,7 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
         if ISSUER_FILE.fullmatch(link):
             if issuer_denied:
                 continue
-            reader = issuer_fetch if notice['source'] != CENTER_SOURCE else exchange_fetch
+            reader = exchange_fetch if notice['source'] == CENTER_SOURCE else issuer_fetch
             site = 'www.nmpa.gov.cn'
         else:
             reader, site = fetch, SITE
