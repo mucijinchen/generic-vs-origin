@@ -126,19 +126,13 @@ def _confirm(page, url, title, links, checks):
     heading = name if name.startswith('化学') else '化学' + name
     text = _key(''.join(page.text))
     titles = [_key(h).removesuffix('-陕西省药品监督管理局') for h in page.headings if _key(h)]
-    checks.update(
-        site_title=title in titles, other_heading=any(h != title for h in titles),
-        body_title=title in text, source='来源：国家药监局' in text, draft=_draft(text),
-        release='现发布' + name + '。' in text, final='特此通告' in text,
-        label='附件：' + heading in text, year='国家药监局' + match[1][:4] + '年' in text,
-        number_conflict=any(n != match[1] for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text)),
-        batches=len(set(re.findall(r'仿制药参比制剂目录[(]第[^()]{1,20}批[)]', text))),
-    )
+    # The bilingual site masthead is an H1, separate from the article.
     agency = '陕西省药品监督管理局'
-    checks['other_labels'] = [re.sub(r'[^一-鿿]', '', h)[:45] for h in titles if h != title][:2]
-    # The masthead can be an H1. Never accept its text as the article title.
-    if (page.titles != [title + '-' + agency] or title not in text or
-            any(h not in (title, agency) for h in titles)):
+    mastheads = (agency, agency + 'ShaanxiMedicalProductsAdministration')
+    checks['site_title'] = page.titles == [title + '-' + agency]
+    checks['mastheads'] = [re.sub(r'[^一-鿿A-Za-z]', '', h)[:80] for h in titles if h != title][:2]
+    checks['masthead_match'] = all(h == title or h in mastheads for h in titles)
+    if not checks['site_title'] or title not in text or not checks['masthead_match']:
         return None, '列表与详情标题不符'
     if '来源：国家药监局' not in text or _draft(text):
         return None, '来源不符或非正式文本'

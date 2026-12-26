@@ -686,6 +686,83 @@ class ReprintTests(unittest.TestCase):
         self.assertEqual(len(self.collect(primary=primary)['attachment_review']), 1)
         self.assertEqual(self.calls, [])
 
+    def test_masthead_is_not_authority_for_the_notice(self):
+        def run(h, page=None):
+            value = (page or self.page()).replace('<body>', f'<body><h1>{h}</h1>')
+            return self.collect({self.notice: value})['attachment_review']
+        self.assertIn(self.link, run('陕西省药品监督管理局'))
+        self.assertIn(self.link, run('陕西省药品监督管理局 Shaanxi Medical Products Administration'))
+        self.assertEqual(run('陕西省药品监督管理局 撤回'), {})
+        self.assertEqual(run('撤回'), {})
+        self.assertEqual(run(self.title.replace('十', '九')), {})
+        bad = self.page().replace('<title>', '<title>无效</title><title>')
+        self.assertEqual(run('陕西省药品监督管理局', bad), {})
+
+    def test_ambiguous_reprints_do_not_trigger_download(self):
+        for extra in ('(2025年第7号)', '仿制药参比制剂目录（第九批）',
+                      '<a href="other.docx">附件</a>', '<a href="https://other.org/a.docx">附件</a>'):
+            self.assertFalse(self.collect({self.notice: self.page().replace(
+                '</body>', extra + '</body>')})['attachment_review'])
+            self.assertNotIn(self.link, self.calls)
+        missing = self.page().replace('国家药监局 2025年6月1日', '')
+        self.assertFalse(self.collect({self.notice: missing})['attachment_review'])
+        self.assertNotIn(self.link, self.calls)
+
+    def test_conflicting_wrapped_heading_and_blank_table_are_rejected(self):
+        row = _tr(''.join(_tc(_p(v)) for v in
+                          ['序号', '药品通用名称', '英文名', '规格', '持证商', '备注1', '备注2']))
+        header = _p('附件') + _sdt(_p(self.heading))
+        table = _tbl(row + _tr(_tc(_p('示例')) * 7))
+        for xml in (header + _sdt(_p('已撤回')) + table, table + header,
+                    header + table + _sdt(_p('草案')), header + _tbl(row + _tr(_tc(_p('')) * 7))):
+            result = self.collect({self.link: _doc(xml)})['attachment_review'][self.link]
+            self.assertEqual(result['status'], '附件待重查')
+            self.assertNotIn('tables', result)
+        ok = self.collect({self.link: _doc(header + table)})
+        self.assertEqual(ok['attachment_review'][self.link]['status'], '仅表格线索')
+
+    def test_shared_download_is_blocked_for_every_owner(self):
+        other = self.notice.replace('_123', '_124')
+        index = ''.join(f'<a href="{u}">{self.title}</a>' for u in (self.notice, other))
+        result = self.collect({self.base: index, other: self.page()})
+        self.assertEqual(result['attachment_review'], {})
+        self.assertTrue(all(n['blocked_notice'] for n in result['notices'].values()))
+        self.assertNotIn(self.link, self.calls)
+
+    def test_old_doc_and_policy_links_do_not_exhaust_budget(self):
+        def primary(url, _):
+            if url == ROOTS['CDE']:
+                items = ''.join(f'<a href="/p{i}">参比制剂政策</a>' for i in range(6))
+                return (items + f'<a href="/a">{self.title}</a>').encode()
+            if url.endswith('/a'):
+                return '<a href="/legacy.doc">附件.doc</a>'.encode()
+            if url not in ROOTS.values():
+                self.fail('unnecessary fetch')
+            return b''
+        result = self.collect(primary=primary)
+        self.assertIn(self.link, result['attachment_review'])
+        self.assertEqual(len(result['notices']), 2)
+
+    def test_bounded_attempts_and_order_cover_both_listing_pages(self):
+        pages = {}
+        notices, links = [], []
+        for i in range(9):
+            n = self.notice.replace('_123', '_' + str(i))
+            link = self.link.replace('1234', str(i))
+            pages[n] = self.page(link=link)
+            pages[link] = self.document()
+            notices.append(n)
+            links.append(link)
+        pages[links[0]] = HTTPError(links[0], 403, '', {}, None)
+        for u, rows in ((self.base, notices[:-1]), (self.base + 'index_1.html', notices[-1:])):
+            pages[u] = ''.join(f'<a href="{n}">{self.title}</a>' for n in rows)
+        result = self.collect(pages)
+        self.assertEqual(len(result['notices']), 6)
+        self.assertEqual(len(self.calls), 2 + 6 + 2)
+        self.assertEqual(self.calls[-2:], [links[0], links[-1]])
+        self.assertEqual(result['attachment_review'][links[0]]['status'], '附件待重查')
+        self.assertEqual(result['attachment_review'][links[-1]]['status'], '仅表格线索')
+
     def test_denied_listing_is_not_empty_success(self):
         for code in (403, 412, 429):
             data = self.collect({self.base: HTTPError(self.base, code, '', {}, None)})
