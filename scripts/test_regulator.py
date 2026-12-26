@@ -770,6 +770,30 @@ class ReprintTests(unittest.TestCase):
             self.assertEqual(data['roots']['陕西省药监局转载']['status'], '待重查')
             self.assertEqual(data['attachment_review'], {})
 
+    def test_redirected_national_titles_remain_unverified_index_hints(self):
+        ref = 'https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/123.html'
+        index = f'<a href="{ref}">{self.title}</a>'
+        result = self.collect({self.base: index})
+        root = result['roots']['陕西省药监局转载']
+        self.assertEqual(root['unverified_national_links'], {ref: self.title})
+        self.assertNotIn(ref, self.calls)
+        self.assertFalse(result['attachment_review'])
+        bad = self.collect({self.base: index + f'<a href="{ref}">撤回</a>'})
+        self.assertFalse(bad['roots']['陕西省药监局转载']['unverified_national_links'])
+
+    def test_live_check_needs_a_complete_unbroken_chain(self):
+        from collect_docx import verified
+        result = self.collect()
+        self.assertTrue(verified(result))
+        self.assertFalse(verified(dict(result, attachment_review={})))
+        self.assertFalse(verified(dict(result, roots={})))
+        self.assertFalse(verified(dict(result, notices={})))
+        for field in ('sha256', 'url', 'tables', 'notice_title', 'notice_url', 'status'):
+            item = result['attachment_review'][self.link].copy()
+            del item[field]
+            self.assertFalse(verified(dict(result, attachment_review={self.link: item})))
+        self.assertFalse(verified(self.collect({self.link: b'bad data'})))
+
 
 if __name__ == '__main__':
     unittest.main()

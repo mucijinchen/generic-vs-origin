@@ -23,30 +23,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install --retries 2 playwright==1.58.0 && google-chrome --version
-      - name: Verify public regulator listings without database writes
-        run: |
-          PYTHONPATH=scripts python -B -u - <<'PY'
-          import json
-          from hashlib import sha256
-          from pathlib import Path
-          from regulator import collect
-          data = collect()
-          for k, v in data['roots'].items():
-              print('LIVE19 index', k, v['status'], v.get('reason'), v.get('http_status'), len(v['leads']), [r.get('status') for r in v.get('pages', [])])
-          for i, n in enumerate(data['notices'].values()):
-              print('LIVE19 detail', i, n['status'], n.get('reason'), len(n.get('attachments', {})), n.get('checks'))
-          for url, item in data['attachment_review'].items():
-              tables = item.get('tables', [])
-              counts = [(len(t), sum(map(len, t))) for t in tables]
-              digest = sha256(json.dumps(tables, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
-              print('LIVE19 parsed', item['status'], item.get('issue'), item.get('reason'), item.get('sha256'), counts, digest)
-              if item.get('source') == '陕西省药品监督管理局转载':
-                  print('LIVE19 reprint',item['notice_url'],url)
-          print('LIVE19 total',len(data['notices']),len(data['attachment_review']),sum(bool(x.get('tables')) for x in data['attachment_review'].values()))
-          Path('regulator-leads.json').write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
-          if not any(x.get('status') == '仅表格线索' and x.get('sha256') and x.get('tables') for x in data['attachment_review'].values()):
-              raise SystemExit('No live DOCX table could be verified. Check source statuses.')
-          PY
+      - name: Discover live notices and parse DOCX leads without publishing
+        run: python -B scripts/collect_docx.py
       - uses: actions/upload-artifact@v6
         if: always() && hashFiles('regulator-leads.json') != ''
         with:

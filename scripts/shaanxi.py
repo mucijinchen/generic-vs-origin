@@ -3,7 +3,7 @@ from collections import deque
 from datetime import date
 from http.client import HTTPException
 from urllib.error import HTTPError
-from urllib.parse import urljoin
+from urllib.parse import unquote, urljoin
 import re
 
 from evidence import host, sha
@@ -16,6 +16,7 @@ DETAIL = re.compile(re.escape(ROOT) + r'[0-9]{6}/t[0-9]{8}_[0-9]+[.]html')
 FILE = re.compile(re.escape(ROOT) + r'[0-9]{6}/P[0-9]+[.]docx')
 LABEL = re.compile(r'国家(?:药品监督管理局|药监局)(20[0-9]{2}年第[0-9]+号)通告附件[.]docx')
 SOURCE = '陕西省药品监督管理局转载'
+NATIONAL = re.compile(r'https://www[.]nmpa[.]gov[.]cn/xxgk/ggtg/ypggtg/ypqtggtg/[0-9]+[.]html')
 
 
 class _Page(NoticeLinks):
@@ -79,12 +80,22 @@ def _candidates(index, fetch):
     # Interleave recent and older entries across the first two listing pages.
     # The first several notices can all be .doc; never convert them as DOCX.
     queues, blocked = [], set()
+    excluded = set()
     for url in LISTS:
         record = dict(url=url, status='未取得可解析正文')
         index['pages'].append(record)
         page = _page(url, fetch, record)
         if page is None:
             break
+        # Keep links pointing back to the national issuer visible, but never
+        # interpret a reference on this site as a verified national document.
+        for href, name, label in page.items:
+            if not NATIONAL.fullmatch(href):
+                continue
+            refs = index['unverified_national_links']
+            if (not _final(name) or _key(label) not in ('', _key(name)) or
+                    _key(refs.setdefault(href, name)) != _key(name)):
+                excluded.add(href)
         entries = {}
         for link, name, label in _links(page, url, DETAIL):
             if (not _final(name) or label not in ('', name) or
@@ -95,6 +106,8 @@ def _candidates(index, fetch):
         if entries:
             record.update(status='可提取线索', count=len(entries))
             queues.append(deque(entries))
+    for href in excluded:
+        index['unverified_national_links'].pop(href, None)
     index['blocked'] = sorted(blocked)
     if set(index['leads']) - blocked:
         index['status'] = '可提取线索'
@@ -109,12 +122,12 @@ def _candidates(index, fetch):
                         yield url, index['leads'][url]
 
 
-def _confirm(page, url, title, links, checks):
+def _confirm(page, url, title, links, notice):
     if not links:
         return None, '无同目录 DOCX'
     # Count all DOCX anchors before narrowing by host and path.
-    if len(links) != 1 or sum('.docx' in (h + n + label).lower()
-                              for h, n, label in page.items) != 1:
+    count = sum('.docx' in (unquote(h) + n + label).lower() for h, n, label in page.items)
+    if len(links) != 1 or count != 1:
         return None, '附件不唯一'
     link, filename, label = links[0]
     match = LABEL.fullmatch(filename)
@@ -129,10 +142,8 @@ def _confirm(page, url, title, links, checks):
     # The bilingual site masthead is an H1, separate from the article.
     agency = '陕西省药品监督管理局'
     mastheads = (agency, agency + 'ShaanxiMedicalProductsAdministration')
-    checks['site_title'] = page.titles == [title + '-' + agency]
-    checks['mastheads'] = [re.sub(r'[^一-鿿A-Za-z]', '', h)[:80] for h in titles if h != title][:2]
-    checks['masthead_match'] = all(h == title or h in mastheads for h in titles)
-    if not checks['site_title'] or title not in text or not checks['masthead_match']:
+    if (page.titles != [title + '-' + agency] or title not in text or
+            any(h != title and h not in mastheads for h in titles)):
         return None, '列表与详情标题不符'
     if '来源：国家药监局' not in text or _draft(text):
         return None, '来源不符或非正式文本'
@@ -149,14 +160,16 @@ def _confirm(page, url, title, links, checks):
     if len(signed) != 1 or signed[0][0] != match[1][:4]:
         return None, '落款年份不符'
     try:
-        date(*map(int, signed[0]))
+        signed_on = date(*map(int, signed[0]))
     except ValueError:
         return None, '落款日期无效'
+    notice.update(signed_on=signed_on.isoformat(), attachment_number=match[1])
     return heading, None
 
 
 def discover_reprints(fetch, limit):
-    index = dict(url=ROOT, status='待重查', leads={}, pages=[], source=SOURCE)
+    index = dict(url=ROOT, status='待重查', leads={}, pages=[], source=SOURCE,
+                 unverified_national_links={})
     details, pending, review = {}, {}, {}
     blocked = set()
     for url, title in _candidates(index, fetch):
@@ -170,7 +183,7 @@ def discover_reprints(fetch, limit):
             continue
         links = list(_links(page, url, FILE))
         notice['attachments'] = {link: name for link, name, _ in links}
-        heading, reason = _confirm(page, url, title, links, notice.setdefault("checks", {}))
+        heading, reason = _confirm(page, url, title, links, notice)
         if not heading:
             notice.update(blocked_notice=True, reason=reason)
             blocked.update(notice['attachments'])
