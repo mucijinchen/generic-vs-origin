@@ -172,63 +172,72 @@ ARCHIVE = 'https://' + CENTER + '/zryyxxw/yaop/cfdatz/'
 ISSUER_FILE = re.compile(r'https://www[.]nmpa[.]gov[.]cn/directory/web/nmpa/images/[0-9]+[.]docx')
 
 
-def _exchange(fetch, exclude):
-    """One announcement on the exchange center's public bulletin archive.
-    A direct link to an NMPA file is not a direct NMPA announcement page.
-    """
-    listing = ARCHIVE + 'A030503index_7.htm'
-    root = dict(url=listing, status='待重查', leads={}, source='中国食品药品国际交流中心转载')
-    index = _page(listing, fetch, root, CENTER)
-    if not index:
-        return root, None, None
-    path = re.compile(re.escape(ARCHIVE) + r'webinfo/20[0-9]{2}/[01][0-9]/[0-9]+[.]htm')
-    blocked = set(exclude)
-    for url, title, label in _links(index, listing, path, CENTER):
-        if (not _final(title) or label not in ('', title)
-                or root['leads'].setdefault(url, title) != title):
-            blocked.add(url)
-    for url, title in sorted(root['leads'].items(), reverse=True):
-        number = re.search(r'[(](20[0-9]{2}年第[0-9]+号)[)]$', title)
-        if url in blocked or not number:
+CENTER_SOURCE = '中国食品药品国际交流中心转载'
+# Two recent listing pages plus a bounded archive sample. No detail or file URL.
+CENTER_LISTS = tuple(ARCHIVE + 'A030503index' + page + '.htm' for page in ('_1', '_2', '_7'))
+CENTER_DETAIL = re.compile(re.escape(ARCHIVE) + r'webinfo/20[0-9]{2}/[01][0-9]/[0-9]+[.]htm')
+
+
+def _center_index(fetch):
+    root = dict(url=CENTER_LISTS[0], status='待重查', leads={}, pages=[], source=CENTER_SOURCE)
+    blocked = set()
+    for listing in CENTER_LISTS:
+        record = dict(url=listing, status='未取得可解析正文')
+        root['pages'].append(record)
+        index = _page(listing, fetch, record, CENTER)
+        if index is None:
+            if record['reason'] in ('401', '403', '412', '429'):
+                break
             continue
+        for url, title, label in _links(index, listing, CENTER_DETAIL, CENTER):
+            if (not _final(title) or label not in ('', title)
+                    or not re.search(r'[(]20[0-9]{2}年第[0-9]+号[)]$', title)
+                    or root['leads'].setdefault(url, title) != title):
+                blocked.add(url)
+                continue
+            record.update(status='可提取线索', count=record.get('count', 0) + 1)
+        if len(set(root['leads']) - blocked) >= 2:
+            break
+    root['blocked'] = sorted(blocked.intersection(root['leads']))
+    if set(root['leads']) - blocked:
         root['status'] = '可提取线索'
-        notice = dict(url=url, title=title, source=root['source'], consultation=False,
-                      status='待重查', blocked_notice=True, attachments={})
-        page = _page(url, fetch, notice, CENTER)
-        if not page:
-            return root, notice, None
-        text = _key(''.join(page.text))
-        name = title.split('关于发布', 1)[1].split('的通告', 1)[0]
-        heading = '化学' + name.removeprefix('化学')
-        signed = re.findall(r'国家药监局(20[0-9]{2})年([0-9]{1,2})月([0-9]{1,2})日', text)
-        links = list(_links(page, url, ISSUER_FILE, 'www.nmpa.gov.cn'))
-        notice['attachments'] = {u: t for u, t, _ in links}
-        if (len(page.titles) != 1 or page.titles[0].rstrip('-') != title or title not in text
-                or _draft(text) or '摘自：国家药监局网站' not in text or '特此通告' not in text
-                or '现发布' + name + '。' not in text or len(signed) != 1
-                or signed[0][0] != number[1][:4]
-                or any(n != number[1] for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text))
-                or any(n != name.removeprefix('化学') for n in
-                       re.findall(r'仿制药参比制剂目录[(]第[^()]{1,20}批[)]', text))):
-            notice['reason'] = '未核实公告标题、来源或落款'
-            return root, notice, None
-        if (len(links) != 1 or links[0][0] in blocked or links[0][1] != heading
-                or links[0][2] not in ('', heading) or
-                sum('.docx' in (unquote(h)+t+l).lower() for h, t, l in page.items) != 1):
-            notice['reason'] = '未核实唯一原站附件'
-            return root, notice, None
-        try:
-            signed_on = date(*map(int, signed[0]))
-        except ValueError:
-            notice['reason'] = '落款日期无效'
-            return root, notice, None
-        link = links[0][0]
-        notice.update(signed_on=signed_on.isoformat(), attachment_number=number[1],
-                      status='可提取线索', blocked_notice=False)
-        doc = _inspect_file(link, lambda: fetch(link, {'www.nmpa.gov.cn'}), expected_heading=heading)
-        return root, notice, dict(doc, source=notice['source'], notice_url=url, notice_title=title)
-    root['status'] = '未取得可解析正文'
-    return root, None, None
+    return root
+
+
+def _center_notice(page, notice):
+    """Validate the reprinted bulletin separately from its issuer-hosted file."""
+    title, url = notice['title'], notice['url']
+    number = re.search(r'[(](20[0-9]{2}年第[0-9]+号)[)]$', title)
+    text = _key(''.join(page.text))
+    name = title.split('关于发布', 1)[1].split('的通告', 1)[0]
+    heading = '化学' + name.removeprefix('化学')
+    signed = re.findall(r'国家药监局(20[0-9]{2})年([0-9]{1,2})月([0-9]{1,2})日', text)
+    links = list(_links(page, url, ISSUER_FILE, 'www.nmpa.gov.cn'))
+    notice['attachments'] = {u: t for u, t, _ in links}
+    if (any(_draft(t) or ('参比制剂' in _key(t) and _key(t).rstrip('-') != title)
+            for t in page.headings) or len(page.titles) != 1 or page.titles[0].rstrip('-') != title or title not in text
+            or _draft(text) or '摘自：国家药监局网站' not in text or '特此通告' not in text
+            or '现发布' + name + '。' not in text or len(signed) != 1
+            or signed[0][0] != number[1][:4]
+            or any(n != number[1] for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text))
+            or any(n != name.removeprefix('化学') for n in
+                   re.findall(r'仿制药参比制剂目录[(]第[^()]{1,20}批[)]', text))):
+        notice['reason'] = '未核实公告标题、来源或落款'
+        return None, None
+    if (len(links) != 1 or links[0][1] != heading
+            or links[0][2] not in ('', heading) or
+            sum('.docx' in (unquote(h)+t+l).lower() for h, t, l in page.items) != 1):
+        notice['reason'] = '未核实唯一原站附件'
+        return None, None
+    try:
+        signed_on = date(*map(int, signed[0]))
+    except ValueError:
+        notice['reason'] = '落款日期无效'
+        return None, None
+    link = links[0][0]
+    notice.update(signed_on=signed_on.isoformat(), attachment_number=number[1],
+                  status='可提取线索', blocked_notice=False)
+    return link, heading
 
 
 def _issuer(index, fetch, exclude):
@@ -254,17 +263,13 @@ def _issuer(index, fetch, exclude):
         link, label = files[0]
         match = LABEL.fullmatch(label)
         if (link in page['blocked'] or link in exclude or not match or
-                match[1] != number[1] or not re.fullmatch(
-                    r'https://www[.]nmpa[.]gov[.]cn/directory/web/nmpa/images/[0-9]+[.]docx', link)):
+                match[1] != number[1] or not ISSUER_FILE.fullmatch(link)):
             return notice, None
         batch = _key(name).split('参比制剂目录', 1)[1].split('的通告', 1)[0]
-        doc = _inspect_file(link, lambda: fetch(link, {'www.nmpa.gov.cn'}),
-                            expected_heading='化学仿制药参比制剂目录' + batch)
-        notice['blocked_notice'] = False
-        notice['attachment_number'] = number[1]
-        index['issuer_check'] = dict(url=url, title=name, status=doc['status'])
+        notice.update(blocked_notice=False, attachment_number=number[1])
         index['leads'][url] = name
-        return notice, dict(doc, source=notice['source'], notice_url=url, notice_title=name)
+        index['unverified_national_links'].pop(url)
+        return notice, (link, '化学仿制药参比制剂目录' + batch)
     return None, None
 
 
@@ -272,22 +277,44 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
     index = dict(url=ROOT, status='待重查', leads={}, pages=[], source=SOURCE,
                  unverified_national_links={})
     details, pending, review = {}, {}, {}
-    blocked = set()
+    blocked = set(exclude)
+
+    def consider(notice, link, heading):
+        if not link:
+            blocked.update(notice['attachments'])
+            return
+        if link in pending:
+            blocked.add(link)
+        pending[link] = (notice, heading)
+
     candidates = list(_candidates(index, fetch))
-    if issuer_fetch is not None and limit > 0:
-        issuer, doc = _issuer(index, issuer_fetch, exclude)
+    if issuer_fetch and limit > 0:
+        issuer, item = _issuer(index, issuer_fetch, blocked)
         if issuer:
             details[issuer['url']] = issuer
-        if doc:
-            review[doc['url']] = doc
-            index['unverified_national_links'].pop(issuer['url'])
+            consider(issuer, *(item or (None, None)))
+            if issuer.get('reason') in ('401', '403', '429'):
+                exchange_fetch = None
+
     exchange = None
-    if exchange_fetch and not review and len(details) < limit:
-        exchange, item, doc = _exchange(exchange_fetch, exclude)
-        if item:
-            details[item['url']] = item
-        if doc:
-            review[doc['url']] = doc
+    if exchange_fetch and not pending and len(details) < limit:
+        exchange = _center_index(exchange_fetch)
+        count = 0
+        for url, title in exchange['leads'].items():
+            if len(details) >= limit or count >= 2:
+                break
+            if url in blocked or url in exchange['blocked']:
+                continue
+            count += 1
+            notice = dict(url=url, title=title, source=CENTER_SOURCE, consultation=False,
+                          status='待重查', blocked_notice=True, attachments={})
+            details[url] = notice
+            page = _page(url, exchange_fetch, notice, CENTER)
+            if page is not None:
+                consider(notice, *_center_notice(page, notice))
+            elif notice['reason'] in ('401', '403', '412', '429'):
+                break
+
     for url, title in candidates:
         if len(details) >= limit:
             break
@@ -305,19 +332,31 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
             blocked.update(notice['attachments'])
             continue
         notice.update(status='可提取线索')
-        link = links[0][0]
-        if link in pending:
-            blocked.add(link)
-        pending[link] = (url, title, heading)
+        consider(notice, links[0][0], heading)
 
+    # Resolve conflicting owners across all pages before attempting any download.
     for notice in details.values():
         if blocked.intersection(notice['attachments']) and not notice.get('blocked_notice'):
             notice.update(blocked_notice=True, status='待重查', reason='附件归属冲突')
-    for link, (url, title, heading) in pending.items():
-        if link in blocked:
-            continue
+    issuer_denied = False
+    for link, (notice, heading) in pending.items():
         if len(review) >= 2:
             break
-        item = _inspect_file(link, lambda: fetch(link, {SITE}), expected_heading=heading)
-        review[link] = dict(item, source=SOURCE, notice_url=url, notice_title=title)
+        if link in blocked or notice.get('blocked_notice'):
+            continue
+        if ISSUER_FILE.fullmatch(link):
+            if issuer_denied:
+                continue
+            reader = issuer_fetch if notice['source'] != CENTER_SOURCE else exchange_fetch
+            site = 'www.nmpa.gov.cn'
+        else:
+            reader, site = fetch, SITE
+        item = _inspect_file(link, lambda: reader(link, {site}), expected_heading=heading)
+        review[link] = dict(item, source=notice['source'], notice_url=notice['url'],
+                            notice_title=notice['title'])
+        if site == 'www.nmpa.gov.cn' and item.get('http_status') in (401, 403, 412, 429):
+            issuer_denied = True
+        if notice['url'] == index.get('issuer_check', {}).get('url'):
+            index['issuer_check'] = dict(url=notice['url'], title=notice['title'],
+                                         status=item['status'])
     return dict(index=index, exchange=exchange, notices=details, attachment_review=review)

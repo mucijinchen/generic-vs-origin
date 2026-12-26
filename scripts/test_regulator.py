@@ -809,6 +809,121 @@ class ReprintTests(unittest.TestCase):
             self.assertFalse(verified(dict(result, attachment_review={self.link: item})))
         self.assertFalse(verified(self.collect({self.link: b'bad data'})))
 
+    issuer = 'https://www.nmpa.gov.cn/xxgk/ggtg/ypggtg/ypqtggtg/20250601000000000.html'
+    original = 'https://www.nmpa.gov.cn/directory/web/nmpa/images/1000.docx'
+    center = 'https://www.ccfdie.org/zryyxxw/yaop/cfdatz/webinfo/2025/06/123.htm'
+    numbered = title + '(2025年第8号)'
+
+    def center_page(self):
+        return (f'<title>{self.numbered}-</title><body>{self.numbered}'
+                '现发布仿制药参比制剂目录（第十批）。特此通告。'
+                f'附件：<a href="{self.original}">{self.heading}</a>'
+                '国家药监局 2025年6月1日(摘自：国家药监局网站2025-06-02)</body>')
+
+    def sources(self, pages=None, *, article=None):
+        from shaanxi import CENTER, CENTER_LISTS
+        self.reads = []
+        feed = {self.base: f'<a href="{self.issuer}">{self.numbered}</a>'
+                           f'<a href="{self.notice}">{self.title}</a>',
+                self.base + 'index_1.html': '', self.notice: self.page(), self.link: self.document(),
+                self.issuer: HTTPError(self.issuer, 412, '', {}, None) if article is None else article,
+                **dict.fromkeys(CENTER_LISTS, ''),
+                CENTER_LISTS[0]: f'<a href="{self.center}">{self.numbered}</a>',
+                self.center: self.center_page(), self.original: self.document()}
+        feed.update(pages or {})
+
+        def fetch(url, allowed):
+            self.reads.append(url)
+            if url.startswith('https://' + CENTER + '/'):
+                self.assertEqual(allowed, {CENTER})
+            if url == self.original:
+                self.assertEqual(allowed, {'www.nmpa.gov.cn'})
+            row = feed.get(url, '') if url in ROOTS.values() else feed[url]
+            if isinstance(row, Exception):
+                raise row
+            return row.encode() if isinstance(row, str) else row
+        return collect(fetch, reprint_fetch=fetch, exchange_fetch=fetch)
+
+    def test_provenance_and_issuer_file_requirements_are_distinct(self):
+        from collect_docx import coverage, DIRECT, LINKED, LOCAL, verified
+        from evidence import MEDICAL, DISCOVERY
+        from shaanxi import CENTER
+        self.assertNotIn(CENTER, MEDICAL | DISCOVERY)
+        result = self.sources()
+        self.assertEqual(coverage(result), {self.original: LINKED, self.link: LOCAL})
+        self.assertTrue(verified(result, require_issuer_file=True))
+        self.assertFalse(verified(result, require_direct=True))
+        self.assertFalse(verified(self.collect(), require_issuer_file=True))
+        article = f'<h1>{self.numbered}</h1><a href="{self.original}">{self.label}</a>'
+        direct = self.sources(article=article)
+        self.assertTrue(verified(direct, require_direct=True))
+        self.assertEqual(coverage(direct)[self.original], DIRECT)
+        self.assertNotIn(self.center, self.reads)
+
+    def test_rejected_links_cannot_reenter_through_another_index(self):
+        veto = f'<h1>{self.numbered}</h1><a href="{self.original}">草稿.docx</a>'
+        self.sources(article=veto)
+        self.assertNotIn(self.original, self.reads)
+        other = 'https://www.cde.org.cn/another'
+        self.sources({ROOTS['CDE']: f'<a href="{other}">{self.numbered}</a>', other: veto})
+        self.assertNotIn(self.original, self.reads)
+        self.assertIn(self.link, self.reads)
+
+    def test_issuer_denial_is_respected_across_sources(self):
+        for code in (401, 403, 429):
+            result = self.sources(article=HTTPError(self.issuer, code, '', {'Retry-After': '99'}, None))
+            self.assertNotIn(self.center, self.reads)
+            self.assertNotIn(self.original, self.reads)
+            self.assertEqual(list(result['attachment_review']), [self.link])
+
+    def test_exchange_body_and_link_must_agree(self):
+        page = self.center_page()
+        for change in (page.replace('摘自：国家药监局网站', '未知'),
+                       page.replace('2025年6月1日', '2025年2月30日'),
+                       page.replace('特此通告', '征求意见'),
+                       page.replace(self.heading, self.heading.replace('十', '九')),
+                       page.replace('www.nmpa.gov.cn', 'not-approved.example'),
+                       page.replace('images/', 'other/'),
+                       page + f'<a href="{self.original}">附件</a>',
+                       page + '<h1>征求意见稿</h1>'):
+            self.sources({self.center: change})
+            self.assertNotIn(self.original, self.reads)
+            self.assertIn(self.link, self.reads)
+
+    def test_conflicting_center_owners_block_download_before_first_request(self):
+        from shaanxi import CENTER_LISTS
+        other = self.center.replace('123', '456')
+        self.sources({CENTER_LISTS[1]: f'<a href="{other}">{self.numbered}</a>',
+                      other: self.center_page()})
+        self.assertNotIn(self.original, self.reads)
+
+    def test_issuer_download_failure_uses_one_slot_without_masking_failure(self):
+        from collect_docx import verified
+        from shaanxi import CENTER_LISTS
+        other = self.center.replace('123', '456')
+        second = self.original.replace('1000', '2000')
+        result = self.sources({CENTER_LISTS[1]: f'<a href="{other}">{self.numbered}</a>',
+                               other: self.center_page().replace(self.original, second),
+                               self.original: HTTPError(self.original, 403, '', {}, None)})
+        self.assertNotIn(second, self.reads)
+        self.assertEqual(list(result['attachment_review']), [self.original, self.link])
+        self.assertEqual(result['attachment_review'][self.original]['http_status'], 403)
+        self.assertFalse(verified(result))
+        self.assertLessEqual(len(result['notices']), 6)
+
+    def test_live_check_needs_a_catalogue_and_matching_root(self):
+        from collect_docx import verified
+        result = self.sources()
+        doc = result['attachment_review'][self.original]
+        doc['tables'] = [[[dict(text='单格')]]]
+        self.assertFalse(verified(result))
+        result = self.sources()
+        result['roots']['交流中心转载']['leads'][self.center] += '撤回'
+        self.assertFalse(verified(result))
+        result = self.sources()
+        result['notices'][self.center]['attachments'][self.original] = '草稿.docx'
+        self.assertFalse(verified(result))
+
 
 if __name__ == '__main__':
     unittest.main()

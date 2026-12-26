@@ -383,6 +383,20 @@ def inspect_docx(url, fetch=download):
     return _inspect_file(url, read)
 
 
+def catalogue_table(tables, *, historical=False):
+    """Allow the older bilingual header only for primary-source checks.
+    Rows may have vertically merged blanks or a final note spanning columns.
+    """
+    if len(tables) != 1 or len(tables[0]) < 2:
+        return False
+    header = [_key(c['text']) for c in tables[0][0]]
+    expected = ['序号', '药品通用名称', '英文名', '规格', '持证商', '备注1', '备注2']
+    if historical and len(header) == 7 and header[2] == '英文名称/商品名':
+        expected[2] = header[2]
+    return header == expected and any(
+        len(row) == 7 and row[1]['text'].strip() for row in tables[0][1:])
+
+
 def _inspect_file(url, read, *, expected_heading=None):
     result = dict(url=url, status='待人工复核')
     try:
@@ -391,13 +405,8 @@ def _inspect_file(url, read, *, expected_heading=None):
             raise DocxReview('expected DOCX bytes')
         result['sha256'] = hashlib.sha256(body).hexdigest()
         tables, details = _extract_docx(body, expected_heading=expected_heading)
-        if expected_heading is not None:
-            header = ['序号', '药品通用名称', '英文名', '规格', '持证商', '备注1', '备注2']
-            if (len(tables) != 1 or len(tables[0]) < 2 or
-                    [_key(c['text']) for c in tables[0][0]] != header or
-                    not any(len(row) == len(header) and row[1]['text'].strip()
-                            for row in tables[0][1:])):
-                raise DocxReview('unconfirmed reference table')
+        if expected_heading is not None and not catalogue_table(tables):
+            raise DocxReview('unconfirmed reference table')
         result.update(tables=tables, status='仅表格线索' if tables else '未提取表格')
         if details:
             result['cell_details'] = details
@@ -412,26 +421,31 @@ def _inspect_file(url, read, *, expected_heading=None):
     return result
 
 
+def _blocked_attachments(details, blocked_links=()):
+    blocked = set(blocked_links)
+    for notice in details.values():
+        blocked.update(notice.get('blocked', []))
+        if (notice['consultation'] or _draft(notice['title'], unquote(notice.get('url', '')))
+                or notice.get('blocked_notice') or _conflict(notice)):
+            blocked.update(notice.get('attachments', {}))
+        for link, label in notice.get('attachments', {}).items():
+            if _draft(label, unquote(link)):
+                blocked.add(link)
+    return blocked
+
+
 def _eligible_attachments(details, blocked_links):
     # A matching title is a discovery filter, never a publication decision.
     results = {}
-    blocked = {link for d in details.values() for link in d.get('blocked', [])}
-    blocked.update(blocked_links)
-    allowed = {}
+    blocked = _blocked_attachments(details, blocked_links)
     for url, notice in details.items():
         try:
             host(url, DOMAINS)
         except ValueError:
             continue
-        if (notice['consultation'] or _draft(notice['title'], unquote(url))
-                or notice.get('blocked_notice') or _conflict(notice)):
-            blocked.update(notice.get('attachments', {}))
-        elif _final(notice['title']):
-            allowed[url] = notice
-        for link, label in notice.get('attachments', {}).items():
-            if _draft(label, unquote(link)):
-                blocked.add(link)
-    for url, notice in allowed.items():
+        if (url in blocked or _draft(unquote(url)) or not _final(notice['title'])
+                or notice.get('blocked_notice') or notice['consultation'] or _conflict(notice)):
+            continue
         for link, title in notice.get('attachments', {}).items():
             if len(results) >= 2:
                 return results
@@ -453,7 +467,7 @@ def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
             for link, url in _eligible_attachments(details, blocked_links).items()}
 
 
-def collect(fetch=download, *, search_index=None, reprint_fetch=None):
+def collect(fetch=download, *, search_index=None, reprint_fetch=None, exchange_fetch=None):
     roots = {name: retrieve(url, fetch) for name, url in ROOTS.items()}
     # CDE's public homepage often contains only the selection policy. The
     # dedicated title search is rendered dynamically. Never seed a notice URL.
@@ -465,10 +479,12 @@ def collect(fetch=download, *, search_index=None, reprint_fetch=None):
         roots['CDE专栏检索'] = search_index()
     if reprint_fetch is None and fetch is download:
         reprint_fetch = download
-    return collect_notices(roots, fetch, reprint_fetch=reprint_fetch)
+    if exchange_fetch is None and fetch is download:
+        exchange_fetch = download
+    return collect_notices(roots, fetch, reprint_fetch=reprint_fetch, exchange_fetch=exchange_fetch)
 
 
-def collect_notices(roots, fetch=download, *, reprint_fetch=None):
+def collect_notices(roots, fetch=download, *, reprint_fetch=None, exchange_fetch=None):
     candidates = {}
     blocked = {link for root in roots.values() for link in root.get('blocked', [])}
     for root in roots.values():
@@ -510,11 +526,14 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None):
         from shaanxi import discover_reprints
         # A link on a provincial site is not proof of national publication.
         # Follow at most one such public detail link, within the same budget.
-        refused = roots.get('NMPA', {}).get('reason') in ('401', '403', '429')
+        refused = any(row.get('reason') in ('401', '403', '429') and
+                      row.get('url', '').startswith('https://www.nmpa.gov.cn/')
+                      for row in [*roots.values(), *details.values()])
+        exclude = _blocked_attachments(details, blocked) | set(details)
         fallback = discover_reprints(reprint_fetch, 6 - len(details),
                                       issuer_fetch=None if refused else fetch,
-                                      exchange_fetch=fetch if fetch is download and not refused else None,
-                                      exclude=blocked | set(details))
+                                      exchange_fetch=None if refused else exchange_fetch,
+                                      exclude=exclude)
         if fallback['exchange']:
             roots['交流中心转载'] = fallback['exchange']
         roots['陕西省药监局转载'] = fallback['index']
