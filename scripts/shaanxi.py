@@ -1,0 +1,164 @@
+"""Official reprints for discovery only. Not an evidence or release allowlist."""
+from collections import deque
+from http.client import HTTPException
+from urllib.error import HTTPError
+from urllib.parse import urljoin
+import re
+
+from evidence import host, sha
+from regulator import NoticeLinks, _draft, _final, _inspect_file, _key
+
+SITE = 'mpa.shaanxi.gov.cn'
+ROOT = 'https://' + SITE + '/ztzl/ypzcgl/fzyyzxpj/'
+LISTS = (ROOT, ROOT + 'index_1.html')
+DETAIL = re.compile(re.escape(ROOT) + r'[0-9]{6}/t[0-9]{8}_[0-9]+[.]html')
+FILE = re.compile(re.escape(ROOT) + r'[0-9]{6}/P[0-9]+[.]docx')
+LABEL = re.compile(r'国家(?:药品监督管理局|药监局)(20[0-9]{2}年第[0-9]+号)通告附件[.]docx')
+SOURCE = '陕西省药品监督管理局转载'
+
+
+class _Page(NoticeLinks):
+    def __init__(self):
+        super().__init__()
+        self.text = []
+        self.body = False
+        self.skip = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'body':
+            self.body = True
+        if tag in ('script', 'style'):
+            self.skip = True
+        super().handle_starttag(tag, attrs)
+
+    def handle_endtag(self, tag):
+        if tag == 'body':
+            self.body = False
+        if tag in ('script', 'style'):
+            self.skip = False
+        super().handle_endtag(tag)
+
+    def handle_data(self, data):
+        if self.body and not self.skip:
+            self.text.append(data)
+        super().handle_data(data)
+
+
+def _page(url, fetch, record):
+    try:
+        body = fetch(url, {SITE})
+        record['sha256'] = sha(body)
+        page = _Page()
+        page.feed(body.decode('utf-8-sig'))
+        page.close()
+        return page
+    except (HTTPException, OSError, ValueError) as e:
+        record.update(status='待重查', reason=str(e.code) if isinstance(e, HTTPError)
+                      else type(e).__name__)
+        return None
+
+
+def _links(page, base, pattern):
+    for href, name, label in page.items:
+        try:
+            url = urljoin(base, href)
+            host(url, {SITE})
+        except ValueError:
+            continue
+        if pattern.fullmatch(url):
+            yield url, _key(name), _key(label)
+
+
+def _candidates(index, fetch):
+    # Interleave recent and older entries across the first two listing pages.
+    # The first several notices can all be .doc; never convert them as DOCX.
+    queues, blocked = [], set()
+    for url in LISTS:
+        record = dict(url=url, status='未取得可解析正文')
+        index['pages'].append(record)
+        page = _page(url, fetch, record)
+        if page is None:
+            break
+        entries = {}
+        for link, name, label in _links(page, url, DETAIL):
+            if (not _final(name) or label not in ('', name) or
+                    index['leads'].setdefault(link, name) != name):
+                blocked.add(link)
+            else:
+                entries[link] = name
+        if entries:
+            record.update(status='可提取线索', count=len(entries))
+            queues.append(deque(entries))
+    index['blocked'] = sorted(blocked)
+    if set(index['leads']) - blocked:
+        index['status'] = '可提取线索'
+    seen = set(blocked)
+    while any(queues):
+        for newest in (True, False):
+            for queue in queues:
+                if queue:
+                    url = queue.popleft() if newest else queue.pop()
+                    if url not in seen:
+                        seen.add(url)
+                        yield url, index['leads'][url]
+
+
+def _confirm(page, url, title, links):
+    name = title.split('关于发布', 1)[1].split('的通告', 1)[0]
+    heading = name if name.startswith('化学') else '化学' + name
+    text = _key(''.join(page.text))
+    titles = [_key(h).removesuffix('-陕西省药品监督管理局') for h in page.headings if _key(h)]
+    if (not titles or any(h != title for h in titles) or title not in text or
+            '来源：国家药监局' not in text or '现发布' + name + '。' not in text or
+            '特此通告' not in text or '附件：' + heading not in text or _draft(text)):
+        return None
+    if len(links) != 1:
+        return None
+    link, filename, label = links[0]
+    match = LABEL.fullmatch(filename)
+    if (not match or label not in ('', filename) or
+            link.rsplit('/', 1)[0] != url.rsplit('/', 1)[0]):
+        return None
+    number = match[1]
+    if not title.endswith(('的通告', '的通告(' + number + ')')):
+        return None
+    if '国家药监局' + number[:4] + '年' not in text:
+        return None
+    return heading
+
+
+def discover_reprints(fetch, limit):
+    index = dict(url=ROOT, status='待重查', leads={}, pages=[], source=SOURCE)
+    details, pending, review = {}, {}, {}
+    blocked = set()
+    for url, title in _candidates(index, fetch):
+        if len(details) >= limit:
+            break
+        notice = dict(url=url, title=title, consultation=False, source=SOURCE,
+                      status='待重查', attachments={})
+        details[url] = notice
+        page = _page(url, fetch, notice)
+        if page is None:
+            continue
+        links = list(_links(page, url, FILE))
+        notice['attachments'] = {link: name for link, name, _ in links}
+        heading = _confirm(page, url, title, links)
+        if not heading:
+            notice.update(blocked_notice=True, reason='未核实唯一同目录 DOCX 或通告信息不符')
+            blocked.update(notice['attachments'])
+            continue
+        notice.update(status='可提取线索')
+        link = links[0][0]
+        if link in pending:
+            blocked.add(link)
+        pending[link] = (url, title, heading)
+
+    for link, (url, title, heading) in pending.items():
+        if link in blocked:
+            details[url].update(blocked_notice=True, status='待重查', reason='附件归属冲突')
+            continue
+        if len(review) >= 2:
+            break
+        item = _inspect_file(link, lambda: fetch(link, {SITE}), expected_heading=heading)
+        review[link] = dict(item, source=SOURCE, notice_url=url, notice_title=title)
+    return dict(index=index, notices=details, attachment_review=review)

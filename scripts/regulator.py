@@ -319,8 +319,14 @@ def _cell_text(cell, detail):
     return ''.join(chunks)
 
 
-def _extract_docx(body):
+def _extract_docx(body, *, expected_heading=None):
     content = _document(body)
+    if expected_heading is not None:
+        # Reprints have to identify the same batch inside the file itself.
+        headings = [_key(''.join(t.text or '' for t in p.iter(WORD_NS + 't')))
+                    for p in content.findall(WORD_NS + 'p')]
+        if [h for h in headings if h] != ['附件', expected_heading]:
+            raise DocxReview('unconfirmed document heading')
     tables, details, count = [], [], 0
     for block in _children(content, ('tbl', 'p'), ('sectPr',)):
         if block.tag == WORD_NS + 'p':
@@ -363,14 +369,25 @@ def docx_tables(body):
 
 
 def inspect_docx(url, fetch=download):
+    def read():
+        host(url, DOMAINS)
+        return fetch(url, DOMAINS)
+    return _inspect_file(url, read)
+
+
+def _inspect_file(url, read, *, expected_heading=None):
     result = dict(url=url, status='待人工复核')
     try:
-        host(url, DOMAINS)
-        body = fetch(url, DOMAINS)
+        body = read()
         if not isinstance(body, (bytes, bytearray)):
             raise DocxReview('expected DOCX bytes')
         result['sha256'] = hashlib.sha256(body).hexdigest()
-        tables, details = _extract_docx(body)
+        tables, details = _extract_docx(body, expected_heading=expected_heading)
+        if expected_heading is not None:
+            header = ['序号', '药品通用名称', '英文名', '规格', '持证商', '备注1', '备注2']
+            if (len(tables) != 1 or len(tables[0]) < 2 or
+                    [_key(c['text']) for c in tables[0][0]] != header):
+                raise DocxReview('unconfirmed reference table')
         result.update(tables=tables, status='仅表格线索' if tables else '未提取表格')
         if details:
             result['cell_details'] = details
@@ -419,7 +436,7 @@ def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
     return results
 
 
-def collect(fetch=download, *, search_index=None):
+def collect(fetch=download, *, search_index=None, reprint_fetch=None):
     roots = {name: retrieve(url, fetch) for name, url in ROOTS.items()}
     # CDE's public homepage often contains only the selection policy. The
     # dedicated title search is rendered dynamically. Never seed a notice URL.
@@ -429,10 +446,12 @@ def collect(fetch=download, *, search_index=None):
             _final(t) and u not in root.get('blocked', [])
             for root in roots.values() for u, t in root['leads'].items()):
         roots['CDE专栏检索'] = search_index()
-    return collect_notices(roots, fetch)
+    if reprint_fetch is None and fetch is download:
+        reprint_fetch = download
+    return collect_notices(roots, fetch, reprint_fetch=reprint_fetch)
 
 
-def collect_notices(roots, fetch=download):
+def collect_notices(roots, fetch=download, *, reprint_fetch=None):
     candidates = {}
     blocked = {link for root in roots.values() for link in root.get('blocked', [])}
     for root in roots.values():
@@ -453,8 +472,7 @@ def collect_notices(roots, fetch=download):
             return 2
         return 0 if _final(candidates[url]) else 1
 
-    details = {}
-    for url in sorted(candidates, key=priority)[:6]:
+    def read_notice(url):
         title = candidates[url]
         notice = dict(retrieve(url, fetch), title=title, consultation=_draft(title))
         from_index = url in index_leads
@@ -462,8 +480,25 @@ def collect_notices(roots, fetch=download):
         if (url in blocked or _draft(unquote(url)) or _conflict(notice)
                 or (from_index and not confirmed_title)):
             notice['blocked_notice'] = True
-        details[url] = notice
+        return notice
+
+    ordered = sorted(candidates, key=priority)
+    # Keep one global ceiling of six detail pages and two DOCX attempts.
+    # When no national DOCX is available, prefer actual reprints to policy links.
+    first = ordered[:6] if reprint_fetch is None or any(priority(u) == 0 for u in ordered) else []
+    details = {u: read_notice(u) for u in first}
     review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
+    if reprint_fetch is not None and not review and len(details) < 6:
+        from shaanxi import discover_reprints
+        fallback = discover_reprints(reprint_fetch, 6 - len(details))
+        roots['陕西省药监局转载'] = fallback['index']
+        details.update(fallback['notices'])
+        review.update(fallback['attachment_review'])
+    if not review and len(details) < 6:
+        rest = [u for u in ordered if u not in details][:6 - len(details)]
+        details.update({u: read_notice(u) for u in rest})
+        if rest:
+            review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
     return dict(date=datetime.date.today().isoformat(), roots=roots, notices=details,
                 attachment_review=review)
 
