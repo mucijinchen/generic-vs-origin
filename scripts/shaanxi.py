@@ -24,6 +24,7 @@ class _Page(NoticeLinks):
         self.text = []
         self.body = False
         self.skip = False
+        self.titles = []
 
     def handle_starttag(self, tag, attrs):
         if tag == 'body':
@@ -37,10 +38,14 @@ class _Page(NoticeLinks):
             self.body = False
         if tag in ('script', 'style'):
             self.skip = False
+        if tag == 'title' and self.heading is not None:
+            self.titles.append(_key(''.join(self.heading)))
         super().handle_endtag(tag)
 
     def handle_data(self, data):
-        if self.body and not self.skip and self.target is None:
+        if self.skip:
+            return
+        if self.body and self.target is None:
             self.text.append(data)
         super().handle_data(data)
 
@@ -129,7 +134,11 @@ def _confirm(page, url, title, links, checks):
         number_conflict=any(n != match[1] for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text)),
         batches=len(set(re.findall(r'仿制药参比制剂目录[(]第[^()]{1,20}批[)]', text))),
     )
-    if not titles or any(h != title for h in titles) or title not in text:
+    agency = '陕西省药品监督管理局'
+    checks['other_labels'] = [re.sub(r'[^一-鿿]', '', h)[:45] for h in titles if h != title][:2]
+    # The masthead can be an H1. Never accept its text as the article title.
+    if (page.titles != [title + '-' + agency] or title not in text or
+            any(h not in (title, agency) for h in titles)):
         return None, '列表与详情标题不符'
     if '来源：国家药监局' not in text or _draft(text):
         return None, '来源不符或非正式文本'

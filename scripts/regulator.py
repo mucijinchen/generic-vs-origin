@@ -270,10 +270,14 @@ _RUN_ITEMS = ('t', *_BREAKS)
 
 
 def _cell_text(cell, detail):
+    return _paragraph_text(_children(cell, ('p',), ('tcPr',)), detail)
+
+
+def _paragraph_text(nodes, detail):
     chunks = []
     size = 0
     paragraphs = 0
-    for p in _children(cell, ('p',), ('tcPr',)):
+    for p in nodes:
         if paragraphs:
             chunks.append('\n')
             size += 1
@@ -321,19 +325,23 @@ def _cell_text(cell, detail):
 
 def _extract_docx(body, *, expected_heading=None):
     content = _document(body)
-    if expected_heading is not None:
-        # Reprints have to identify the same batch inside the file itself.
-        headings = [_key(''.join(t.text or '' for t in p.iter(WORD_NS + 't')))
-                    for p in content.findall(WORD_NS + 'p')]
-        if [h for h in headings if h] != ['附件', expected_heading]:
-            raise DocxReview('unconfirmed document heading')
+    headings = []
     tables, details, count = [], [], 0
     for block in _children(content, ('tbl', 'p'), ('sectPr',)):
         if block.tag == WORD_NS + 'p':
             # Do not return non-table paragraphs or overlook a table in a text box.
             if any(n.tag.rsplit('}', 1)[-1] in ('tbl', 'altChunk') for n in block.iter()):
                 raise DocxReview('table outside supported flow')
+            if expected_heading is not None:
+                flags = {}
+                text = _key(_paragraph_text((block,), flags))
+                if text:
+                    if tables or flags or len(headings) >= 2:
+                        raise DocxReview('ambiguous reprint heading')
+                    headings.append(text)
             continue
+        if expected_heading is not None and headings != ['附件', expected_heading]:
+            raise DocxReview('unconfirmed document heading')
         grid = _one(block, 'tblGrid')
         if grid is not None and len(grid.findall(WORD_NS + 'gridCol')) > MAX_CELLS:
             raise DocxReview('grid limit exceeded')
@@ -386,7 +394,9 @@ def _inspect_file(url, read, *, expected_heading=None):
         if expected_heading is not None:
             header = ['序号', '药品通用名称', '英文名', '规格', '持证商', '备注1', '备注2']
             if (len(tables) != 1 or len(tables[0]) < 2 or
-                    [_key(c['text']) for c in tables[0][0]] != header):
+                    [_key(c['text']) for c in tables[0][0]] != header or
+                    not any(len(row) == len(header) and row[1]['text'].strip()
+                            for row in tables[0][1:])):
                 raise DocxReview('unconfirmed reference table')
         result.update(tables=tables, status='仅表格线索' if tables else '未提取表格')
         if details:
@@ -485,20 +495,25 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None):
     ordered = sorted(candidates, key=priority)
     # Keep one global ceiling of six detail pages and two DOCX attempts.
     # When no national DOCX is available, prefer actual reprints to policy links.
-    first = ordered[:6] if reprint_fetch is None or any(priority(u) == 0 for u in ordered) else []
+    first = [u for u in ordered if priority(u) == 0][:6]
     details = {u: read_notice(u) for u in first}
-    review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
-    if reprint_fetch is not None and not review and len(details) < 6:
+    review = {}
+    has_docx = any(title.lower().endswith('.docx') or
+                   unquote(urlsplit(link).path).lower().endswith('.docx')
+                   for n in details.values() for link, title in n.get('attachments', {}).items())
+    if reprint_fetch is not None and not has_docx and len(details) < 6:
         from shaanxi import discover_reprints
         fallback = discover_reprints(reprint_fetch, 6 - len(details))
         roots['陕西省药监局转载'] = fallback['index']
         details.update(fallback['notices'])
         review.update(fallback['attachment_review'])
-    if not review and len(details) < 6:
-        rest = [u for u in ordered if u not in details][:6 - len(details)]
-        details.update({u: read_notice(u) for u in rest})
-        if rest:
-            review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
+    if not review:
+        for url in ordered:
+            if len(details) >= 6:
+                break
+            if url not in details:
+                details[url] = read_notice(url)
+        review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
     return dict(date=datetime.date.today().isoformat(), roots=roots, notices=details,
                 attachment_review=review)
 
