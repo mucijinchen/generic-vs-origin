@@ -5,10 +5,12 @@ import io
 import json
 import re
 import time
-import zipfile
 import xml.etree.ElementTree as ET
-from pathlib import Path
+import zipfile
+import zlib
 from html.parser import HTMLParser
+from http.client import HTTPException
+from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import unquote, urljoin, urlsplit
 
@@ -61,8 +63,8 @@ def retrieve(url, fetch=download, pause=time.sleep):
             for href, title in parser.items:
                 if href.startswith(('#', 'javascript:')):
                     continue
-                link = urljoin(url, href)
                 try:
+                    link = urljoin(url, href)
                     host(link, DOMAINS)
                 except ValueError:
                     continue
@@ -83,10 +85,10 @@ def retrieve(url, fetch=download, pause=time.sleep):
             reason = str(exc.code)
             if exc.code not in (429, 502, 503, 504):
                 break
-            retry = exc.headers.get('Retry-After', '')
-            if retry and (not retry.isdigit() or int(retry) > 30):
+            retry = (exc.headers or {}).get('Retry-After', '')
+            if retry and (not re.fullmatch('[0-9]{1,2}', retry) or int(retry) > 30):
                 break
-        except OSError as exc:
+        except (OSError, HTTPException) as exc:
             reason, retry = type(exc).__name__, ''
         except ValueError:
             reason = '响应未通过安全或大小检查'
@@ -96,59 +98,217 @@ def retrieve(url, fetch=download, pause=time.sleep):
     return dict(url=url, status='待重查', reason=reason, attempts=attempt+1, leads={})
 
 
-
-# A bounded, read-only extraction of physical table cells, not a regulatory decision.
-# No inferred headers, merged-cell fill-down, product match, or clinical claims.
+# Read only literal table text. Never synthesize a list label or fill a merge.
 WORD_NS = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
 MAX_DOC_XML = 4_000_000
 MAX_TABLE_ROWS = 500
 MAX_CELLS = 32
 MAX_CELL_TEXT = 2000
-FINAL_NOTICE = re.compile(r'^国家药监局关于发布(?:化学)?仿制药参比制剂目录[（(]第[^）)]+[）)]的通告')
+MAX_WRAPPERS = 16
+FINAL_NOTICE = re.compile(
+    r'国家药监局关于发布(?:化学)?仿制药参比制剂目录[（(]第[一二三四五六七八九十百千万〇零0-9]+批[）)]的通告'
+    r'(?:\s*[（(][0-9]{4}年第[0-9]+号[）)])?')
+DRAFT = re.compile(r'征求|草案|草稿|征询|公示|撤销|撤回|作废|征意|draft|consultation', re.I)
+
+
+class DocxReview(ValueError):
+    """Only fixed parser messages may be reported alongside the error type."""
+
+
+def _document(body):
+    if not 0 < len(body) <= 20_000_000 or not body.startswith(b'PK\x03\x04'):
+        raise DocxReview('unexpected DOCX container')
+    with zipfile.ZipFile(io.BytesIO(body)) as archive:
+        parts = [p for p in archive.infolist() if p.filename == 'word/document.xml']
+        if len(parts) != 1 or not 0 < parts[0].file_size <= MAX_DOC_XML:
+            raise DocxReview('missing, ambiguous or oversized document XML')
+        part = parts[0]
+        if (part.flag_bits & 1 or part.compress_type not in
+                (zipfile.ZIP_STORED, zipfile.ZIP_DEFLATED)):
+            raise DocxReview('unsupported document compression')
+        with archive.open(part) as stream:
+            xml = stream.read(MAX_DOC_XML + 1)
+        if len(xml) != part.file_size:
+            raise DocxReview('incomplete document XML')
+    decoded = xml.decode('utf-8-sig')
+    if ('\x00' in decoded or re.search(r'<!DOCTYPE|<!ENTITY', decoded, re.I)
+            or re.match(r"""<\?xml\s+[^?]*encoding\s*=\s*['"](?!utf-8['"])""", decoded, re.I)):
+        raise DocxReview('unsupported XML declarations')
+    root = ET.fromstring(decoded)
+    if (root.tag != WORD_NS + 'document' or len(root) != 1 or root[0].tag != WORD_NS + 'body'
+            or (root.text or '').strip() or (root[0].tail or '').strip()):
+        raise DocxReview('expected one Word document body')
+    return root[0]
+
+
+def _one(parent, name):
+    matches = parent.findall(WORD_NS + name)
+    if len(matches) > 1:
+        raise DocxReview('duplicate Word property')
+    return matches[0] if matches else None
+
+
+# A property may contain tab stops (w:pPr/w:tabs/w:tab), never visible data.
+_CONTENT = {WORD_NS + name for name in (
+    'body', 'tbl', 'tr', 'tc', 'p', 'r', 't', 'sdt', 'sdtContent', 'altChunk',
+    'ins', 'del', 'moveFrom', 'moveTo', 'cellIns', 'cellDel', 'cellMerge',
+    'tcPrChange', 'trPrChange', 'tblPrChange', 'pPrChange', 'rPrChange',
+    'showingPlcHdr', 'gridBefore', 'gridAfter', 'vanish', 'webHidden')}
+_CONTENT.add('{http://schemas.openxmlformats.org/markup-compatibility/2006}AlternateContent')
+_MARKERS = ('bookmarkStart', 'bookmarkEnd', 'proofErr', 'commentRangeStart', 'commentRangeEnd')
+
+
+def _children(parent, wanted, props=(), depth=0):
+    """Open transparent wrappers only at the current level, in source order."""
+    if depth > MAX_WRAPPERS or (parent.text or '').strip():
+        raise DocxReview('ambiguous Word content')
+    for node in parent:
+        name = node.tag.removeprefix(WORD_NS)
+        if not node.tag.startswith(WORD_NS) or (node.tail or '').strip():
+            raise DocxReview('unsupported namespace or mixed text')
+        if name in wanted:
+            yield node
+        elif name in props or name in _MARKERS:
+            if any(e.tag in _CONTENT for e in node.iter()):
+                raise DocxReview('ambiguous or hidden content')
+        elif name == 'sdt':
+            content = _one(node, 'sdtContent')
+            if content is None or (node.text or '').strip() or any(
+                    (child.tail or '').strip() for child in node):
+                raise DocxReview('missing or ambiguous sdtContent')
+            for child in node:
+                if child is not content and (
+                    child.tag not in (WORD_NS + 'sdtPr', WORD_NS + 'sdtEndPr')
+                    or any(e.tag in _CONTENT for e in child.iter())
+                ):
+                    raise DocxReview('ambiguous content control')
+            # The wrapper must not introduce a second set of parent properties.
+            yield from _children(content, wanted, (), depth + 1)
+        elif name == 'customXml' or (name == 'hyperlink' and 'r' in wanted):
+            allowed = ('customXmlPr',) if name == 'customXml' else ()
+            yield from _children(node, wanted, allowed, depth + 1)
+        else:
+            if name == 'tbl':
+                raise DocxReview('nested or misplaced table')
+            # Includes revisions, text boxes and alternate branches.
+            raise DocxReview('unsupported Word structure')
+
+
+def _val(parent, name):
+    node = _one(parent, name)
+    if node is None:
+        return None
+    value = node.get(WORD_NS + 'val')
+    if not value:
+        raise DocxReview('missing Word property value')
+    return value
+
+
+def _merge(cell):
+    props = _one(cell, 'tcPr')
+    marks = {}
+    if props is not None:
+        for name in ('gridSpan', 'vMerge', 'hMerge'):
+            node = _one(props, name)
+            if node is None:
+                continue
+            if len(node) or (node.text or '').strip() or set(node.attrib) - {WORD_NS + 'val'}:
+                raise DocxReview('unexpected merge content')
+            value = node.get(WORD_NS + 'val')
+            if name == 'gridSpan':
+                if not re.fullmatch('[0-9]{1,3}', value or '') or not 1 <= int(value) <= MAX_CELLS:
+                    raise DocxReview('invalid gridSpan')
+            elif value not in (None, 'continue', 'restart'):
+                raise DocxReview('invalid merge marker')
+            marks[name] = value  # None retains a present element with no w:val.
+    return marks
+
+
+_BREAKS = {'tab': '\t', 'br': '\n', 'cr': '\n', 'noBreakHyphen': '\u2011',
+           'softHyphen': '\u00ad', 'lastRenderedPageBreak': ''}
+_RUN_ITEMS = ('t', *_BREAKS)
+
+
+def _cell_text(cell, detail):
+    chunks = []
+    size = 0
+    paragraphs = 0
+    for p in _children(cell, ('p',), ('tcPr',)):
+        if paragraphs:
+            chunks.append('\n')
+            size += 1
+            if size > MAX_CELL_TEXT:
+                raise DocxReview('cell too large')
+        paragraphs += 1
+        ppr = _one(p, 'pPr')
+        num = _one(ppr, 'numPr') if ppr is not None else None
+        if num is not None:
+            detail.setdefault('numbering', []).append(dict(
+                paragraph=paragraphs, numId=_val(num, 'numId'), ilvl=_val(num, 'ilvl')))
+        for run in _children(p, ('r',), ('pPr',)):
+            start = size
+            rpr = _one(run, 'rPr')
+            align = _val(rpr, 'vertAlign') if rpr is not None else None
+            if align not in (None, 'subscript', 'superscript', 'baseline'):
+                raise DocxReview('unexpected vertical alignment')
+            for node in _children(run, _RUN_ITEMS, ('rPr',)):
+                if len(node) or (node.tag != WORD_NS + 't' and node.text):
+                    raise DocxReview('unexpected inline content')
+                tag = node.tag.removeprefix(WORD_NS)
+                text = (node.text or '') if tag == 't' else _BREAKS[tag]
+                chunks.append(text)
+                size += len(text)
+                if size > MAX_CELL_TEXT:
+                    raise DocxReview('cell too large')
+            if align and size > start:
+                detail.setdefault('vertical_align', []).append(
+                    dict(start=start, end=size, value=align))
+    if not paragraphs:
+        raise DocxReview('missing cell paragraph')
+    return ''.join(chunks)
+
+
+def _extract_docx(body):
+    content = _document(body)
+    tables, details, count = [], [], 0
+    for block in _children(content, ('tbl', 'p'), ('sectPr',)):
+        if block.tag == WORD_NS + 'p':
+            # Do not return non-table paragraphs or overlook a table in a text box.
+            if any(n.tag.rsplit('}', 1)[-1] in ('tbl', 'altChunk') for n in block.iter()):
+                raise DocxReview('table outside supported flow')
+            continue
+        grid = _one(block, 'tblGrid')
+        if grid is not None and len(grid.findall(WORD_NS + 'gridCol')) > MAX_CELLS:
+            raise DocxReview('grid limit exceeded')
+        rows = []
+        for row in _children(block, ('tr',), ('tblPr', 'tblGrid')):
+            count += 1
+            if count > MAX_TABLE_ROWS:
+                raise DocxReview('row limit exceeded')
+            cells, width = [], 0
+            for cell in _children(row, ('tc',), ('trPr', 'tblPrEx')):
+                merge = _merge(cell)
+                width += int(merge.get('gridSpan', 1))
+                if len(cells) >= MAX_CELLS or width > MAX_CELLS:
+                    raise DocxReview('column limit exceeded')
+                detail = dict(merge=merge) if merge else {}
+                value = _cell_text(cell, detail)
+                if detail:
+                    details.append(dict(table=len(tables)+1, row=len(rows)+1,
+                                        cell=len(cells)+1, **detail))
+                cells.append(dict(text=value, merged=bool(merge)))
+            if not cells:
+                raise DocxReview('missing physical cells')
+            rows.append(cells)
+        if not rows:
+            raise DocxReview('empty table')
+        tables.append(rows)
+    return tables, details
 
 
 def docx_tables(body):
-    with zipfile.ZipFile(io.BytesIO(body)) as archive:
-        parts = [part for part in archive.infolist() if part.filename == 'word/document.xml']
-        if len(parts) != 1 or not 0 < parts[0].file_size <= MAX_DOC_XML:
-            raise ValueError('missing, ambiguous or oversized document XML')
-        xml = archive.read(parts[0])
-    # Reject DTD/entity declarations and alternate encodings before XML parsing.
-    decoded = xml.decode('utf-8-sig')
-    if '\x00' in decoded or re.search(r'<!DOCTYPE|<!ENTITY', decoded, re.I):
-        raise ValueError('unsupported XML declarations')
-    root = ET.fromstring(decoded)
-    w = WORD_NS
-    if root.tag != w + 'document':
-        raise ValueError('unexpected document root')
-    content = root.find(w + 'body')
-    if content is None:
-        raise ValueError('missing document body')
-    tables, count = [], 0
-    for table in content.findall(w + 'tbl'):
-        rows = []
-        for row in table.findall(w + 'tr'):
-            count += 1
-            cells = []
-            for cell in row.findall(w + 'tc'):
-                # Preserve paragraph/run boundaries without treating merged cells as data.
-                paragraphs = []
-                for p in cell.findall(w + 'p'):
-                    paragraphs.append(''.join(t.text or '' for t in p.iter(w + 't')))
-                value = '\n'.join(paragraphs)
-                if len(value) > MAX_CELL_TEXT:
-                    raise ValueError('cell too large')
-                props = cell.find(w + 'tcPr')
-                merged = props is not None and any(
-                    props.find(w + name) is not None for name in ('gridSpan', 'vMerge', 'hMerge'))
-                if cell.find(w + 'tbl') is not None:
-                    raise ValueError('nested tables need manual review')
-                cells.append(dict(text=value, merged=merged))
-            if count > MAX_TABLE_ROWS or len(cells) > MAX_CELLS:
-                raise ValueError('table extraction limit exceeded')
-            rows.append(cells)
-        tables.append(rows)
-    return tables
+    """Keep the PR's physical cell schema. inspect_docx also returns sparse details."""
+    return _extract_docx(body)[0]
 
 
 def inspect_docx(url, fetch=download):
@@ -156,29 +316,42 @@ def inspect_docx(url, fetch=download):
     try:
         host(url, DOMAINS)
         body = fetch(url, DOMAINS)
+        if not isinstance(body, (bytes, bytearray)):
+            raise DocxReview('expected DOCX bytes')
         result['sha256'] = hashlib.sha256(body).hexdigest()
-        result['tables'] = docx_tables(body)
-        result['status'] = '仅表格线索' if result['tables'] else '未提取表格'
-    except (OSError, ValueError, RuntimeError, NotImplementedError, zipfile.BadZipFile, ET.ParseError) as exc:
+        tables, details = _extract_docx(body)
+        result.update(tables=tables, status='仅表格线索' if tables else '未提取表格')
+        if details:
+            result['cell_details'] = details
+    except (OSError, HTTPException, ValueError, RuntimeError, EOFError,
+            zipfile.BadZipFile, zlib.error, ET.ParseError) as exc:
         result['status'] = '附件待重查'
-        result['reason'] = type(exc).__name__
+        result['reason'] = 'zlib.error' if isinstance(exc, zlib.error) else type(exc).__name__
+        if isinstance(exc, DocxReview):
+            result['issue'] = str(exc)
     return result
 
 
 def inspect_notice_attachments(details, fetch=download):
-    # Restrict extra requests: two DOCX attachments from explicit publication
-    # titles, never consultation drafts. Titles alone do not certify final status.
+    # A matching title is a discovery filter, never a publication decision.
     results = {}
     for url, notice in details.items():
-        if notice['consultation'] or not FINAL_NOTICE.match(notice['title']):
+        if notice['consultation'] or not FINAL_NOTICE.fullmatch(notice['title']):
+            continue
+        try:
+            host(url, DOMAINS)
+        except ValueError:
             continue
         for link, title in notice.get('attachments', {}).items():
             if len(results) >= 2:
                 return results
-            if link in results:
+            if link in results or DRAFT.search(re.sub(r'\s+', '', title + ' ' + unquote(link))):
                 continue
-            if (unquote(urlsplit(link).path).lower().endswith('.docx') or
-                    title.lower().endswith('.docx')):
+            try:
+                path = unquote(urlsplit(link).path)
+            except ValueError:
+                continue
+            if path.lower().endswith('.docx') or title.lower().endswith('.docx'):
                 results[link] = dict(inspect_docx(link, fetch), notice_url=url,
                                      notice_title=notice['title'])
     return results

@@ -2,8 +2,10 @@ import unittest
 import io
 import zipfile
 import hashlib
+from http.client import IncompleteRead
 from urllib.error import HTTPError
-from regulator import retrieve, collect, ROOTS, docx_tables, inspect_notice_attachments
+from regulator import (retrieve, collect, ROOTS, WORD_NS, docx_tables, inspect_docx,
+                       inspect_notice_attachments)
 
 
 class RegulatorTest(unittest.TestCase):
@@ -108,11 +110,305 @@ class RegulatorTest(unittest.TestCase):
 
     def test_bad_attachment_retains_error_without_data(self):
         url = 'https://www.cde.org.cn/bad.docx'
-        details = {'notice': dict(title='国家药监局关于发布仿制药参比制剂目录（第五十三批）的通告',
-                                  consultation=False, attachments={url: '附件.docx'})}
+        details = {'https://www.cde.org.cn/notice': dict(
+            title='国家药监局关于发布仿制药参比制剂目录（第五十三批）的通告',
+            consultation=False, attachments={url: '附件.docx'})}
         result = inspect_notice_attachments(details, lambda *_: b'<html>error</html>')
         self.assertEqual(result[url]['status'], '附件待重查')
         self.assertNotIn('tables', result[url])
+
+
+# Synthetic OOXML only. The real announcement is verified separately, offline.
+def _sdt(content):
+    return f'<w:sdt><w:sdtPr/><w:sdtContent>{content}</w:sdtContent></w:sdt>'
+
+
+def _p(text):
+    return f'<w:p><w:r><w:t>{text}</w:t></w:r></w:p>'
+
+
+def _tc(content):
+    return f'<w:tc>{content}</w:tc>'
+
+
+def _tr(content):
+    return f'<w:tr>{content}</w:tr>'
+
+
+def _tbl(content):
+    return f'<w:tbl>{content}</w:tbl>'
+
+
+def _table(text):
+    return _tbl(_tr(_tc(_p(text))))
+
+
+def _xml(blocks):
+    return (f'<w:document xmlns:w="{WORD_NS[1:-1]}">'
+            f'<w:body>{blocks}</w:body></w:document>')
+
+
+def _doc(blocks):
+    return RegulatorTest.fixture(_xml(blocks))
+
+
+def _archive(*entries, method=zipfile.ZIP_STORED):
+    output = io.BytesIO()
+    with zipfile.ZipFile(output, 'w', compression=method) as archive:
+        for path, content in entries:
+            archive.writestr(path, content)
+    return output.getvalue()
+
+
+class DocxRegression(unittest.TestCase):
+    root = 'https://www.cde.org.cn'
+    final = '国家药监局关于发布仿制药参比制剂目录（第五十三批）的通告（2022年第23号）'
+    part = 'word/document.xml'
+
+    def inspect(self, raw):
+        return inspect_docx(self.root + '/x.docx', lambda *_: raw)
+
+    def rejected(self, raw):
+        result = self.inspect(raw)
+        self.assertEqual(result['status'], '附件待重查')
+        self.assertEqual(result['sha256'], hashlib.sha256(raw).hexdigest())
+        self.assertTrue(result['reason'])
+        self.assertNotIn('tables', result)
+        self.assertNotIn('cell_details', result)
+
+    def test_mixed_blocks_preserve_order_and_duplicates(self):
+        xml = (_sdt(_table('甲')) + _p('非表格') + _table('乙') +
+               '<w:customXml>' + _sdt(_table('甲')) + '</w:customXml>')
+        tables = docx_tables(_doc(xml))
+        self.assertEqual([t[0][0]['text'] for t in tables], ['甲', '乙', '甲'])
+
+    def test_row_cell_paragraph_and_run_controls(self):
+        run = _sdt('<w:r><w:t>乙</w:t></w:r>')
+        body = _sdt(_p('甲')) + '<w:p><w:hyperlink>' + run + '</w:hyperlink></w:p>'
+        cells = _tc(_p('首')) + _sdt(_tc(body)) + _tc('<w:p/>')
+        block = _tbl(_tr(_tc(_p('表头'))) + _sdt(_tr(cells)))
+        rows = docx_tables(_doc(block))[0]
+        self.assertEqual([[c['text'] for c in r] for r in rows], [['表头'], ['首', '甲\n乙', '']])
+
+    def test_inline_breaks_not_paragraph_tab_stops(self):
+        text = ('<w:p><w:pPr><w:tabs><w:tab/></w:tabs></w:pPr><w:r>'
+                '<w:t>2</w:t><w:br/><w:t>5</w:t><w:tab/><w:t>mg</w:t><w:cr/>'
+                '<w:t xml:space="preserve"> 甲 </w:t></w:r></w:p><w:p/>')
+        cell = docx_tables(_doc(_tbl(_tr(_tc(text)))))[0][0][0]
+        self.assertEqual(cell['text'], '2\n5\tmg\n 甲 \n')
+
+    def test_numbering_and_vertical_alignment_are_annotated_not_inferred(self):
+        first = ('<w:p><w:pPr><w:numPr><w:ilvl w:val="0"/><w:numId w:val="1"/>'
+                 '</w:numPr></w:pPr></w:p>')
+        second = (_p('甲') + '<w:p><w:r><w:rPr><w:vertAlign w:val="superscript"/>'
+                  '</w:rPr><w:t>2</w:t></w:r><w:r><w:rPr><w:vertAlign w:val="subscript"/>'
+                  '</w:rPr><w:t>12</w:t></w:r></w:p>')
+        result = self.inspect(_doc(_table('前') + _tbl(_tr(_tc(first) + _tc(second)))))
+        self.assertEqual([c['text'] for c in result['tables'][1][0]], ['', '甲\n212'])
+        self.assertEqual(result['cell_details'], [
+            dict(table=2, row=1, cell=1, numbering=[dict(paragraph=1, numId='1', ilvl='0')]),
+            dict(table=2, row=1, cell=2, vertical_align=[
+                dict(start=2, end=3, value='superscript'),
+                dict(start=3, end=5, value='subscript')])])
+
+    def test_merge_markers_do_not_expand_or_copy(self):
+        def marked(props, text):
+            return _tc('<w:tcPr>' + props + '</w:tcPr>' + _p(text))
+        row1 = (marked('<w:gridSpan w:val="2"/><w:vMerge w:val="restart"/>', 'A') +
+                marked('<w:hMerge w:val="restart"/>', 'B') + marked('<w:hMerge/>', ''))
+        row2 = (marked('<w:gridSpan w:val="2"/><w:vMerge/>', '') +
+                _tc(_p('C')) + _tc(_p('D')))
+        r = self.inspect(_doc(_tbl(_tr(row1) + _tr(row2))))
+        self.assertEqual([[c['text'] for c in row] for row in r['tables'][0]],
+                         [['A', 'B', ''], ['', 'C', 'D']])
+        self.assertEqual([d['merge'] for d in r['cell_details']], [
+            dict(gridSpan='2', vMerge='restart'), dict(hMerge='restart'),
+            dict(hMerge=None), dict(gridSpan='2', vMerge=None)])
+
+    def test_no_table_is_distinct_from_incomplete_structure(self):
+        result = self.inspect(_doc(_sdt(_p('正文'))))
+        self.assertEqual(result['status'], '未提取表格')
+        self.assertEqual(result['tables'], [])
+        for bad in (_tbl(''), _tbl(_tr('')), _tbl(_tr(_tc(''))),
+                    '<w:sdt/>', '<w:sdt><w:sdtContent/><w:sdtContent/></w:sdt>',
+                    '<w:sdt><w:sdtPr><w:showingPlcHdr/></w:sdtPr><w:sdtContent>' +
+                    _table('占位') + '</w:sdtContent></w:sdt>'):
+            with self.subTest(bad=bad):
+                self.rejected(_doc(_table('A') + bad))
+
+    def test_nested_tables_rejected_even_behind_wrappers(self):
+        for nested in (_table('B'), _sdt(_table('B')), '<w:customXml>' + _table('B') +
+                       '</w:customXml>', '<w:p><w:r><w:txbxContent>' + _table('B') +
+                       '</w:txbxContent></w:r></w:p>'):
+            with self.subTest(nested=nested[:20]):
+                self.rejected(_doc(_table('首表') + _tbl(_tr(_tc(_p('A') + nested)))))
+
+    def test_ambiguous_markup_never_returns_partial_data(self):
+        for node in ('<w:ins>' + _table('B') + '</w:ins>', '<w:altChunk/>',
+                     '<w:del>' + _table('B') + '</w:del>',
+                     '<x:other xmlns:x="urn:test">' + _table('B') + '</x:other>',
+                     '<mc:AlternateContent xmlns:mc="http://schemas.openxmlformats.org/'
+                     'markup-compatibility/2006"><mc:Fallback>' + _table('B') +
+                     '</mc:Fallback></mc:AlternateContent>',
+                     _tbl(_tr(_tc('<w:p><w:r><w:sym/></w:r></w:p>'))),
+                     _tbl(_tr(_tc('<w:tcPr>' + _table('B') + '</w:tcPr><w:p/>')))):
+            with self.subTest(node=node[:30]):
+                self.rejected(_doc(_table('A') + node))
+
+    def test_bad_merge_properties(self):
+        for token in ('<w:gridSpan/>', '<w:gridSpan w:val="0"/>', '<w:gridSpan w:val="33"/>',
+                      '<w:gridSpan w:val="a"/>', '<w:hMerge w:val="invalid"/>',
+                      '<w:vMerge/><w:vMerge/>', '<w:vMerge/></w:tcPr><w:tcPr><w:hMerge/>'):
+            with self.subTest(token=token):
+                body = '<w:tcPr>' + token + '</w:tcPr><w:p/>'
+                self.rejected(_doc(_tbl(_tr(_tc(body)))))
+        span = _tc('<w:tcPr><w:gridSpan w:val="32"/></w:tcPr><w:p/>')
+        self.rejected(_doc(_tbl(_tr(span + _tc('<w:p/>')))))
+
+    def test_wrappers_cannot_hide_metadata(self):
+        for payload in (
+                _sdt('<w:tcPr><w:gridSpan w:val="2"/></w:tcPr><w:p/>'),
+                '<w:p>' + _sdt('<w:pPr><w:numPr/></w:pPr><w:r/>') + '</w:p>',
+                '<w:p><w:r><w:br>unexpected</w:br></w:r></w:p>',
+                '<w:p><w:r><w:rPr><w:vertAlign w:val="other"/></w:rPr></w:r></w:p>',
+                '<w:tcPr><w:hMerge val="restart"/></w:tcPr><w:p/>',
+                '<w:sdt>mixed<w:sdtContent><w:p/></w:sdtContent></w:sdt>'):
+            with self.subTest(payload=payload):
+                self.rejected(_doc(_tbl(_tr(_tc(payload)))))
+
+    def test_declared_grid_and_grid_gaps(self):
+        row = _tr(_tc('<w:p/>'))
+        self.rejected(_doc(_tbl('<w:tblGrid>' + '<w:gridCol/>' * 33 + '</w:tblGrid>' + row)))
+        for attr in ('gridBefore', 'gridAfter'):
+            props = f'<w:trPr><w:{attr} w:val="1"/></w:trPr>'
+            self.rejected(_doc(_tbl(_tr(props + _tc('<w:p/>')))))
+
+    def test_crc_failure_and_valid_deflate(self):
+        xml = _xml(_table('unique-text'))
+        raw = _archive((self.part, xml))
+        self.rejected(raw.replace(b'unique-text', b'unique-tExt', 1))
+        for header in ('', '<?xml version="1.0" encoding="utf-8"?>'):
+            raw = _archive((self.part, ('\ufeff' + header + xml).encode()),
+                           method=zipfile.ZIP_DEFLATED)
+            self.assertEqual(self.inspect(raw)['status'], '仅表格线索')
+
+    def test_failed_fetch_uses_budget_and_keeps_second_notice(self):
+        a, b, c = [self.root + '/' + x + '.docx' for x in 'abc']
+        called = []
+        def fetch(url, domains):
+            called.append(url)
+            if url == a:
+                raise TimeoutError('internal transport detail')
+            return _doc(_table('ok'))
+        details = {self.root + '/n1': dict(title=self.final, consultation=False,
+                                            attachments={a: 'a.docx'}),
+                   self.root + '/n2': dict(title=self.final, consultation=False,
+                                            attachments={a: 'a.docx', b: 'b.docx', c: 'c.docx'})}
+        r = inspect_notice_attachments(details, fetch)
+        self.assertEqual(called, [a, b])
+        self.assertEqual(r[a]['status'], '附件待重查')
+        self.assertNotIn('internal', str(r[a]))
+        self.assertEqual(r[b]['status'], '仅表格线索')
+
+    def test_global_limits_apply_across_wrappers_and_tables(self):
+        row = _tr(_tc('<w:p/>'))
+        cells = _tc('<w:p/>') * 32
+        valid = _tbl(row * 499) + _sdt(_tbl(_tr(cells)))
+        self.assertEqual(len(docx_tables(_doc(valid))[1][0]), 32)
+        self.rejected(_doc(valid + _table('多')))
+        self.rejected(_doc(_tbl(_tr(cells + _sdt(_tc('<w:p/>'))))))
+        self.assertEqual(len(docx_tables(_doc(_table('字'*2000)))[0][0][0]['text']), 2000)
+        self.rejected(_doc(_sdt(_table('字'*2001))))
+        self.rejected(_doc(_tbl(_tr(_tc(_p('字'*2000) + '<w:p/>')))))
+        deep = _table('甲')
+        for _ in range(20):
+            deep = _sdt(deep)
+        self.rejected(_doc(deep))
+
+    def test_invalid_xml_and_body(self):
+        xml = _xml(_table('A'))
+        for malformed in (b'\xff', xml[:-8], xml.encode('utf-16'), '<x/>',
+                          '<?xml version="1.0" encoding="UTF-16"?>' + xml,
+                          '<!DOCTYPE x>' + xml, xml.replace('<w:body>', '<w:body/><w:body>'),
+                          xml.replace('w:body', 'w:missing')):
+            with self.subTest(prefix=str(malformed)[:50]):
+                self.rejected(RegulatorTest.fixture(malformed))
+
+    def test_container_and_document_limits(self):
+        entry = (self.part, _xml(_table('A')))
+        with self.assertWarns(UserWarning):
+            duplicate = _archive(entry, entry)
+        for raw in (b'<html>not a file</html>', b'', _archive(('other', 'x')), duplicate,
+                    _archive((self.part, b'')), _archive(entry)[:-16],
+                    _archive((self.part, b' '*4_000_001), method=zipfile.ZIP_DEFLATED),
+                    _archive(entry, method=zipfile.ZIP_BZIP2)):
+            with self.subTest(size=len(raw)):
+                self.rejected(raw)
+
+    def test_corrupt_deflate_does_not_abort_next_attachment(self):
+        # Fixed local header length, ASCII filename and no extra data in this fixture.
+        raw = bytearray(_archive((self.part, _xml(_table('坏'))), method=zipfile.ZIP_DEFLATED))
+        raw[30 + len(self.part)] = 7  # Invalid compressed block type.
+        a, b = self.root + '/a.docx', self.root + '/b.docx'
+        details = {self.root + '/notice': dict(title=self.final, consultation=False,
+                                               attachments={a: 'A.docx', b: 'B.docx'})}
+        result = inspect_notice_attachments(details, lambda link, _: bytes(raw) if link == a
+                                            else _doc(_table('好')))
+        self.assertEqual(result[a]['status'], '附件待重查')
+        self.assertNotIn('tables', result[a])
+        self.assertEqual(result[b]['tables'][0][0][0]['text'], '好')
+
+    def test_transport_failure_has_no_digest_or_data(self):
+        def broken(*args):
+            raise IncompleteRead(b'partial')
+        result = inspect_docx(self.root + '/file.docx', broken)
+        self.assertEqual(result['status'], '附件待重查')
+        self.assertNotIn('sha256', result)
+        self.assertNotIn('tables', result)
+        self.assertNotIn('partial', str(result))
+
+    def test_restricted_sources_and_notice_titles(self):
+        def forbidden(*args):
+            self.fail('untrusted or non-final attachment fetched')
+        for suffix in ('征求意见稿', '（草案）', '撤销通知', '补充说明'):
+            notice = dict(title=self.final + suffix, consultation=False,
+                          attachments={self.root + '/item.docx': '附件.docx'})
+            self.assertEqual(inspect_notice_attachments({self.root: notice}, forbidden), {})
+        draft = dict(title=self.final, consultation=False, attachments={
+            self.root + '/a.docx': '征 求 意 见稿.docx',
+            self.root + '/%E8%8D%89%E6%A1%88.docx': '附件.docx'})
+        self.assertEqual(inspect_notice_attachments({self.root: draft}, forbidden), {})
+        for bad in ('https://example.org', 'http://www.cde.org.cn', 'https://127.0.0.1'):
+            self.assertEqual(inspect_docx(bad + '/a.docx', forbidden)['status'], '附件待重查')
+            notice = dict(title=self.final, consultation=False,
+                          attachments={self.root + '/a.docx': '附件.docx'})
+            self.assertEqual(inspect_notice_attachments({bad: notice}, forbidden), {})
+
+    def test_realistic_link_shape_budget_and_read_only_contract(self):
+        link = self.root + '/main/att/download/example'
+        other = self.root + '/second%2EDOCX'
+        called = []
+        def fetch(url, domains):
+            called.append(url)
+            if url == ROOTS['CDE']:
+                return ''.join(f'<a href="/n{i}">{self.final}</a>' for i in (1, 2)).encode()
+            if url == self.root + '/n1':
+                return (f'<a href="https://[">坏链接</a><a href="{link}"><span>测试</span>'
+                        '通告附件.docx</a>').encode()
+            if url == self.root + '/n2':
+                return (f'<a href="{link}">重复.docx</a><a href="{other}">表</a>'
+                        '<a href="/third.docx">三.docx</a>').encode()
+            if url in (link, other):
+                return _doc(_sdt(_table('甲')))
+            return b'<body></body>'
+        result = collect(fetch)['attachment_review']
+        self.assertEqual(list(result), [link, other])
+        self.assertEqual(called.count(link), 1)
+        self.assertEqual(len(called), len(ROOTS) + 2 + 2)
+        self.assertEqual(result[link]['notice_url'], self.root + '/n1')
+        self.assertEqual(result[link]['status'], '仅表格线索')
+        self.assertEqual(set(result[link]), {'url', 'status', 'sha256', 'tables',
+                                             'notice_url', 'notice_title'})
 
 
 if __name__ == '__main__':
