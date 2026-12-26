@@ -9,6 +9,34 @@ on:
 permissions:
   contents: read
 jobs:
+  docx-live-probe:
+    if: github.event_name == 'pull_request' && github.event.pull_request.number == 19 && github.head_ref == 'chatgpt/cde-docx-leads-20261222'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install --retries 2 playwright==1.58.0 && google-chrome --version
+      - name: Read-only live notice and table counts
+        run: |
+          PYTHONPATH=scripts python -B -u - <<'PY'
+          from regulator import collect
+          data = collect()
+          for key, row in data['roots'].items():
+              print('LIVE19 root', key, row['status'], row.get('reason'), len(row['leads']), row.get('warning'))
+          for i, row in enumerate(data['notices'].values()):
+              print('LIVE19 detail', i, row['status'], row.get('reason'), row.get('blocked_notice', False), len(row.get('attachments', {})))
+          for doc in data['attachment_review'].values():
+              counts = [(len(t), sum(map(len, t))) for t in doc.get('tables', [])]
+              print('LIVE19 doc', doc['status'], doc.get('reason'), doc.get('sha256'), counts)
+          print('LIVE19 total', len(data['notices']), len(data['attachment_review']), sum(bool(d.get('tables')) for d in data['attachment_review'].values()))
+          PY
   validate:
     outputs:
       intake: ${{ steps.intake.outputs.changed }}

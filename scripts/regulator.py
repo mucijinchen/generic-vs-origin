@@ -28,22 +28,33 @@ class NoticeLinks(HTMLParser):
     def __init__(self):
         super().__init__()
         self.items = []
+        self.headings = []
+        self.heading = None
+        self.label = ''
         self.target = None
         self.parts = []
 
     def handle_starttag(self, tag, attrs):
+        if tag in ('title', 'h1'):
+            self.heading = []
         if tag == 'a':
             self.target = dict(attrs).get('href')
+            self.label = dict(attrs).get('title') or ''
             self.parts = []
 
     def handle_data(self, data):
+        if self.heading is not None:
+            self.heading.append(data)
         if self.target is not None:
             self.parts.append(data)
 
     def handle_endtag(self, tag):
+        if tag in ('title', 'h1') and self.heading is not None:
+            self.headings.append(' '.join(''.join(self.heading).split()))
+            self.heading = None
         if tag == 'a':
             if self.target:
-                self.items.append((self.target, ' '.join(''.join(self.parts).split())))
+                self.items.append((self.target, ' '.join(''.join(self.parts).split()), self.label))
             self.target = None
             self.parts = []
 
@@ -59,8 +70,8 @@ def retrieve(url, fetch=download, pause=time.sleep):
             digest = hashlib.sha256(body).hexdigest()
             parser = NoticeLinks()
             parser.feed(body.decode('utf-8', errors='replace'))
-            leads, attachments = {}, {}
-            for href, title in parser.items:
+            leads, attachments, blocked = {}, {}, set()
+            for href, title, label in parser.items:
                 if href.startswith(('#', 'javascript:')):
                     continue
                 try:
@@ -70,17 +81,26 @@ def retrieve(url, fetch=download, pause=time.sleep):
                     continue
                 if link == url:
                     continue
+                # Inspect the entire name before clipping or de-duplicating it.
+                if (_draft(title, label, unquote(link)) or len(title) > 280
+                        or (label and _final(label) and _key(label) != _key(title))):
+                    blocked.add(link)
                 if (ATTACHMENT.search(unquote(urlsplit(link).path)) or
                         ATTACHMENT.search(title)):
                     attachments[link] = title[:280]
                     continue
-                if re.search('参比制剂|上市|注册|批准|一致性|药品|approval|drug', title, re.I):
+                if re.search('参比制剂|上市|注册|批准|一致性|药品|approval|drug', _key(title), re.I):
+                    if link in leads and _key(leads[link]) != _key(title):
+                        blocked.add(link)
                     leads[link] = title[:280]
             status = '可提取线索' if leads or attachments else '未取得可解析正文'
             if not leads and not parser.items and re.search(rb'<body[^>]*>\s*</body>', body, re.I):
                 status = '空正文或访问验证页'
             return dict(url=url, status=status, sha256=digest, leads=leads, attachments=attachments,
-                        attempts=attempt+1)
+                        attempts=attempt+1, blocked=sorted(blocked),
+                        headings=[h[:280] for h in parser.headings if h][:8],
+                        ambiguous_heading=any(len(h) > 280 for h in parser.headings)
+                        or len(parser.headings) > 8)
         except HTTPError as exc:
             reason = str(exc.code)
             if exc.code not in (429, 502, 503, 504):
@@ -109,6 +129,26 @@ FINAL_NOTICE = re.compile(
     r'国家药监局关于发布(?:化学)?仿制药参比制剂目录[（(]第[一二三四五六七八九十百千万〇零0-9]+批[）)]的通告'
     r'(?:\s*[（(][0-9]{4}年第[0-9]+号[）)])?')
 DRAFT = re.compile(r'征求|草案|草稿|征询|公示|撤销|撤回|作废|征意|draft|consultation', re.I)
+
+
+def _key(text):
+    return ''.join(text.split()).replace('（', '(').replace('）', ')')
+
+
+def _draft(*parts):
+    return any(DRAFT.search(_key(part)) for part in parts)
+
+
+def _final(title):
+    return len(title) <= 280 and FINAL_NOTICE.fullmatch(_key(title)) is not None
+
+
+def _conflict(notice):
+    # A heading is a cross-check, never permission to promote a discovery.
+    titles = notice.get('headings', [])
+    key = _key(notice['title'])
+    return (notice.get('ambiguous_heading') or any(_draft(h) for h in titles) or
+            any('参比制剂' in _key(h) and _key(h) != key for h in titles))
 
 
 class DocxReview(ValueError):
@@ -260,6 +300,17 @@ def _cell_text(cell, detail):
                 size += len(text)
                 if size > MAX_CELL_TEXT:
                     raise DocxReview('cell too large')
+            # Retain literal text, including struck digits. Never silently delete a value.
+            if rpr is not None and size > start:
+                for mark in ('strike', 'dstrike'):
+                    flag = _one(rpr, mark)
+                    if flag is None:
+                        continue
+                    val = flag.get(WORD_NS + 'val', 'true')
+                    if val not in ('true', 'on', '1', 'false', 'off', '0'):
+                        raise DocxReview('invalid strike flag')
+                    detail.setdefault('strikethrough', []).append(dict(
+                        start=start, end=size, kind=mark, enabled=val in ('true', 'on', '1')))
             if align and size > start:
                 detail.setdefault('vertical_align', []).append(
                     dict(start=start, end=size, value=align))
@@ -335,19 +386,29 @@ def inspect_docx(url, fetch=download):
 def inspect_notice_attachments(details, fetch=download):
     # A matching title is a discovery filter, never a publication decision.
     results = {}
+    blocked = {link for d in details.values() for link in d.get('blocked', [])}
+    allowed = {}
     for url, notice in details.items():
-        if notice['consultation'] or not FINAL_NOTICE.fullmatch(notice['title']):
-            continue
         try:
             host(url, DOMAINS)
         except ValueError:
             continue
+        if (notice['consultation'] or _draft(notice['title'], unquote(url))
+                or notice.get('blocked_notice') or _conflict(notice)):
+            blocked.update(notice.get('attachments', {}))
+        elif _final(notice['title']):
+            allowed[url] = notice
+        for link, label in notice.get('attachments', {}).items():
+            if _draft(label, unquote(link)):
+                blocked.add(link)
+    for url, notice in allowed.items():
         for link, title in notice.get('attachments', {}).items():
             if len(results) >= 2:
                 return results
-            if link in results or DRAFT.search(re.sub(r'\s+', '', title + ' ' + unquote(link))):
+            if link in results or link in blocked:
                 continue
             try:
+                host(link, DOMAINS)
                 path = unquote(urlsplit(link).path)
             except ValueError:
                 continue
@@ -357,22 +418,53 @@ def inspect_notice_attachments(details, fetch=download):
     return results
 
 
-def collect(fetch=download):
+def collect(fetch=download, *, search_index=None):
     roots = {name: retrieve(url, fetch) for name, url in ROOTS.items()}
+    # CDE's public homepage often contains only the selection policy. The
+    # dedicated title search is rendered dynamically. Never seed a notice URL.
+    if search_index is None and fetch is download:
+        from cde_index import search as search_index
+    if search_index is not None and not any(
+            _final(t) and u not in root.get('blocked', [])
+            for root in roots.values() for u, t in root['leads'].items()):
+        roots['CDE专栏检索'] = search_index()
+    return collect_notices(roots, fetch)
+
+
+def collect_notices(roots, fetch=download):
     candidates = {}
+    blocked = {link for root in roots.values() for link in root.get('blocked', [])}
     for root in roots.values():
         for url, title in root['leads'].items():
-            if '参比制剂' in title and urlsplit(url).hostname in DOMAINS:
-                candidates.setdefault(url, title)
-    # Prefer non-consultation notice leads within the bounded request budget.
-    # This is a title-based prioritization, not confirmation of final status.
-    ordered = sorted(candidates.items(), key=lambda item: '征求意见' in item[1])
+            if '参比制剂' not in _key(title):
+                continue
+            try:
+                host(url, DOMAINS)
+            except ValueError:
+                continue
+            if _key(candidates.setdefault(url, title)) != _key(title):
+                blocked.add(url)
+
+    index_leads = roots.get('CDE专栏检索', {}).get('leads', {})
+
+    def priority(url):
+        if url in blocked or _draft(candidates[url], unquote(url)):
+            return 2
+        return 0 if _final(candidates[url]) else 1
+
     details = {}
-    for url, title in ordered[:6]:
-        details[url] = dict(retrieve(url, fetch), title=title,
-                            consultation='征求意见' in title)
+    for url in sorted(candidates, key=priority)[:6]:
+        title = candidates[url]
+        notice = dict(retrieve(url, fetch), title=title, consultation=_draft(title))
+        from_index = url in index_leads
+        confirmed_title = any(_key(h) == _key(title) for h in notice.get('headings', []))
+        if (url in blocked or _draft(unquote(url)) or _conflict(notice)
+                or (from_index and not confirmed_title)):
+            notice['blocked_notice'] = True
+        details[url] = notice
+    review = inspect_notice_attachments(details, fetch)
     return dict(date=datetime.date.today().isoformat(), roots=roots, notices=details,
-                attachment_review=inspect_notice_attachments(details, fetch))
+                attachment_review=review)
 
 
 def submission_checks(logs, pages):

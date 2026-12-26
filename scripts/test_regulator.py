@@ -411,5 +411,131 @@ class DocxRegression(unittest.TestCase):
                                              'notice_url', 'notice_title'})
 
 
+class DiscoveryTests(unittest.TestCase):
+    site = 'https://www.cde.org.cn'
+    notice = site + '/yzxpj/news/viewInfoCommon/' + 'a' * 32
+    title = '国家药监局关于发布仿制药参比制剂目录（第五十七批）的通告（2022年第38号）'
+    doc = site + '/yzxpj/att/download/' + '1' * 32
+
+    def test_priority_and_dynamic_index_have_one_shared_budget(self):
+        called = []
+        def fetch(url, domains):
+            called.append(url)
+            if url == ROOTS['CDE']:
+                return ''.join(f'<a href="/policy{i}">参比制剂遴选</a>'
+                               for i in range(7)).encode()
+            if url == self.notice:
+                return (f'<title>{self.title}</title><a href="{self.doc}">'
+                        '2022年第38号通告附件.docx</a>').encode()
+            if url == self.doc:
+                return _doc(_sdt(_table('测试')))
+            return b'<body></body>'
+        index = lambda: dict(leads={self.notice: self.title})
+        output = collect(fetch, search_index=index)
+        self.assertEqual(len(output['notices']), 6)
+        self.assertEqual(next(iter(output['notices'])), self.notice)
+        self.assertEqual(len(called), len(ROOTS) + 6 + 1)
+        self.assertEqual(called.count(self.doc), 1)
+        self.assertEqual(output['attachment_review'][self.doc]['status'], '仅表格线索')
+
+    def test_index_is_not_called_when_primary_has_formal_notice(self):
+        spaced = self.title.replace('年', '年 ')
+        def fetch(url, domains):
+            if url == ROOTS['CDE']:
+                return f'<a href="{self.notice}">{spaced}</a>'.encode()
+            if url == self.notice:
+                return f'<h1>{self.title}</h1><a href="{self.doc}">附件.docx</a>'.encode()
+            if url == self.doc:
+                return _doc(_table('合成'))
+            return b''
+        data = collect(fetch, search_index=lambda: self.fail('redundant search'))
+        self.assertIn(self.doc, data['attachment_review'])
+
+    def test_index_title_must_be_present_and_consistent(self):
+        for heading in ('', self.title + '（征 求 意 见稿）', self.title.replace('七', '六'),
+                        '网站首页', 'x' * 280 + '草稿', self.title + '</title><h1>撤回</h1><title>'):
+            with self.subTest(heading=heading):
+                def fetch(url, domains):
+                    if url == self.doc:
+                        self.fail('conflicting notice downloaded')
+                    if url == self.notice:
+                        return f'<title>{heading}</title><a href="{self.doc}">附件.docx</a>'.encode()
+                    return b''
+                result = collect(fetch, search_index=lambda: dict(leads={self.notice: self.title}))
+                self.assertTrue(result['notices'][self.notice]['blocked_notice'])
+                self.assertEqual(result['attachment_review'], {})
+
+    def test_failed_search_is_visible_not_a_negative_finding(self):
+        status = dict(status='待重查', reason='TimeoutError', leads={})
+        item = collect(lambda *_: b'', search_index=lambda: status)
+        self.assertEqual(item['roots']['CDE专栏检索'], status)
+        self.assertEqual(item['attachment_review'], {})
+
+    def test_conflicting_draft_duplicate_cannot_be_relabelled(self):
+        for warning in ('征 求 意 见稿.docx', 'x'*280 + '草案.docx',
+                        '附件.docx</a><a title="撤回" href="/dup.docx">附件.docx'):
+            with self.subTest(warning=warning[-15:]):
+                def fetch(url, domains):
+                    if url == ROOTS['CDE']:
+                        return f'<a href="{self.notice}">{self.title}</a>'.encode()
+                    if url == self.notice:
+                        return (f'<title>{self.title}</title><a href="/dup.docx">{warning}</a>'
+                                '<a href="/dup.docx">附件.docx</a>').encode()
+                    if url.endswith('docx'):
+                        self.fail('draft fetched')
+                    return b''
+                self.assertFalse(collect(fetch)['attachment_review'])
+
+    def test_index_links_are_public_detail_urls_only(self):
+        from cde_index import index_links, _allow, SECTION, RESULTS, QUERIES
+        from urllib.parse import urlencode
+        path = self.notice[len(self.site):]
+        pairs = [(path, self.title), (self.notice, self.title), (self.doc, self.title),
+                 ('https://example.org' + path, self.title), ('javascript:bad', self.title),
+                 (self.notice + '#fragment', self.title), ('http://www.cde.org.cn' + path, self.title)]
+        self.assertEqual(index_links(pairs), ({self.notice: self.title}, []))
+        self.assertEqual(index_links(pairs + [(path, '草案')])[1], [self.notice])
+        self.assertEqual(index_links(pairs + [(path, '字' * 281)])[1], [self.notice])
+        self.assertTrue(_allow(SECTION, 'GET', 'document'))
+        body = urlencode({'q': QUERIES[0]})
+        self.assertTrue(_allow(RESULTS, 'POST', 'document', body))
+        self.assertTrue(_allow(self.site + '/yzxpj/search', 'POST', 'xhr', body))
+        self.assertFalse(_allow(RESULTS, 'POST', 'document', body + 'extra'))
+        self.assertFalse(_allow(RESULTS, 'POST', 'document', 'q=other'))
+        for u in (self.doc, self.notice, 'https://example.org/a', 'http://www.cde.org.cn/a'):
+            self.assertFalse(_allow(u, 'GET', 'document'))
+            self.assertFalse(_allow(u, 'GET', 'xhr'))
+
+        self.assertFalse(_allow(self.site + '/other', 'POST', 'xhr'))
+        self.assertFalse(_allow(self.site + '/yzxpj/a.docx', 'GET', 'fetch'))
+        self.assertFalse(_allow(self.site + '/yzxpj/search', 'POST', 'xhr', 'q=unrelated'))
+
+    def test_shared_link_under_conflicting_notice_is_not_fetched(self):
+        def forbidden(*args):
+            self.fail('ambiguous source')
+        for copy in (dict(consultation=True), dict(blocked_notice=True),
+                     dict(headings=['公开征求意见']), dict(attachments={self.doc: '草案.docx'})):
+            safe = dict(consultation=False, title=self.title, attachments={self.doc: '附件.docx'})
+            details = {self.notice: safe, self.site + '/other': dict(safe, **copy)}
+            self.assertEqual(inspect_notice_attachments(details, forbidden), {})
+
+    def test_numbered_chemical_string_retains_struck_subscript(self):
+        def make(mark):
+            run = ('<w:p><w:r><w:t>甲N</w:t></w:r><w:r><w:rPr>' + mark +
+                   '<w:vertAlign w:val="subscript"/></w:rPr><w:t>4</w:t></w:r></w:p>')
+            return inspect_docx(self.doc, lambda *_: _doc(_tbl(_tr(_tc(run)))))
+        for flag, kind, enabled in (('<w:strike/>', 'strike', True),
+                                    ('<w:dstrike w:val="on"/>', 'dstrike', True),
+                                    ('<w:strike w:val="0"/>', 'strike', False)):
+            result = make(flag)
+            self.assertEqual(result['tables'][0][0][0]['text'], '甲N4')
+            detail = result['cell_details'][0]
+            self.assertEqual(detail['strikethrough'],
+                             [dict(start=2, end=3, kind=kind, enabled=enabled)])
+            self.assertEqual(detail['vertical_align'],
+                             [dict(start=2, end=3, value='subscript')])
+        self.assertEqual(make('<w:strike w:val="other"/>')['status'], '附件待重查')
+
+
 if __name__ == '__main__':
     unittest.main()
