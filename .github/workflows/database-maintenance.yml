@@ -9,6 +9,61 @@ on:
 permissions:
   contents: read
 jobs:
+  docx-live-check:
+    if: github.event_name == 'pull_request' && github.event.pull_request.number == 19 && github.head_ref == 'chatgpt/cde-docx-leads-20261222'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Verify public regulator listings without database writes
+        run: |
+          PYTHONPATH=scripts python -B -u - <<'PY'
+          from evidence import download, host, sha
+          from regulator import NoticeLinks, _final, _key, _draft
+          from urllib.parse import urljoin
+          from urllib.error import HTTPError
+          import re
+          site = 'mpa.shaanxi.gov.cn'
+          root = 'https://' + site + '/ztzl/ypzcgl/fzyyzxpj/'
+          def page(u):
+              try:
+                  data = download(u, {site})
+                  p = NoticeLinks()
+                  txt = data.decode('utf-8-sig')
+                  p.feed(txt)
+                  print('LIVE19 public', u, len(data), sha(data), len(p.items))
+                  return p, txt
+              except Exception as e:
+                  print('LIVE19 unavailable', type(e).__name__, getattr(e,'code',None),type(getattr(e,'reason',None)).__name__)
+                  return None, ''
+          for listing in (root,root+'index_1.html'):
+              p,_ = page(listing)
+              if not p:
+                  break
+              targets={}
+              for href,title,label in p.items:
+                  url = urljoin(listing,href)
+                  if re.fullmatch(re.escape(root)+r'[0-9]{6}/t[0-9]{8}_[0-9]+[.]html',url) and _final(title) and not _draft(title,label):
+                      targets[url]=title
+              print('LIVE19 local notices',len(targets))
+              for u in list(targets)[:1]+list(targets)[-2:] if len(targets)>2 else list(targets):
+                  p,t=page(u)
+                  if not p: break
+                  title=targets[u]
+                  headings=[_key(h) for h in p.headings]
+                  print('LIVE19 title',_key(title),len(headings), _key(title)+'-陕西省药品监督管理局' in headings,'来源：国家药监局' in _key(re.sub(r'<[^>]*>', '',t)), '现发布仿制药参比制剂目录' in _key(t))
+                  for h,n,l in p.items:
+                      if '.doc' in n.lower():
+                          x=urljoin(u,h)
+                          print('LIVE19 attachment', n.lower().endswith('.docx'), bool(re.fullmatch(re.escape(u.rsplit('/',1)[0])+r'/P[0-9]+[.]docx',x)),len(l),l==n, bool(re.fullmatch(r'国家药品监督管理局20[0-9]{2}年第[0-9]+号通告附件[.]docx',_key(n))))
+          PY
   validate:
     outputs:
       intake: ${{ steps.intake.outputs.changed }}
