@@ -471,6 +471,38 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(item['roots']['CDE专栏检索'], status)
         self.assertEqual(item['attachment_review'], {})
 
+    def test_search_checks_all_addresses_before_browser_start(self):
+        from cde_index import search
+        from unittest.mock import patch
+        public = (2, 1, 6, '', ('8.8.8.8', 443))
+        local = (2, 1, 6, '', ('127.0.0.1', 443))
+        with patch('cde_index.socket.getaddrinfo', return_value=[public, local]):
+            record = search()
+        self.assertEqual(record['stage'], '解析域名')
+        self.assertEqual(record['status'], '待重查')
+        self.assertEqual(record['leads'], {})
+
+    def test_index_http_failure_keeps_stage_without_response_body(self):
+        from cde_index import _read_index, SECTION
+        from unittest.mock import Mock
+        chrome, route, record = Mock(), Mock(), {}
+        context = chrome.launch.return_value.new_context.return_value
+        route.request.url, route.request.method = SECTION, 'GET'
+        route.request.resource_type, route.request.post_data = 'document', None
+        route.fetch.return_value.status = 403
+        route.fetch.return_value.body.return_value = b'denied'
+        def request(*args, **kwargs):
+            context.route.call_args.args[1](route)
+            raise OSError('failed')
+        context.new_page.return_value.goto.side_effect = request
+        with self.assertRaises(OSError):
+            _read_index(chrome, OSError, record)
+        self.assertEqual(record, dict(stage='打开专栏', http_status=403))
+        route.fetch.assert_called_once_with(max_redirects=0, timeout=10000)
+        route.abort.assert_called_once()
+        route.fulfill.assert_not_called()
+        chrome.launch.return_value.close.assert_called_once()
+
     def test_conflicting_draft_duplicate_cannot_be_relabelled(self):
         for warning in ('征 求 意 见稿.docx', 'x'*280 + '草案.docx',
                         '附件.docx</a><a title="撤回" href="/dup.docx">附件.docx'):

@@ -29,13 +29,45 @@ jobs:
           from regulator import collect
           data = collect()
           for key, row in data['roots'].items():
-              print('LIVE19 root', key, row['status'], row.get('reason'), len(row['leads']), row.get('warning'))
+              print('LIVE19 root', key, row['status'], row.get('reason'), len(row['leads']), row.get('warning'), row.get('stage'), row.get('http_status'))
           for i, row in enumerate(data['notices'].values()):
               print('LIVE19 detail', i, row['status'], row.get('reason'), row.get('blocked_notice', False), len(row.get('attachments', {})))
           for doc in data['attachment_review'].values():
               counts = [(len(t), sum(map(len, t))) for t in doc.get('tables', [])]
               print('LIVE19 doc', doc['status'], doc.get('reason'), doc.get('sha256'), counts)
           print('LIVE19 total', len(data['notices']), len(data['attachment_review']), sum(bool(d.get('tables')) for d in data['attachment_review'].values()))
+          PY
+      - name: Synthetic UI checks with no external requests
+        run: |
+          PYTHONPATH=scripts python -B -u - <<'PY'
+          """Synthetic UI only, no internet requests."""
+          from playwright.sync_api import sync_playwright, Error, Route
+          from unittest.mock import patch
+          from types import SimpleNamespace
+          from urllib.parse import parse_qs
+          from html import escape
+          import cde_index as c
+          items=[dict(url='https://www.cde.org.cn/yzxpj/news/viewInfoCommon/'+'a'*32,text='合成公告')]
+          orig=Route.fulfill
+          def fetch(self,**kw):
+              req=self.request
+              assert kw['max_redirects']==0
+              if req.url==c.SECTION:
+                  s=f'<form target="_blank" method="post" action="{c.RESULTS}"><input name="keyword" id="keywordSearch"><button id="searchBtn">搜索</button></form>'
+              else:
+                  assert req.url==c.RESULTS
+                  q=parse_qs(req.post_data)['keyword'][0]
+                  s='<input id="searchTitle" value="'+escape(q if q==c.QUERIES[0] or not bad else '错')+'">'
+                  if q==c.QUERIES[0]:
+                      s+='<table>'+''.join('<tr><td><a href="'+escape(n['url'])+'">'+escape(n["text"])+'</a></td></tr>' for n in items)+'</table>'
+                  else:s+='<div>暂无数据</div>'
+              return SimpleNamespace(status=200,url=req.url,body=lambda:('<meta charset="utf-8">'+s).encode())
+          def reply(self,response):return orig(self,body=response.body(),content_type='text/html')
+          with sync_playwright() as engine,patch.object(Route,'fetch',fetch),patch.object(Route,'fulfill',reply):
+              for bad in [False,True]:
+                  rows,w=c._read_index(engine.chromium,Error,{})
+                  print('LIVE19 synthetic UI',len(rows),w)
+                  assert len(rows)==1 and bad==bool(w)
           PY
   validate:
     outputs:
