@@ -990,6 +990,83 @@ class ReprintTests(unittest.TestCase):
             self.assertEqual(len(calls), len(expected) + 1)
             self.assertEqual(len(result['leads']), 2 if expected else 0)
 
+    def test_primary_number_batch_and_shared_file_conflicts(self):
+        from collect_docx import verified
+        for label in (self.label.replace('8号', '9号'), '第十一批.docx'):
+            notice = dict(consultation=False, title=self.numbered, attachments={self.original: label})
+            self.assertFalse(inspect_notice_attachments({self.issuer: notice}, lambda *_: self.fail()))
+        base = dict(consultation=False, title=self.numbered, attachments={self.original: self.label})
+        second = self.issuer.replace('0601', '0602')
+        self.assertFalse(inspect_notice_attachments({
+            self.issuer: base, second: dict(base, title=self.numbered.replace('第十批', '第九批'))
+        }, lambda *_: self.fail()))
+        article = f'<h1>{self.numbered}</h1><a href="{self.original}">{self.label}</a>'
+        data = self.sources(article=article)
+        data['notices'][self.issuer]['attachments'][self.original] = self.label.replace('8号', '9号')
+        self.assertFalse(verified(data, require_direct=True))
+
+    def test_denied_detail_host_does_not_exhaust_global_budget(self):
+        calls = []
+        def fetch(url, _):
+            if url == ROOTS['NMPA']:
+                return ''.join(f'<a href="/detail/{n}">{self.numbered}</a>' for n in range(8)).encode()
+            if url in ROOTS.values():
+                return b''
+            calls.append(url)
+            raise HTTPError(url, 412, '', {}, None)
+        data = self.collect(primary=fetch)
+        self.assertEqual(calls, ['https://www.nmpa.gov.cn/detail/0'])
+        self.assertIn(self.link, data['attachment_review'])
+        self.assertEqual(len(data['notices']), 2)
+
+    def recent(self, extra='', change=lambda page: page):
+        from current_docx import LIST, INDEX, locate
+        ref = LIST + '202506/t20250611_123.html'
+        hint = 'https://gmphot.com/regulations/123'
+        link = self.original.replace('1000.', '1234567890123456789.')
+        article = f'<a href="{self.issuer}">官方页面</a>'
+        official = f'<a href="{link}">官方原档 ↗</a>'
+        heading = self.heading.removeprefix("化学")
+        html = (f'<title>{self.numbered} · 法规库 · GMPHOT</title><body><h1>{self.numbered}</h1>'
+                f'发布时间：2025-06-01 {self.label} 现发布{heading}。特此通告。'
+                f'附件：{heading} 国家药监局 2025年6月1日 {article}{official}'
+                f'{article}{official}{extra}</body>')
+        pages = {LIST: f'<a href="{ref}">{self.numbered}</a>',
+                 INDEX: f'<a href="{hint}">{self.numbered}</a>', hint: change(html)}
+        return locate(lambda url, _: pages[url].encode(), {'unverified_national_links': {}}, set())
+
+    def test_locator_deduplicates_identical_targets_only(self):
+        root, detail = self.recent()
+        self.assertTrue(detail['blocked_notice'])
+        self.assertEqual(root['file_links'], 2)
+        self.assertEqual(root['file_targets'], 1)
+        self.assertTrue(root['file'].startswith('https://www.nmpa.gov.cn/'))
+        self.assertFalse(root['verified'])
+        for extra in ('<a href="' + root['file'].replace('1234', '4321') + '">官方原档</a>',
+                      '<a href="' + self.issuer.replace('0601', '0602') + '">官方页面</a>',
+                      '<a href="' + root['file'] + '">征求意见稿</a>',
+                      '<a href="' + root['file'] + '">2025年第9号附件</a>'):
+            self.assertNotIn('file', self.recent(extra)[0])
+        for old, new in (('www.nmpa.gov.cn', 'example.org'), ('官方原档', '本站副本'),
+                         ('特此通告', '已撤回'), ('发布时间：2025', '发布时间：2024'),
+                         ('2025年6月1日', '2025年6月31日')):
+            self.assertNotIn('file', self.recent(change=lambda s: s.replace(old, new))[0])
+
+    def test_external_observation_never_satisfies_the_national_gate(self):
+        from current_docx import inspect_candidate
+        from collect_docx import verified, summary
+        pending, detail = self.recent()
+        inspect_candidate(pending, lambda *_: self.document(self.heading.removeprefix("化学")))
+        data = self.collect()
+        data['roots']['近期候选'] = pending
+        data['notices'][detail['url']] = detail
+        self.assertTrue(verified(data))
+        self.assertFalse(verified(data, require_issuer_file=True))
+        self.assertFalse(verified(data, require_direct=True))
+        self.assertFalse(summary(data)['complete_inventory'])
+        pending['observation']['url'] = self.link
+        self.assertFalse(verified(data))
+
 
 if __name__ == '__main__':
     unittest.main()

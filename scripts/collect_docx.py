@@ -1,6 +1,7 @@
 """Read-only live check. No review decision, intake, or publication."""
 import argparse
 import json
+import os
 from pathlib import Path
 import re
 
@@ -54,16 +55,41 @@ def _chain(report, url, doc, blocked):
     return kind
 
 
+def _valid_observation(root, doc, docs, notices, blocked):
+    from current_docx import ARTICLE, FILE, RECORD, PUBLICATION, NUMBER
+    title = root['candidate']
+    locator = root['locator']
+    reference = root['reference']
+    page = notices[locator]
+    link = root['file']
+    article = root['article']
+    return (len(docs) == 1 and link not in docs and link not in blocked and article not in blocked
+            and root['verified'] is False and root['status'] == '原发页关联待核验'
+            and _final(title) and NUMBER.search(title)
+            and root['expected_heading'] == title.split('关于发布', 1)[1].split('的通告', 1)[0]
+            and RECORD.fullmatch(locator) and FILE.fullmatch(link) and ARTICLE.fullmatch(article)
+            and (reference == article or PUBLICATION.fullmatch(reference))
+            and page['blocked_notice'] and page['title'] == title and page['url'] == locator
+            and doc['url'] == link and doc['status'] == '仅表格线索'
+            and all(re.fullmatch('[0-9a-f]{64}', x['sha256']) for x in (doc, page))
+            and catalogue_table(doc['tables']))
+
+
 def coverage(report):
-    docs = report['attachment_review']
-    candidate = report['roots'].get('近期候选', {}).get('observation')
-    if candidate is not None and (len(docs) != 1 or candidate.get('status') != '仅表格线索'):
-        return {}
-    if not 0 < len(docs) <= 2 or len(report['notices']) > 6:
-        return {}
     try:
+        docs = report['attachment_review']
+        notices = report['notices']
+        root = report['roots'].get('近期候选', {})
+        if not 0 < len(docs) <= 2 or len(notices) > 6:
+            return {}
         excluded = {u for r in report['roots'].values() for u in r.get('blocked', [])}
         blocked = _blocked_attachments(report['notices'], excluded)
+        if 'file' in root and 'observation' not in root:
+            return {}
+        if 'observation' in root and not _valid_observation(
+                root, root['observation'], docs, notices, blocked):
+            return {}
+        # External locator results can invalidate a run, never make one pass.
         return {url: _chain(report, url, doc, blocked) for url, doc in docs.items()}
     except (KeyError, TypeError, IndexError, AttributeError, ValueError):
         return {}
@@ -78,6 +104,20 @@ def verified(report, *, require_issuer_file=False, require_direct=False):
     return bool(origins)
 
 
+def summary(report):
+    origins = list(coverage(report).values())
+    pending = report['roots'].get('近期候选', {})
+    item = pending.get('observation', {})
+    status = '未核实近期公告'
+    if item.get('status') == '仅表格线索' and origins:
+        status = '近期国家站文件已解析，公告归属待核验'
+    elif DIRECT in origins:
+        status = '国家站详情和附件已匹配，未确认全量覆盖'
+    return dict(status=status, direct=origins.count(DIRECT), via_reprint=origins.count(LINKED),
+                provincial=origins.count(LOCAL), candidate=pending.get('candidate'),
+                candidate_sha256=item.get('sha256'), complete_inventory=False)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--require-issuer-file', action='store_true',
@@ -87,6 +127,9 @@ def main():
     opts = parser.parse_args()
     report = collect(require_catalogue=True)
     report['verified_chains'] = coverage(report)
+    result = report['collection_summary'] = summary(report)
+    report['run'] = {k: os.environ.get(k) for k in
+                     ('GITHUB_RUN_ID', 'GITHUB_RUN_ATTEMPT', 'PR_HEAD_SHA')}
     Path('regulator-leads.json').write_text(json.dumps(report, ensure_ascii=False),
                                             encoding='utf-8')
     for name, root in report['roots'].items():
@@ -102,6 +145,14 @@ def main():
         counts = [(len(t), sum(map(len, t))) for t in doc.get('tables', [])]
         print('来源', report['verified_chains'].get(url, '未通过整链检查'),
               doc['status'], doc.get('sha256'), counts)
+    if os.environ.get('GITHUB_STEP_SUMMARY'):
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a', encoding='utf-8') as out:
+            print('### 参比制剂 DOCX 采集\n', file=out)
+            print(result['status'], '。本次仅作线索，不能据此判定无更新。\n', sep='', file=out)
+            print('国家站完整链路', result['direct'], '份，转载发现原站文件',
+                  result['via_reprint'], '份，省局附件', result['provincial'], '份。', file=out)
+            if result['candidate'] and _final(result['candidate']):
+                print('\n待核对候选', _key(result['candidate']), file=out)
     if not verified(report, **vars(opts)):
         raise SystemExit('Live DOCX collection incomplete. See the regulator-leads artifact.')
 

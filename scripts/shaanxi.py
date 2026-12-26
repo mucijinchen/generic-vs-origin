@@ -376,12 +376,14 @@ def discover_reprints(fetch, limit, *, issuer_fetch=None, exclude=(), exchange_f
             site = 'www.nmpa.gov.cn'
         else:
             reader, site = fetch, SITE
-        item = _inspect_file(link, lambda: reader(link, {site}), expected_heading=heading)
+        direct = notice['url'] == index.get('issuer_check', {}).get('url')
+        item = _inspect_file(link, lambda: reader(link, {site}), expected_heading=heading,
+                             historical=direct)
         review[link] = dict(item, source=notice['source'], notice_url=notice['url'],
                             notice_title=notice['title'])
         if site == 'www.nmpa.gov.cn' and item.get('http_status') in (401, 403, 412, 429):
             issuer_denied = True
-        if notice['url'] == index.get('issuer_check', {}).get('url'):
+        if direct:
             index['issuer_check'] = dict(url=notice['url'], title=notice['title'],
                                          status=item['status'])
     if (current and current.get('file') and not issuer_denied and len(review) == 1

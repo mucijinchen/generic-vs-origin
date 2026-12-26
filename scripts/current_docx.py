@@ -70,25 +70,42 @@ def locate(fetch, index, excluded):
     number = NUMBER.search(title)[1]
     heading = title.split('关于发布', 1)[1].split('的通告', 1)[0]
     headings = [_key(h) for h in page.headings]
-    if (headings.count(title) != 1 or _draft(text, *headings)
-            or '现发布' + heading + '。' not in text or '特此通告' not in text
-            or '附件：' + heading not in text or '国家药品监督管理局' + number + '通告附件.docx' not in text
-            or any(n != number for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text))
-            or len(publications) != 1 or len(files) != 1):
+    # Responsive views can repeat a link. Require one exact target across all
+    # copies, one explicit official anchor and no contradicting label.
+    articles = {a for a, _, _ in publications}
+    targets = {a for a, _, _ in files}
+    checks = {
+        'headings': title in headings and all(
+            h == title or h == title + '·法规库·GMPHOT' for h in headings if '参比制剂' in h),
+        'formal': not _draft(text, *headings),
+        'release': '现发布' + heading + '。' in text and '特此通告' in text,
+        'attachment': '附件：' + heading in text,
+        'label': '国家药品监督管理局' + number + '通告附件.docx' in text,
+        'number': all(n == number for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text)),
+        'unique_article': len(articles) == 1,
+        'unique_file': len(targets) == 1,
+        'official_page': any(n in ('官方页面', '官方页面↗') for _, n, _ in publications),
+        'official_file': any(n in ('官方原档', '官方原档↗') for _, n, _ in files),
+        'labels': not any(_draft(n, t) or
+                          any(v != number for v in re.findall(r'20[0-9]{2}年第[0-9]+号', n + t))
+                          for _, n, t in publications + files),
+    }
+    root.update(article_links=len(publications), file_links=len(files),
+                article_targets=len(articles), file_targets=len(targets))
+    if not all(checks.values()):
         root.update(reason='标题、文号、正文或原站链接不唯一',
-                    article_links=len(publications), file_links=len(files))
+                    failed_checks=[k for k, ok in checks.items() if not ok])
         return root, detail
-    article, name, label = publications[0]
-    link, anchor, other = files[0]
+    article, = articles
+    link, = targets
     stamp = ARTICLE.fullmatch(article)[1][:8]
     if (article in excluded or link in excluded or known.get(title, article) != article
-            or not name.startswith('官方页面') or not anchor.startswith('官方原档')
-            or _draft(label, other) or stamp[:4] != number[:4]
+            or stamp[:4] != number[:4]
             or '发布时间：' + stamp[:4] + '-' + stamp[4:6] + '-' + stamp[6:8] not in text):
         root['reason'] = '索引冲突或链接未确认'
         return root, detail
     try:
-        signed, = re.findall(r'国家药监局(20[0-9]{2})年([0-9]{1,2})月([0-9]{1,2})日', text)
+        signed, = set(re.findall(r'国家药监局(20[0-9]{2})年([0-9]{1,2})月([0-9]{1,2})日', text))
         signed_on = date(*map(int, signed))
         if signed[0] != number[:4] or signed_on > date.fromisoformat(stamp):
             raise ValueError

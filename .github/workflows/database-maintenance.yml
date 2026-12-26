@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - run: pip install --retries 2 playwright==1.58.0 && google-chrome --version
       - name: Discover live notices and parse DOCX leads without publishing
+        env:
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: python -B scripts/collect_docx.py --require-issuer-file
       - uses: actions/upload-artifact@v6
         if: always() && hashFiles('regulator-leads.json') != ''
