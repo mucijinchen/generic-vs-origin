@@ -383,10 +383,11 @@ def inspect_docx(url, fetch=download):
     return result
 
 
-def inspect_notice_attachments(details, fetch=download):
+def inspect_notice_attachments(details, fetch=download, *, blocked_links=()):
     # A matching title is a discovery filter, never a publication decision.
     results = {}
     blocked = {link for d in details.values() for link in d.get('blocked', [])}
+    blocked.update(blocked_links)
     allowed = {}
     for url, notice in details.items():
         try:
@@ -462,7 +463,7 @@ def collect_notices(roots, fetch=download):
                 or (from_index and not confirmed_title)):
             notice['blocked_notice'] = True
         details[url] = notice
-    review = inspect_notice_attachments(details, fetch)
+    review = inspect_notice_attachments(details, fetch, blocked_links=blocked)
     return dict(date=datetime.date.today().isoformat(), roots=roots, notices=details,
                 attachment_review=review)
 

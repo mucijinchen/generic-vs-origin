@@ -525,9 +525,11 @@ class DiscoveryTests(unittest.TestCase):
         pairs = [(path, self.title), (self.notice, self.title), (self.doc, self.title),
                  ('https://example.org' + path, self.title), ('javascript:bad', self.title),
                  (self.notice + '#fragment', self.title), ('http://www.cde.org.cn' + path, self.title)]
-        self.assertEqual(index_links(pairs), ({self.notice: self.title}, []))
-        self.assertEqual(index_links(pairs + [(path, '草案')])[1], [self.notice])
-        self.assertEqual(index_links(pairs + [(path, '字' * 281)])[1], [self.notice])
+        rows = [(url, title, '点击查看') for url, title in pairs]
+        self.assertEqual(index_links(rows), ({self.notice: self.title}, []))
+        self.assertEqual(index_links(rows + [(path, '草案', '')])[1], [self.notice])
+        self.assertEqual(index_links(rows + [(path, '字' * 281, '')])[1], [self.notice])
+        self.assertEqual(index_links(rows + [(path, self.title, '撤回')])[1], [self.notice])
         self.assertTrue(_allow(SECTION, 'GET', 'document'))
         body = urlencode({'q': QUERIES[0]})
         self.assertTrue(_allow(RESULTS, 'POST', 'document', body))
@@ -550,6 +552,18 @@ class DiscoveryTests(unittest.TestCase):
             safe = dict(consultation=False, title=self.title, attachments={self.doc: '附件.docx'})
             details = {self.notice: safe, self.site + '/other': dict(safe, **copy)}
             self.assertEqual(inspect_notice_attachments(details, forbidden), {})
+
+    def test_draft_attachment_in_root_cannot_reappear_in_notice(self):
+        def fetch(url, domains):
+            if url == ROOTS['CDE']:
+                return (f'<a href="{self.notice}">{self.title}</a>'
+                        f'<a href="{self.doc}">草案.docx</a>').encode()
+            if url == self.notice:
+                return f'<h1>{self.title}</h1><a href="{self.doc}">附件.docx</a>'.encode()
+            if url == self.doc:
+                self.fail('draft downloaded')
+            return b''
+        self.assertEqual(collect(fetch)['attachment_review'], {})
 
     def test_numbered_chemical_string_retains_struck_subscript(self):
         def make(mark):

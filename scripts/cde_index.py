@@ -15,7 +15,7 @@ DETAIL = re.compile(r'https://www[.]cde[.]org[.]cn/yzxpj/news/viewInfoCommon/[a-
 
 def index_links(rows):
     leads, blocked = {}, set()
-    for href, title in rows:
+    for href, title, label in rows:
         if not href or not title:
             continue
         try:
@@ -25,7 +25,7 @@ def index_links(rows):
             continue
         if not DETAIL.fullmatch(url):
             continue
-        if len(title) > 280:
+        if len(title) > 280 or label not in ('', '点击查看', title):
             blocked.add(url)
             continue
         if leads.setdefault(url, title) != title:
@@ -108,7 +108,7 @@ def _read_index(chrome, browser_error, record):
                 if result.url != RESULTS or result.locator('#searchTitle').input_value() != query:
                     raise ValueError('unexpected search result')
                 rows.extend(result.locator(selector).evaluate_all(
-                    '(a) => a.slice(0, 10).map(e => [e.href, e.innerText.trim()])'))
+                    '(a) => a.slice(0, 10).map(e => [e.href, e.innerText.trim(), e.title.trim()])'))
                 result.close()
             except (browser_error, ValueError):
                 if rows:
