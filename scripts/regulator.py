@@ -405,6 +405,8 @@ def _inspect_file(url, read, *, expected_heading=None):
             zipfile.BadZipFile, zlib.error, ET.ParseError) as exc:
         result['status'] = '附件待重查'
         result['reason'] = 'zlib.error' if isinstance(exc, zlib.error) else type(exc).__name__
+        if isinstance(exc, HTTPError):
+            result['http_status'] = exc.code
         if isinstance(exc, DocxReview):
             result['issue'] = str(exc)
     return result
@@ -511,7 +513,10 @@ def collect_notices(roots, fetch=download, *, reprint_fetch=None):
         refused = roots.get('NMPA', {}).get('reason') in ('401', '403', '429')
         fallback = discover_reprints(reprint_fetch, 6 - len(details),
                                       issuer_fetch=None if refused else fetch,
+                                      exchange_fetch=fetch if fetch is download and not refused else None,
                                       exclude=blocked | set(details))
+        if fallback['exchange']:
+            roots['交流中心转载'] = fallback['exchange']
         roots['陕西省药监局转载'] = fallback['index']
         details.update(fallback['notices'])
         review.update(fallback['attachment_review'])
