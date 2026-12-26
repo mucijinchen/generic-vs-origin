@@ -1,5 +1,6 @@
 """Official reprints for discovery only. Not an evidence or release allowlist."""
 from collections import deque
+from datetime import date
 from http.client import HTTPException
 from urllib.error import HTTPError
 from urllib.parse import urljoin
@@ -39,7 +40,7 @@ class _Page(NoticeLinks):
         super().handle_endtag(tag)
 
     def handle_data(self, data):
-        if self.body and not self.skip:
+        if self.body and not self.skip and self.target is None:
             self.text.append(data)
         super().handle_data(data)
 
@@ -103,28 +104,52 @@ def _candidates(index, fetch):
                         yield url, index['leads'][url]
 
 
-def _confirm(page, url, title, links):
-    name = title.split('关于发布', 1)[1].split('的通告', 1)[0]
-    heading = name if name.startswith('化学') else '化学' + name
-    text = _key(''.join(page.text))
-    titles = [_key(h).removesuffix('-陕西省药品监督管理局') for h in page.headings if _key(h)]
-    if (not titles or any(h != title for h in titles) or title not in text or
-            '来源：国家药监局' not in text or '现发布' + name + '。' not in text or
-            '特此通告' not in text or '附件：' + heading not in text or _draft(text)):
-        return None
-    if len(links) != 1:
-        return None
+def _confirm(page, url, title, links, checks):
+    if not links:
+        return None, '无同目录 DOCX'
+    # Count all DOCX anchors before narrowing by host and path.
+    if len(links) != 1 or sum('.docx' in (h + n + label).lower()
+                              for h, n, label in page.items) != 1:
+        return None, '附件不唯一'
     link, filename, label = links[0]
     match = LABEL.fullmatch(filename)
     if (not match or label not in ('', filename) or
             link.rsplit('/', 1)[0] != url.rsplit('/', 1)[0]):
-        return None
-    number = match[1]
-    if not title.endswith(('的通告', '的通告(' + number + ')')):
-        return None
-    if '国家药监局' + number[:4] + '年' not in text:
-        return None
-    return heading
+        return None, '文号或附件路径不符'
+
+    name = title.split('关于发布', 1)[1].split('的通告', 1)[0]
+    heading = name if name.startswith('化学') else '化学' + name
+    text = _key(''.join(page.text))
+    titles = [_key(h).removesuffix('-陕西省药品监督管理局') for h in page.headings if _key(h)]
+    checks.update(
+        site_title=title in titles, other_heading=any(h != title for h in titles),
+        body_title=title in text, source='来源：国家药监局' in text, draft=_draft(text),
+        release='现发布' + name + '。' in text, final='特此通告' in text,
+        label='附件：' + heading in text, year='国家药监局' + match[1][:4] + '年' in text,
+        number_conflict=any(n != match[1] for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text)),
+        batches=len(set(re.findall(r'仿制药参比制剂目录[(]第[^()]{1,20}批[)]', text))),
+    )
+    if not titles or any(h != title for h in titles) or title not in text:
+        return None, '列表与详情标题不符'
+    if '来源：国家药监局' not in text or _draft(text):
+        return None, '来源不符或非正式文本'
+    if '现发布' + name + '。' not in text or '特此通告' not in text:
+        return None, '发布正文不符'
+    if '附件：' + heading not in text:
+        return None, '附件名称不符'
+    if set(re.findall(r'仿制药参比制剂目录[(]第[^()]{1,20}批[)]', text)) != {
+            name.removeprefix('化学')}:
+        return None, '正文批次冲突'
+    if any(n != match[1] for n in re.findall(r'20[0-9]{2}年第[0-9]+号', text)):
+        return None, '正文文号冲突'
+    signed = re.findall(r'国家药监局(20[0-9]{2})年([0-9]{1,2})月([0-9]{1,2})日', text)
+    if len(signed) != 1 or signed[0][0] != match[1][:4]:
+        return None, '落款年份不符'
+    try:
+        date(*map(int, signed[0]))
+    except ValueError:
+        return None, '落款日期无效'
+    return heading, None
 
 
 def discover_reprints(fetch, limit):
@@ -142,9 +167,9 @@ def discover_reprints(fetch, limit):
             continue
         links = list(_links(page, url, FILE))
         notice['attachments'] = {link: name for link, name, _ in links}
-        heading = _confirm(page, url, title, links)
+        heading, reason = _confirm(page, url, title, links, notice.setdefault("checks", {}))
         if not heading:
-            notice.update(blocked_notice=True, reason='未核实唯一同目录 DOCX 或通告信息不符')
+            notice.update(blocked_notice=True, reason=reason)
             blocked.update(notice['attachments'])
             continue
         notice.update(status='可提取线索')
@@ -153,9 +178,11 @@ def discover_reprints(fetch, limit):
             blocked.add(link)
         pending[link] = (url, title, heading)
 
+    for notice in details.values():
+        if blocked.intersection(notice['attachments']) and not notice.get('blocked_notice'):
+            notice.update(blocked_notice=True, status='待重查', reason='附件归属冲突')
     for link, (url, title, heading) in pending.items():
         if link in blocked:
-            details[url].update(blocked_notice=True, status='待重查', reason='附件归属冲突')
             continue
         if len(review) >= 2:
             break

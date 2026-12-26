@@ -34,7 +34,7 @@ jobs:
           for k, v in data['roots'].items():
               print('LIVE19 index', k, v['status'], v.get('reason'), v.get('http_status'), len(v['leads']), [r.get('status') for r in v.get('pages', [])])
           for i, n in enumerate(data['notices'].values()):
-              print('LIVE19 detail', i, n['status'], n.get('reason'), len(n.get('attachments', {})))
+              print('LIVE19 detail', i, n['status'], n.get('reason'), len(n.get('attachments', {})), n.get('checks'))
           for url, item in data['attachment_review'].items():
               tables = item.get('tables', [])
               counts = [(len(t), sum(map(len, t))) for t in tables]

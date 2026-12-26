@@ -583,5 +583,116 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(make('<w:strike w:val="other"/>')['status'], '附件待重查')
 
 
+class ReprintTests(unittest.TestCase):
+    """Synthetic pages and documents. No network, credentials or published records."""
+    from shaanxi import ROOT as base
+    title = '国家药监局关于发布仿制药参比制剂目录(第十批)的通告'
+    heading = '化学仿制药参比制剂目录(第十批)'
+    notice = base + '202506/t20250601_123.html'
+    link = base + '202506/P1234.docx'
+    label = '国家药品监督管理局2025年第8号通告附件.docx'
+
+    def page(self, title=None, link=None, label=None):
+        title = title or self.title
+        return (f'<title>{title}-陕西省药品监督管理局</title><body>{title}'
+                '来源：国家药监局 现发布仿制药参比制剂目录（第十批）。特此通告。'
+                f'附件：{self.heading} 国家药监局 2025年6月1日'
+                f'<a href="{link or self.link}">{label or self.label}</a></body>')
+
+    def document(self, heading=None, header='序号'):
+        row = _tr(''.join(_tc(_p(v)) for v in
+                          [header, '药品通用名称', '英文名', '规格', '持证商', '备注1', '备注2 ']))
+        return _doc(_p('附件') + _p(heading or self.heading) +
+                    _tbl(row + _tr(_tc(_p('10-1')) * 7)))
+
+    def collect(self, pages=None, primary=None):
+        from shaanxi import SITE
+        self.calls = []
+        source = {self.base: f'<a href="{self.notice}">{self.title}</a>',
+                  self.base + 'index_1.html': '<body></body>',
+                  self.notice: self.page(), self.link: self.document()}
+        source.update(pages or {})
+
+        def fetch(url, domains):
+            self.assertEqual(domains, {SITE})
+            self.calls.append(url)
+            data = source[url]
+            if isinstance(data, Exception):
+                raise data
+            return data.encode() if isinstance(data, str) else data
+        return collect(primary or (lambda *_: b''), reprint_fetch=fetch)
+
+    def test_national_block_does_not_promote_a_reprint(self):
+        from evidence import DISCOVERY, MEDICAL
+        from regulator import DOMAINS
+        from shaanxi import SITE, SOURCE
+        def denied(url, _):
+            raise HTTPError(url, 412, '', {}, None)
+        result = self.collect(primary=denied)
+        self.assertEqual(result['roots']['NMPA']['reason'], '412')
+        doc = result['attachment_review'][self.link]
+        self.assertEqual(doc['status'], '仅表格线索')
+        self.assertEqual(doc['sha256'], hashlib.sha256(self.document()).hexdigest())
+        self.assertEqual(doc['source'], SOURCE)
+        self.assertNotIn('approved', doc)
+        self.assertNotIn(SITE, DISCOVERY | MEDICAL | DOMAINS)
+        self.assertEqual(inspect_docx(self.link, lambda *_: self.fail())['status'], '附件待重查')
+        self.assertEqual(self.calls, [self.base, self.base+'index_1.html', self.notice, self.link])
+
+    def test_mismatched_release_and_unsafe_links_never_download(self):
+        for page in (self.page(title=self.title + '（征求意见稿）'),
+                     self.page(title=self.title.replace('第十批', '第九批')),
+                     self.page().replace('来源：国家药监局', '来源：其他'),
+                     self.page().replace('现发布', '拟发布'),
+                     self.page().replace('国家药监局 2025', '国家药监局 2024'),
+                     self.page().replace('特此通告', '已撤回'),
+                     self.page(label='草案.docx'),
+                     self.page(link='http://' + self.link[8:]),
+                     self.page(link=self.link + '?other=1'),
+                     self.page(link=self.link.replace('202506', '202507')),
+                     self.page(link=self.link.replace('mpa.', 'other.')),
+                     self.page(link=self.link[:-1], label=self.label[:-1]),
+                     self.page().replace('</body>', f'<a href="{self.link}">草稿.docx</a></body>')):
+            with self.subTest(page=page):
+                self.assertEqual(self.collect({self.notice: page})['attachment_review'], {})
+                self.assertEqual(len(self.calls), 3)
+
+    def test_archive_conflict_blocks_the_otherwise_valid_link(self):
+        for title in (self.title + '草案', self.title.replace('第十', '第八')):
+            index = f'<a href="{self.notice}">{title}</a>'
+            result = self.collect({self.base + 'index_1.html': index})
+            self.assertEqual(result['attachment_review'], {})
+            self.assertNotIn(self.notice, self.calls)
+
+    def test_unconfirmed_bytes_fail_closed(self):
+        for body in (self.document('其他文件'), self.document(header='机构'),
+                     self.document(self.heading + '草案'), b'<html>denied</html>',
+                     HTTPError(self.link, 302, '', {}, None)):
+            with self.subTest(error=isinstance(body, Exception)):
+                doc = self.collect({self.link: body})['attachment_review'][self.link]
+                self.assertEqual(doc['status'], '附件待重查')
+                self.assertNotIn('tables', doc)
+                self.assertEqual('sha256' in doc, isinstance(body, bytes))
+
+    def test_no_reprint_request_when_direct_attachment_found(self):
+        def primary(url, domains):
+            if url == ROOTS['CDE']:
+                return f'<a href="/final">{self.title}</a>'.encode()
+            if url.endswith('/final'):
+                return '<a href="/good.docx">附件.docx</a>'.encode()
+            if url.endswith('.docx'):
+                return self.document()
+            return b''
+        self.assertEqual(len(self.collect(primary=primary)['attachment_review']), 1)
+        self.assertEqual(self.calls, [])
+
+    def test_denied_listing_is_not_empty_success(self):
+        for code in (403, 412, 429):
+            data = self.collect({self.base: HTTPError(self.base, code, '', {}, None)})
+            self.assertEqual(self.calls, [self.base])
+            self.assertEqual(data['roots']['陕西省药监局转载']['status'], '待重查')
+            self.assertEqual(data['attachment_review'], {})
+
+
 if __name__ == '__main__':
     unittest.main()
